@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鞍上強化・立て直し 成績（年別・月別・レース別） | 明日は明日の馬が勝つ／馬券公開ブログ</title>
+<meta name="description" content="作戦「鞍上強化・立て直し」の年別・月別・レース別の成績です。フォワードテスト（実戦）とバックテスト（シミュレーション）の成績を分けて載せています。">
+<link rel="canonical" href="https://jra-pat.github.io/strategy-anglec-interval.html">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css">
+<style>
+.dtable{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0 20px;}
+.dtable th,.dtable td{border:1px solid #ccc;padding:3px 6px;text-align:left;white-space:nowrap;}
+.dtable th{background:#f3efe4;}
+.dtable tr.hit{background:#fdf3d8;}
+.dtable tr.win td{background:#a9dcb2;}
+.dtable tr.mb td{border-top:3px solid #999;}
+.dtable tr.period td{background:#e9e3cf;font-weight:bold;border-top:3px solid #999;}
+.dtable tr.r80 td{background:#f2f8e9;}
+.dtable tr.r90 td{background:#dcefc8;}
+.dtable tr.r100 td{background:#bfe39d;}
+.dtable td.r80{background:#f2f8e9;}
+.dtable td.r90{background:#dcefc8;}
+.dtable td.r100{background:#bfe39d;}
+.dtable tr.skip td{background:#e0e0e0;color:#555;}
+article{overflow-x:auto;}
+</style>
+</head>
+<body>
+<header class="site">
+<h1><a href="index.html">明日は明日の馬が勝つ</a></h1>
+<p>馬券公開ブログ（ゆめもぐら）</p>
+<nav class="tabs"><a href="index.html">予想記事</a><a href="notable.html">注目馬記事</a><a href="list.html">注目馬一覧</a><a href="pog.html">POG</a><a href="records.html">馬券成績</a><a href="kaishu.html">回収率向上作戦</a></nav>
+</header>
+<main>
+<div class="card">
+<h2>鞍上強化・立て直し</h2>
+<article>
+<p>フォワードテスト（実戦）：まだ対象馬の出走がありません。</p><p>バックテスト（シミュレーション）：購入8頭／戦績0-0-1-7／的中率12.5%／勝率12.5%／購入8,000円／払戻1,400円／回収率17.5%。単勝・複勝を500円ずつ買い続けたとしてのシミュレーションです（的中は3着以内）。</p><p>バックテスト進捗： 0.3%（完了1か月／全335か月、残り334か月）</p>
+<p><a href="posts/2026-11-20-kaishu.html#anglec-interval">作戦の説明（回収率向上作戦）</a>／<a href="sim-data.html">検証データ（全作戦の明細）</a>／<a href="posts/2026-11-20-kaishu.html">回収率向上作戦の成績一覧へ</a>／<a href="forward-allraces.html">全レースフォワード検証</a></p>
+<h3>この作戦の考え方</h3><p>誰が乗るかは、馬の状態を最もよく知る陣営（調教師・馬主）が決めます。格上の騎手への乗り替わりは、陣営が「今回は勝ちに来ている」と判断したことの表れであり、馬の状態や勝負度合いに関する内部情報が反映されたサインと読めます。一方で、馬の人気は過去の着順・実績で決まりがちで、鞍上の変化はオッズに織り込まれにくい。陣営だけが知っている「今回の本気度」と、市場が見ている「過去の実績」のあいだに情報の差が生まれ、そこに妙味の余地があります。これが土台の作戦「C：鞍上強化」の根拠です。</p><p>ただし、騎手の腕が生きるのは、馬が走れる状態にあるときだけです。レースの負荷からの回復には時間がかかり、連闘や中2週以内（出走間隔21日以下）での出走では、前走の疲労や精神的な消耗が残ったまま走っている可能性があります。また、短い間隔での出走は「状態が良いから使っている」とは限らず、「使えるレースがそこしかなかった」「賞金を稼げるうちに使っておきたい」という陣営の都合でも起きるため、短間隔そのものが勝負度合いの低さを示す場合があります。逆に、間隔をあけた出走は、調教で立て直して狙って使ってきた計画的な一戦である確率が高い。作戦名の「立て直し」はこの読みに由来します。</p><p>そこでこの作戦では、角度Cの選定馬のうち出走間隔が21日以下の馬を買いから外し、22日以上の馬だけを買います。条件を足して新しい当たりを探すのではなく、悪い条件を外して精度を上げる作戦です。前走が特定できない馬（間隔不明）も、判定できないものは買わない原則で対象から外します。</p><p>この「短い間隔は弱い」という見立ては、角度Cとは別の母集団でも同じ方向で出ています。ただし統計的に言い切れる段階ではないため、1999年までさかのぼる正式なバックテストで検証します。短間隔の悪さと22日以上の優位が再現しなければ、この理論は棄却し、この作戦は採用しません。</p><p>角度C「鞍上強化」の派生作戦です。母集団（角度C全体）の成績は<a href="strategy-angle-c.html">C：鞍上強化</a>のページにあります。</p>
+<h3>フォワードテスト（実戦）成績</h3>
+<p>まだ対象馬の出走がありません。</p>
+<h3>バックテスト（シミュレーション）成績</h3>
+<h4>年別成績</h4>
+<table class="dtable"><tr><th>年</th><th>購入</th><th>戦績</th><th>単勝率</th><th>連対率</th><th>的中率</th><th>勝率</th><th>購入額</th><th>払戻額</th><th>回収率</th></tr><tr class=""><td>2026年</td><td>8</td><td>0-0-1-7</td><td>0.0%</td><td>0.0%</td><td>12.5%</td><td>12.5%</td><td>8,000円</td><td>1,400円</td><td>17.5%</td></tr><tr class=""><td>合計</td><td>8</td><td>0-0-1-7</td><td>0.0%</td><td>0.0%</td><td>12.5%</td><td>12.5%</td><td>8,000円</td><td>1,400円</td><td>17.5%</td></tr></table>
+<h4>月別成績</h4>
+<table class="dtable"><tr><th>月</th><th>購入</th><th>戦績</th><th>単勝率</th><th>連対率</th><th>的中率</th><th>勝率</th><th>購入額</th><th>払戻額</th><th>回収率</th></tr><tr class=""><td>2026年10月</td><td>8</td><td>0-0-1-7</td><td>0.0%</td><td>0.0%</td><td>12.5%</td><td>12.5%</td><td>8,000円</td><td>1,400円</td><td>17.5%</td></tr><tr class=""><td>合計</td><td>8</td><td>0-0-1-7</td><td>0.0%</td><td>0.0%</td><td>12.5%</td><td>12.5%</td><td>8,000円</td><td>1,400円</td><td>17.5%</td></tr></table>
+<h4>レース別・馬別成績</h4>
+<p>色の付いた行が的中（3着以内）です。</p>
+<table class="dtable"><tr><th>日付</th><th>競馬場</th><th>レース名</th><th>選定馬</th><th>人気</th><th>単勝オッズ</th><th>着順</th><th>仮想払戻</th><th>備考</th></tr><tr><td>2026-10-03</td><td>京都</td><td>オパールステークス</td><td>タマモイカロス</td><td>5</td><td>9.3</td><td>16着</td><td>0円</td><td>鞍上池添謙一→松山へ強化。近走葵Sで3着の実績あり／出走間隔27日（22日以上）</td></tr><tr><td>2026-10-04</td><td>東京</td><td>毎日王冠</td><td>サトノシャイニング</td><td>3</td><td>5.5</td><td>6着</td><td>0円</td><td>鞍上コレット→西村淳へ強化。近走毎日王冠で3着の実績あり／出走間隔49日（22日以上）</td></tr><tr><td>2026-10-11</td><td>東京</td><td>アイルランドトロフィー</td><td>ルージュソリテール</td><td>5</td><td>12.1</td><td>13着</td><td>0円</td><td>鞍上西塚洸二→横山武へ強化。近走阪神牝馬Sで3着の実績あり／出走間隔70日（22日以上）</td></tr><tr><td>2026-10-12</td><td>東京</td><td>オクトーバーステークス</td><td>メイショウハチコウ</td><td>3</td><td>7.5</td><td>4着</td><td>0円</td><td>鞍上ディー→丹内へ強化。近走プリンシパで1着の実績あり／出走間隔134日（22日以上）</td></tr><tr class="hit"><td>2026-10-17</td><td>東京</td><td>富士ステークス</td><td><strong>エコロアルバ</strong></td><td>4</td><td>8.4</td><td>3着</td><td>1,400円</td><td>鞍上横山和生→坂井へ強化。近走朝日杯FSで4着の実績あり／出走間隔118日（22日以上）</td></tr><tr><td>2026-10-18</td><td>東京</td><td>ブラジルカップ</td><td>リアレスト</td><td>3</td><td>7.6</td><td>5着</td><td>0円</td><td>鞍上荻野極→田辺へ強化。近走スレイプニで1着の実績あり／出走間隔22日（22日以上）</td></tr><tr><td>2026-10-25</td><td>京都</td><td>カノープスステークス</td><td>レヴォントゥレット</td><td>4</td><td>9.1</td><td>10着</td><td>0円</td><td>鞍上北村友一→坂井へ強化。近走マリーンSで2着の実績あり／出走間隔78日（22日以上）</td></tr><tr><td>2026-10-25</td><td>東京</td><td>神無月ステークス</td><td>ワイワイレジェンド</td><td>3</td><td>5.8</td><td>16着</td><td>0円</td><td>鞍上田辺裕信→横山武へ強化。近走NST賞で1着の実績あり／出走間隔70日（22日以上）</td></tr></table>
+</article>
+<p class="back"><a href="posts/2026-11-20-kaishu.html">← 回収率向上作戦へ</a></p>
+</div>
+</main>
+<div id="waline" style="max-width:800px;margin:24px auto;padding:0 16px;"></div>
+<script type="module">
+import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+init({ el: '#waline', serverURL: 'https://jra-pat-waline.vercel.app', lang: 'jp', login: 'disable' });
+</script>
+<footer class="site">明日は明日の馬が勝つ／馬券公開ブログ</footer>
+<script data-goatcounter="https://jra-pat.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

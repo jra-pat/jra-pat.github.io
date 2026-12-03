@@ -587,49 +587,48 @@
       .paper-legend .pl-mark { font-size: 16px; font-weight: 900; color: var(--ink); line-height: 1; }
       .paper-legend .pl-buy { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: var(--buy-bg); color: var(--buy-ink); font-size: 11.5px; font-weight: 900; flex: none; }
       .paper-note { margin: 0 0 12px; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; font-weight: 600; }
-      .paper-table-wrap { overflow-x: auto; max-width: 100%; border: 1.5px solid var(--line-strong); border-radius: 10px; -webkit-overflow-scrolling: touch; }
-      .paper-table { border-collapse: separate; border-spacing: 0; width: 100%; background: var(--panel); font-size: 13px; }
-      .paper-table th, .paper-table td { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 6px 4px; text-align: center; vertical-align: middle; }
+      .paper-table-wrap { overflow-x: auto; max-width: 100%; border: 1.5px solid var(--line-strong); border-radius: 8px; -webkit-overflow-scrolling: touch; background: var(--panel); }
+      /* 紙の競馬新聞のような表：行＝馬、列＝予想システム1つにつき1列。
+         システム列は印1文字分まで細くし、スマホでも表の形のまま多くの列が並ぶようにする */
+      .paper-table { border-collapse: separate; border-spacing: 0; width: max-content; min-width: 100%; background: var(--panel); font-size: 12px; }
+      .paper-table th, .paper-table td { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
       .paper-table tr > *:last-child { border-right: 0; }
       .paper-table tbody tr:last-child > * { border-bottom: 0; }
       .paper-table thead th { background: var(--bg-soft); color: var(--ink); font-weight: 900; }
-      .paper-table thead th.sys-col { min-width: 34px; max-width: 40px; padding: 8px 2px 5px; }
-      .paper-table thead th.sys-col .vert { writing-mode: vertical-rl; text-orientation: mixed; font-size: 12px; letter-spacing: .04em; line-height: 1.25; max-height: 132px; white-space: nowrap; display: inline-block; }
+      .paper-table thead th.sys-col { width: 24px; min-width: 24px; max-width: 24px; padding: 6px 0 4px; }
+      .paper-table thead th.sys-col .vert { writing-mode: vertical-rl; text-orientation: mixed; font-size: 11px; letter-spacing: 0; line-height: 1.2; max-height: 118px; white-space: nowrap; display: inline-block; overflow: hidden; }
       .paper-table thead th.buy-head { background: var(--hit-bg); }
-      .paper-table thead tr.buy-row th { background: var(--bg-soft); padding: 3px 2px 6px; }
+      .paper-table thead tr.buy-row th { background: var(--bg-soft); padding: 2px 0 4px; height: 24px; }
       .paper-table thead tr.buy-row th.buy-head { background: var(--hit-bg); }
-      .paper-buy-dot { display: inline-flex; align-items: center; justify-content: center; width: 19px; height: 19px; border-radius: 50%; background: var(--buy-bg); color: var(--buy-ink); font-size: 11px; font-weight: 900; line-height: 1; }
+      .paper-buy-dot { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: var(--buy-bg); color: var(--buy-ink); font-size: 10.5px; font-weight: 900; line-height: 1; }
       .paper-table th.horse-col, .paper-table td.horse-col {
-        position: sticky; left: 0; z-index: 1; text-align: left; min-width: 118px; max-width: 168px;
-        background: var(--panel); border-right: 1.5px solid var(--line-strong); padding: 6px 8px;
+        position: sticky; left: 0; z-index: 1; text-align: left; width: 118px; min-width: 118px; max-width: 132px;
+        background: var(--panel); border-right: 1.5px solid var(--line-strong); padding: 4px 6px;
       }
-      .paper-table thead th.horse-col { background: var(--bg-soft); z-index: 2; }
-      .paper-table .p-horse { display: flex; align-items: center; gap: 7px; min-width: 0; }
-      .paper-table .p-horse .umaban { flex: none; font-size: 12px; padding: 2px 7px; }
-      .paper-table .p-horse-name { font-weight: 800; font-size: 13.5px; line-height: 1.35; word-break: break-all; }
-      .paper-table td.mark-cell { font-size: 17px; font-weight: 900; line-height: 1.2; color: var(--ink); min-width: 34px; }
+      .paper-table thead th.horse-col { background: var(--bg-soft); z-index: 2; font-size: 11.5px; }
+      .paper-table .p-horse { display: flex; align-items: center; gap: 5px; min-width: 0; }
+      .paper-table .p-horse .umaban { flex: none; font-size: 11px; padding: 1px 5px; border-radius: 5px; }
+      .paper-table .p-horse-name { font-weight: 800; font-size: 12.5px; line-height: 1.3; word-break: break-all; }
+      .paper-table td.mark-cell { width: 24px; min-width: 24px; max-width: 24px; padding: 3px 0; font-size: 16px; font-weight: 900; line-height: 1.25; color: var(--ink); }
       .paper-table td.mark-cell.buy-col { background: var(--hit-bg); }
       .paper-table td.mark-cell.mark-axis { color: var(--accent-deep); }
       @media (prefers-color-scheme: dark) { .paper-table td.mark-cell.mark-axis { color: var(--accent); } .paper-table td.mark-cell.buy-col, .paper-table thead th.buy-head, .paper-table thead tr.buy-row th.buy-head { background: var(--hit-bg); } }
       .paper-empty { border: 2px dashed var(--line-strong); border-radius: 16px; padding: 34px 18px; text-align: center; color: var(--ink-3); font-size: 14.5px; background: var(--panel); line-height: 1.8; }
       .paper-empty .pe-title { font-size: 20px; font-weight: 900; color: var(--ink); margin-bottom: 6px; }
-      /* スマホでは表を馬ごとのカードに組み替える（横スクロールに頼らない） */
-      .paper-cards { display: none; }
-      .paper-horse-card { border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--panel); }
-      .paper-horse-card .ph-head { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
-      .paper-horse-card .ph-head .horse-name { font-size: 16px; }
-      .paper-horse-card .ph-marks { display: flex; flex-wrap: wrap; gap: 6px; }
-      .ph-chip { display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--line-strong); border-radius: 999px; padding: 3px 11px 3px 12px; font-size: 12.5px; font-weight: 700; background: var(--bg-soft); color: var(--ink-2); }
-      .ph-chip .ph-mark { font-size: 16px; font-weight: 900; color: var(--ink); line-height: 1; }
-      .ph-chip.is-buy { border-color: var(--buy-bg); background: var(--hit-bg); color: var(--ink); }
-      .ph-chip .ph-buytag { font-size: 10px; font-weight: 900; background: var(--buy-bg); color: var(--buy-ink); border-radius: 999px; padding: 1px 7px; line-height: 1.6; }
-      .paper-horse-card .ph-none { font-size: 12.5px; color: var(--ink-3); font-weight: 600; }
+      /* スマホでもカード形式には組み替えず、新聞の表の形を保つ。
+         列を1文字幅まで詰めているので、多くのシステムが横に並んで見える。
+         それでも入りきらない場合だけ表の内側が横スクロールする（馬名列は固定） */
       @media (max-width: 640px) {
-        .paper-table-wrap { display: none; }
-        .paper-cards { display: grid; gap: 8px; }
         .paper-head { padding: 15px 16px 12px; }
         .paper-head .r-name { font-size: 21px; }
-        .paper-body { padding: 13px 13px 15px; }
+        .paper-body { padding: 12px 10px 14px; }
+        .paper-table th.horse-col, .paper-table td.horse-col { width: 102px; min-width: 102px; max-width: 112px; padding: 3px 5px; }
+        .paper-table .p-horse-name { font-size: 11.5px; }
+        .paper-table .p-horse .umaban { font-size: 10.5px; padding: 1px 4px; }
+        .paper-table thead th.sys-col { width: 22px; min-width: 22px; max-width: 22px; padding: 5px 0 3px; }
+        .paper-table thead th.sys-col .vert { font-size: 10.5px; max-height: 108px; }
+        .paper-table td.mark-cell { width: 22px; min-width: 22px; max-width: 22px; padding: 2px 0; font-size: 15px; }
+        .paper-buy-dot { width: 16px; height: 16px; font-size: 10px; }
       }
 
       /* ---------- 的中一覧（予想エリアとは別のコーナーとして、金色の帯で区切る） ---------- */
@@ -2932,31 +2931,7 @@
         table.appendChild(tbody);
         wrap.appendChild(table);
         body.appendChild(wrap);
-        /* カード（狭い画面）：馬ごとに、印が付いたシステムだけをチップで並べる */
-        var cards = el("div", "paper-cards");
-        horses.forEach(function (h) {
-          var hc = el("div", "paper-horse-card");
-          var hh = el("div", "ph-head");
-          hh.appendChild(el("span", "umaban" + frameClass(h.frame), h.num + "番"));
-          hh.appendChild(el("span", "horse-name", h.name || "—"));
-          hc.appendChild(hh);
-          var marksWrap = el("div", "ph-marks");
-          var any = false;
-          cols.forEach(function (col) {
-            var mark = paperMarkFor(col, h.num);
-            if (!mark) return;
-            any = true;
-            var chip = el("span", "ph-chip" + (col.hasBuy ? " is-buy" : ""));
-            chip.appendChild(document.createTextNode(col.short));
-            chip.appendChild(el("span", "ph-mark", mark));
-            if (col.hasBuy) chip.appendChild(el("span", "ph-buytag", "買い目あり"));
-            marksWrap.appendChild(chip);
-          });
-          if (any) hc.appendChild(marksWrap);
-          else hc.appendChild(el("span", "ph-none", "印なし"));
-          cards.appendChild(hc);
-        });
-        body.appendChild(cards);
+        /* スマホでもカード形式には組み替えず、この表の形のまま表示する */
         card.appendChild(body);
         paperSlot.appendChild(card);
       }

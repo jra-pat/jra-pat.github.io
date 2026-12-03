@@ -218,6 +218,7 @@
         background: var(--accent); color: var(--accent-ink);
       }
       .s-tag.soon { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
+      .s-tag.preparing { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
       .rate-pill {
         display: inline-flex; align-items: center; gap: 5px;
         font-size: 12.5px; font-weight: 900; border-radius: 999px; padding: 3px 12px;
@@ -510,6 +511,8 @@
       .v-chip .v-desc { font-size: 11px; font-weight: 600; color: var(--ink-2); line-height: 1.5; text-align: left; }
       .v-chip.active .v-desc { color: inherit; opacity: .85; }
       .v-chip .tier-mini { font-size: 10.5px; font-weight: 900; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; line-height: 1.7; }
+      .v-chip .prep-mini { font-size: 10.5px; font-weight: 900; border-radius: 999px; padding: 0 7px; line-height: 1.7; background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); white-space: nowrap; }
+      .v-chip.active .prep-mini { background: rgba(255,255,255,.22); color: inherit; border-color: currentColor; }
       .vp-note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); line-height: 1.7; }
       .tier-chip { display: inline-block; font-size: 11px; font-weight: 900; border-radius: 999px; padding: 2px 10px; background: var(--ink); color: var(--bg); vertical-align: 2px; white-space: nowrap; }
       .tier-chip.zantei { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
@@ -797,9 +800,18 @@
           return a.i - b.i;
         }).map(function (x) { return x.r; });
       }
+      function isShuseiRow(r) {
+        if (!r) return false;
+        var fname = r.display_family_name || r.family_name || "";
+        return r.family_id === "shusei" || String(r.family_id || "").indexOf("shusei") === 0 ||
+          fname === "集大成予想" || fname === "集大成予想1.0" || r.slug === "shusei";
+      }
       function buildFamilies(rows) {
         var map = {}, order = [];
         rows.forEach(function (r) {
+          /* 集大成予想は strategies.json に行を持っても通常ファミリーとして並べない。
+             従来どおり末尾の専用エントリー（専用ページへのリンク・買い目マスクなし）で扱い、重複させない */
+          if (isShuseiRow(r)) return;
           if (!map[r.family_id]) {
             map[r.family_id] = { id: r.family_id, name: r.display_family_name || r.family_name || r.family_id, rows: [] };
             order.push(r.family_id);
@@ -1219,7 +1231,7 @@
       var lastFamilyRegion = null;
 
       /* ファミリーごとのコンセプト文（1段目の行に、システム名のあとへ1行で添える）。
-         花の山と角度は各作戦ページの冒頭の説明文からの要約。 */
+         花の山と五種の神器は各作戦ページの冒頭の説明文からの要約。 */
       var FAMILY_CONCEPTS = {
         densen: "宙船さんの馬選びを再現する作戦。推し騎手と推し父のレンズで軸を決める",
         hananoyama: "好走した条件に戻る馬を、直近の負け方のパターンで絞って買う",
@@ -1232,11 +1244,9 @@
         rhythm: "好走と凡走を交互に繰り返す馬のリズムに乗る",
         anauma: "一度穴を開けた馬は、また開ける",
         nige: "前走で逃げ損ねた馬の巻き返しを買う",
-        muse: "AIが考案した3つの作戦（展開の空白・勝ち型再現・一鞍入魂）",
-        "chatgpt-hyoka": "能力の評価で馬を測る作戦",
-        "genspark-honmei": "1番人気が飛ぶ条件を狙う",
-        "claude-tataki2": "叩き2走目の上積みを狙う",
-        angle: "着順や人気では見えない評価のずれを、5つの角度（A〜E）で探す",
+        muse: "AIが考案した作戦。展開の空白・勝ち型再現・一鞍入魂・能力評価・本命崩し・叩き二走目",
+        angle: "5つの視点で馬を見る作戦。末脚・昇級・鞍上・逃げなど、視点ごとに買い目が変わる",
+        goshin: "5つの視点で馬を見る作戦。末脚・昇級・鞍上・逃げなど、視点ごとに買い目が変わる",
         shusei: "全作戦の優先順位で印を付ける総合予想"
       };
       /* family_id が想定と違う場合の保険として、表示名でも引けるようにする */
@@ -1253,9 +1263,8 @@
         "穴馬はまた穴開ける": FAMILY_CONCEPTS.anauma,
         "前走逃げ損ね": FAMILY_CONCEPTS.nige,
         "AI式": FAMILY_CONCEPTS.muse,
-        "AI式・能力評価": FAMILY_CONCEPTS["chatgpt-hyoka"],
-        "AI式・本命崩し": FAMILY_CONCEPTS["genspark-honmei"],
-        "AI式・叩き二走目": FAMILY_CONCEPTS["claude-tataki2"],
+        "五種の神器": FAMILY_CONCEPTS.angle,
+        "5種の神器": FAMILY_CONCEPTS.angle,
         "角度": FAMILY_CONCEPTS.angle,
         "集大成予想": FAMILY_CONCEPTS.shusei
       };
@@ -1296,6 +1305,7 @@
             var usable = false;
             rows.forEach(function (r) { if (dayKeyForRow(r)) usable = true; });
             if (usable) nm.appendChild(el("span", "s-tag", "いま使えます"));
+            else nm.appendChild(el("span", "s-tag preparing", "準備中"));
             texts.appendChild(nm);
             var concept = familyConcept(fam);
             if (concept) texts.appendChild(el("span", "s-concept", concept));
@@ -1341,7 +1351,14 @@
         "genspark-honmei/証拠と地形v2": "本命の綻びがあるレースで、裏付けの厚い対抗を買う",
         "genspark-honmei/代替選定・人気1-3": "対抗の候補を人気1〜3番に限った代替選定（参考記録）",
         "genspark-honmei/代替選定・オッズ比": "対抗の候補を、本命より単勝オッズの大きい馬に限った代替選定（参考記録）",
-        "claude-tataki2/対照群": "作戦ではなく、条件を付けずに買った場合の検証用の基準線"
+        "claude-tataki2/対照群": "作戦ではなく、条件を付けずに買った場合の検証用の基準線",
+        /* AI式へ統合された旧独立ファミリー分は、統合先の版（variant）として表示される */
+        "muse/能力評価": "能力の評価で馬を測る作戦",
+        "muse/AI式・能力評価": "能力の評価で馬を測る作戦",
+        "muse/本命崩し": "1番人気が飛ぶ条件を狙う",
+        "muse/AI式・本命崩し": "1番人気が飛ぶ条件を狙う",
+        "muse/叩き二走目": "叩き2走目の上積みを狙う",
+        "muse/AI式・叩き二走目": "叩き2走目の上積みを狙う"
       };
       var FORM_GLOSS = {
         "基本形": "軸馬の単勝・複勝だけを買う基本の形",
@@ -1351,7 +1368,10 @@
         "大勝負（フル）": "大勝負の条件に合ったレースだけに絞り、フルの買い方で買う",
         "混戦形": "1番人気の単勝オッズが3.0倍以上の、混戦レースだけに絞る"
       };
-      function variantGloss(fam, ver) { return VARIANT_GLOSS[fam.id + "/" + ver] || null; }
+      function variantGloss(fam, ver) {
+        /* 五種の神器（旧・角度）の family_id が変わっても、旧キー（angle/…）の説明を引けるようにする */
+        return VARIANT_GLOSS[fam.id + "/" + ver] || VARIANT_GLOSS["angle/" + ver] || VARIANT_GLOSS["muse/" + ver] || null;
+      }
       function formGloss(r) { return r.form ? (FORM_GLOSS[r.form] || null) : null; }
 
       function cascadeLabel(text) {
@@ -1389,6 +1409,9 @@
             vline.appendChild(el("span", "dot rate-" + rateBandOf(roi)));
             vline.appendChild(document.createTextNode(isTanpukuOnlyRows(vrows) ? stripTanpukuAnnotation(ver) : ver));
             vline.appendChild(el("span", "v-roi", fmtRoi(roi)));
+            var vUsable = false;
+            vrows.forEach(function (r) { if (dayKeyForRow(r)) vUsable = true; });
+            if (!vUsable) vline.appendChild(el("span", "prep-mini", "準備中"));
             b.appendChild(vline);
             if (vgloss) b.appendChild(el("span", "v-desc", vgloss));
             b.addEventListener("click", function () {
@@ -1430,6 +1453,7 @@
             fline.appendChild(document.createTextNode(r.form ? (FORM_SHORT[r.form] || r.form) : "標準"));
             fline.appendChild(el("span", "v-roi", fmtRoi(roiVal(r))));
             if (r.tier === "暫定" || r.tier === "参考") fline.appendChild(el("span", "tier-mini", r.tier));
+            if (!dayKeyForRow(r)) fline.appendChild(el("span", "prep-mini", "準備中"));
             b.appendChild(fline);
             if (fgloss) b.appendChild(el("span", "v-desc", fgloss));
             b.addEventListener("click", function () {

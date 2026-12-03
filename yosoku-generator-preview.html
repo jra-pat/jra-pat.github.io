@@ -839,7 +839,11 @@
         { slug: "hananoyama12-nar", display_name: "花の山1.2・地方版", family_id: "hananoyama", display_family_name: "花の山", variant_label: "1.2", form: "単複のみ", region: "local", roi: 79.2, n: 693, tier: null, stage: 2, strategy_page: "https://jra-pat.github.io/strategy-hananoyama12-nar.html" },
         { slug: "jinsei20", display_name: "人生苦楽2.0", family_id: "jinsei", display_family_name: "人生苦楽", variant_label: "2.0", form: "単複のみ", region: "central", roi: 118.6, n: 1348, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-jinsei20.html" },
         { slug: "jinsei20-nar", display_name: "人生苦楽2.0・地方版", family_id: "jinsei", display_family_name: "人生苦楽", variant_label: "2.0", form: "単複のみ", region: "local", roi: 66.8, n: 75, tier: null, stage: 2, strategy_page: "https://jra-pat.github.io/strategy-jinsei20-nar.html" },
+        { slug: "m27", display_name: "Mの法則27版1.0（全体）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "全体", form: "単複のみ", region: "central", roi: 76.3, n: 863, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27.html" },
+        { slug: "m27", display_name: "Mの法則27版1.0（ゲート超えのみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "ゲート超えのみ", form: "単複のみ", region: "central", roi: 76.6, n: 632, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27.html" },
         { slug: "m27", display_name: "Mの法則27版1.0（強判定のみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "強判定のみ", form: "単複のみ", region: "central", roi: 104.6, n: 138, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27.html" },
+        { slug: "m27-nar", display_name: "Mの法則27版1.0・地方版（全体）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "全体", form: "単複のみ", region: "local", roi: 60.6, n: 288, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27-nar.html" },
+        { slug: "m27-nar", display_name: "Mの法則27版1.0・地方版（ゲート超えのみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "ゲート超えのみ", form: "単複のみ", region: "local", roi: 59.6, n: 90, tier: "参考", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27-nar.html" },
         { slug: "m27-nar", display_name: "Mの法則27版1.0・地方版（強判定のみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "強判定のみ", form: "単複のみ", region: "local", roi: 29.2, n: 12, tier: "参考", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27-nar.html" },
         { slug: "mmogura7", display_name: "復刻電脳Mモグラ7.0", family_id: "mmogura", display_family_name: "電脳Mモグラ", variant_label: "7.0", form: "単複のみ", region: "central", roi: 80.9, n: 540, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-mmogura7.html" },
         { slug: "mmogura7-nar", display_name: "復刻電脳Mモグラ7.0・地方版", family_id: "mmogura", display_family_name: "電脳Mモグラ", variant_label: "7.0", form: "単複のみ", region: "local", roi: 87.4, n: 269, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-mmogura7-nar.html" },
@@ -894,9 +898,25 @@
         if (!tier) return null;
         return el("span", "tier-chip " + tierClass(tier), tier);
       }
-      /* slug から日別JSONの作戦キーを引く（予想データを出せるのは電脳宙船の基本形・フル・大勝負だけ） */
+      /* slug と版（variant_label）から日別JSONの作戦キーを引く。
+         予想データを出せるのは、電脳宙船の基本形・フル・大勝負、Mの法則27版の3区分、
+         花の山1.2、人生苦楽2.0（集大成予想は isShuseiRow 側で "shusei" を引く）。
+         Mの法則27版は strategies.json の3行が同じ slug "m27"（地方版は "m27-nar"）を
+         共有し、版（全体／ゲート超えのみ／強判定のみ）で日別JSONのキーが分かれる：
+         全体＝m27、ゲート超え＝m27_gate、強判定＝m27_strong */
       function dayKeyForRow(row) {
-        if (!row || row.family_id !== "densen") return null;
+        if (!row) return null;
+        if (row.family_id === "m27" || row.slug === "m27" || row.slug === "m27-nar") {
+          var mv = String(row.variant_label || "");
+          if (mv.indexOf("強判定") >= 0) return "m27_strong";
+          if (mv.indexOf("ゲート") >= 0) return "m27_gate";
+          if (mv.indexOf("全体") >= 0) return "m27";
+          return null;
+        }
+        /* 花の山は1.2だけ（1.1系の slug は対象外）、人生苦楽は2.0だけ（番手型・中距離型は対象外） */
+        if (row.slug === "hananoyama12" || row.slug === "hananoyama12-nar") return "hananoyama12";
+        if (row.slug === "jinsei20" || row.slug === "jinsei20-nar") return "jinsei20";
+        if (row.family_id !== "densen") return null;
         var slug = String(row.slug).replace(/-nar-full$/, "-full").replace(/-nar$/, "");
         if (slug.indexOf("konsen") >= 0) return null;
         var ver = "10", kind = "";
@@ -986,6 +1006,14 @@
           var k = versionKeyOf(r);
           if (!seen[k]) { seen[k] = true; vers.push(k); }
         });
+        /* Mの法則27版の3区分は、緩い順（全体→ゲート超えのみ→強判定のみ）に並べる */
+        if (fam && fam.id === "m27") {
+          var M27_ORDER = ["全体", "ゲート超えのみ", "強判定のみ"];
+          vers.sort(function (a, b) {
+            var ia = M27_ORDER.indexOf(a), ib = M27_ORDER.indexOf(b);
+            return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+          });
+        }
         return vers;
       }
       function rowsOfVersion(fam, mregion, ver) {
@@ -1063,7 +1091,9 @@
         var fam = familyById(sel.familyId);
         if (!fam || !sel.slug) return null;
         var rows = familyRowsForRegion(fam, metaRegion());
-        for (var i = 0; i < rows.length; i++) if (rows[i].slug === sel.slug) return rows[i];
+        /* Mの法則27版のように同じ slug を複数の版が共有する作戦では、版まで一致する行を優先する */
+        for (var i = 0; i < rows.length; i++) if (rows[i].slug === sel.slug && versionKeyOf(rows[i]) === sel.version) return rows[i];
+        for (var j = 0; j < rows.length; j++) if (rows[j].slug === sel.slug) return rows[j];
         return rows[0] || null;
       }
       function isShuseiSelected() {
@@ -2758,7 +2788,10 @@
           var famShort = row.family_id === "densen" ? "宙船" : (row.display_family_name || "");
           var ver = row.variant_label ? String(row.variant_label) : "";
           var formShort = row.form ? (FORM_SHORT[row.form] || row.form) : "";
-          var short = famShort && ver ? famShort + ver : full;
+          /* Mの法則27版の版は数値ではない（全体／ゲート超えのみ／強判定のみ）ので、区切って添える */
+          var short = row.family_id === "m27"
+            ? (famShort + " " + ver)
+            : (famShort && ver ? famShort + ver : full);
           if (formShort && formShort !== "基本形" && formShort !== "単複") short += " " + formShort;
           if (formShort === "単複") short += " 単複";
           return { full: full, short: short };
@@ -2775,6 +2808,12 @@
         if (key === "shusei") return 9999;
         var m = String(key).match(/^densen(\d\d)(?:_(big|full))?$/);
         if (m) return Number(m[1]) * 10 + (m[2] === "big" ? 1 : (m[2] === "full" ? 2 : 0));
+        /* 第2段階の作戦は電脳宙船の後、集大成予想の前に並べる */
+        if (key === "m27") return 1000;
+        if (key === "m27_gate") return 1001;
+        if (key === "m27_strong") return 1002;
+        if (key === "hananoyama12") return 1100;
+        if (key === "jinsei20") return 1200;
         return 5000;
       }
       function paperHasAnyMark(col) {
@@ -3331,6 +3370,15 @@
         if (chips.childNodes.length) body.appendChild(chips);
 
         if (d.axis) body.appendChild(axisBox(d, "軸馬"));
+
+        /* 軸馬ではなく印（marks）で予想が入っている作戦（Mの法則27版など）は、印と短評を出す */
+        if (!d.axis && d.marks && d.marks.length) {
+          var mt2 = el("div", "sec-title");
+          mt2.appendChild(iconEl("target"));
+          mt2.appendChild(document.createTextNode("印と短評"));
+          body.appendChild(mt2);
+          body.appendChild(marksList(d.marks));
+        }
 
         /* 並び順：軸馬 → 本線 → 本線・3頭目 → 相手馬（馬番順） */
         if (d.honsen && d.honsen.pair && d.honsen.pair.length) {

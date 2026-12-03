@@ -1890,7 +1890,7 @@
         var rows = sortVariantRows(rowsOfVersion(fam, mregion, sel.version));
         if (rows.length > 1 && distinctFormsOf(rows).length > 1) {
           var fGroup = el("div", "cascade-group");
-          fGroup.appendChild(cascadeLabel("形式を選ぶ"));
+          fGroup.appendChild(cascadeLabel("タイプを選ぶ"));
           var fChips = el("div", "variant-chips");
           rows.forEach(function (r) {
             var b = document.createElement("button");
@@ -1918,7 +1918,7 @@
             fChips.appendChild(b);
           });
           fGroup.appendChild(fChips);
-          fGroup.appendChild(el("p", "vp-note", "チップの数字はその形式のバックテスト回収率です。"));
+          fGroup.appendChild(el("p", "vp-note", "チップの数字はそのタイプのバックテスト回収率です。"));
           box.appendChild(fGroup);
         }
 
@@ -2713,7 +2713,7 @@
             box.appendChild(el("p", "settle-note", "軸馬の着順：" + settlement.axis_finish + "着"));
           }
           if (settlement.form) {
-            box.appendChild(el("p", "settle-note", "買い目形式：" + settlement.form));
+            box.appendChild(el("p", "settle-note", "買い目タイプ：" + settlement.form));
           }
         }
         return box;
@@ -3146,6 +3146,9 @@
         if (!paperSlot) return;
         if (paperView) paperView.hidden = false;
         paperSlot.hidden = false;
+        /* 再描画で横スクロール位置が先頭に戻らないよう、現在の位置を覚えておく */
+        var prevPaperWrap = paperSlot.querySelector(".paper-table-wrap");
+        var paperScrollLeft = prevPaperWrap ? prevPaperWrap.scrollLeft : 0;
         paperSlot.innerHTML = "";
         var day = dayCache[selDate.value];
         var race = currentDayRace(day);
@@ -3245,6 +3248,7 @@
           body.appendChild(wrap);
           card.appendChild(body);
           paperSlot.appendChild(card);
+          wrap.scrollLeft = paperScrollLeft;
           return;
         }
         /* 一番上の選択行：チェックボックスで、詳細と予想を見るシステムを選ぶ */
@@ -3347,6 +3351,8 @@
         /* スマホでもカード形式には組み替えず、この表の形のまま表示する */
         card.appendChild(body);
         paperSlot.appendChild(card);
+        /* 覚えておいた横スクロール位置へ戻す（チェック操作で先頭に戻らないように） */
+        wrap.scrollLeft = paperScrollLeft;
       }
 
       /* 馬柱表示で列（予想システム）を選ぶ：選択状態を作戦側へ同期し、表の下に詳細と予想を出す */
@@ -3402,24 +3408,13 @@
         head.appendChild(iconEl("target"));
         head.appendChild(document.createTextNode(labels.full + " の詳細と予想"));
         paperDetailSlot.appendChild(head);
-        var fam = familyById(sel.familyId);
-        if (fam && fam.shusei) {
-          var sbox = el("div", "inline-cascade");
-          sbox.appendChild(makeBtPanel());
-          paperDetailSlot.appendChild(sbox);
-        } else if (fam) {
-          var cascade = buildInlineCascade(fam, metaRegion());
-          if (cascade) paperDetailSlot.appendChild(cascade);
-          else {
-            var cbox = el("div", "inline-cascade");
-            cbox.appendChild(makeBtPanel());
-            paperDetailSlot.appendChild(cbox);
-          }
-        } else {
-          var fbox = el("div", "inline-cascade");
-          fbox.appendChild(makeBtPanel());
-          paperDetailSlot.appendChild(fbox);
-        }
+        /* 馬柱表示では列そのものが版とタイプまで決まっているため、
+           「版を選ぶ」「タイプを選ぶ」のチップ選択は出さない。
+           バックテスト情報のパネルと予想（結果カード）だけを表示する。
+           作戦別表示の詳細欄（buildInlineCascade）は従来どおりチップ付き。 */
+        var sbox = el("div", "inline-cascade");
+        sbox.appendChild(makeBtPanel());
+        paperDetailSlot.appendChild(sbox);
         renderBtInfo();
         var predSlot = el("div", null);
         predSlot.id = "paper-prediction-slot";

@@ -116,6 +116,34 @@
       .strategy-list .s-name { font-weight: 700; font-size: 15px; display: block; }
       .strategy-list .s-desc { color: var(--ink-2); font-size: 12.5px; display: block; }
 
+      .bt-info {
+        margin-top: 12px; border: 1px solid var(--line); border-radius: 10px;
+        background: var(--bg-soft); padding: 14px 16px;
+      }
+      .bt-info .bt-title { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--ink-2); margin: 0 0 10px; }
+      .bt-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 14px; }
+      .bt-stat .bt-label { font-size: 11.5px; color: var(--ink-3); font-weight: 700; display: block; }
+      .bt-stat .bt-value { font-size: 15px; font-weight: 800; display: block; line-height: 1.4; }
+      .bt-stat .bt-value.bt-rate { font-size: 22px; color: var(--accent); line-height: 1.2; }
+      .bt-stat .bt-sub { font-size: 11.5px; color: var(--ink-2); display: block; }
+      .bt-method { margin: 10px 0 0; font-size: 12.5px; color: var(--ink-2); }
+      .bt-link {
+        display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
+        border: 1px solid var(--accent); color: var(--accent); background: var(--panel);
+        border-radius: 8px; padding: 8px 14px; font-size: 13.5px; font-weight: 700;
+        text-decoration: none; min-height: 44px;
+      }
+      .bt-link:hover { background: var(--accent-soft); }
+      .bt-nopage { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-2); }
+      .bt-disclaimer { margin: 10px 0 0; font-size: 11.5px; color: var(--ink-3); line-height: 1.6; }
+      .result-bt {
+        margin: 0 0 14px; padding: 10px 12px; background: var(--bg-soft);
+        border: 1px solid var(--line); border-radius: 8px; font-size: 12.5px; color: var(--ink-2); line-height: 1.7;
+      }
+      .result-bt strong { color: var(--ink); }
+      .result-bt a { color: var(--accent); font-weight: 700; }
+      @media (max-width: 560px) { .bt-stats { grid-template-columns: 1fr 1fr; } .bt-stat:first-child { grid-column: 1 / -1; } }
+
       .budget-presets { display: flex; flex-wrap: wrap; gap: 8px; }
       .preset-btn {
         border: 1px solid var(--line-strong); background: var(--panel); color: var(--ink);
@@ -254,6 +282,7 @@
           <h2 id="step2">予想システム（作戦）を選ぶ</h2>
         </div>
         <div class="strategy-list" id="strategy-list" role="radiogroup" aria-label="予想システム"></div>
+        <div class="bt-info" id="bt-info" aria-live="polite"></div>
       </section>
 
       <!-- STEP 3 -->
@@ -528,6 +557,49 @@
       ];
       var SINGLE_KEYS = { hana: "hana", jinsei: "jinsei", mogura: "mogura" };
 
+      /* ============ バックテスト情報（ブログの作戦別ページ掲載値） ============ */
+      var BACKTEST = {
+        shusei: {
+          rate: null, period: null, count: null, method: null, url: null,
+          noPage: "作戦別ページなし（noteの集大成予想として運用）"
+        },
+        m27: {
+          rate: "77.0%", rateNote: null,
+          period: "2025–2026年", periodNote: "2025年分は参考検証、2026年分は本検証",
+          count: "購入 629頭",
+          method: "単勝・複勝を500円ずつ買ったシミュレーション",
+          url: "https://jra-pat.github.io/strategy-m27.html"
+        },
+        hana: {
+          rate: "106.6%", rateNote: null,
+          period: "1999–2026年", periodNote: null,
+          count: "購入 4,279頭",
+          method: "単勝・複勝を500円ずつ買ったシミュレーション",
+          url: "https://jra-pat.github.io/strategy-hananoyama12.html"
+        },
+        jinsei: {
+          rate: "118.6%", rateNote: null,
+          period: "1999–2026年", periodNote: null,
+          count: "購入 1,348頭",
+          method: "単勝・複勝を500円ずつ買ったシミュレーション",
+          url: "https://jra-pat.github.io/strategy-jinsei20.html"
+        },
+        mogura: {
+          rate: "80.9%", rateNote: null,
+          period: "検証中", periodNote: "完了22か月／全60か月",
+          count: "購入 540頭",
+          method: "単勝・複勝を500円ずつ買ったシミュレーション",
+          url: "https://jra-pat.github.io/strategy-mmogura7.html"
+        },
+        chusen: {
+          rate: "74.7%", rateNote: "フル形式のバックテスト",
+          period: "検証中", periodNote: "完了39か月／全322か月",
+          count: "購入 3,432レース",
+          method: null,
+          url: "https://jra-pat.github.io/strategy-densen14-full.html"
+        }
+      };
+
       /* ============ UI 構築 ============ */
       var selDate = document.getElementById("sel-date");
       var selTrack = document.getElementById("sel-track");
@@ -592,12 +664,56 @@
       selRace.addEventListener("change", function () { refreshSummary(); markStale(); });
       refreshTracks();
 
+      var btInfo = document.getElementById("bt-info");
+      function btEl(tag, cls, text) {
+        var e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text != null) e.textContent = text;
+        return e;
+      }
+      function renderBtInfo(strategyId) {
+        var bt = BACKTEST[strategyId];
+        btInfo.innerHTML = "";
+        if (!bt) return;
+        btInfo.appendChild(btEl("p", "bt-title", "バックテスト情報"));
+        if (bt.noPage) {
+          btInfo.appendChild(btEl("p", "bt-nopage", bt.noPage));
+          btInfo.appendChild(btEl("p", "bt-disclaimer", "※ 集大成予想1.0は複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
+          return;
+        }
+        var stats = btEl("div", "bt-stats");
+        var s1 = btEl("div", "bt-stat");
+        s1.appendChild(btEl("span", "bt-label", "期待回収率（バックテスト）"));
+        s1.appendChild(btEl("span", "bt-value bt-rate", bt.rate));
+        if (bt.rateNote) s1.appendChild(btEl("span", "bt-sub", bt.rateNote));
+        stats.appendChild(s1);
+        var s2 = btEl("div", "bt-stat");
+        s2.appendChild(btEl("span", "bt-label", "バックテスト期間"));
+        s2.appendChild(btEl("span", "bt-value", bt.period));
+        if (bt.periodNote) s2.appendChild(btEl("span", "bt-sub", bt.periodNote));
+        stats.appendChild(s2);
+        var s3 = btEl("div", "bt-stat");
+        s3.appendChild(btEl("span", "bt-label", "検証件数"));
+        s3.appendChild(btEl("span", "bt-value", bt.count));
+        stats.appendChild(s3);
+        btInfo.appendChild(stats);
+        if (bt.method) btInfo.appendChild(btEl("p", "bt-method", bt.method));
+        if (bt.url) {
+          var link = btEl("a", "bt-link", "作戦ページ（バックテスト詳細）↗");
+          link.href = bt.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          btInfo.appendChild(link);
+        }
+        btInfo.appendChild(btEl("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。"));
+      }
+
       STRATEGIES.forEach(function (s, i) {
         var label = document.createElement("label");
         var input = document.createElement("input");
         input.type = "radio"; input.name = "strategy"; input.value = s.id;
         if (i === 0) input.checked = true;
-        input.addEventListener("change", markStale);
+        input.addEventListener("change", function () { markStale(); renderBtInfo(s.id); });
         var texts = document.createElement("span");
         var nm = document.createElement("span"); nm.className = "s-name"; nm.textContent = s.name;
         var ds = document.createElement("span"); ds.className = "s-desc"; ds.textContent = s.desc;
@@ -605,6 +721,7 @@
         label.appendChild(input); label.appendChild(texts);
         strategyList.appendChild(label);
       });
+      renderBtInfo(STRATEGIES[0].id);
 
       /* ============ 予算 ============ */
       var budgetInput = document.getElementById("budget-input");
@@ -888,6 +1005,29 @@
         card.appendChild(head);
 
         var body = el("div", "result-body");
+
+        (function () {
+          var bt = BACKTEST[strategy.id];
+          if (!bt) return;
+          var strip = el("div", "result-bt");
+          if (bt.noPage) {
+            strip.appendChild(document.createTextNode("バックテスト情報："));
+            strip.appendChild(el("strong", null, bt.noPage));
+          } else {
+            strip.appendChild(document.createTextNode("バックテスト：期待回収率 "));
+            strip.appendChild(el("strong", null, bt.rate));
+            if (bt.rateNote) strip.appendChild(document.createTextNode("（" + bt.rateNote + "）"));
+            strip.appendChild(document.createTextNode("／期間 " + bt.period + (bt.periodNote ? "（" + bt.periodNote + "）" : "") + "／" + bt.count));
+            if (bt.method) strip.appendChild(document.createTextNode("／" + bt.method));
+            strip.appendChild(document.createTextNode("　"));
+            var a = el("a", null, "作戦ページ（バックテスト詳細）↗");
+            a.href = bt.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+            strip.appendChild(a);
+            strip.appendChild(document.createElement("br"));
+            strip.appendChild(document.createTextNode("※ バックテストの実績値であり、将来の回収率を保証するものではありません。"));
+          }
+          body.appendChild(strip);
+        })();
 
         if (strategy.id === "shusei") {
           var d = race.shusei;

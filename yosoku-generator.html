@@ -348,6 +348,13 @@
       .umaban.wk-7, .opp-num.wk-7, .num-chip.wk-7 { background: #f07f13; color: #ffffff; border-color: #cf6a0c; }
       .umaban.wk-8, .opp-num.wk-8, .num-chip.wk-8 { background: #f4a7bd; color: #14181a; border-color: #e58aa6; }
 
+      /* ---------- 集大成予想の印 ---------- */
+      .marks-list { margin-bottom: 6px; }
+      .mark-row { display: flex; gap: 12px; align-items: flex-start; padding: 11px 2px; border-top: 1px dashed var(--line-strong); }
+      .mark-row:first-child { border-top: 0; padding-top: 2px; }
+      .mark-sym { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--chip); color: var(--ink); border: 1.5px solid var(--line-strong); display: inline-flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 900; line-height: 1; }
+      .mark-row.top .mark-sym { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
       .reason-box { margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--bg-soft); }
       .reason-box .rb-label { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 900; letter-spacing: .07em; color: var(--accent-deep); margin-bottom: 5px; }
       .reason-box .rb-label .ic { width: 16px; height: 16px; color: var(--accent); }
@@ -584,7 +591,7 @@
       /* ============ 作戦一覧（実データ対応は電脳宙船1.4のみ） ============ */
       var STRATEGIES = [
         { id: "chusen", key: "densen14", name: "電脳宙船1.4", desc: "軸馬と相手馬による買い目の組み立てを表示。最新の出馬表をもとに予想を作ります", live: true },
-        { id: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△と短評を表示。買い目の詳細は有料noteで公開", live: false },
+        { id: "shusei", key: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△と短評を表示し、買い目まで無料で全部表示", live: true },
         { id: "m27", name: "Mの法則27版1.0", desc: "スコア順に印とスコアを表示。買い目は強判定（スコア59.26以上）の馬、いなければスコア首位の馬の単勝・複勝", live: false },
         { id: "hana", name: "花の山1.2", desc: "条件に該当した馬だけを選定馬として表示し、単勝・複勝を出す", live: false },
         { id: "jinsei", name: "人生苦楽2.0", desc: "苦→楽の条件替わりに該当した馬だけを選定し、単勝・複勝を出す", live: false },
@@ -595,10 +602,10 @@
       var BACKTEST = {
         shusei: {
           rate: null, period: null, count: null, method: null, url: null,
-          noPage: "作戦別ページなし（noteの集大成予想として運用）",
+          noPage: "作戦別ページなし",
           nar: {
             rate: null, period: null, count: null, method: null, url: null,
-            noPage: "作戦別ページなし（noteの集大成予想として運用）"
+            noPage: "作戦別ページなし"
           }
         },
         m27: {
@@ -1086,7 +1093,8 @@
         return "推奨額";
       }
       function updateBudgetPanel(race) {
-        var d = race && race.strategies ? race.strategies.densen14 : null;
+        var skey = (function () { var s = selectedStrategy(); return s.key || s.id; })();
+        var d = race && race.strategies ? (race.strategies[skey] || race.strategies.densen14) : null;
         var rec = (d && d.status === "buy") ? recommendedTotal(d) : null;
         budgetOptions.innerHTML = "";
         var recBtn = document.createElement("button");
@@ -1524,6 +1532,45 @@
         b.appendChild(document.createTextNode("【確定】"));
         return b;
       }
+      /* 集大成予想：印（◎○▲△…）と短評の一覧 */
+      function marksList(marks) {
+        var wrap = el("div", "marks-list");
+        var fallback = ["◎", "○", "▲", "△", "☆"];
+        marks.forEach(function (m, i) {
+          var row = el("div", "mark-row" + (i === 0 ? " top" : ""));
+          row.appendChild(el("span", "mark-sym", m.mark || fallback[i] || "・"));
+          var main = el("div", "mark-main");
+          var sub = [];
+          if (m.pop != null) sub.push(m.pop + "番人気");
+          if (m.odds != null) sub.push("単勝" + m.odds + "倍");
+          if (m.score != null) sub.push("スコア" + m.score);
+          main.appendChild(horseLine(m.num, m.name || "", sub.join("・"), m.frame));
+          var cmt = m.comment || m.short || m.note;
+          if (cmt) main.appendChild(el("p", "comment", cmt));
+          row.appendChild(main);
+          wrap.appendChild(row);
+        });
+        return wrap;
+      }
+      /* 集大成予想：総括 */
+      function summaryBox(d) {
+        var text = d.summary || d.soukatsu;
+        if (!text) return null;
+        var box = el("div", "reason-box");
+        var lb = el("span", "rb-label");
+        lb.appendChild(iconEl("list"));
+        lb.appendChild(document.createTextNode("総括"));
+        box.appendChild(lb);
+        box.appendChild(el("p", null, text));
+        return box;
+      }
+      function hasBetData(d) {
+        if (!d) return false;
+        if (d.bets && d.bets.length) return true;
+        if (d.bets_text) return true;
+        if (d.amounts && d.amounts.total) return true;
+        return false;
+      }
       function renderResult() {
         var strategy = selectedStrategy();
         var day = dayCache[selDate.value];
@@ -1538,6 +1585,12 @@
             reg(dd.axis); reg(dd.axis2);
             (dd.partners || []).forEach(reg);
             if (dd.honsen) { (dd.honsen.pair || []).forEach(reg); reg(dd.honsen.third); }
+          }
+          var sd0 = race.strategies && race.strategies.shusei;
+          if (sd0) {
+            reg(sd0.axis);
+            (sd0.marks || []).forEach(reg);
+            (sd0.partners || []).forEach(reg);
           }
           if (race.result && race.result.finish) race.result.finish.forEach(reg);
         })();
@@ -1587,8 +1640,74 @@
           body.appendChild(strip);
         })();
 
+        /* 集大成予想1.0：印・短評から買い目まで全部表示する（無料公開） */
+        if (strategy.id === "shusei") {
+          var sd = race && race.strategies ? (race.strategies.shusei || null) : null;
+          if (!sd) {
+            body.appendChild(noneBox("データ準備中", "集大成予想1.0のデータが届くと、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"));
+            var resSh0 = resultBox(race, null); if (resSh0) body.appendChild(resSh0);
+            finish(card, body);
+            return;
+          }
+          if (sd.status === "unavailable") {
+            body.appendChild(noneBox("表示できません", "このレースは判定に必要な情報がそろっていないため、予想を表示できません。"));
+            var resShU = resultBox(race, sd); if (resShU) body.appendChild(resShU);
+            finish(card, body);
+            return;
+          }
+          if (sd.status === "out_of_scope") {
+            body.appendChild(noneBox("対象外", "このレースは集大成予想1.0の対象外です" + (sd.note ? "（" + sd.note + "）" : "") + "。"));
+            var resShO = resultBox(race, sd); if (resShO) body.appendChild(resShO);
+            finish(card, body);
+            return;
+          }
+          /* 勝負度などのチップ（あれば全部出す） */
+          var shChips = el("div", "meta-chips");
+          var shobu = sd.shobu || sd.grade || sd.level;
+          if (shobu) { var sc1 = el("span", "meta-chip"); sc1.appendChild(document.createTextNode("勝負度 ")); sc1.appendChild(el("b", null, String(shobu))); shChips.appendChild(sc1); }
+          if (sd.tier) { var sc2 = el("span", "meta-chip"); sc2.appendChild(document.createTextNode("区分 ")); sc2.appendChild(el("b", null, sd.tier)); shChips.appendChild(sc2); }
+          if (sd.form) { var sc3 = el("span", "meta-chip"); sc3.appendChild(document.createTextNode("形 ")); sc3.appendChild(el("b", null, sd.form)); shChips.appendChild(sc3); }
+          if (sd.verdict) { var sc4 = el("span", "meta-chip"); sc4.appendChild(document.createTextNode("判定 ")); sc4.appendChild(el("b", null, sd.verdict)); shChips.appendChild(sc4); }
+          if (shChips.childNodes.length) body.appendChild(shChips);
+
+          if (sd.status === "skip" || sd.status === "no_axis") {
+            body.appendChild(noneBox(sd.status === "skip" ? "見送り" : "軸なし", sd.comment || (sd.status === "skip" ? "今回は買いどころではないため見送ります。" : "条件に合う軸馬がいないため、このレースは軸なしです。")));
+          }
+          /* 印と短評 */
+          if (sd.marks && sd.marks.length) {
+            var mt = el("div", "sec-title");
+            mt.appendChild(iconEl("target"));
+            mt.appendChild(document.createTextNode("印と短評"));
+            body.appendChild(mt);
+            body.appendChild(marksList(sd.marks));
+          } else if (sd.axis) {
+            body.appendChild(axisBox(sd, sd.status === "skip" ? "軸候補" : "軸馬"));
+          } else if (sd.comment && sd.status !== "skip" && sd.status !== "no_axis") {
+            body.appendChild(el("p", "comment", sd.comment));
+          }
+          if (sd.partners && sd.partners.length) {
+            body.appendChild(oppTitleEl("相手馬（馬番順）"));
+            body.appendChild(oppChips(sd.partners));
+          }
+          /* 総括 */
+          var sumB = summaryBox(sd); if (sumB) body.appendChild(sumB);
+          /* 買い目（組み合わせ・金額・合計まで全部表示） */
+          if (hasBetData(sd)) {
+            body.appendChild(betBox(sd));
+          } else if (sd.status === "buy") {
+            body.appendChild(noneBox("買い目なし", "このレースの買い目はまだ作られていません。"));
+          }
+          var resSh = resultBox(race, sd); if (resSh) body.appendChild(resSh);
+          var rbSh = reasonBox(sd); if (rbSh) body.appendChild(rbSh);
+          if (day && day.generated_at) {
+            body.appendChild(el("p", "foot-note", "この日の予想は" + fmtUpdated(day.generated_at) + "更新の出馬表をもとに作られています"));
+          }
+          finish(card, body);
+          return;
+        }
+
         if (!strategy.live) {
-          body.appendChild(noneBox("準備中", strategyDisplayName(strategy) + "は準備中です。いま予想を表示できるのは電脳宙船1.4だけです。"));
+          body.appendChild(noneBox("準備中", strategyDisplayName(strategy) + "は準備中です。いま予想を表示できるのは電脳宙船1.4と集大成予想1.0です。"));
           finish(card, body);
           return;
         }

@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;800;900&display=swap" rel="stylesheet" />
     <title>もぐら式 夢馬券</title>
+    <script data-goatcounter="https://jra-pat.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <style>
       :root {
         color-scheme: light dark;
@@ -406,6 +407,15 @@
 
       .foot-note { margin-top: 14px; color: var(--ink-3); font-size: 12px; }
       .src-note { margin-top: 24px; color: var(--ink-3); font-size: 11.5px; text-align: center; line-height: 1.7; }
+      .counter-line {
+        margin: 16px 0 0; text-align: center; font-size: 12.5px; color: var(--ink-3);
+        font-variant-numeric: tabular-nums; line-height: 1.7;
+        display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 8px;
+      }
+      .counter-line[hidden] { display: none; }
+      .counter-line .ic { width: 15px; height: 15px; color: var(--ink-3); }
+      .counter-line strong { color: var(--ink-2); font-weight: 800; }
+      .counter-breakdown { display: block; width: 100%; font-size: 12px; }
 
       @media (max-width: 560px) {
         .race-selects { grid-template-columns: 1fr 1fr; }
@@ -504,6 +514,7 @@
 
       <div class="data-status" id="data-status" aria-live="polite"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3.5V8h-4.5"/></svg></span><span>最新の出馬表を読み込んでいます…</span></div>
       <p class="src-note">最新の出馬表をもとに予想を作っています（出馬表がそろったレースから順に表示します）</p>
+      <p class="counter-line" id="counter-line" hidden aria-live="polite"></p>
     </div>
 
     <script>
@@ -1590,10 +1601,87 @@
         }
         finish(card, body);
       }
+      /* ============ カウンター（GoatCounter／ブログと同じサイトで計測） ============ */
+      /* 訪問は count.js の通常のページビュー計測。実行は作戦キーだけをイベントで送る（個人の記録データは送らない） */
+      var GOAT_BASE = "https://jra-pat.goatcounter.com";
+      var lastRunCombo = null;
+      function goatCountEvent(path) {
+        var attempts = 0;
+        (function attempt() {
+          if (window.goatcounter && typeof window.goatcounter.count === "function") {
+            try { window.goatcounter.count({ path: path, event: true }); } catch (e) { /* 計測できなくても表示は続ける */ }
+            return;
+          }
+          attempts++;
+          if (attempts <= 20) setTimeout(attempt, 500);
+        })();
+      }
+      function trackPredictionRun() {
+        try {
+          var strat = selectedStrategy();
+          var strategyKey = strat.key || strat.id;
+          if (!strategyKey) return;
+          var combo = [selDate.value || "", selTrack.value || "", selRace.value || "", strategyKey].join("|");
+          if (combo === lastRunCombo) return;
+          lastRunCombo = combo;
+          goatCountEvent("yosoku/run");
+          goatCountEvent("yosoku/run/" + strategyKey);
+        } catch (e) { /* 計測の失敗で予想表示を止めない */ }
+      }
+      function fetchGoatCount(path) {
+        return fetch(GOAT_BASE + "/counter/" + encodeURIComponent(path) + ".json", { cache: "no-cache" }).then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        }).then(function (json) {
+          if (!json || json.count == null) throw new Error("no count");
+          var n = Number(String(json.count).replace(/[^0-9]/g, ""));
+          if (isNaN(n)) throw new Error("bad count");
+          return n;
+        });
+      }
+      function loadCounterDisplay() {
+        var line = document.getElementById("counter-line");
+        if (!line) return;
+        var visitPath = window.location.pathname || "/";
+        var visitP = fetchGoatCount(visitPath).catch(function () { return null; });
+        var runP = fetchGoatCount("yosoku/run").catch(function () { return null; });
+        /* 作戦ごとの内訳（件数が取れた作戦だけ小さく添える。調べる用は GoatCounter 側の集計が正） */
+        var perStrategy = STRATEGIES.map(function (s) {
+          var key = s.key || s.id;
+          return fetchGoatCount("yosoku/run/" + key).then(function (n) {
+            return n > 0 ? { name: s.name, count: n } : null;
+          }).catch(function () { return null; });
+        });
+        Promise.all([visitP, runP].concat(perStrategy)).then(function (vals) {
+          var visits = vals[0], runs = vals[1];
+          if (visits == null && runs == null) return; /* 取得できなければ静かに表示しない */
+          line.innerHTML = "";
+          line.appendChild(iconEl("users"));
+          var text = document.createElement("span");
+          if (visits != null) {
+            text.appendChild(document.createTextNode("訪問 "));
+            text.appendChild(el("strong", null, visits.toLocaleString("ja-JP") + "件"));
+          }
+          if (visits != null && runs != null) text.appendChild(document.createTextNode("／"));
+          if (runs != null) {
+            text.appendChild(document.createTextNode("予想の表示 "));
+            text.appendChild(el("strong", null, runs.toLocaleString("ja-JP") + "件"));
+          }
+          line.appendChild(text);
+          var breakdown = vals.slice(2).filter(function (v) { return !!v; });
+          if (breakdown.length) {
+            var bd = el("span", "counter-breakdown", "内訳：" + breakdown.map(function (b) { return b.name + " " + b.count.toLocaleString("ja-JP") + "件"; }).join("・"));
+            line.appendChild(bd);
+          }
+          line.hidden = false;
+        }).catch(function () { /* 静かに無効 */ });
+      }
+
       function finish(card, body) {
         card.appendChild(body);
         resultSlot.appendChild(card);
         emptyState.style.display = "none";
+        trackPredictionRun();
       }
 
       /* ============ 初期化：索引を読み、最新の日付を初期選択にする ============ */
@@ -1637,6 +1725,7 @@
       }
       renderBtInfo(STRATEGIES[0].id);
       init();
+      loadCounterDisplay();
     </script>
   </body>
 </html>

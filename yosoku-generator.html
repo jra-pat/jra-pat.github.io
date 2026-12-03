@@ -492,6 +492,8 @@
       .cascade-label { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 900; letter-spacing: .05em; color: var(--accent-deep); margin: 0 0 9px; }
       .cascade-label .ic { width: 16px; height: 16px; color: var(--accent); }
       .cascade-group + .cascade-group { margin-top: 14px; border-top: 1px dashed var(--line-strong); padding-top: 13px; }
+      /* 回収率パネルはカスケード内（形式選択の直下）に置く。単独で開くときは上の余白を詰める */
+      .inline-cascade > .bt-info:first-child { margin-top: 0; }
       .variant-chips { display: flex; flex-wrap: wrap; gap: 8px; }
       .v-chip { display: inline-flex; align-items: center; gap: 7px; border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 7px 14px; cursor: pointer; font-weight: 800; font-size: 13.5px; min-height: 40px; }
       .v-chip .dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
@@ -503,6 +505,10 @@
       .v-chip.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
       .v-chip.active .v-roi { color: inherit; opacity: .85; }
       .v-chip.tier-sanko { opacity: .6; }
+      .v-chip .v-line { display: inline-flex; align-items: center; gap: 7px; }
+      .v-chip.has-desc { flex-direction: column; align-items: flex-start; gap: 2px; border-radius: 16px; padding-top: 8px; padding-bottom: 9px; }
+      .v-chip .v-desc { font-size: 11px; font-weight: 600; color: var(--ink-2); line-height: 1.5; text-align: left; }
+      .v-chip.active .v-desc { color: inherit; opacity: .85; }
       .v-chip .tier-mini { font-size: 10.5px; font-weight: 900; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; line-height: 1.7; }
       .vp-note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); line-height: 1.7; }
       .tier-chip { display: inline-block; font-size: 11px; font-weight: 900; border-radius: 999px; padding: 2px 10px; background: var(--ink); color: var(--bg); vertical-align: 2px; white-space: nowrap; }
@@ -643,7 +649,6 @@
           <span class="lg-item"><span class="dot rate-low"></span>85%未満</span>
           <span class="lg-item">色はバックテスト回収率の帯。段階は件数の多さによる評価の確かさ（本評価＞暫定＞参考）で、参考は薄く表示</span>
         </div>
-        <div class="bt-info" id="bt-info" aria-live="polite"></div>
       </section>
 
       <!-- STEP 3 -->
@@ -820,6 +825,44 @@
       function rowsOfVersion(fam, mregion, ver) {
         return familyRowsForRegion(fam, mregion).filter(function (r) { return versionKeyOf(r) === ver; });
       }
+      /* 形式（タイプ）が単複のみしかない作戦・版では、名称に「単複」「単複のみ」を書かない。
+         その版／作戦に複数の形式がある場合は、従来どおり形式名を名称に含めて表示する。 */
+      function distinctFormsOf(rows) {
+        var out = [];
+        (rows || []).forEach(function (r) { var f = r.form || ""; if (out.indexOf(f) < 0) out.push(f); });
+        return out;
+      }
+      function isTanpukuOnlyRows(rows) {
+        var forms = distinctFormsOf(rows);
+        return forms.length === 1 && forms[0] === "単複のみ";
+      }
+      function stripTanpukuAnnotation(name) {
+        if (!name) return name;
+        return String(name)
+          .replace(/[（\(]単複のみ[）\)]/g, "")
+          .replace(/[（\(]単複[）\)]/g, "")
+          .replace(/・単複のみ/g, "")
+          .replace(/単複のみ/g, "")
+          .replace(/ {2,}/g, " ")
+          .trim();
+      }
+      /* 表示用の作戦名：単複しかない版／作戦なら、データ側の名称に付いた（単複のみ）等の注記を取り除く */
+      function displayNameForRow(row) {
+        if (!row || !row.display_name) return row ? row.display_name : "";
+        var fam = familyById(row.family_id);
+        var scope = fam ? familyRowsForRegion(fam, row.region) : [row];
+        var vrows = scope.filter(function (r) { return versionKeyOf(r) === versionKeyOf(row); });
+        if (isTanpukuOnlyRows(vrows) || isTanpukuOnlyRows(scope)) return stripTanpukuAnnotation(row.display_name);
+        return row.display_name;
+      }
+      /* 的中一覧など、外部データの作戦名にも同じ扱いを適用する（対応する行が単複のみの場合だけ取り除く） */
+      function cleanExternalStrategyName(name) {
+        if (!name || !metaRows) return name;
+        for (var i = 0; i < metaRows.length; i++) {
+          if (metaRows[i].display_name === name) return displayNameForRow(metaRows[i]);
+        }
+        return name;
+      }
       /* 現在の選択を確定する（カスケード：作戦→版→形式）。
          版の初期値は「選択中レースの地域でバックテスト回収率が一番良い版」、
          形式の初期値はその版の中で一番良い行にする */
@@ -872,7 +915,7 @@
       function currentDisplayName() {
         if (isShuseiSelected()) return "集大成予想1.0";
         var row = selectedRow();
-        return row ? row.display_name : "電脳宙船1.4";
+        return row ? displayNameForRow(row) : "電脳宙船1.4";
       }
 
       /* ============ 実データ読み込み ============ */
@@ -893,7 +936,8 @@
       var resultSlot = document.getElementById("result-slot");
       var dataStatus = document.getElementById("data-status");
       var generatedAtEl = document.getElementById("generated-at");
-      var btInfo = document.getElementById("bt-info");
+      /* 回収率パネルはアコーディオン内（形式選択の直下）に置くため、要素はカスケード生成時に差し込む */
+      var btInfo = null;
 
       function el(tag, cls, text) {
         var e = document.createElement(tag);
@@ -1258,10 +1302,17 @@
           }
           label.appendChild(input); label.appendChild(texts);
           strategyList.appendChild(label);
-          /* 選んだ作戦の行のすぐ下に、版→形式の選択肢をインラインで開く */
-          if (sel.familyId === fam.id && !fam.shusei) {
-            var cascade = buildInlineCascade(fam, mregion);
-            if (cascade) strategyList.appendChild(cascade);
+          /* 選んだ作戦の行のすぐ下に、版→形式の選択肢をインラインで開く。
+             形式まで選んだ先（カスケードの末尾）に回収率パネルも続けて置く */
+          if (sel.familyId === fam.id) {
+            if (fam.shusei) {
+              var sbox = el("div", "inline-cascade");
+              sbox.appendChild(makeBtPanel());
+              strategyList.appendChild(sbox);
+            } else {
+              var cascade = buildInlineCascade(fam, mregion);
+              if (cascade) strategyList.appendChild(cascade);
+            }
           }
         });
       }
@@ -1269,20 +1320,59 @@
       /* インラインカスケード：選んだ作戦の行のすぐ下に開く、版と形式の選択肢。
          版が1つしかない作戦では版のグループを、形式が1つしかない版では形式のグループを出さない。
          どちらも無ければ null（何も開かない）。 */
+      /* 版・形式の短い説明（記号や略号だけでは内容が伝わらないものに添える）。
+         文案は各作戦ページのタイトルと説明文に基づく。 */
+      var VARIANT_GLOSS = {
+        "angle/A": "末脚の隠れた速さ",
+        "angle/B": "昇級圧勝馬",
+        "angle/C": "鞍上強化（格上の騎手への乗り替わり）",
+        "angle/D": "単独逃げ",
+        "angle/E": "昇級惨敗の次走",
+        "angle/AE混合": "2つ以上の角度に該当した馬",
+        "angle/A-E合算": "A〜Eのいずれかに該当した馬をまとめた合算",
+        "angle/鞍上強化・立て直し": "角度Cのうち、出走間隔22日以上の馬だけ",
+        "mmogura/7.1・中立化": "条件が重なった分を無効化して数える、正本の方式",
+        "mmogura/7.1・exclude（参考）": "条件が重なった馬を除外する方式（採用未決の参考）",
+        "m27/全体": "ゲートを使わず、全レースで判定",
+        "m27/ゲート超えのみ": "◎のスコア39.06以上のレースだけ買う",
+        "m27/強判定のみ": "◎のスコア59.26以上の、強い判定だけ買う",
+        "ninki/改": "上のクラスでの実績や僅差の近走など、実力の裏付けを積み重ねて評価",
+        "ninki/強サイン": "クラス降級・上のクラスで好走など、4つのサインが2つ以上重なった馬",
+        "genspark-honmei/証拠と地形v2": "本命の綻びがあるレースで、裏付けの厚い対抗を買う",
+        "genspark-honmei/代替選定・人気1-3": "対抗の候補を人気1〜3番に限った代替選定（参考記録）",
+        "genspark-honmei/代替選定・オッズ比": "対抗の候補を、本命より単勝オッズの大きい馬に限った代替選定（参考記録）",
+        "claude-tataki2/対照群": "作戦ではなく、条件を付けずに買った場合の検証用の基準線"
+      };
+      var FORM_GLOSS = {
+        "基本形": "軸馬の単勝・複勝だけを買う基本の形",
+        "単複のみ": "単勝・複勝だけを買う",
+        "フル": "レースの格や混戦度で買い方・金額を変え、三連単など相手への流しまで買う",
+        "大勝負（単複のみ）": "大勝負の条件に合ったレースだけに絞り、単勝・複勝を買う",
+        "大勝負（フル）": "大勝負の条件に合ったレースだけに絞り、フルの買い方で買う",
+        "混戦形": "1番人気の単勝オッズが3.0倍以上の、混戦レースだけに絞る"
+      };
+      function variantGloss(fam, ver) { return VARIANT_GLOSS[fam.id + "/" + ver] || null; }
+      function formGloss(r) { return r.form ? (FORM_GLOSS[r.form] || null) : null; }
+
       function cascadeLabel(text) {
         var t = el("p", "cascade-label");
         t.appendChild(iconEl("list"));
         t.appendChild(document.createTextNode(text));
         return t;
       }
+      /* 回収率パネルの器を作る（renderBtInfo の描画先として差し替える） */
+      function makeBtPanel() {
+        var p = el("div", "bt-info");
+        p.setAttribute("aria-live", "polite");
+        btInfo = p;
+        return p;
+      }
       function buildInlineCascade(fam, mregion) {
         var box = el("div", "inline-cascade");
-        var hasContent = false;
 
         /* 版のグループ */
         var vers = familyVersions(fam, mregion);
         if (vers.length > 1) {
-          hasContent = true;
           var vGroup = el("div", "cascade-group");
           vGroup.appendChild(cascadeLabel("版を選ぶ（" + (mregion === "local" ? "地方版" : "中央版") + "）"));
           var vChips = el("div", "variant-chips");
@@ -1292,11 +1382,15 @@
             var roi = best ? roiVal(best) : null;
             var b = document.createElement("button");
             b.type = "button";
-            b.className = "v-chip" + (sel.version === ver ? " active" : "") + (best && best.tier === "参考" ? " tier-sanko" : "");
+            var vgloss = variantGloss(fam, ver);
+            b.className = "v-chip" + (sel.version === ver ? " active" : "") + (best && best.tier === "参考" ? " tier-sanko" : "") + (vgloss ? " has-desc" : "");
             b.setAttribute("aria-pressed", sel.version === ver ? "true" : "false");
-            b.appendChild(el("span", "dot rate-" + rateBandOf(roi)));
-            b.appendChild(document.createTextNode(ver));
-            b.appendChild(el("span", "v-roi", fmtRoi(roi)));
+            var vline = el("span", "v-line");
+            vline.appendChild(el("span", "dot rate-" + rateBandOf(roi)));
+            vline.appendChild(document.createTextNode(isTanpukuOnlyRows(vrows) ? stripTanpukuAnnotation(ver) : ver));
+            vline.appendChild(el("span", "v-roi", fmtRoi(roi)));
+            b.appendChild(vline);
+            if (vgloss) b.appendChild(el("span", "v-desc", vgloss));
             b.addEventListener("click", function () {
               if (sel.version === ver) return;
               sel.version = ver;
@@ -1317,22 +1411,27 @@
           box.appendChild(vGroup);
         }
 
-        /* 形式（タイプ）のグループ：選んだ版のすぐ下に出す */
+        /* 形式（タイプ）のグループ：選んだ版のすぐ下に出す。
+           形式が1種類しかない版では、行が複数あっても形式の選択段そのものを出さない
+           （単複しかない版で「単複」チップを出すこともしない） */
         var rows = sortVariantRows(rowsOfVersion(fam, mregion, sel.version));
-        if (rows.length > 1) {
-          hasContent = true;
+        if (rows.length > 1 && distinctFormsOf(rows).length > 1) {
           var fGroup = el("div", "cascade-group");
           fGroup.appendChild(cascadeLabel("形式を選ぶ"));
           var fChips = el("div", "variant-chips");
           rows.forEach(function (r) {
             var b = document.createElement("button");
             b.type = "button";
-            b.className = "v-chip" + (sel.slug === r.slug ? " active" : "") + (r.tier === "参考" ? " tier-sanko" : "");
+            var fgloss = formGloss(r);
+            b.className = "v-chip" + (sel.slug === r.slug ? " active" : "") + (r.tier === "参考" ? " tier-sanko" : "") + (fgloss ? " has-desc" : "");
             b.setAttribute("aria-pressed", sel.slug === r.slug ? "true" : "false");
-            b.appendChild(el("span", "dot rate-" + rateBandOf(roiVal(r))));
-            b.appendChild(document.createTextNode(r.form ? (FORM_SHORT[r.form] || r.form) : "標準"));
-            b.appendChild(el("span", "v-roi", fmtRoi(roiVal(r))));
-            if (r.tier === "暫定" || r.tier === "参考") b.appendChild(el("span", "tier-mini", r.tier));
+            var fline = el("span", "v-line");
+            fline.appendChild(el("span", "dot rate-" + rateBandOf(roiVal(r))));
+            fline.appendChild(document.createTextNode(r.form ? (FORM_SHORT[r.form] || r.form) : "標準"));
+            fline.appendChild(el("span", "v-roi", fmtRoi(roiVal(r))));
+            if (r.tier === "暫定" || r.tier === "参考") fline.appendChild(el("span", "tier-mini", r.tier));
+            b.appendChild(fline);
+            if (fgloss) b.appendChild(el("span", "v-desc", fgloss));
             b.addEventListener("click", function () {
               if (sel.slug === r.slug) return;
               sel.slug = r.slug;
@@ -1347,7 +1446,9 @@
           box.appendChild(fGroup);
         }
 
-        return hasContent ? box : null;
+        /* 回収率パネルは形式選択のすぐ下（カスケードの末尾）に置く */
+        box.appendChild(makeBtPanel());
+        return box;
       }
 
       /* ============ 回収率パネル（バックテスト＋実予想＋切り口別） ============ */
@@ -1409,6 +1510,7 @@
       }
       function renderBtInfo() {
         ensureSelection();
+        if (!btInfo) return;
         btInfo.innerHTML = "";
         var title = el("p", "bt-title");
         title.appendChild(iconEl("chart"));
@@ -1431,7 +1533,7 @@
         s1.appendChild(el("span", "bt-label", "バックテスト回収率（全体）"));
         s1.appendChild(el("span", "bt-value bt-rate", fmtRoi(roiVal(row))));
         var sub1 = [];
-        if (row.display_name) sub1.push(row.display_name);
+        if (row.display_name) sub1.push(displayNameForRow(row));
         if (row.tier) sub1.push("段階：" + row.tier);
         if (row.label85 && row.class85) sub1.push("85%分類：" + row.label85);
         if (sub1.length) s1.appendChild(el("span", "bt-sub", sub1.join("／")));
@@ -2482,7 +2584,7 @@
           var seen = {};
           (metaRows || []).forEach(function (r) {
             var dk = dayKeyForRow(r);
-            if (dk && !seen[dk]) { seen[dk] = true; counterTargets.push({ key: dk, name: r.display_name }); }
+            if (dk && !seen[dk]) { seen[dk] = true; counterTargets.push({ key: dk, name: displayNameForRow(r) }); }
           });
           if (!counterTargets.length || counterTargets.length === 1) counterTargets.push({ key: "densen14", name: "電脳宙船1.4" });
         })();
@@ -2548,7 +2650,7 @@
         btn.className = "hit-row" + (hl >= 2 ? " hl2" : hl === 1 ? " hl1" : "");
         var top = el("div", "hit-top");
         top.appendChild(el("span", null, fmtShortDate(h.date) + " " + h.venue + h.race_no + "R" + (h.race_name ? " " + h.race_name : "")));
-        top.appendChild(el("span", "hit-strategy", h.strategy_name || ""));
+        top.appendChild(el("span", "hit-strategy", cleanExternalStrategyName(h.strategy_name || "")));
         if (hl >= 2) {
           var big = el("span", "hit-badge-big");
           big.appendChild(iconEl("trophy"));

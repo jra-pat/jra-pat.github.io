@@ -102,7 +102,7 @@
         }
       }
       * { box-sizing: border-box; }
-      html { -webkit-text-size-adjust: 100%; }
+      html { -webkit-text-size-adjust: 100%; scroll-padding-top: 12px; }
       body {
         margin: 0;
         background: var(--bg);
@@ -203,7 +203,9 @@
         border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px;
         cursor: pointer; background: var(--panel); min-height: 44px; box-shadow: var(--shadow-sm);
         transition: border-color .15s ease, background .15s ease;
+        scroll-margin-top: 12px;
       }
+      .inline-cascade { scroll-margin-top: 12px; }
       .strategy-list label.rate-high { background: var(--rate-high-tint); }
       .strategy-list label.rate-mid { background: var(--rate-mid-tint); }
       .strategy-list label.rate-low { background: var(--rate-low-tint); }
@@ -1230,6 +1232,42 @@
       /* ============ ファミリー一覧と版・形式の切り替え ============ */
       var lastFamilyRegion = null;
 
+      /* タップした作戦の行を画面上部に合わせる。
+         再描画で前に開いていたカスケードが閉じると、その高さの分だけ
+         下の行が上へずれてタップした行が見切れてしまう。そこで再描画の
+         あと、選択中の作戦の行を上端（固定ヘッダーはページ内に無いので
+         12pxだけ余白）へ寄せ、その下に版・形式・回収率パネルが開く形にする。 */
+      function scrollSelectedFamilyToTop() {
+        var famId = sel.familyId;
+        var reduce = false;
+        try { reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches); } catch (e) { reduce = false; }
+        var OFFSET = 12;
+        function findLabel() {
+          var labels = strategyList.querySelectorAll("label");
+          for (var i = 0; i < labels.length; i++) {
+            var inp = labels[i].querySelector("input");
+            if (inp && inp.value === famId) return labels[i];
+          }
+          return strategyList.querySelector("label:has(input:checked)");
+        }
+        function align(instant, threshold) {
+          var target = findLabel();
+          if (!target) return;
+          var rect = target.getBoundingClientRect();
+          if (Math.abs(rect.top - OFFSET) <= threshold) return;
+          var y = window.pageYOffset + rect.top - OFFSET;
+          if (y < 0) y = 0;
+          window.scrollTo({ top: y, behavior: (instant || reduce) ? "auto" : "smooth" });
+        }
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            align(false, 2);
+            /* 回収率パネル等の後続描画で高さが変わってずれた場合だけ、少し遅れて補正する */
+            setTimeout(function () { align(true, 28); }, 450);
+          });
+        });
+      }
+
       /* ファミリーごとのコンセプト文（1段目の行に、システム名のあとへ1行で添える）。
          花の山と五種の神器は各作戦ページの冒頭の説明文からの要約。 */
       var FAMILY_CONCEPTS = {
@@ -1290,6 +1328,7 @@
             renderFamilyList();
             renderBtInfo();
             autoRender();
+            scrollSelectedFamilyToTop();
           });
           var texts = document.createElement("span");
           var nm = document.createElement("span"); nm.className = "s-name";
@@ -1422,6 +1461,7 @@
               renderFamilyList();
               renderBtInfo();
               autoRender();
+              scrollSelectedFamilyToTop();
             });
             vChips.appendChild(b);
           });
@@ -1462,6 +1502,7 @@
               renderFamilyList();
               renderBtInfo();
               autoRender();
+              scrollSelectedFamilyToTop();
             });
             fChips.appendChild(b);
           });

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 02:56:38 UTC+09:00",
+ "generated_at": "2026-12-04 08:05:33 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -16,7 +16,13 @@
   "densen14_full",
   "densen14_big",
   "densen15",
-  "densen15_full"
+  "densen15_full",
+  "m27",
+  "m27_gate",
+  "m27_strong",
+  "shusei",
+  "hananoyama12",
+  "jinsei20"
  ],
  "window": {
   "from": "2026-11-27",
@@ -124,6 +130,66 @@
    "venue": "大井",
    "venue_code": "44",
    "region": "nar",
+   "race_no": 12,
+   "race_id": "202644120312",
+   "race_name": "ゼームス坂賞競走(B3)",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 12,
+    "name": "トクシーティグレ",
+    "frame": null,
+    "pop": 3,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 14000,
+   "payout": 43300,
+   "net": 29300,
+   "recovery_rate": 309.3,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 3000,
+     "payout": 6000
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "12-4",
+     "stake": 1000,
+     "payout": 10000
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "12-4",
+     "stake": 1000,
+     "payout": 4500
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "12-8",
+     "stake": 1000,
+     "payout": 22800
+    }
+   ],
+   "headline": "払戻43,300円！複勝・馬連・ワイド的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
    "race_no": 11,
    "race_id": "202644120311",
    "race_name": "ジェムストーン賞競走重賞",
@@ -211,6 +277,52 @@
    "venue": "大井",
    "venue_code": "44",
    "region": "nar",
+   "race_no": 7,
+   "race_id": "202644120307",
+   "race_name": "C2六七八(C2七)",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 10,
+    "name": "ヴォンサクレ",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 14100,
+   "net": 100,
+   "recovery_rate": 100.7,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "10",
+     "stake": 3000,
+     "payout": 9600
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 3000,
+     "payout": 4500
+    }
+   ],
+   "headline": "払戻14,100円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
    "race_no": 1,
    "race_id": "202644120301",
    "race_name": "3歳一二",
@@ -257,6 +369,170 @@
    "venue": "大井",
    "venue_code": "44",
    "region": "nar",
+   "race_no": 4,
+   "race_id": "202644120304",
+   "race_name": "2歳新馬",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 1,
+    "name": "ジャスミンフルール",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 14000,
+   "payout": 11000,
+   "net": -3000,
+   "recovery_rate": 78.6,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "1",
+     "stake": 3000,
+     "payout": 3900
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "1-2",
+     "stake": 1000,
+     "payout": 1700
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "1-2",
+     "stake": 1000,
+     "payout": 1300
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "1-4",
+     "stake": 1000,
+     "payout": 4100
+    }
+   ],
+   "headline": "払戻11,000円！複勝・馬連・ワイド的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 6,
+   "race_id": "202644120306",
+   "race_name": "2歳二三",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 3,
+    "name": "ラインホープ",
+    "frame": null,
+    "pop": 3,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 14000,
+   "payout": 10100,
+   "net": -3900,
+   "recovery_rate": 72.1,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 3000,
+     "payout": 3000
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "3-2",
+     "stake": 1000,
+     "payout": 3800
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "3-2",
+     "stake": 1000,
+     "payout": 1700
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "3-5",
+     "stake": 1000,
+     "payout": 1600
+    }
+   ],
+   "headline": "払戻10,100円！複勝・馬連・ワイド的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 3,
+   "race_id": "202644120303",
+   "race_name": "2歳新馬",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 1,
+    "name": "レッドシフト",
+    "frame": null,
+    "pop": 1,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 14000,
+   "payout": 8900,
+   "net": -5100,
+   "recovery_rate": 63.6,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "1",
+     "stake": 3000,
+     "payout": 4200
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "1-3",
+     "stake": 1000,
+     "payout": 4700
+    }
+   ],
+   "headline": "払戻8,900円！複勝・ワイド的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
    "race_no": 1,
    "race_id": "202644120301",
    "race_name": "3歳一二",
@@ -288,6 +564,87 @@
     }
    ],
    "headline": "払戻6,000円！複勝的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 2,
+   "race_id": "202644120302",
+   "race_name": "3歳一二",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 9,
+    "name": "アルガルヴェ",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 3
+   },
+   "stake": 14000,
+   "payout": 3000,
+   "net": -11000,
+   "recovery_rate": 21.4,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "9",
+     "stake": 3000,
+     "payout": 3000
+    }
+   ],
+   "headline": "払戻3,000円！複勝的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 7,
+   "race_id": "202644120307",
+   "race_name": "C2六七八(C2七)",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 10,
+    "name": "ヴォンサクレ",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 2350,
+   "net": 1350,
+   "recovery_rate": 235.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "10",
+     "stake": 500,
+     "payout": 1600
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 500,
+     "payout": 750
+    }
+   ],
+   "headline": "払戻2,350円！単勝・複勝的中"
   },
   {
    "date": "2026-12-03",
@@ -717,6 +1074,352 @@
    "headline": "6番人気クリコイーコが3着に好走、払戻1,000円"
   },
   {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 12,
+   "race_id": "202644120312",
+   "race_name": "ゼームス坂賞競走(B3)",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 12,
+    "name": "トクシーティグレ",
+    "frame": null,
+    "pop": 3,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1000,
+   "net": 0,
+   "recovery_rate": 100.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 500,
+     "payout": 1000
+    }
+   ],
+   "headline": "払戻1,000円！複勝的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 3,
+   "race_id": "202644120303",
+   "race_name": "2歳新馬",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 1,
+    "name": "レッドシフト",
+    "frame": null,
+    "pop": 1,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 700,
+   "net": -300,
+   "recovery_rate": 70.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "1",
+     "stake": 500,
+     "payout": 700
+    }
+   ],
+   "headline": "払戻700円！複勝的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 4,
+   "race_id": "202644120304",
+   "race_name": "2歳新馬",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 1,
+    "name": "ジャスミンフルール",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 650,
+   "net": -350,
+   "recovery_rate": 65.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "1",
+     "stake": 500,
+     "payout": 650
+    }
+   ],
+   "headline": "払戻650円！複勝的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 2,
+   "race_id": "202644120302",
+   "race_name": "3歳一二",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 9,
+    "name": "アルガルヴェ",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 500,
+   "net": -500,
+   "recovery_rate": 50.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "9",
+     "stake": 500,
+     "payout": 500
+    }
+   ],
+   "headline": "払戻500円！複勝的中"
+  },
+  {
+   "date": "2026-12-03",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 6,
+   "race_id": "202644120306",
+   "race_name": "2歳二三",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "ラインホープ",
+    "frame": null,
+    "pop": 3,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 500,
+   "net": -500,
+   "recovery_rate": 50.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 500
+    }
+   ],
+   "headline": "払戻500円！複勝的中"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 10,
+   "race_id": "202644120210",
+   "race_name": "C1五六",
+   "start_time": null,
+   "strategy_key": "densen11_full",
+   "strategy_name": "電脳宙船1.1・地方版(フル)",
+   "form": "通常型",
+   "axis": {
+    "num": 12,
+    "name": "スマイルケイ",
+    "frame": 7,
+    "pop": 9,
+    "odds": 20.1,
+    "finish": 2
+   },
+   "stake": 12000,
+   "payout": 52900,
+   "net": 40900,
+   "recovery_rate": 440.8,
+   "highlight": 2,
+   "tags": [
+    "big_payout",
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 3000,
+     "payout": 10500
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "12-2",
+     "stake": 1000,
+     "payout": 30800
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "12-2",
+     "stake": 1000,
+     "payout": 11600
+    }
+   ],
+   "headline": "大当たり！払戻52,900円（複勝・馬連・ワイド）"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 10,
+   "race_id": "202644120210",
+   "race_name": "C1五六",
+   "start_time": null,
+   "strategy_key": "densen13_full",
+   "strategy_name": "電脳宙船1.3・地方版(フル)",
+   "form": "通常型",
+   "axis": {
+    "num": 12,
+    "name": "スマイルケイ",
+    "frame": 7,
+    "pop": 9,
+    "odds": 20.1,
+    "finish": 2
+   },
+   "stake": 12000,
+   "payout": 52900,
+   "net": 40900,
+   "recovery_rate": 440.8,
+   "highlight": 2,
+   "tags": [
+    "big_payout",
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 3000,
+     "payout": 10500
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "12-2",
+     "stake": 1000,
+     "payout": 30800
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "12-2",
+     "stake": 1000,
+     "payout": 11600
+    }
+   ],
+   "headline": "大当たり！払戻52,900円（複勝・馬連・ワイド）"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 7,
+   "race_id": "202644120207",
+   "race_name": "B2三",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 3,
+    "name": "ライムフレイバー",
+    "frame": null,
+    "pop": 1,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 13700,
+   "net": -300,
+   "recovery_rate": 97.9,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "3",
+     "stake": 3000,
+     "payout": 8700
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 3000,
+     "payout": 3000
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "3-7",
+     "stake": 1000,
+     "payout": 2000
+    }
+   ],
+   "headline": "払戻13,700円！単勝・複勝・ワイド的中"
+  },
+  {
    "date": "2026-12-02",
    "venue": "大井",
    "venue_code": "44",
@@ -911,6 +1614,167 @@
     }
    ],
    "headline": "9番人気ケンオーシャンが3着に好走、払戻6,000円"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 7,
+   "race_id": "202644120207",
+   "race_name": "B2三",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "ライムフレイバー",
+    "frame": null,
+    "pop": 1,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 1950,
+   "net": 950,
+   "recovery_rate": 195.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 1450
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 500
+    }
+   ],
+   "headline": "払戻1,950円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 10,
+   "race_id": "202644120210",
+   "race_name": "C1五六",
+   "start_time": null,
+   "strategy_key": "densen10",
+   "strategy_name": "電脳宙船1.0・地方版",
+   "form": "基本形",
+   "axis": {
+    "num": 12,
+    "name": "スマイルケイ",
+    "frame": 7,
+    "pop": 9,
+    "odds": 20.1,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1750,
+   "net": 750,
+   "recovery_rate": 175.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 500,
+     "payout": 1750
+    }
+   ],
+   "headline": "9番人気スマイルケイが2着に好走、払戻1,750円"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 10,
+   "race_id": "202644120210",
+   "race_name": "C1五六",
+   "start_time": null,
+   "strategy_key": "densen11",
+   "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 12,
+    "name": "スマイルケイ",
+    "frame": 7,
+    "pop": 9,
+    "odds": 20.1,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1750,
+   "net": 750,
+   "recovery_rate": 175.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 500,
+     "payout": 1750
+    }
+   ],
+   "headline": "9番人気スマイルケイが2着に好走、払戻1,750円"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 10,
+   "race_id": "202644120210",
+   "race_name": "C1五六",
+   "start_time": null,
+   "strategy_key": "densen13",
+   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 12,
+    "name": "スマイルケイ",
+    "frame": 7,
+    "pop": 9,
+    "odds": 20.1,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1750,
+   "net": 750,
+   "recovery_rate": 175.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 500,
+     "payout": 1750
+    }
+   ],
+   "headline": "9番人気スマイルケイが2着に好走、払戻1,750円"
   },
   {
    "date": "2026-12-02",
@@ -1112,6 +1976,73 @@
    "venue": "大井",
    "venue_code": "44",
    "region": "nar",
+   "race_no": 4,
+   "race_id": "202644120104",
+   "race_name": "2歳六七",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 11,
+    "name": "スターオブクラフト",
+    "frame": null,
+    "pop": 4,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 24100,
+   "net": 10100,
+   "recovery_rate": 172.1,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "11",
+     "stake": 3000,
+     "payout": 7500
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 3000,
+     "payout": 3600
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "11-9",
+     "stake": 1000,
+     "payout": 8700
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "11-12",
+     "stake": 1000,
+     "payout": 2500
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "11-12",
+     "stake": 1000,
+     "payout": 1800
+    }
+   ],
+   "headline": "払戻24,100円！単勝・複勝・ワイド・馬連的中"
+  },
+  {
+   "date": "2026-12-01",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
    "race_no": 1,
    "race_id": "202644120101",
    "race_name": "C3一二",
@@ -1146,6 +2077,138 @@
     }
    ],
    "headline": "8番人気ファインデイが2着に好走、払戻15,500円"
+  },
+  {
+   "date": "2026-12-01",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 8,
+   "race_id": "202644120108",
+   "race_name": "エンジェル・フェイス賞(C2)",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 11,
+    "name": "サイモンナイスラン",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 9000,
+   "net": -5000,
+   "recovery_rate": 64.3,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "11",
+     "stake": 3000,
+     "payout": 5100
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 3000,
+     "payout": 3900
+    }
+   ],
+   "headline": "払戻9,000円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-12-01",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 4,
+   "race_id": "202644120104",
+   "race_name": "2歳六七",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 11,
+    "name": "スターオブクラフト",
+    "frame": null,
+    "pop": 4,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 1850,
+   "net": 850,
+   "recovery_rate": 185.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 1250
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 600
+    }
+   ],
+   "headline": "払戻1,850円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-12-01",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 8,
+   "race_id": "202644120108",
+   "race_name": "エンジェル・フェイス賞(C2)",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 11,
+    "name": "サイモンナイスラン",
+    "frame": null,
+    "pop": 2,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 1500,
+   "net": 500,
+   "recovery_rate": 150.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 850
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 650
+    }
+   ],
+   "headline": "払戻1,500円！単勝・複勝的中"
   },
   {
    "date": "2026-11-30",
@@ -1290,6 +2353,96 @@
    "venue": "大井",
    "venue_code": "44",
    "region": "nar",
+   "race_no": 11,
+   "race_id": "202644113011",
+   "race_name": "カノープス賞競走(B1B2)",
+   "start_time": null,
+   "strategy_key": "hananoyama12",
+   "strategy_name": "hananoyama12",
+   "form": "基本形",
+   "axis": {
+    "num": 4,
+    "name": "ゴールドジャッジ",
+    "frame": null,
+    "pop": 6,
+    "odds": 23.1,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 5000,
+   "net": 4000,
+   "recovery_rate": 500.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "4",
+     "stake": 500,
+     "payout": 3800
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "4",
+     "stake": 500,
+     "payout": 1200
+    }
+   ],
+   "headline": "会心の印！6番人気ゴールドジャッジが単勝23.1倍で勝利、払戻5,000円"
+  },
+  {
+   "date": "2026-11-30",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 7,
+   "race_id": "202644113007",
+   "race_name": "C1七八",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 1,
+    "name": "ライルアケカイ",
+    "frame": null,
+    "pop": 3,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 1650,
+   "net": 650,
+   "recovery_rate": 165.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "1",
+     "stake": 500,
+     "payout": 1000
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "1",
+     "stake": 500,
+     "payout": 650
+    }
+   ],
+   "headline": "払戻1,650円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-11-30",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
    "race_no": 8,
    "race_id": "202644113008",
    "race_name": "バミューダ・ローズ賞(C1)",
@@ -1362,6 +2515,193 @@
     }
    ],
    "headline": "8番人気チェイスザファイアが3着に好走、払戻1,650円"
+  },
+  {
+   "date": "2026-11-30",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 8,
+   "race_id": "202644113008",
+   "race_name": "バミューダ・ローズ賞(C1)",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 2,
+    "name": "チェイスザファイア",
+    "frame": null,
+    "pop": 8,
+    "odds": null,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 1650,
+   "net": 650,
+   "recovery_rate": 165.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "2",
+     "stake": 500,
+     "payout": 1650
+    }
+   ],
+   "headline": "払戻1,650円！複勝的中"
+  },
+  {
+   "date": "2026-11-30",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 9,
+   "race_id": "202605050909",
+   "race_name": "ベゴニア賞",
+   "start_time": "14:15",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "トルタパスカリーナ",
+    "frame": null,
+    "pop": 3,
+    "odds": 7.2,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1450,
+   "net": 450,
+   "recovery_rate": 145.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 1450
+    }
+   ],
+   "headline": "払戻1,450円！複勝的中"
+  },
+  {
+   "date": "2026-11-30",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 9,
+   "race_id": "202605050909",
+   "race_name": "ベゴニア賞",
+   "start_time": "14:15",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "トルタパスカリーナ",
+    "frame": null,
+    "pop": 3,
+    "odds": 7.2,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1450,
+   "net": 450,
+   "recovery_rate": 145.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 1450
+    }
+   ],
+   "headline": "払戻1,450円！複勝的中"
+  },
+  {
+   "date": "2026-11-30",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 9,
+   "race_id": "202605050909",
+   "race_name": "ベゴニア賞",
+   "start_time": "14:15",
+   "strategy_key": "m27_strong",
+   "strategy_name": "m27_strong",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "トルタパスカリーナ",
+    "frame": null,
+    "pop": 3,
+    "odds": 7.2,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1450,
+   "net": 450,
+   "recovery_rate": 145.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 1450
+    }
+   ],
+   "headline": "払戻1,450円！複勝的中"
+  },
+  {
+   "date": "2026-11-30",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 1,
+   "race_id": "202605050901",
+   "race_name": "2歳未勝利",
+   "start_time": "09:50",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 14,
+    "name": "レオライジング",
+    "frame": null,
+    "pop": 5,
+    "odds": 22.6,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 600,
+   "net": -400,
+   "recovery_rate": 60.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "14",
+     "stake": 500,
+     "payout": 600
+    }
+   ],
+   "headline": "5番人気レオライジングが2着に好走、払戻600円"
   },
   {
    "date": "2026-11-29",
@@ -1941,6 +3281,84 @@
   },
   {
    "date": "2026-11-29",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 11,
+   "race_id": "202605050811",
+   "race_name": "ウェルカムS",
+   "start_time": "15:00",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "スピンザブラッド",
+    "frame": null,
+    "pop": 6,
+    "odds": 10.7,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 4100,
+   "net": 3100,
+   "recovery_rate": 410.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 4100
+    }
+   ],
+   "headline": "6番人気スピンザブラッドが3着に好走、払戻4,100円"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 11,
+   "race_id": "202605050811",
+   "race_name": "ウェルカムS",
+   "start_time": "15:00",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "スピンザブラッド",
+    "frame": null,
+    "pop": 6,
+    "odds": 10.7,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 4100,
+   "net": 3100,
+   "recovery_rate": 410.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 4100
+    }
+   ],
+   "headline": "6番人気スピンザブラッドが3着に好走、払戻4,100円"
+  },
+  {
+   "date": "2026-11-29",
    "venue": "京都",
    "venue_code": "08",
    "region": "jra",
@@ -2295,6 +3713,119 @@
    "venue": "京都",
    "venue_code": "08",
    "region": "jra",
+   "race_no": 11,
+   "race_id": "202608050811",
+   "race_name": "オータムリーフS",
+   "start_time": "15:15",
+   "strategy_key": "hananoyama12",
+   "strategy_name": "hananoyama12",
+   "form": "基本形",
+   "axis": {
+    "num": 11,
+    "name": "ニシキギミッチー",
+    "frame": null,
+    "pop": 6,
+    "odds": 10.7,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 800,
+   "net": -200,
+   "recovery_rate": 80.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 800
+    }
+   ],
+   "headline": "6番人気ニシキギミッチーが3着に好走、払戻800円"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 2,
+   "race_id": "202605050802",
+   "race_name": "2歳未勝利",
+   "start_time": "09:55",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "シネファイル",
+    "frame": null,
+    "pop": null,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 600,
+   "net": -400,
+   "recovery_rate": 60.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 600
+    }
+   ],
+   "headline": "払戻600円！複勝的中"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 2,
+   "race_id": "202605050802",
+   "race_name": "2歳未勝利",
+   "start_time": "09:55",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "シネファイル",
+    "frame": null,
+    "pop": null,
+    "odds": null,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 600,
+   "net": -400,
+   "recovery_rate": 60.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 600
+    }
+   ],
+   "headline": "払戻600円！複勝的中"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
    "race_no": 9,
    "race_id": "202608050809",
    "race_name": "白菊賞",
@@ -2326,6 +3857,197 @@
     }
    ],
    "headline": "払戻600円！複勝的中"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 9,
+   "race_id": "202608050809",
+   "race_name": "白菊賞",
+   "start_time": "14:05",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "マーゴットプレ",
+    "frame": null,
+    "pop": 8,
+    "odds": 52.3,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 600,
+   "net": -400,
+   "recovery_rate": 60.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 600
+    }
+   ],
+   "headline": "8番人気マーゴットプレが3着に好走、払戻600円"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 9,
+   "race_id": "202608050809",
+   "race_name": "白菊賞",
+   "start_time": "14:05",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "マーゴットプレ",
+    "frame": null,
+    "pop": 8,
+    "odds": 52.3,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 600,
+   "net": -400,
+   "recovery_rate": 60.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 600
+    }
+   ],
+   "headline": "8番人気マーゴットプレが3着に好走、払戻600円"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 9,
+   "race_id": "202608050809",
+   "race_name": "白菊賞",
+   "start_time": "14:05",
+   "strategy_key": "m27_strong",
+   "strategy_name": "m27_strong",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "マーゴットプレ",
+    "frame": null,
+    "pop": 8,
+    "odds": 52.3,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 600,
+   "net": -400,
+   "recovery_rate": 60.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 600
+    }
+   ],
+   "headline": "8番人気マーゴットプレが3着に好走、払戻600円"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 1,
+   "race_id": "202608050801",
+   "race_name": "2歳未勝利",
+   "start_time": "09:40",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "ハイウェイワン",
+    "frame": null,
+    "pop": 2,
+    "odds": 3.9,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
+  },
+  {
+   "date": "2026-11-29",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 1,
+   "race_id": "202608050801",
+   "race_name": "2歳未勝利",
+   "start_time": "09:40",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "ハイウェイワン",
+    "frame": null,
+    "pop": 2,
+    "odds": 3.9,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
   },
   {
    "date": "2026-11-28",
@@ -2558,6 +4280,52 @@
    "venue": "京都",
    "venue_code": "08",
    "region": "jra",
+   "race_no": 2,
+   "race_id": "202608050702",
+   "race_name": "2歳未勝利",
+   "start_time": "10:35",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "ハルカカナタ",
+    "frame": null,
+    "pop": 4,
+    "odds": 12.7,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 7500,
+   "net": 6500,
+   "recovery_rate": 750.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 3950
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 3550
+    }
+   ],
+   "headline": "会心の印！4番人気ハルカカナタが単勝12.7倍で勝利、払戻7,500円"
+  },
+  {
+   "date": "2026-11-28",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
    "race_no": 3,
    "race_id": "202608050703",
    "race_name": "2歳未勝利",
@@ -2591,6 +4359,98 @@
     }
    ],
    "headline": "13番人気ランゲが2着に好走、払戻6,500円"
+  },
+  {
+   "date": "2026-11-28",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 10,
+   "race_id": "202608050710",
+   "race_name": "東山S",
+   "start_time": "15:05",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 11,
+    "name": "セシリエプラージュ",
+    "frame": null,
+    "pop": 4,
+    "odds": 12.2,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 6300,
+   "net": 5300,
+   "recovery_rate": 630.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 4800
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 1500
+    }
+   ],
+   "headline": "会心の印！4番人気セシリエプラージュが単勝12.2倍で勝利、払戻6,300円"
+  },
+  {
+   "date": "2026-11-28",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 10,
+   "race_id": "202608050710",
+   "race_name": "東山S",
+   "start_time": "15:05",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 11,
+    "name": "セシリエプラージュ",
+    "frame": null,
+    "pop": 4,
+    "odds": 12.2,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 6300,
+   "net": 5300,
+   "recovery_rate": 630.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 4800
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 1500
+    }
+   ],
+   "headline": "会心の印！4番人気セシリエプラージュが単勝12.2倍で勝利、払戻6,300円"
   },
   {
    "date": "2026-11-28",
@@ -2758,6 +4618,45 @@
    "venue": "東京",
    "venue_code": "05",
    "region": "jra",
+   "race_no": 12,
+   "race_id": "202605050712",
+   "race_name": "3歳以上1勝クラス",
+   "start_time": "16:00",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 16,
+    "name": "ジワタネホ",
+    "frame": null,
+    "pop": 4,
+    "odds": 11.5,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 1750,
+   "net": 750,
+   "recovery_rate": 175.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "16",
+     "stake": 500,
+     "payout": 1750
+    }
+   ],
+   "headline": "4番人気ジワタネホが3着に好走、払戻1,750円"
+  },
+  {
+   "date": "2026-11-28",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
    "race_no": 2,
    "race_id": "202605050702",
    "race_name": "2歳未勝利",
@@ -2791,6 +4690,117 @@
     }
    ],
    "headline": "4番人気イントゥーザブルーが2着に好走、払戻1,350円"
+  },
+  {
+   "date": "2026-11-28",
+   "venue": "東京",
+   "venue_code": "05",
+   "region": "jra",
+   "race_no": 4,
+   "race_id": "202605050704",
+   "race_name": "2歳新馬",
+   "start_time": "11:20",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "レグルステソーロ",
+    "frame": null,
+    "pop": 1,
+    "odds": 3.4,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
+  },
+  {
+   "date": "2026-11-28",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 5,
+   "race_id": "202608050705",
+   "race_name": "2歳新馬",
+   "start_time": "12:25",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "エイカイコールマン",
+    "frame": null,
+    "pop": 1,
+    "odds": 3.6,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
+  },
+  {
+   "date": "2026-11-28",
+   "venue": "京都",
+   "venue_code": "08",
+   "region": "jra",
+   "race_no": 5,
+   "race_id": "202608050705",
+   "race_name": "2歳新馬",
+   "start_time": "12:25",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 3,
+    "name": "エイカイコールマン",
+    "frame": null,
+    "pop": 1,
+    "odds": 3.6,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "3",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
   },
   {
    "date": "2026-11-27",
@@ -2997,6 +5007,45 @@
    "venue": "浦和",
    "venue_code": "42",
    "region": "nar",
+   "race_no": 10,
+   "race_id": "202642112710",
+   "race_name": "信州産はちみつ賞特別(B1B2)",
+   "start_time": null,
+   "strategy_key": "jinsei20",
+   "strategy_name": "jinsei20",
+   "form": "基本形",
+   "axis": {
+    "num": 7,
+    "name": "デアシュトゥルム",
+    "frame": null,
+    "pop": 9,
+    "odds": 25.8,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 2600,
+   "net": 1600,
+   "recovery_rate": 260.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "7",
+     "stake": 500,
+     "payout": 2600
+    }
+   ],
+   "headline": "9番人気デアシュトゥルムが2着に好走、払戻2,600円"
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "浦和",
+   "venue_code": "42",
+   "region": "nar",
    "race_no": 7,
    "race_id": "202642112707",
    "race_name": "サザンクロス賞(2歳)",
@@ -3028,6 +5077,80 @@
     }
    ],
    "headline": "払戻850円！複勝的中"
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "浦和",
+   "venue_code": "42",
+   "region": "nar",
+   "race_no": 12,
+   "race_id": "202642112712",
+   "race_name": "安全・あんしん信州プレミアム牛肉賞特別(B3C1)",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 2,
+    "name": "フリューゲルクー",
+    "frame": null,
+    "pop": null,
+    "odds": null,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 650,
+   "net": -350,
+   "recovery_rate": 65.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "2",
+     "stake": 500,
+     "payout": 650
+    }
+   ],
+   "headline": "払戻650円！複勝的中"
+  },
+  {
+   "date": "2026-11-27",
+   "venue": "浦和",
+   "venue_code": "42",
+   "region": "nar",
+   "race_no": 12,
+   "race_id": "202642112712",
+   "race_name": "安全・あんしん信州プレミアム牛肉賞特別(B3C1)",
+   "start_time": null,
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 2,
+    "name": "フリューゲルクー",
+    "frame": null,
+    "pop": null,
+    "odds": null,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 650,
+   "net": -350,
+   "recovery_rate": 65.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "2",
+     "stake": 500,
+     "payout": 650
+    }
+   ],
+   "headline": "払戻650円！複勝的中"
   },
   {
    "date": "2026-11-26",
@@ -3131,11 +5254,11 @@
    "strategy_key": "densen10",
    "region": "nar",
    "strategy_name": "電脳宙船1.0・地方版",
-   "races": 27,
-   "stake": 27000,
-   "payout": 5650,
-   "hits": 4,
-   "recovery_rate": 20.9
+   "races": 29,
+   "stake": 29000,
+   "payout": 7400,
+   "hits": 5,
+   "recovery_rate": 25.5
   },
   {
    "strategy_key": "densen10_full",
@@ -3161,11 +5284,11 @@
    "strategy_key": "densen11",
    "region": "nar",
    "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
-   "races": 27,
-   "stake": 27000,
-   "payout": 5650,
-   "hits": 4,
-   "recovery_rate": 20.9
+   "races": 29,
+   "stake": 29000,
+   "payout": 7400,
+   "hits": 5,
+   "recovery_rate": 25.5
   },
   {
    "strategy_key": "densen11_full",
@@ -3181,11 +5304,11 @@
    "strategy_key": "densen11_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.1・地方版(フル)",
-   "races": 15,
-   "stake": 216000,
-   "payout": 12000,
-   "hits": 1,
-   "recovery_rate": 5.6
+   "races": 17,
+   "stake": 242000,
+   "payout": 64900,
+   "hits": 2,
+   "recovery_rate": 26.8
   },
   {
    "strategy_key": "densen12",
@@ -3201,11 +5324,11 @@
    "strategy_key": "densen12",
    "region": "nar",
    "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
-   "races": 33,
-   "stake": 33000,
+   "races": 35,
+   "stake": 35000,
    "payout": 73850,
    "hits": 6,
-   "recovery_rate": 223.8
+   "recovery_rate": 211.0
   },
   {
    "strategy_key": "densen12_full",
@@ -3221,11 +5344,11 @@
    "strategy_key": "densen12_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.2・地方版(フル)",
-   "races": 16,
-   "stake": 254000,
+   "races": 18,
+   "stake": 280000,
    "payout": 132470,
    "hits": 3,
-   "recovery_rate": 52.2
+   "recovery_rate": 47.3
   },
   {
    "strategy_key": "densen13",
@@ -3241,11 +5364,11 @@
    "strategy_key": "densen13",
    "region": "nar",
    "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
-   "races": 34,
-   "stake": 34000,
-   "payout": 73000,
-   "hits": 6,
-   "recovery_rate": 214.7
+   "races": 36,
+   "stake": 36000,
+   "payout": 74750,
+   "hits": 7,
+   "recovery_rate": 207.6
   },
   {
    "strategy_key": "densen13_full",
@@ -3261,11 +5384,11 @@
    "strategy_key": "densen13_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.3・地方版(フル)",
-   "races": 16,
-   "stake": 197200,
-   "payout": 121400,
-   "hits": 3,
-   "recovery_rate": 61.6
+   "races": 18,
+   "stake": 223200,
+   "payout": 174300,
+   "hits": 4,
+   "recovery_rate": 78.1
   },
   {
    "strategy_key": "densen14",
@@ -3281,11 +5404,11 @@
    "strategy_key": "densen14",
    "region": "nar",
    "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
-   "races": 19,
-   "stake": 260200,
+   "races": 21,
+   "stake": 284200,
    "payout": 124860,
    "hits": 5,
-   "recovery_rate": 48.0
+   "recovery_rate": 43.9
   },
   {
    "strategy_key": "densen15",
@@ -3301,11 +5424,11 @@
    "strategy_key": "densen15",
    "region": "nar",
    "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
-   "races": 36,
-   "stake": 36000,
+   "races": 38,
+   "stake": 38000,
    "payout": 10850,
    "hits": 6,
-   "recovery_rate": 30.1
+   "recovery_rate": 28.6
   },
   {
    "strategy_key": "densen15_full",
@@ -3321,11 +5444,111 @@
    "strategy_key": "densen15_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.5・地方版(フル)",
-   "races": 16,
-   "stake": 217400,
+   "races": 18,
+   "stake": 241400,
    "payout": 14000,
    "hits": 2,
-   "recovery_rate": 6.4
+   "recovery_rate": 5.8
+  },
+  {
+   "strategy_key": "hananoyama12",
+   "region": "jra",
+   "strategy_name": "hananoyama12",
+   "races": 3,
+   "stake": 3000,
+   "payout": 800,
+   "hits": 1,
+   "recovery_rate": 26.7
+  },
+  {
+   "strategy_key": "hananoyama12",
+   "region": "nar",
+   "strategy_name": "hananoyama12",
+   "races": 2,
+   "stake": 2000,
+   "payout": 5000,
+   "hits": 1,
+   "recovery_rate": 250.0
+  },
+  {
+   "strategy_key": "jinsei20",
+   "region": "jra",
+   "strategy_name": "jinsei20",
+   "races": 1,
+   "stake": 1000,
+   "payout": 0,
+   "hits": 0,
+   "recovery_rate": 0.0
+  },
+  {
+   "strategy_key": "jinsei20",
+   "region": "nar",
+   "strategy_name": "jinsei20",
+   "races": 1,
+   "stake": 1000,
+   "payout": 2600,
+   "hits": 1,
+   "recovery_rate": 260.0
+  },
+  {
+   "strategy_key": "m27",
+   "region": "jra",
+   "strategy_name": "m27",
+   "races": 48,
+   "stake": 48000,
+   "payout": 25550,
+   "hits": 11,
+   "recovery_rate": 53.2
+  },
+  {
+   "strategy_key": "m27",
+   "region": "nar",
+   "strategy_name": "m27",
+   "races": 34,
+   "stake": 34000,
+   "payout": 14950,
+   "hits": 12,
+   "recovery_rate": 44.0
+  },
+  {
+   "strategy_key": "m27_gate",
+   "region": "jra",
+   "strategy_name": "m27_gate",
+   "races": 31,
+   "stake": 31000,
+   "payout": 15150,
+   "hits": 7,
+   "recovery_rate": 48.9
+  },
+  {
+   "strategy_key": "m27_gate",
+   "region": "nar",
+   "strategy_name": "m27_gate",
+   "races": 4,
+   "stake": 4000,
+   "payout": 650,
+   "hits": 1,
+   "recovery_rate": 16.2
+  },
+  {
+   "strategy_key": "m27_strong",
+   "region": "jra",
+   "strategy_name": "m27_strong",
+   "races": 6,
+   "stake": 6000,
+   "payout": 2050,
+   "hits": 2,
+   "recovery_rate": 34.2
+  },
+  {
+   "strategy_key": "shusei",
+   "region": "nar",
+   "strategy_name": "shusei",
+   "races": 18,
+   "stake": 297600,
+   "payout": 139200,
+   "hits": 9,
+   "recovery_rate": 46.8
   }
  ],
  "dates": [
@@ -3367,6 +5590,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -3388,6 +5617,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3409,6 +5644,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3430,6 +5671,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3451,6 +5698,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3472,6 +5725,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3493,6 +5752,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3514,6 +5779,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3535,6 +5806,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3556,6 +5833,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "buy",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3577,6 +5860,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3598,6 +5887,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3645,6 +5940,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3667,6 +5968,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3689,6 +5996,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3711,6 +6024,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -3733,6 +6052,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -3755,6 +6080,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -3776,6 +6107,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3798,6 +6135,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3820,6 +6163,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3842,6 +6191,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3864,6 +6219,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3886,6 +6247,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -3915,6 +6282,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3937,6 +6310,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3959,6 +6338,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -3981,6 +6366,12 @@
         "densen13_big": "out_of_scope",
         "densen15": "out_of_scope",
         "densen15_full": "out_of_scope",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "m27": "out_of_scope",
+        "m27_gate": "out_of_scope",
+        "m27_strong": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "out_of_scope"
        },
        "result": true
@@ -4003,6 +6394,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -4025,6 +6422,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4046,6 +6449,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4068,6 +6477,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4090,6 +6505,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4112,6 +6533,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4134,6 +6561,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4156,6 +6589,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4203,6 +6642,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4225,6 +6670,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4247,6 +6698,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4269,6 +6726,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4291,6 +6754,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4312,6 +6781,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4333,6 +6808,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4355,6 +6836,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "buy",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4377,6 +6864,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4399,6 +6892,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4421,6 +6920,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4443,6 +6948,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "buy",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4472,6 +6983,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4494,6 +7011,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4515,6 +7038,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4536,6 +7065,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4558,6 +7093,12 @@
         "densen13_big": "out_of_scope",
         "densen15": "out_of_scope",
         "densen15_full": "out_of_scope",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "m27": "out_of_scope",
+        "m27_gate": "out_of_scope",
+        "m27_strong": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "out_of_scope"
        }
       },
@@ -4579,6 +7120,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4600,6 +7147,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4622,6 +7175,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4644,6 +7203,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4666,6 +7231,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "buy",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4688,6 +7259,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "buy",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4710,6 +7287,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4757,6 +7340,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4779,6 +7368,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4801,6 +7396,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4823,6 +7424,12 @@
         "densen13_big": "out_of_scope",
         "densen15": "out_of_scope",
         "densen15_full": "out_of_scope",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "m27": "out_of_scope",
+        "m27_gate": "out_of_scope",
+        "m27_strong": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "out_of_scope"
        }
       },
@@ -4844,6 +7451,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4865,6 +7478,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -4886,6 +7505,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4908,6 +7533,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -4930,6 +7561,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4952,6 +7589,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4974,6 +7617,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -4996,6 +7645,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -5024,6 +7679,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -5045,6 +7706,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -5066,6 +7733,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "no_axis"
        }
       },
@@ -5086,6 +7759,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -5107,6 +7786,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -5128,6 +7813,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -5149,6 +7840,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -5170,6 +7867,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -5191,6 +7894,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -5212,6 +7921,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -5233,6 +7948,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "buy",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "skip"
        },
        "result": true
@@ -5254,6 +7975,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "out_of_scope",
         "densen14_full": "buy"
        },
        "result": true
@@ -5300,6 +8027,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -5321,6 +8054,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5341,6 +8080,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        }
       },
@@ -5361,6 +8106,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -5382,6 +8133,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5402,6 +8159,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "skip",
         "densen14_full": "skip"
        }
       },
@@ -5422,6 +8185,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "skip",
         "densen14_full": "skip"
        }
       },
@@ -5442,6 +8211,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "buy",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -5463,6 +8238,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5483,6 +8264,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5503,6 +8290,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -5524,6 +8317,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       }
@@ -5543,8 +8342,8 @@
     "no_axis": 0,
     "out_of_scope": 0,
     "unavailable": 0,
-    "with_result": 1,
-    "settled": 1
+    "with_result": 3,
+    "settled": 3
    },
    "venues": [
     {
@@ -5569,6 +8368,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5589,6 +8394,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5609,6 +8420,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5629,6 +8446,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5649,6 +8472,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5669,6 +8498,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -5690,8 +8525,15 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 8,
@@ -5710,6 +8552,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5730,6 +8578,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5750,8 +8604,15 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 11,
@@ -5770,6 +8631,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -5790,6 +8657,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "buy",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       }
@@ -5835,6 +8708,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -5856,6 +8735,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -5877,6 +8762,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -5898,6 +8789,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -5919,6 +8816,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -5940,6 +8843,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -5961,6 +8870,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -5982,6 +8897,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -6003,6 +8924,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "skip",
         "densen14_full": "skip"
        },
        "result": true
@@ -6024,6 +8951,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -6045,6 +8978,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -6066,6 +9005,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -6112,6 +9057,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -6132,6 +9083,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -6152,6 +9109,12 @@
         "densen13_big": "unavailable",
         "densen15": "unavailable",
         "densen15_full": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "shusei": "buy",
         "densen14_full": "unavailable"
        }
       },
@@ -6172,6 +9135,12 @@
         "densen13_big": "unavailable",
         "densen15": "unavailable",
         "densen15_full": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "shusei": "buy",
         "densen14_full": "unavailable"
        }
       },
@@ -6192,6 +9161,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "buy",
+        "shusei": "buy",
         "densen14_full": "buy"
        }
       },
@@ -6212,6 +9187,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -6232,6 +9213,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -6252,6 +9239,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -6272,6 +9265,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        }
       },
@@ -6292,6 +9291,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -6312,6 +9317,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        }
       },
@@ -6332,6 +9343,12 @@
         "densen13_big": "unavailable",
         "densen15": "unavailable",
         "densen15_full": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "no_axis",
+        "shusei": "buy",
         "densen14_full": "unavailable"
        }
       }

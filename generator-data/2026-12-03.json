@@ -1,7 +1,7 @@
 {
  "2026-12-03": {
   "date": "2026-12-03",
-  "generated_at": "2026-12-04 00:06:26 UTC+09:00",
+  "generated_at": "2026-12-04 00:20:53 UTC+09:00",
   "engine": "電脳宙船1.4（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -37,7 +37,8 @@
         "candidates": 2,
         "fav": {
          "num": 6,
-         "odds": 3.1
+         "odds": 3.1,
+         "frame": 5
         },
         "konsen": {
          "target": true,
@@ -45,14 +46,16 @@
           "num": 13,
           "name": "ホウショウリュウ",
           "pop": 4,
-          "odds": 6.2
+          "odds": 6.2,
+          "frame": 8
          }
         },
         "axis": {
          "num": 13,
          "name": "ホウショウリュウ",
          "pop": 4,
-         "odds": 6.2
+         "odds": 6.2,
+         "frame": 8
         },
         "reason": "候補2頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-12）から21日。前走2着（5着以内）。過去5走の好走4回（同条件4回）。人気落ち（前走1番人気→今回）。",
         "status": "buy",
@@ -61,15 +64,18 @@
         "partners": [
          {
           "num": 6,
-          "name": "ラヴィレット"
+          "name": "ラヴィレット",
+          "frame": 5
          },
          {
           "num": 9,
-          "name": "リアライズアリス"
+          "name": "リアライズアリス",
+          "frame": 6
          },
          {
           "num": 11,
-          "name": "ラヴィアンコール"
+          "name": "ラヴィアンコール",
+          "frame": 7
          }
         ],
         "axis2": null,
@@ -184,79 +190,92 @@
          "num": 11,
          "name": "ラヴィアンコール",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 7
         },
         {
          "num": 4,
          "name": "マーゴットリック",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 4
         },
         {
          "num": 13,
          "name": "ホウショウリュウ",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 8
         },
         {
          "num": 6,
          "name": "ラヴィレット",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 5
         },
         {
          "num": 9,
          "name": "リアライズアリス",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 6
         },
         {
          "num": 7,
          "name": "コンプレックス",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 5
         },
         {
          "num": 12,
          "name": "エトワールブルー",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 8
         },
         {
          "num": 8,
          "name": "サラン",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 6
         },
         {
          "num": 5,
          "name": "ラジャブルック",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 4
         },
         {
          "num": 10,
          "name": "ニシノナスタチウム",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 7
         },
         {
          "num": 1,
          "name": "ホーリーモミジ",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 1
         },
         {
          "num": 3,
          "name": "リッジライン",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 3
         },
         {
          "num": 2,
          "name": "レッドスカイ",
          "finish": null,
-         "finish_text": "取消"
+         "finish_text": "取消",
+         "frame": 2
         }
        ],
        "payouts": [
@@ -426,7 +445,8 @@
         "candidates": 3,
         "fav": {
          "num": 8,
-         "odds": 2.3
+         "odds": 2.3,
+         "frame": 6
         },
         "konsen": {
          "target": false
@@ -435,7 +455,8 @@
          "num": 5,
          "name": "ベルベットオニキス",
          "pop": 8,
-         "odds": 60.2
+         "odds": 60.2,
+         "frame": 4
         },
         "reason": "推し馬の継続（初回選定2026-10-08）。候補3頭中タイブレーク順位は2位。直近好走（2026-10-28）から36日。前走9着・着差2.1秒・説明なし。過去5走の好走2回（同条件2回）。前走条件は2走前の内容で充足（割り引き拡大）。好走時の騎手（谷内貫太）が今回も騎乗。",
         "status": "skip",
@@ -450,79 +471,92 @@
          "num": 8,
          "name": "リュニック",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 6
         },
         {
          "num": 13,
          "name": "グラマラス",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 8
         },
         {
          "num": 9,
          "name": "アルガルヴェ",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 6
         },
         {
          "num": 3,
          "name": "トレンドマーチ",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 3
         },
         {
          "num": 5,
          "name": "ベルベットオニキス",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 4
         },
         {
          "num": 7,
          "name": "マオノアデル",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 5
         },
         {
          "num": 6,
          "name": "ダノンケリー",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 5
         },
         {
          "num": 4,
          "name": "ルビースターク",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 4
         },
         {
          "num": 2,
          "name": "プティシラー",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 2
         },
         {
          "num": 11,
          "name": "ムーンリットビーチ",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 7
         },
         {
          "num": 12,
          "name": "アンジェロピッコロ",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 8
         },
         {
          "num": 1,
          "name": "ヨロシクユウキ",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 1
         },
         {
          "num": 10,
          "name": "マーベラスパワー",
          "finish": 13,
-         "finish_text": "13"
+         "finish_text": "13",
+         "frame": 7
         }
        ],
        "payouts": [
@@ -662,7 +696,8 @@
         "candidates": 0,
         "fav": {
          "num": 1,
-         "odds": 2.9
+         "odds": 2.9,
+         "frame": 1
         },
         "konsen": {
          "target": false
@@ -679,49 +714,57 @@
          "num": 5,
          "name": "ザローズ",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 5
         },
         {
          "num": 1,
          "name": "レッドシフト",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 1
         },
         {
          "num": 3,
          "name": "アルモニー",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 3
         },
         {
          "num": 8,
          "name": "タイセツブゴールド",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 8
         },
         {
          "num": 7,
          "name": "シコツコブルー",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 7
         },
         {
          "num": 6,
          "name": "ジプソフィリア",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 6
         },
         {
          "num": 2,
          "name": "サンダージャポン",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 2
         },
         {
          "num": 4,
          "name": "プレストレオ",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 4
         }
        ],
        "payouts": [
@@ -861,7 +904,8 @@
         "candidates": 0,
         "fav": {
          "num": 2,
-         "odds": 2.1
+         "odds": 2.1,
+         "frame": 2
         },
         "konsen": {
          "target": false
@@ -878,31 +922,36 @@
          "num": 2,
          "name": "パッショングレース",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 2
         },
         {
          "num": 1,
          "name": "ジャスミンフルール",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 1
         },
         {
          "num": 4,
          "name": "ブランシュガルド",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 4
         },
         {
          "num": 5,
          "name": "デンショウバローズ",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 5
         },
         {
          "num": 3,
          "name": "カズノタカトラ",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 3
         }
        ],
        "payouts": [
@@ -1032,7 +1081,8 @@
         "candidates": 6,
         "fav": {
          "num": 1,
-         "odds": 3.0
+         "odds": 3.0,
+         "frame": 1
         },
         "konsen": {
          "target": true,
@@ -1040,14 +1090,16 @@
           "num": 7,
           "name": "ウズ",
           "pop": 8,
-          "odds": 36.6
+          "odds": 36.6,
+          "frame": 5
          }
         },
         "axis": {
          "num": 7,
          "name": "ウズ",
          "pop": 8,
-         "odds": 36.6
+         "odds": 36.6,
+         "frame": 5
         },
         "reason": "推し馬の継続（初回選定2026-11-19）。候補6頭中タイブレーク順位は4位。直近好走（2026-10-28）から36日。前走5着（5着以内）。過去5走の好走1回（同条件1回）。人気落ち（前走6番人気→今回）。苦→楽（距離短縮）。前走騎手（阿部龍）が継続騎乗。",
         "status": "buy",
@@ -1056,15 +1108,18 @@
         "partners": [
          {
           "num": 1,
-          "name": "ルヴァンペルデュ"
+          "name": "ルヴァンペルデュ",
+          "frame": 1
          },
          {
           "num": 4,
-          "name": "チミモウリョウ"
+          "name": "チミモウリョウ",
+          "frame": 4
          },
          {
           "num": 5,
-          "name": "ハリヤード"
+          "name": "ハリヤード",
+          "frame": 4
          }
         ],
         "axis2": null,
@@ -1179,79 +1234,92 @@
          "num": 1,
          "name": "ルヴァンペルデュ",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 1
         },
         {
          "num": 9,
          "name": "ナンデデルマ",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 6
         },
         {
          "num": 4,
          "name": "チミモウリョウ",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 4
         },
         {
          "num": 3,
          "name": "ミヤコノセイホク",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 3
         },
         {
          "num": 13,
          "name": "ディアウェンディ",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 8
         },
         {
          "num": 2,
          "name": "ユウユウベンチャー",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 2
         },
         {
          "num": 5,
          "name": "ハリヤード",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 4
         },
         {
          "num": 11,
          "name": "ポッドマデラ",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 7
         },
         {
          "num": 10,
          "name": "トーケンリッキー",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 7
         },
         {
          "num": 6,
          "name": "アルレーヴ",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 5
         },
         {
          "num": 8,
          "name": "チャトラン",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 6
         },
         {
          "num": 12,
          "name": "トニーブライアン",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 8
         },
         {
          "num": 7,
          "name": "ウズ",
          "finish": 13,
-         "finish_text": "13"
+         "finish_text": "13",
+         "frame": 5
         }
        ],
        "payouts": [
@@ -1403,7 +1471,8 @@
         "candidates": 6,
         "fav": {
          "num": 5,
-         "odds": 2.4
+         "odds": 2.4,
+         "frame": 5
         },
         "konsen": {
          "target": false
@@ -1412,7 +1481,8 @@
          "num": 10,
          "name": "ベイビーノンチャン",
          "pop": 8,
-         "odds": 29.5
+         "odds": 29.5,
+         "frame": 8
         },
         "reason": "候補6頭中、1.4タイブレーク最上位。直近好走（2026-10-14）から50日。前走3着（5着以内）。過去5走の好走3回（同条件3回）。人気落ち（前走7番人気→今回）。",
         "status": "skip",
@@ -1427,61 +1497,71 @@
          "num": 2,
          "name": "ナナラ",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 2
         },
         {
          "num": 3,
          "name": "ラインホープ",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 3
         },
         {
          "num": 5,
          "name": "フリートブラック",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 5
         },
         {
          "num": 10,
          "name": "ベイビーノンチャン",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 8
         },
         {
          "num": 8,
          "name": "クレイファントム",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 7
         },
         {
          "num": 7,
          "name": "バイナリーパルサー",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 7
         },
         {
          "num": 6,
          "name": "アイローサ",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 6
         },
         {
          "num": 9,
          "name": "イイデトワイライト",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 8
         },
         {
          "num": 4,
          "name": "セラビーンズ",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 4
         },
         {
          "num": 1,
          "name": "ドリームパッション",
          "finish": null,
-         "finish_text": "取消"
+         "finish_text": "取消",
+         "frame": 1
         }
        ],
        "payouts": [
@@ -1621,7 +1701,8 @@
         "candidates": 5,
         "fav": {
          "num": 11,
-         "odds": 2.5
+         "odds": 2.5,
+         "frame": 8
         },
         "konsen": {
          "target": false
@@ -1630,7 +1711,8 @@
          "num": 2,
          "name": "コロラドフォンテン",
          "pop": 8,
-         "odds": 32.3
+         "odds": 32.3,
+         "frame": 2
         },
         "reason": "推し馬の継続（初回選定2026-11-18）。候補5頭中タイブレーク順位は1位。直近好走（2026-10-27）から37日。前走5着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（杉山海波）が今回も騎乗。",
         "status": "skip",
@@ -1645,67 +1727,78 @@
          "num": 10,
          "name": "ヴォンサクレ",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 8
         },
         {
          "num": 2,
          "name": "コロラドフォンテン",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 2
         },
         {
          "num": 9,
          "name": "クリコイーコ",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 7
         },
         {
          "num": 8,
          "name": "ペイシャキセキ",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 7
         },
         {
          "num": 11,
          "name": "ヴォーグアルタイル",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 8
         },
         {
          "num": 1,
          "name": "マイネルホウセン",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 1
         },
         {
          "num": 6,
          "name": "メイショウカジボウ",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 6
         },
         {
          "num": 5,
          "name": "アーデルブリックス",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 5
         },
         {
          "num": 7,
          "name": "アウフヴィント",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 6
         },
         {
          "num": 4,
          "name": "バブリーショーコー",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 4
         },
         {
          "num": 3,
          "name": "リコーステアー",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 3
         }
        ],
        "payouts": [
@@ -1845,7 +1938,8 @@
         "candidates": 5,
         "fav": {
          "num": 13,
-         "odds": 1.7
+         "odds": 1.7,
+         "frame": 8
         },
         "konsen": {
          "target": false
@@ -1854,7 +1948,8 @@
          "num": 12,
          "name": "ヴァルディ",
          "pop": 8,
-         "odds": 46.4
+         "odds": 46.4,
+         "frame": 7
         },
         "reason": "候補5頭中、1.4タイブレーク最上位。直近好走（2026-11-18）から15日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。人気落ち（前走5番人気→今回）。好走時の騎手（櫻井光輔）が今回も騎乗。",
         "status": "skip",
@@ -1869,85 +1964,99 @@
          "num": 13,
          "name": "ノブレスジャン",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 8
         },
         {
          "num": 3,
          "name": "タツノウォリアー",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 3
         },
         {
          "num": 9,
          "name": "バルトロ",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 6
         },
         {
          "num": 7,
          "name": "テンユウ",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 5
         },
         {
          "num": 5,
          "name": "ジュアルエリモ",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 4
         },
         {
          "num": 10,
          "name": "レモンアイカー",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 6
         },
         {
          "num": 12,
          "name": "ヴァルディ",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 7
         },
         {
          "num": 6,
          "name": "ケンブリッジグレイ",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 4
         },
         {
          "num": 14,
          "name": "シューゼウス",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 8
         },
         {
          "num": 11,
          "name": "フジパールマン",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 7
         },
         {
          "num": 4,
          "name": "キューティーハード",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 3
         },
         {
          "num": 2,
          "name": "オオサキサンダー",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 2
         },
         {
          "num": 8,
          "name": "レンソイス",
          "finish": 13,
-         "finish_text": "13"
+         "finish_text": "13",
+         "frame": 5
         },
         {
          "num": 1,
          "name": "ディサイドオンミー",
          "finish": 14,
-         "finish_text": "14"
+         "finish_text": "14",
+         "frame": 1
         }
        ],
        "payouts": [
@@ -2087,7 +2196,8 @@
         "candidates": 6,
         "fav": {
          "num": 13,
-         "odds": 2.8
+         "odds": 2.8,
+         "frame": 8
         },
         "konsen": {
          "target": false
@@ -2096,7 +2206,8 @@
          "num": 6,
          "name": "シルエットライド",
          "pop": 6,
-         "odds": 14.7
+         "odds": 14.7,
+         "frame": 4
         },
         "reason": "推し馬の継続（初回選定2026-11-18）。候補6頭中タイブレーク順位は2位。直近好走（2026-11-18）から15日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（新原周馬）が今回も騎乗。",
         "status": "skip",
@@ -2111,85 +2222,99 @@
          "num": 8,
          "name": "ジャスミン",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 5
         },
         {
          "num": 6,
          "name": "シルエットライド",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 4
         },
         {
          "num": 13,
          "name": "ショウサンレックス",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 8
         },
         {
          "num": 9,
          "name": "ワイドポティロン",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 6
         },
         {
          "num": 11,
          "name": "エレパイオ",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 7
         },
         {
          "num": 5,
          "name": "ゴルトフラッシュ",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 4
         },
         {
          "num": 3,
          "name": "オテモヤン",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 3
         },
         {
          "num": 2,
          "name": "マヒロ",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 2
         },
         {
          "num": 10,
          "name": "ショーンバローズ",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 6
         },
         {
          "num": 14,
          "name": "ザレインソング",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 8
         },
         {
          "num": 7,
          "name": "サブノマカナ",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 5
         },
         {
          "num": 4,
          "name": "タイセイディエティ",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 3
         },
         {
          "num": 1,
          "name": "カガヤキスバル",
          "finish": 13,
-         "finish_text": "13"
+         "finish_text": "13",
+         "frame": 1
         },
         {
          "num": 12,
          "name": "ロジスカヤ",
          "finish": 14,
-         "finish_text": "14"
+         "finish_text": "14",
+         "frame": 7
         }
        ],
        "payouts": [
@@ -2329,7 +2454,8 @@
         "candidates": 5,
         "fav": {
          "num": 5,
-         "odds": 3.6
+         "odds": 3.6,
+         "frame": 4
         },
         "konsen": {
          "target": true,
@@ -2337,14 +2463,16 @@
           "num": 12,
           "name": "ベルオーシャン",
           "pop": 4,
-          "odds": 6.7
+          "odds": 6.7,
+          "frame": 8
          }
         },
         "axis": {
          "num": 12,
          "name": "ベルオーシャン",
          "pop": 4,
-         "odds": 6.7
+         "odds": 6.7,
+         "frame": 8
         },
         "reason": "候補5頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-17）から16日。前走2着（5着以内）。過去5走の好走2回（同条件2回）。人気落ち（前走3番人気→今回）。好走時の騎手（本田正重）が今回も騎乗。",
         "status": "buy",
@@ -2353,15 +2481,18 @@
         "partners": [
          {
           "num": 3,
-          "name": "カナホゲラ"
+          "name": "カナホゲラ",
+          "frame": 3
          },
          {
           "num": 5,
-          "name": "シュガーバイン"
+          "name": "シュガーバイン",
+          "frame": 4
          },
          {
           "num": 13,
-          "name": "ジュネスヒマリ"
+          "name": "ジュネスヒマリ",
+          "frame": 8
          }
         ],
         "axis2": null,
@@ -2476,79 +2607,92 @@
          "num": 5,
          "name": "シュガーバイン",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 4
         },
         {
          "num": 11,
          "name": "カツノトキメキ",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 7
         },
         {
          "num": 8,
          "name": "リオンプライム",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 6
         },
         {
          "num": 13,
          "name": "ジュネスヒマリ",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 8
         },
         {
          "num": 3,
          "name": "カナホゲラ",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 3
         },
         {
          "num": 2,
          "name": "ハボタン",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 2
         },
         {
          "num": 10,
          "name": "バイアホーン",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 7
         },
         {
          "num": 12,
          "name": "ベルオーシャン",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 8
         },
         {
          "num": 4,
          "name": "ピオニー",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 4
         },
         {
          "num": 1,
          "name": "エリザベートバディ",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 1
         },
         {
          "num": 7,
          "name": "フェスティヴハート",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 5
         },
         {
          "num": 9,
          "name": "ジャストリアン",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 6
         },
         {
          "num": 6,
          "name": "トップエアデール",
          "finish": 13,
-         "finish_text": "13"
+         "finish_text": "13",
+         "frame": 5
         }
        ],
        "payouts": [
@@ -2700,7 +2844,8 @@
         "candidates": 9,
         "fav": {
          "num": 11,
-         "odds": 3.2
+         "odds": 3.2,
+         "frame": 7
         },
         "konsen": {
          "target": true,
@@ -2708,14 +2853,16 @@
           "num": 5,
           "name": "オーシンソラ",
           "pop": 5,
-          "odds": 7.1
+          "odds": 7.1,
+          "frame": 4
          }
         },
         "axis": {
          "num": 5,
          "name": "オーシンソラ",
          "pop": 5,
-         "odds": 7.1
+         "odds": 7.1,
+         "frame": 4
         },
         "reason": "推し馬の継続（初回選定2026-11-20）。候補9頭中タイブレーク順位は1位。拡張の一般化（案9）で候補入り。直近好走（2026-11-20）から13日。前走2着（5着以内）。過去5走の好走3回（同条件3回）。人気落ち（前走5番人気→今回）。好走時の騎手（和田譲治）が今回も騎乗。",
         "status": "buy",
@@ -2724,27 +2871,33 @@
         "partners": [
          {
           "num": 1,
-          "name": "キョウエイアカギ"
+          "name": "キョウエイアカギ",
+          "frame": 1
          },
          {
           "num": 6,
-          "name": "サザングルーヴ"
+          "name": "サザングルーヴ",
+          "frame": 5
          },
          {
           "num": 7,
-          "name": "キングビー"
+          "name": "キングビー",
+          "frame": 5
          },
          {
           "num": 8,
-          "name": "コパノシチリア"
+          "name": "コパノシチリア",
+          "frame": 6
          },
          {
           "num": 9,
-          "name": "アクチュエル"
+          "name": "アクチュエル",
+          "frame": 6
          },
          {
           "num": 11,
-          "name": "マッドシークレット"
+          "name": "マッドシークレット",
+          "frame": 7
          }
         ],
         "axis2": null,
@@ -3873,79 +4026,92 @@
          "num": 9,
          "name": "アクチュエル",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 6
         },
         {
          "num": 7,
          "name": "キングビー",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 5
         },
         {
          "num": 4,
          "name": "ゴールドシュミット",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 4
         },
         {
          "num": 5,
          "name": "オーシンソラ",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 4
         },
         {
          "num": 11,
          "name": "マッドシークレット",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 7
         },
         {
          "num": 10,
          "name": "プレストジュピター",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 7
         },
         {
          "num": 13,
          "name": "ラッキーカラー",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 8
         },
         {
          "num": 12,
          "name": "トウヤレイク",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 8
         },
         {
          "num": 6,
          "name": "サザングルーヴ",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 5
         },
         {
          "num": 8,
          "name": "コパノシチリア",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 6
         },
         {
          "num": 3,
          "name": "ブエンディア",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 3
         },
         {
          "num": 2,
          "name": "シガ",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 2
         },
         {
          "num": 1,
          "name": "キョウエイアカギ",
          "finish": 13,
-         "finish_text": "13"
+         "finish_text": "13",
+         "frame": 1
         }
        ],
        "payouts": [
@@ -4097,7 +4263,8 @@
         "candidates": 10,
         "fav": {
          "num": 3,
-         "odds": 4.3
+         "odds": 4.3,
+         "frame": 3
         },
         "konsen": {
          "target": true,
@@ -4105,14 +4272,16 @@
           "num": 13,
           "name": "グロワールスカイ",
           "pop": 7,
-          "odds": 16.6
+          "odds": 16.6,
+          "frame": 8
          }
         },
         "axis": {
          "num": 13,
          "name": "グロワールスカイ",
          "pop": 7,
-         "odds": 16.6
+         "odds": 16.6,
+         "frame": 8
         },
         "reason": "候補10頭中、1.4タイブレーク最上位。直近好走（2026-11-20）から13日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。人気落ち（前走6番人気→今回）。",
         "status": "buy",
@@ -4121,35 +4290,43 @@
         "partners": [
          {
           "num": 1,
-          "name": "マムティプリンス"
+          "name": "マムティプリンス",
+          "frame": 1
          },
          {
           "num": 2,
-          "name": "ディルムッド"
+          "name": "ディルムッド",
+          "frame": 2
          },
          {
           "num": 3,
-          "name": "キセログラフィカ"
+          "name": "キセログラフィカ",
+          "frame": 3
          },
          {
           "num": 4,
-          "name": "ラモラック"
+          "name": "ラモラック",
+          "frame": 3
          },
          {
           "num": 6,
-          "name": "ヴィラスターリ"
+          "name": "ヴィラスターリ",
+          "frame": 4
          },
          {
           "num": 7,
-          "name": "レゲエビーチ"
+          "name": "レゲエビーチ",
+          "frame": 5
          },
          {
           "num": 9,
-          "name": "サトノエンパイア"
+          "name": "サトノエンパイア",
+          "frame": 6
          },
          {
           "num": 12,
-          "name": "トクシーティグレ"
+          "name": "トクシーティグレ",
+          "frame": 7
          }
         ],
         "axis2": null,
@@ -6214,85 +6391,99 @@
          "num": 4,
          "name": "ラモラック",
          "finish": 1,
-         "finish_text": "1"
+         "finish_text": "1",
+         "frame": 3
         },
         {
          "num": 12,
          "name": "トクシーティグレ",
          "finish": 2,
-         "finish_text": "2"
+         "finish_text": "2",
+         "frame": 7
         },
         {
          "num": 8,
          "name": "アレグランサ",
          "finish": 3,
-         "finish_text": "3"
+         "finish_text": "3",
+         "frame": 5
         },
         {
          "num": 13,
          "name": "グロワールスカイ",
          "finish": 4,
-         "finish_text": "4"
+         "finish_text": "4",
+         "frame": 8
         },
         {
          "num": 9,
          "name": "サトノエンパイア",
          "finish": 5,
-         "finish_text": "5"
+         "finish_text": "5",
+         "frame": 6
         },
         {
          "num": 6,
          "name": "ヴィラスターリ",
          "finish": 6,
-         "finish_text": "6"
+         "finish_text": "6",
+         "frame": 4
         },
         {
          "num": 10,
          "name": "リケアミネオラ",
          "finish": 7,
-         "finish_text": "7"
+         "finish_text": "7",
+         "frame": 6
         },
         {
          "num": 11,
          "name": "グレッチャー",
          "finish": 8,
-         "finish_text": "8"
+         "finish_text": "8",
+         "frame": 7
         },
         {
          "num": 2,
          "name": "ディルムッド",
          "finish": 9,
-         "finish_text": "9"
+         "finish_text": "9",
+         "frame": 2
         },
         {
          "num": 14,
          "name": "アウトビアンキ",
          "finish": 10,
-         "finish_text": "10"
+         "finish_text": "10",
+         "frame": 8
         },
         {
          "num": 5,
          "name": "メビウスロマンス",
          "finish": 11,
-         "finish_text": "11"
+         "finish_text": "11",
+         "frame": 4
         },
         {
          "num": 1,
          "name": "マムティプリンス",
          "finish": 12,
-         "finish_text": "12"
+         "finish_text": "12",
+         "frame": 1
         },
         {
          "num": 3,
          "name": "キセログラフィカ",
          "finish": 13,
-         "finish_text": "13"
+         "finish_text": "13",
+         "frame": 3
         },
         {
          "num": 7,
          "name": "レゲエビーチ",
          "finish": 14,
-         "finish_text": "14"
+         "finish_text": "14",
+         "frame": 5
         }
        ],
        "payouts": [

@@ -1,598 +1,26 @@
 {
- "generated_at": "2026-12-04 00:20:53 UTC+09:00",
- "engine": "電脳宙船1.4（DB専用モード: race_store/race.db）",
+ "generated_at": "2026-12-04 00:36:34 UTC+09:00",
+ "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
-  "densen14"
+  "densen10",
+  "densen10_full",
+  "densen11",
+  "densen11_full",
+  "densen12",
+  "densen12_full",
+  "densen13",
+  "densen13_full",
+  "densen14",
+  "densen14_full",
+  "densen15",
+  "densen15_full"
  ],
  "window": {
-  "from": "2026-11-23",
+  "from": "2026-11-27",
   "to": "2026-12-11"
  },
  "future_dates_with_cards": [],
  "dates": [
-  {
-   "date": "2026-11-23",
-   "file": "2026-11-23.json",
-   "counts": {
-    "races": 24,
-    "generated": 24,
-    "not_generated": 0,
-    "buy": 6,
-    "skip": 12,
-    "no_axis": 5,
-    "out_of_scope": 1,
-    "unavailable": 0,
-    "with_result": 22,
-    "settled": 6
-   },
-   "venues": [
-    {
-     "venue": "東京",
-     "region": "jra",
-     "venue_code": "05",
-     "races": [
-      {
-       "race_no": 1,
-       "race_id": "202605050601",
-       "strategies": {
-        "densen14": "no_axis"
-       }
-      },
-      {
-       "race_no": 2,
-       "race_id": "202605050602",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 3,
-       "race_id": "202605050603",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 4,
-       "race_id": "202605050604",
-       "strategies": {
-        "densen14": "no_axis"
-       }
-      },
-      {
-       "race_no": 5,
-       "race_id": "202605050605",
-       "strategies": {
-        "densen14": "no_axis"
-       },
-       "result": true
-      },
-      {
-       "race_no": 6,
-       "race_id": "202605050606",
-       "strategies": {
-        "densen14": "no_axis"
-       },
-       "result": true
-      },
-      {
-       "race_no": 7,
-       "race_id": "202605050607",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 8,
-       "race_id": "202605050608",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 9,
-       "race_id": "202605050609",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 10,
-       "race_id": "202605050610",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 11,
-       "race_id": "202605050611",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 12,
-       "race_id": "202605050612",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      }
-     ]
-    },
-    {
-     "venue": "福島",
-     "region": "jra",
-     "venue_code": "03",
-     "races": [
-      {
-       "race_no": 1,
-       "race_id": "202603030601",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 2,
-       "race_id": "202603030602",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 3,
-       "race_id": "202603030603",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 4,
-       "race_id": "202603030604",
-       "strategies": {
-        "densen14": "out_of_scope"
-       },
-       "result": true
-      },
-      {
-       "race_no": 5,
-       "race_id": "202603030605",
-       "strategies": {
-        "densen14": "no_axis"
-       },
-       "result": true
-      },
-      {
-       "race_no": 6,
-       "race_id": "202603030606",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 7,
-       "race_id": "202603030607",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 8,
-       "race_id": "202603030608",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 9,
-       "race_id": "202603030609",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 10,
-       "race_id": "202603030610",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 11,
-       "race_id": "202603030611",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 12,
-       "race_id": "202603030612",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "file": "2026-11-24.json",
-   "counts": {
-    "races": 12,
-    "generated": 12,
-    "not_generated": 0,
-    "buy": 2,
-    "skip": 8,
-    "no_axis": 2,
-    "out_of_scope": 0,
-    "unavailable": 0,
-    "with_result": 10,
-    "settled": 2
-   },
-   "venues": [
-    {
-     "venue": "浦和",
-     "region": "nar",
-     "venue_code": "42",
-     "races": [
-      {
-       "race_no": 1,
-       "race_id": "202642112401",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 2,
-       "race_id": "202642112402",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 3,
-       "race_id": "202642112403",
-       "strategies": {
-        "densen14": "no_axis"
-       }
-      },
-      {
-       "race_no": 4,
-       "race_id": "202642112404",
-       "strategies": {
-        "densen14": "no_axis"
-       }
-      },
-      {
-       "race_no": 5,
-       "race_id": "202642112405",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 6,
-       "race_id": "202642112406",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 7,
-       "race_id": "202642112407",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 8,
-       "race_id": "202642112408",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 9,
-       "race_id": "202642112409",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 10,
-       "race_id": "202642112410",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 11,
-       "race_id": "202642112411",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 12,
-       "race_id": "202642112412",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "file": "2026-11-25.json",
-   "counts": {
-    "races": 12,
-    "generated": 12,
-    "not_generated": 0,
-    "buy": 2,
-    "skip": 9,
-    "no_axis": 1,
-    "out_of_scope": 0,
-    "unavailable": 0,
-    "with_result": 12,
-    "settled": 2
-   },
-   "venues": [
-    {
-     "venue": "浦和",
-     "region": "nar",
-     "venue_code": "42",
-     "races": [
-      {
-       "race_no": 1,
-       "race_id": "202642112501",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 2,
-       "race_id": "202642112502",
-       "strategies": {
-        "densen14": "no_axis"
-       },
-       "result": true
-      },
-      {
-       "race_no": 3,
-       "race_id": "202642112503",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 4,
-       "race_id": "202642112504",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 5,
-       "race_id": "202642112505",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 6,
-       "race_id": "202642112506",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 7,
-       "race_id": "202642112507",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 8,
-       "race_id": "202642112508",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 9,
-       "race_id": "202642112509",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 10,
-       "race_id": "202642112510",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 11,
-       "race_id": "202642112511",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 12,
-       "race_id": "202642112512",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "file": "2026-11-26.json",
-   "counts": {
-    "races": 12,
-    "generated": 12,
-    "not_generated": 0,
-    "buy": 3,
-    "skip": 9,
-    "no_axis": 0,
-    "out_of_scope": 0,
-    "unavailable": 0,
-    "with_result": 12,
-    "settled": 3
-   },
-   "venues": [
-    {
-     "venue": "浦和",
-     "region": "nar",
-     "venue_code": "42",
-     "races": [
-      {
-       "race_no": 1,
-       "race_id": "202642112601",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 2,
-       "race_id": "202642112602",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 3,
-       "race_id": "202642112603",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 4,
-       "race_id": "202642112604",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 5,
-       "race_id": "202642112605",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 6,
-       "race_id": "202642112606",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 7,
-       "race_id": "202642112607",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 8,
-       "race_id": "202642112608",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 9,
-       "race_id": "202642112609",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 10,
-       "race_id": "202642112610",
-       "strategies": {
-        "densen14": "skip"
-       },
-       "result": true
-      },
-      {
-       "race_no": 11,
-       "race_id": "202642112611",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      },
-      {
-       "race_no": 12,
-       "race_id": "202642112612",
-       "strategies": {
-        "densen14": "buy"
-       },
-       "result": true
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-11-27",
    "file": "2026-11-27.json",
@@ -618,7 +46,17 @@
        "race_no": 1,
        "race_id": "202642112701",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        },
        "result": true
       },
@@ -626,7 +64,17 @@
        "race_no": 2,
        "race_id": "202642112702",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -634,7 +82,17 @@
        "race_no": 3,
        "race_id": "202642112703",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -642,7 +100,17 @@
        "race_no": 4,
        "race_id": "202642112704",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -650,7 +118,17 @@
        "race_no": 5,
        "race_id": "202642112705",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -658,7 +136,17 @@
        "race_no": 6,
        "race_id": "202642112706",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -666,7 +154,17 @@
        "race_no": 7,
        "race_id": "202642112707",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -674,7 +172,17 @@
        "race_no": 8,
        "race_id": "202642112708",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -682,7 +190,17 @@
        "race_no": 9,
        "race_id": "202642112709",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -690,7 +208,17 @@
        "race_no": 10,
        "race_id": "202642112710",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -698,7 +226,17 @@
        "race_no": 11,
        "race_id": "202642112711",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -706,7 +244,17 @@
        "race_no": 12,
        "race_id": "202642112712",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }
@@ -739,7 +287,18 @@
        "race_no": 1,
        "race_id": "202605050701",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -747,7 +306,18 @@
        "race_no": 2,
        "race_id": "202605050702",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -755,7 +325,18 @@
        "race_no": 3,
        "race_id": "202605050703",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -763,7 +344,18 @@
        "race_no": 4,
        "race_id": "202605050704",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        },
        "result": true
       },
@@ -771,7 +363,18 @@
        "race_no": 5,
        "race_id": "202605050705",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        },
        "result": true
       },
@@ -779,14 +382,36 @@
        "race_no": 6,
        "race_id": "202605050706",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 7,
        "race_id": "202605050707",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -794,7 +419,18 @@
        "race_no": 8,
        "race_id": "202605050708",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -802,7 +438,18 @@
        "race_no": 9,
        "race_id": "202605050709",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -810,7 +457,18 @@
        "race_no": 10,
        "race_id": "202605050710",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -818,7 +476,18 @@
        "race_no": 11,
        "race_id": "202605050711",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -826,7 +495,18 @@
        "race_no": 12,
        "race_id": "202605050712",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }
@@ -841,7 +521,18 @@
        "race_no": 1,
        "race_id": "202608050701",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -849,7 +540,18 @@
        "race_no": 2,
        "race_id": "202608050702",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -857,7 +559,18 @@
        "race_no": 3,
        "race_id": "202608050703",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -865,7 +578,18 @@
        "race_no": 4,
        "race_id": "202608050704",
        "strategies": {
-        "densen14": "out_of_scope"
+        "densen14": "out_of_scope",
+        "densen10": "out_of_scope",
+        "densen10_full": "out_of_scope",
+        "densen11": "out_of_scope",
+        "densen11_full": "out_of_scope",
+        "densen12": "out_of_scope",
+        "densen12_full": "out_of_scope",
+        "densen13": "out_of_scope",
+        "densen13_full": "out_of_scope",
+        "densen15": "out_of_scope",
+        "densen15_full": "out_of_scope",
+        "densen14_full": "out_of_scope"
        },
        "result": true
       },
@@ -873,7 +597,18 @@
        "race_no": 5,
        "race_id": "202608050705",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        },
        "result": true
       },
@@ -881,14 +616,36 @@
        "race_no": 6,
        "race_id": "202608050706",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 7,
        "race_id": "202608050707",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -896,7 +653,18 @@
        "race_no": 8,
        "race_id": "202608050708",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -904,7 +672,18 @@
        "race_no": 9,
        "race_id": "202608050709",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -912,7 +691,18 @@
        "race_no": 10,
        "race_id": "202608050710",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -920,7 +710,18 @@
        "race_no": 11,
        "race_id": "202608050711",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -928,7 +729,18 @@
        "race_no": 12,
        "race_id": "202608050712",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }
@@ -961,7 +773,18 @@
        "race_no": 1,
        "race_id": "202605050801",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -969,7 +792,18 @@
        "race_no": 2,
        "race_id": "202605050802",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -977,7 +811,18 @@
        "race_no": 3,
        "race_id": "202605050803",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -985,7 +830,18 @@
        "race_no": 4,
        "race_id": "202605050804",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -993,21 +849,54 @@
        "race_no": 5,
        "race_id": "202605050805",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 6,
        "race_id": "202605050806",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 7,
        "race_id": "202605050807",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1015,7 +904,18 @@
        "race_no": 8,
        "race_id": "202605050808",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1023,7 +923,18 @@
        "race_no": 9,
        "race_id": "202605050809",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1031,7 +942,18 @@
        "race_no": 10,
        "race_id": "202605050810",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1039,7 +961,18 @@
        "race_no": 11,
        "race_id": "202605050811",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1047,7 +980,18 @@
        "race_no": 12,
        "race_id": "202605050812",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }
@@ -1062,7 +1006,18 @@
        "race_no": 1,
        "race_id": "202608050801",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1070,21 +1025,54 @@
        "race_no": 2,
        "race_id": "202608050802",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 3,
        "race_id": "202608050803",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 4,
        "race_id": "202608050804",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1092,21 +1080,54 @@
        "race_no": 5,
        "race_id": "202608050805",
        "strategies": {
-        "densen14": "out_of_scope"
+        "densen14": "out_of_scope",
+        "densen10": "out_of_scope",
+        "densen10_full": "out_of_scope",
+        "densen11": "out_of_scope",
+        "densen11_full": "out_of_scope",
+        "densen12": "out_of_scope",
+        "densen12_full": "out_of_scope",
+        "densen13": "out_of_scope",
+        "densen13_full": "out_of_scope",
+        "densen15": "out_of_scope",
+        "densen15_full": "out_of_scope",
+        "densen14_full": "out_of_scope"
        }
       },
       {
        "race_no": 6,
        "race_id": "202608050806",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 7,
        "race_id": "202608050807",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1114,7 +1135,18 @@
        "race_no": 8,
        "race_id": "202608050808",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1122,7 +1154,18 @@
        "race_no": 9,
        "race_id": "202608050809",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1130,7 +1173,18 @@
        "race_no": 10,
        "race_id": "202608050810",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1138,7 +1192,18 @@
        "race_no": 11,
        "race_id": "202608050811",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1146,7 +1211,18 @@
        "race_no": 12,
        "race_id": "202608050812",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }
@@ -1179,7 +1255,18 @@
        "race_no": 1,
        "race_id": "202605050901",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1187,7 +1274,18 @@
        "race_no": 2,
        "race_id": "202605050902",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1195,7 +1293,18 @@
        "race_no": 3,
        "race_id": "202605050903",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1203,28 +1312,72 @@
        "race_no": 4,
        "race_id": "202605050904",
        "strategies": {
-        "densen14": "out_of_scope"
+        "densen14": "out_of_scope",
+        "densen10": "out_of_scope",
+        "densen10_full": "out_of_scope",
+        "densen11": "out_of_scope",
+        "densen11_full": "out_of_scope",
+        "densen12": "out_of_scope",
+        "densen12_full": "out_of_scope",
+        "densen13": "out_of_scope",
+        "densen13_full": "out_of_scope",
+        "densen15": "out_of_scope",
+        "densen15_full": "out_of_scope",
+        "densen14_full": "out_of_scope"
        }
       },
       {
        "race_no": 5,
        "race_id": "202605050905",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 6,
        "race_id": "202605050906",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 7,
        "race_id": "202605050907",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1232,7 +1385,18 @@
        "race_no": 8,
        "race_id": "202605050908",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1240,7 +1404,18 @@
        "race_no": 9,
        "race_id": "202605050909",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1248,7 +1423,18 @@
        "race_no": 10,
        "race_id": "202605050910",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1256,7 +1442,18 @@
        "race_no": 11,
        "race_id": "202605050911",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1264,7 +1461,18 @@
        "race_no": 12,
        "race_id": "202605050912",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }
@@ -1279,7 +1487,17 @@
        "race_no": 1,
        "race_id": "202644113001",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1287,7 +1505,17 @@
        "race_no": 2,
        "race_id": "202644113002",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        },
        "result": true
       },
@@ -1295,14 +1523,34 @@
        "race_no": 3,
        "race_id": "202644113003",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 4,
        "race_id": "202644113004",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1310,7 +1558,17 @@
        "race_no": 5,
        "race_id": "202644113005",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1318,7 +1576,17 @@
        "race_no": 6,
        "race_id": "202644113006",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1326,7 +1594,17 @@
        "race_no": 7,
        "race_id": "202644113007",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1334,7 +1612,17 @@
        "race_no": 8,
        "race_id": "202644113008",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1342,7 +1630,17 @@
        "race_no": 9,
        "race_id": "202644113009",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1350,7 +1648,17 @@
        "race_no": 10,
        "race_id": "202644113010",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1358,7 +1666,17 @@
        "race_no": 11,
        "race_id": "202644113011",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1366,7 +1684,17 @@
        "race_no": 12,
        "race_id": "202644113012",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }
@@ -1399,7 +1727,17 @@
        "race_no": 1,
        "race_id": "202644120101",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1407,21 +1745,51 @@
        "race_no": 2,
        "race_id": "202644120102",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 3,
        "race_id": "202644120103",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        }
       },
       {
        "race_no": 4,
        "race_id": "202644120104",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1429,28 +1797,68 @@
        "race_no": 5,
        "race_id": "202644120105",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 6,
        "race_id": "202644120106",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 7,
        "race_id": "202644120107",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 8,
        "race_id": "202644120108",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1458,21 +1866,51 @@
        "race_no": 9,
        "race_id": "202644120109",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 10,
        "race_id": "202644120110",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 11,
        "race_id": "202644120111",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1480,7 +1918,17 @@
        "race_no": 12,
        "race_id": "202644120112",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       }
      ]
@@ -1512,42 +1960,102 @@
        "race_no": 1,
        "race_id": "202644120201",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 2,
        "race_id": "202644120202",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 3,
        "race_id": "202644120203",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 4,
        "race_id": "202644120204",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 5,
        "race_id": "202644120205",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 6,
        "race_id": "202644120206",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1555,42 +2063,102 @@
        "race_no": 7,
        "race_id": "202644120207",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        }
       },
       {
        "race_no": 8,
        "race_id": "202644120208",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 9,
        "race_id": "202644120209",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 10,
        "race_id": "202644120210",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        }
       },
       {
        "race_no": 11,
        "race_id": "202644120211",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 12,
        "race_id": "202644120212",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        }
       }
      ]
@@ -1622,7 +2190,17 @@
        "race_no": 1,
        "race_id": "202644120301",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1630,7 +2208,17 @@
        "race_no": 2,
        "race_id": "202644120302",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1638,7 +2226,17 @@
        "race_no": 3,
        "race_id": "202644120303",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        },
        "result": true
       },
@@ -1646,7 +2244,17 @@
        "race_no": 4,
        "race_id": "202644120304",
        "strategies": {
-        "densen14": "no_axis"
+        "densen14": "no_axis",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "densen14_full": "no_axis"
        },
        "result": true
       },
@@ -1654,7 +2262,17 @@
        "race_no": 5,
        "race_id": "202644120305",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1662,7 +2280,17 @@
        "race_no": 6,
        "race_id": "202644120306",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1670,7 +2298,17 @@
        "race_no": 7,
        "race_id": "202644120307",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1678,7 +2316,17 @@
        "race_no": 8,
        "race_id": "202644120308",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1686,7 +2334,17 @@
        "race_no": 9,
        "race_id": "202644120309",
        "strategies": {
-        "densen14": "skip"
+        "densen14": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "densen14_full": "skip"
        },
        "result": true
       },
@@ -1694,7 +2352,17 @@
        "race_no": 10,
        "race_id": "202644120310",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1702,7 +2370,17 @@
        "race_no": 11,
        "race_id": "202644120311",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       },
@@ -1710,7 +2388,17 @@
        "race_no": 12,
        "race_id": "202644120312",
        "strategies": {
-        "densen14": "buy"
+        "densen14": "buy",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "densen14_full": "buy"
        },
        "result": true
       }

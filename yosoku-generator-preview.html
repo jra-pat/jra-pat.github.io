@@ -719,6 +719,51 @@
       .pager button.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
       .pager .pager-info { font-size: 13px; color: var(--ink-2); font-weight: 700; width: 100%; text-align: center; font-variant-numeric: tabular-nums; }
 
+      /* ---------- 回収率ランキング（ページ末尾） ---------- */
+      .ranking-section {
+        margin-top: 56px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 30px 22px 24px;
+        box-shadow: var(--shadow-sm);
+      }
+      .ranking-title { font-size: clamp(26px, 6.5vw, 34px); font-weight: 900; line-height: 1.3; margin: 0; letter-spacing: .01em; }
+      .ranking-desc { margin: 8px 0 0; font-size: 14px; font-weight: 600; color: var(--ink-2); line-height: 1.7; }
+      .ranking-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 14px; }
+      .ranking-tab {
+        border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink-2);
+        border-radius: 999px; padding: 9px 20px; cursor: pointer; font-weight: 900; font-size: 14.5px;
+      }
+      .ranking-tab.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .ranking-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+      .ranking-table th {
+        font-size: 12px; font-weight: 900; letter-spacing: .05em; color: var(--ink-3);
+        text-align: right; padding: 8px 10px; border-bottom: 2px solid var(--line-strong); white-space: nowrap;
+      }
+      .ranking-table th.rk-name, .ranking-table td.rk-name { text-align: left; }
+      .ranking-table th.rk-rank, .ranking-table td.rk-rank { text-align: center; }
+      .ranking-table td { padding: 10px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; vertical-align: middle; }
+      .ranking-table tbody tr:last-child td { border-bottom: 0; }
+      .ranking-table td.rk-rank { font-weight: 900; font-size: 16px; color: var(--ink-2); width: 52px; }
+      .ranking-table tr.top-rank td.rk-rank { color: var(--accent-deep); font-size: 19px; }
+      .ranking-table td.rk-name { font-weight: 900; font-size: 15px; }
+      .ranking-table td.rk-amt { font-weight: 700; white-space: nowrap; }
+      .ranking-table td.rk-roi { white-space: nowrap; }
+      .ranking-empty { margin: 6px 0 2px; padding: 18px 14px; border: 2px dashed var(--line-strong); border-radius: 12px; text-align: center; color: var(--ink-3); font-size: 14px; font-weight: 700; line-height: 1.7; }
+      @media (max-width: 560px) {
+        .ranking-section { margin-top: 44px; padding: 22px 14px 18px; }
+        .ranking-table, .ranking-table tbody, .ranking-table tr, .ranking-table td { display: block; width: 100%; }
+        .ranking-table thead { display: none; }
+        .ranking-table tbody tr { border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; margin-bottom: 10px; }
+        .ranking-table tbody tr:last-child { margin-bottom: 0; }
+        .ranking-table td { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 0; text-align: right; }
+        .ranking-table td::before { content: attr(data-label); font-size: 12px; font-weight: 800; color: var(--ink-3); letter-spacing: .04em; }
+        .ranking-table td.rk-rank { width: 100%; justify-content: flex-start; gap: 8px; }
+        .ranking-table td.rk-rank::before { content: "順位"; }
+        .ranking-table td.rk-name { font-size: 16px; }
+      }
+
       @media (max-width: 560px) {
         .race-selects { grid-template-columns: 1fr 1fr; }
         .race-selects .field:first-child { grid-column: 1 / -1; }
@@ -848,6 +893,23 @@
         <div class="pager" id="hits-pager"></div>
       </section>
 
+      <!-- 回収率ランキング（期間切り替え） -->
+      <section class="ranking-section" id="ranking-section" aria-labelledby="ranking-title">
+        <div class="ranking-head">
+          <h2 id="ranking-title" class="ranking-title">回収率ランキング</h2>
+          <p class="ranking-desc">予想システムごとの戦績を、回収率の高い順に並べています。</p>
+        </div>
+        <div class="ranking-tabs" role="group" aria-label="ランキングの期間">
+          <button type="button" class="ranking-tab active" data-period="today" aria-pressed="true">本日</button>
+          <button type="button" class="ranking-tab" data-period="month" aria-pressed="false">今月</button>
+          <button type="button" class="ranking-tab" data-period="year" aria-pressed="false">今年</button>
+          <button type="button" class="ranking-tab" data-period="total" aria-pressed="false">通算</button>
+        </div>
+        <div id="ranking-body" aria-live="polite">
+          <p class="ranking-empty">ランキングを読み込んでいます…</p>
+        </div>
+      </section>
+
       <div class="data-status" id="data-status" aria-live="polite"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3.5V8h-4.5"/></svg></span><span>最新の出馬表を読み込んでいます…</span></div>
       <p class="src-note">最新の出馬表をもとに予想を作っています（出馬表がそろったレースから順に表示します）</p>
       <p class="counter-line" id="counter-line" hidden aria-live="polite"></p>
@@ -894,7 +956,7 @@
 
       var metaRows = null;          // strategies.json の行（読めなければ FALLBACK_ROWS）
       var metaDataAsOf = null;      // strategies.json の data_as_of
-      var families = [];            // [{id, name, rows:[...]}] ＋ 末尾に集大成
+      var families = [];            // [{id, name, rows:[...]}] 目玉商品順（FAMILY_ORDER_IDS）で並べる
       var segBySlugRegion = {};     // "region/slug" -> segments.json のエントリ
       /* 選択状態：ファミリー（1段目）→版（2段目）→行＝形式（3段目）のカスケード。
          closed は「作戦が開いていない」状態。ページを開いた直後も closed で、
@@ -1005,11 +1067,37 @@
         return r.family_id === "shusei" || String(r.family_id || "").indexOf("shusei") === 0 ||
           fname === "集大成予想" || fname === "集大成予想1.0" || r.slug === "shusei";
       }
+      /* 予想システム（作戦ファミリー）の並び順：目玉商品順。
+         集大成予想を一番下に置く従来の扱いは廃止し、この順で先頭から並べる。
+         この一覧に無いファミリーは末尾に置く（元のデータ順を保つ） */
+      var FAMILY_ORDER_IDS = ["shusei", "densen", "hananoyama", "jinsei", "m27", "mmogura", "ninki", "angle", "timerank", "wasure", "nige", "anauma", "rhythm", "muse"];
+      var FAMILY_ORDER_NAMES = ["集大成予想", "電脳宙船", "花の山", "人生苦楽", "Mの法則27版", "電脳Mモグラ", "人気より実力", "五種の神器", "タイムランクA", "忘れられた実力馬", "前走逃げ損ね", "穴馬はまた穴開ける", "交互のリズム", "AI式"];
+      var FAMILY_ORDER_ID_RANK = {
+        shusei: 0, densen: 1, hananoyama: 2, jinsei: 3, m27: 4, mmogura: 5,
+        ninki: 6, angle: 7, goshin: 7, timerank: 8, wasure: 9, nige: 10,
+        anauma: 11, rhythm: 12, muse: 13,
+        "genspark-honmei": 13, "claude-tataki2": 13
+      };
+      var FAMILY_ORDER_NAME_ALIASES = { "5種の神器": 7, "角度": 7 };
+      function familyOrderRank(fam) {
+        if (!fam) return 999;
+        var id = String(fam.id || "");
+        if (Object.prototype.hasOwnProperty.call(FAMILY_ORDER_ID_RANK, id)) return FAMILY_ORDER_ID_RANK[id];
+        /* AI式へ統合された旧ファミリーや表記ゆれへの保険 */
+        if (id.indexOf("shusei") === 0) return 0;
+        if (id.indexOf("muse") === 0 || id.indexOf("claude") === 0 || id.indexOf("genspark") === 0 || id.indexOf("chatgpt") === 0) return 13;
+        var name = String(fam.name || "");
+        for (var i = 0; i < FAMILY_ORDER_NAMES.length; i++) {
+          if (name === FAMILY_ORDER_NAMES[i] || name.indexOf(FAMILY_ORDER_NAMES[i]) === 0) return i;
+        }
+        if (Object.prototype.hasOwnProperty.call(FAMILY_ORDER_NAME_ALIASES, name)) return FAMILY_ORDER_NAME_ALIASES[name];
+        return 999;
+      }
       function buildFamilies(rows) {
         var map = {}, order = [];
         rows.forEach(function (r) {
           /* 集大成予想も strategies.json の行を通常の作戦と同じように使う
-             （回収率パネルも他の作戦と同じ作法で出す）。並びだけは従来どおり一番下に置く */
+             （回収率パネルも他の作戦と同じ作法で出す） */
           var fid = isShuseiRow(r) ? "shusei" : r.family_id;
           if (!map[fid]) {
             map[fid] = { id: fid, name: r.display_family_name || r.family_name || fid, rows: [] };
@@ -1018,10 +1106,16 @@
           }
           map[fid].rows.push(r);
         });
-        families = order.filter(function (fid) { return fid !== "shusei"; }).map(function (fid) { return map[fid]; });
-        /* 集大成予想は全ファミリーの後（リストの一番下）。データに行が無い場合も位置は保つ */
-        if (map["shusei"]) families.push(map["shusei"]);
-        else families.push({ id: "shusei", name: "集大成予想", rows: [], shusei: true });
+        /* データに行が無い場合も、集大成予想は目玉順の先頭に置く */
+        if (!map["shusei"]) {
+          map["shusei"] = { id: "shusei", name: "集大成予想", rows: [], shusei: true };
+          order.push("shusei");
+        }
+        families = order.map(function (fid, idx) { return { fam: map[fid], idx: idx }; })
+          .sort(function (a, b) {
+            var d = familyOrderRank(a.fam) - familyOrderRank(b.fam);
+            return d !== 0 ? d : a.idx - b.idx;
+          }).map(function (x) { return x.fam; });
       }
       /* 版（variant_label）のキー。無い行は「標準」として扱う */
       function versionKeyOf(r) { return (r.variant_label != null && r.variant_label !== "") ? String(r.variant_label) : "標準"; }
@@ -2889,16 +2983,29 @@
         }
         return { full: key, short: key };
       }
+      /* 馬柱の列も作戦一覧と同じ目玉商品順に並べる（集大成予想を最後に置く扱いは廃止）。
+         各ファミリーの中での細かい順（電脳宙船の版・形式、Mの法則27版の区分）は従来どおり */
       function paperKeyOrder(key) {
-        if (key === "shusei") return 9999;
-        var m = String(key).match(/^densen(\d\d)(?:_(big|full))?$/);
-        if (m) return Number(m[1]) * 10 + (m[2] === "big" ? 1 : (m[2] === "full" ? 2 : 0));
-        /* 第2段階の作戦は電脳宙船の後、集大成予想の前に並べる */
-        if (key === "m27") return 1000;
-        if (key === "m27_gate") return 1001;
-        if (key === "m27_strong") return 1002;
-        if (key === "hananoyama12") return 1100;
-        if (key === "jinsei20") return 1200;
+        var k = String(key);
+        if (k === "shusei" || k.indexOf("shusei") === 0) return 0;
+        var m = k.match(/^densen(\d\d)(?:_(big|full))?$/);
+        if (m) return 100 + Number(m[1]) * 10 + (m[2] === "big" ? 1 : (m[2] === "full" ? 2 : 0));
+        if (k.indexOf("densen") === 0) return 100;
+        if (k.indexOf("hananoyama") === 0) return 200;
+        if (k.indexOf("jinsei") === 0) return 300;
+        if (k === "m27") return 400;
+        if (k === "m27_gate") return 401;
+        if (k === "m27_strong") return 402;
+        if (k.indexOf("m27") === 0) return 400;
+        if (k.indexOf("mmogura") === 0) return 500;
+        if (k.indexOf("ninki") === 0) return 600;
+        if (k.indexOf("angle") === 0 || k.indexOf("goshin") === 0) return 700;
+        if (k.indexOf("timerank") === 0) return 800;
+        if (k.indexOf("wasure") === 0) return 900;
+        if (k.indexOf("nige") === 0) return 1000;
+        if (k.indexOf("anauma") === 0) return 1100;
+        if (k.indexOf("rhythm") === 0) return 1200;
+        if (k.indexOf("muse") === 0 || k.indexOf("claude") === 0 || k.indexOf("genspark") === 0 || k.indexOf("chatgpt") === 0 || k.indexOf("ai") === 0) return 1300;
         return 5000;
       }
       function paperHasAnyMark(col) {
@@ -3952,6 +4059,168 @@
         next.addEventListener("click", function () { hitsPage++; renderHits(); });
         hitsPagerEl.appendChild(next);
       }
+      /* ============ 回収率ランキング（index.json の ranking、期間切り替え） ============ */
+      var RANKING_PERIODS = [
+        { key: "today", label: "本日", aliases: ["today", "day", "daily"] },
+        { key: "month", label: "今月", aliases: ["month", "this_month", "monthly"] },
+        { key: "year", label: "今年", aliases: ["year", "this_year", "yearly"] },
+        { key: "total", label: "通算", aliases: ["total", "all", "overall"] }
+      ];
+      var rankingPeriod = "today";
+      var rankingBodyEl = document.getElementById("ranking-body");
+
+      function rankingPeriodDef(key) {
+        for (var i = 0; i < RANKING_PERIODS.length; i++) if (RANKING_PERIODS[i].key === key) return RANKING_PERIODS[i];
+        return RANKING_PERIODS[0];
+      }
+      /* ranking の stats 配列を取り出す。periods の置き方や stats の形の揺れに備える */
+      function rankingStatsFor(periodKey) {
+        if (!indexData || !indexData.ranking) return null;
+        var root = indexData.ranking.periods || indexData.ranking;
+        if (!root || typeof root !== "object") return null;
+        var def = rankingPeriodDef(periodKey);
+        var period = null;
+        for (var i = 0; i < def.aliases.length; i++) {
+          if (root[def.aliases[i]] != null) { period = root[def.aliases[i]]; break; }
+        }
+        if (period == null) return null;
+        var stats = Array.isArray(period) ? period
+          : (Array.isArray(period.stats) ? period.stats
+          : (Array.isArray(period.rows) ? period.rows
+          : (Array.isArray(period.entries) ? period.entries : null)));
+        if (!stats && period && typeof period === "object") {
+          /* {キー: 集計} の形で来た場合は配列に直す */
+          var keys = Object.keys(period);
+          var looksLikeMap = keys.length && keys.every(function (k) { return period[k] && typeof period[k] === "object"; });
+          if (looksLikeMap) {
+            stats = keys.map(function (k) {
+              var copy = {};
+              for (var p in period[k]) if (Object.prototype.hasOwnProperty.call(period[k], p)) copy[p] = period[k][p];
+              if (!copy.strategy_key && !copy.key && !copy.slug) copy.strategy_key = k;
+              return copy;
+            });
+          }
+        }
+        if (!stats) return null;
+        if (!Array.isArray(stats) && typeof stats === "object") {
+          stats = Object.keys(stats).map(function (k) {
+            var copy = {};
+            for (var p in stats[k]) if (Object.prototype.hasOwnProperty.call(stats[k], p)) copy[p] = stats[k][p];
+            if (!copy.strategy_key && !copy.key && !copy.slug) copy.strategy_key = k;
+            return copy;
+          });
+        }
+        return stats.filter(function (s) { return s && typeof s === "object"; });
+      }
+      function rankingNum(s, keys) {
+        for (var i = 0; i < keys.length; i++) {
+          var v = s[keys[i]];
+          if (v != null && v !== "" && !isNaN(Number(v))) return Number(v);
+        }
+        return null;
+      }
+      function rankingRoiOf(s) {
+        var v = rankingNum(s, ["recovery_rate", "roi", "rate", "recovery"]);
+        if (v != null) return v;
+        var stake = rankingNum(s, ["stake", "purchase_amount", "bet_amount", "total_stake", "investment", "cost"]);
+        var payout = rankingNum(s, ["payout", "return_amount", "total_payout", "payback", "refund"]);
+        if (stake != null && stake > 0 && payout != null) return payout / stake * 100;
+        return null;
+      }
+      /* ランキング行の表示名（公開表示名）。作戦キーから引ける場合はメタデータの表示名を使う */
+      function rankingNameFor(s) {
+        if (s.display_name) return cleanExternalStrategyName(s.display_name);
+        var key = s.strategy_key || s.key || s.slug || null;
+        if (key === "shusei") return "集大成予想1.0";
+        if (key) {
+          var mregion = (s.region === "nar" || s.region === "local") ? "local" : "central";
+          var row = rowForDayKey(key, mregion) || rowForDayKey(key, mregion === "local" ? "central" : "local") || rowBySlugRegion(key, mregion);
+          if (row) return displayNameForRow(row);
+          var labels = paperColumnLabels(key);
+          if (labels && labels.full && labels.full !== key) return labels.full;
+        }
+        if (s.name) return cleanExternalStrategyName(s.name);
+        if (s.strategy_name) return cleanExternalStrategyName(s.strategy_name);
+        if (s.label) return String(s.label);
+        return key ? String(key) : "—";
+      }
+      function renderRanking() {
+        if (!rankingBodyEl) return;
+        var tabs = document.querySelectorAll(".ranking-tab");
+        tabs.forEach(function (t) {
+          var on = t.getAttribute("data-period") === rankingPeriod;
+          t.classList.toggle("active", on);
+          t.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        rankingBodyEl.innerHTML = "";
+        var def = rankingPeriodDef(rankingPeriod);
+        if (!indexData) {
+          rankingBodyEl.appendChild(el("p", "ranking-empty", "ランキングを読み込んでいます…"));
+          return;
+        }
+        var stats = rankingStatsFor(rankingPeriod);
+        if (!stats || !stats.length) {
+          rankingBodyEl.appendChild(el("p", "ranking-empty", def.label + "のデータはまだありません。"));
+          return;
+        }
+        var rows = stats.map(function (s, i) {
+          return {
+            s: s, i: i,
+            roi: rankingRoiOf(s),
+            races: rankingNum(s, ["races", "race_count", "bought_races", "purchases", "n_races", "count", "n"]),
+            hits: rankingNum(s, ["hits", "hit_count", "hit_races", "wins"]),
+            stake: rankingNum(s, ["stake", "purchase_amount", "bet_amount", "total_stake", "investment", "cost"]),
+            payout: rankingNum(s, ["payout", "return_amount", "total_payout", "payback", "refund"])
+          };
+        }).sort(function (a, b) {
+          if (a.roi == null && b.roi == null) return a.i - b.i;
+          if (a.roi == null) return 1;
+          if (b.roi == null) return -1;
+          if (b.roi !== a.roi) return b.roi - a.roi;
+          return a.i - b.i;
+        });
+        var table = el("table", "ranking-table");
+        var thead = el("thead");
+        var trh = el("tr");
+        [["rk-rank", "順位"], ["rk-name", "予想システム"], ["", "購入レース数"], ["", "的中件数"], ["", "購入金額"], ["", "払戻金額"], ["rk-roi", "回収率"]].forEach(function (c) {
+          trh.appendChild(el("th", c[0] || null, c[1]));
+        });
+        thead.appendChild(trh);
+        table.appendChild(thead);
+        var tbody = el("tbody");
+        rows.forEach(function (r, idx) {
+          var tr = el("tr", idx === 0 ? "top-rank" : null);
+          function cell(cls, label, text) {
+            var td = el("td", cls || null, text);
+            td.setAttribute("data-label", label);
+            return td;
+          }
+          tr.appendChild(cell("rk-rank", "順位", (idx + 1) + "位"));
+          tr.appendChild(cell("rk-name", "予想システム", rankingNameFor(r.s)));
+          tr.appendChild(cell(null, "購入レース数", r.races != null ? r.races.toLocaleString("ja-JP") : "—"));
+          tr.appendChild(cell(null, "的中件数", r.hits != null ? r.hits.toLocaleString("ja-JP") : "—"));
+          tr.appendChild(cell("rk-amt", "購入金額", r.stake != null ? fmtYen(r.stake) : "—"));
+          tr.appendChild(cell("rk-amt", "払戻金額", r.payout != null ? fmtYen(r.payout) : "—"));
+          var tdRoi = cell("rk-roi", "回収率", null);
+          tdRoi.appendChild(el("span", "rate-pill rate-" + rateBandOf(r.roi), fmtRoi(r.roi)));
+          tr.appendChild(tdRoi);
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody);
+        rankingBodyEl.appendChild(table);
+      }
+      (function () {
+        var tabs = document.querySelectorAll(".ranking-tab");
+        tabs.forEach(function (t) {
+          t.addEventListener("click", function () {
+            var p = t.getAttribute("data-period");
+            if (!p || p === rankingPeriod) return;
+            rankingPeriod = p;
+            renderRanking();
+          });
+        });
+      })();
+
       /* 的中行クリック：その日付・競馬場・レース・作戦を選んで予想を表示する */
       function applyHit(h) {
         if (!indexData) return;
@@ -4000,7 +4269,7 @@
           ensureSelection();
           renderFamilyList();
           renderBtInfo();
-          if (indexData) autoRender();
+          if (indexData) { renderRanking(); autoRender(); }
         }).catch(function () { /* 読めなければ内蔵の最低限の行で続ける */ });
         fetchJSON(DATA_BASE + "segments.json").then(function (json) {
           if (!json || !json.strategies) return;
@@ -4078,6 +4347,7 @@
           refreshTracks();
           renderBtInfo();
           renderHits();
+          renderRanking();
           autoRender();
         }).catch(function () {
           /* 一時的な読み込み失敗で選択欄が無効のまま固まらないよう、数回は自動で再試行する */

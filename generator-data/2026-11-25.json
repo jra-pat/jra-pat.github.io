@@ -1,0 +1,3141 @@
+{
+ "2026-11-25": {
+  "date": "2026-11-25",
+  "generated_at": "2026-12-03 23:49:28 UTC+09:00",
+  "engine": "電脳宙船1.4（DB専用モード: race_store/race.db）",
+  "lens": {
+   "nar": {
+    "jockeys": [
+     "川島正太",
+     "▲西優哉",
+     "室陽一朗"
+    ],
+    "sires": [
+     "フリオーソ",
+     "ヘニーヒューズ",
+     "ラニ"
+    ]
+   }
+  },
+  "venues": [
+   {
+    "region": "nar",
+    "venue": "浦和",
+    "venue_code": "42",
+    "races": [
+     {
+      "race_id": "202642112501",
+      "race_no": 1,
+      "race_name": "3歳未格付選抜馬",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 800,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 9,
+         "odds": 1.3
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 3,
+         "name": "ネクストトゥーユー",
+         "pop": 4,
+         "odds": 33.6
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-10-06）から50日。前走9着・前走クラスrank4.5＞今回4（格上）。過去5走の好走1回（同条件1回）。苦→楽（距離短縮）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 9,
+         "name": "ブルーハーツ",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 3,
+         "name": "ネクストトゥーユー",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 11,
+         "name": "ユウユウチャパティ",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 5,
+         "name": "ウサギチャン",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 8,
+         "name": "ミリオンダラベイブ",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 1,
+         "name": "シーズンインザサン",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 7,
+         "name": "コンバットイズモ",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 6,
+         "name": "オーデンシェル",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 12,
+         "name": "キサラフラッシュ",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 4,
+         "name": "レガリアーナ",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 10,
+         "name": "グスク",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 2,
+         "name": "カネトシライパー",
+         "finish": 12,
+         "finish_text": "12"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 130,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "11",
+         "nums": [
+          11
+         ],
+         "payout": 1030,
+         "popularity": 9
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 210,
+         "popularity": 3
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 110,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "3-7",
+         "nums": [
+          3,
+          7
+         ],
+         "payout": 1580,
+         "popularity": 5
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "3-9",
+         "nums": [
+          3,
+          9
+         ],
+         "payout": 1310,
+         "popularity": 3
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "7-3",
+         "nums": [
+          7,
+          3
+         ],
+         "payout": 2000,
+         "popularity": 7
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "9-3",
+         "nums": [
+          9,
+          3
+         ],
+         "payout": 1760,
+         "popularity": 3
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-11",
+         "nums": [
+          3,
+          11
+         ],
+         "payout": 10230,
+         "popularity": 42
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-9",
+         "nums": [
+          3,
+          9
+         ],
+         "payout": 410,
+         "popularity": 2
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "9-11",
+         "nums": [
+          9,
+          11
+         ],
+         "payout": 3200,
+         "popularity": 23
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "3-9-11",
+         "nums": [
+          3,
+          9,
+          11
+         ],
+         "payout": 26600,
+         "popularity": 42
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "9-3-11",
+         "nums": [
+          9,
+          3,
+          11
+         ],
+         "payout": 65490,
+         "popularity": 124
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112502",
+      "race_no": 2,
+      "race_name": "ランチタイム(C3)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1300,
+      "field_size": 11,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 0,
+        "fav": {
+         "num": 7,
+         "odds": 2.1
+        },
+        "konsen": {
+         "target": false
+        },
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う軸がいない。記録だけしておく。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 2,
+         "name": "シャコンヌ",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 11,
+         "name": "タイシタモンダロ",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 7,
+         "name": "コロディア",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 1,
+         "name": "ヤサカソレイユ",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 9,
+         "name": "リュウノファントム",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 3,
+         "name": "ニシノテンカフブ",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 6,
+         "name": "シーギリア",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 4,
+         "name": "シェナリオン",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 8,
+         "name": "エースフラワー",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 5,
+         "name": "ナリタアンビション",
+         "finish": null,
+         "finish_text": "取消"
+        },
+        {
+         "num": 10,
+         "name": "ゲットデザイアー",
+         "finish": null,
+         "finish_text": "除外"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 460,
+         "popularity": 3
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "11",
+         "nums": [
+          11
+         ],
+         "payout": 110,
+         "popularity": 2
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 140,
+         "popularity": 4
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 120,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "2-8",
+         "nums": [
+          2,
+          8
+         ],
+         "payout": 590,
+         "popularity": 3
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "2-11",
+         "nums": [
+          2,
+          11
+         ],
+         "payout": 790,
+         "popularity": 3
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "2-8",
+         "nums": [
+          2,
+          8
+         ],
+         "payout": 1320,
+         "popularity": 6
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "2-11",
+         "nums": [
+          2,
+          11
+         ],
+         "payout": 1480,
+         "popularity": 5
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-11",
+         "nums": [
+          2,
+          11
+         ],
+         "payout": 190,
+         "popularity": 3
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-7",
+         "nums": [
+          2,
+          7
+         ],
+         "payout": 190,
+         "popularity": 2
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-11",
+         "nums": [
+          7,
+          11
+         ],
+         "payout": 140,
+         "popularity": 1
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-7-11",
+         "nums": [
+          2,
+          7,
+          11
+         ],
+         "payout": 370,
+         "popularity": 1
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "2-11-7",
+         "nums": [
+          2,
+          11,
+          7
+         ],
+         "payout": 3520,
+         "popularity": 9
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112503",
+      "race_no": 3,
+      "race_name": "2歳三",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 7,
+        "fav": {
+         "num": 3,
+         "odds": 2.1
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 8,
+         "name": "ノーブルフリージア",
+         "pop": 8,
+         "odds": 47.9
+        },
+        "reason": "推し馬の継続（初回選定2026-10-23）。候補7頭中タイブレーク順位は4位。直近好走（2026-09-25）から61日。前走12着・着差3.3秒・説明なし。過去5走の好走1回（同条件1回）。前走条件は2走前の内容で充足（割り引き拡大）。前走騎手（野畑凌）が継続騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 3,
+         "name": "ウィズボンド",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 11,
+         "name": "シナノダムール",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 8,
+         "name": "ノーブルフリージア",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 12,
+         "name": "タカイチイーロン",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 5,
+         "name": "ツガノヤマト",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 1,
+         "name": "ニエリカ",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 9,
+         "name": "ジーティーマルーン",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 4,
+         "name": "オンブラドーロ",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 7,
+         "name": "ユウユウヒレシュ",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 2,
+         "name": "フルールバトル",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 10,
+         "name": "トーケンジンバック",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 6,
+         "name": "スモモサンジョ",
+         "finish": 12,
+         "finish_text": "12"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 210,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "11",
+         "nums": [
+          11
+         ],
+         "payout": 210,
+         "popularity": 4
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 130,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 690,
+         "popularity": 8
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "3-8",
+         "nums": [
+          3,
+          8
+         ],
+         "payout": 970,
+         "popularity": 4
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "3-11",
+         "nums": [
+          3,
+          11
+         ],
+         "payout": 1160,
+         "popularity": 4
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "3-8",
+         "nums": [
+          3,
+          8
+         ],
+         "payout": 1330,
+         "popularity": 5
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "3-11",
+         "nums": [
+          3,
+          11
+         ],
+         "payout": 1860,
+         "popularity": 5
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-11",
+         "nums": [
+          3,
+          11
+         ],
+         "payout": 360,
+         "popularity": 3
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-8",
+         "nums": [
+          3,
+          8
+         ],
+         "payout": 1360,
+         "popularity": 19
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-11",
+         "nums": [
+          8,
+          11
+         ],
+         "payout": 5630,
+         "popularity": 45
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "3-8-11",
+         "nums": [
+          3,
+          8,
+          11
+         ],
+         "payout": 11810,
+         "popularity": 42
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "3-11-8",
+         "nums": [
+          3,
+          11,
+          8
+         ],
+         "payout": 36660,
+         "popularity": 119
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112504",
+      "race_no": 4,
+      "race_name": "2歳二",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 2,
+        "fav": {
+         "num": 5,
+         "odds": 2.0
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "タイヨウボンド",
+         "pop": 4,
+         "odds": 5.5
+        },
+        "reason": "候補2頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-10-21）から35日。前走2着（5着以内）。過去5走の好走3回（同条件2回）。人気落ち（前走3番人気→今回）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 5,
+         "name": "ケンラパイド",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 12,
+         "name": "クアダングル",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 8,
+         "name": "ウィルレーヴィア",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 10,
+         "name": "シナノファボリ",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 2,
+         "name": "モーニングチカラ",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 6,
+         "name": "リシアンドラコ",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 11,
+         "name": "タイヨウボンド",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 4,
+         "name": "パミール",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 3,
+         "name": "ダイバマアヤ",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 1,
+         "name": "シャムホロイムア",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 7,
+         "name": "ライスノユメ",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 9,
+         "name": "ユウユウコクトバ",
+         "finish": 12,
+         "finish_text": "12"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "5",
+         "nums": [
+          5
+         ],
+         "payout": 200,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "12",
+         "nums": [
+          12
+         ],
+         "payout": 120,
+         "popularity": 2
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "5",
+         "nums": [
+          5
+         ],
+         "payout": 110,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 150,
+         "popularity": 4
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "5-8",
+         "nums": [
+          5,
+          8
+         ],
+         "payout": 220,
+         "popularity": 1
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "5-12",
+         "nums": [
+          5,
+          12
+         ],
+         "payout": 280,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "5-8",
+         "nums": [
+          5,
+          8
+         ],
+         "payout": 290,
+         "popularity": 1
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "5-12",
+         "nums": [
+          5,
+          12
+         ],
+         "payout": 530,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "5-12",
+         "nums": [
+          5,
+          12
+         ],
+         "payout": 180,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "5-8",
+         "nums": [
+          5,
+          8
+         ],
+         "payout": 300,
+         "popularity": 5
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-12",
+         "nums": [
+          8,
+          12
+         ],
+         "payout": 230,
+         "popularity": 4
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "5-8-12",
+         "nums": [
+          5,
+          8,
+          12
+         ],
+         "payout": 450,
+         "popularity": 1
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "5-12-8",
+         "nums": [
+          5,
+          12,
+          8
+         ],
+         "payout": 1710,
+         "popularity": 1
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112505",
+      "race_no": 5,
+      "race_name": "C2五六",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 13,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 9,
+         "odds": 1.3
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 2,
+         "name": "モーイーワヒネ",
+         "pop": 8,
+         "odds": 69.8
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-11-10）から15日。前走1着（5着以内）。過去5走の好走1回（同条件0回）。人気落ち（前走3番人気→今回）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 12,
+         "name": "ウインマデイラ",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 9,
+         "name": "ウィゾマニア",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 2,
+         "name": "モーイーワヒネ",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 10,
+         "name": "コンバットキック",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 6,
+         "name": "イノ",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 8,
+         "name": "シナノクリスタル",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 3,
+         "name": "レコパンマミー",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 4,
+         "name": "ヘウレシス",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 13,
+         "name": "ヨンクン",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 11,
+         "name": "ニシノウール",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 7,
+         "name": "スピラヴィオ",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 5,
+         "name": "ジョーリベリカ",
+         "finish": 12,
+         "finish_text": "12"
+        },
+        {
+         "num": 1,
+         "name": "キングハービン",
+         "finish": 13,
+         "finish_text": "13"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "12",
+         "nums": [
+          12
+         ],
+         "payout": 330,
+         "popularity": 2
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "12",
+         "nums": [
+          12
+         ],
+         "payout": 140,
+         "popularity": 2
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 800,
+         "popularity": 9
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 100,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "6-8",
+         "nums": [
+          6,
+          8
+         ],
+         "payout": 230,
+         "popularity": 1
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "9-12",
+         "nums": [
+          9,
+          12
+         ],
+         "payout": 260,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "8-6",
+         "nums": [
+          8,
+          6
+         ],
+         "payout": 520,
+         "popularity": 2
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "12-9",
+         "nums": [
+          12,
+          9
+         ],
+         "payout": 670,
+         "popularity": 3
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-12",
+         "nums": [
+          2,
+          12
+         ],
+         "payout": 1750,
+         "popularity": 18
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-9",
+         "nums": [
+          2,
+          9
+         ],
+         "payout": 1550,
+         "popularity": 16
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "9-12",
+         "nums": [
+          9,
+          12
+         ],
+         "payout": 160,
+         "popularity": 1
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-9-12",
+         "nums": [
+          2,
+          9,
+          12
+         ],
+         "payout": 3220,
+         "popularity": 10
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "12-9-2",
+         "nums": [
+          12,
+          9,
+          2
+         ],
+         "payout": 10650,
+         "popularity": 32
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112506",
+      "race_no": 6,
+      "race_name": "C2五六",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1500,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 7,
+         "odds": 1.6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "ヴェントベローチェ",
+         "pop": 6,
+         "odds": 21.4
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。直近好走（2026-10-21）から35日。前走8着・着差1.4秒・説明なし。過去5走の好走1回（同条件1回）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 7,
+         "name": "キョウエイセレッソ",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 10,
+         "name": "イエスユイキャン",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 2,
+         "name": "ラブミーヘンリー",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 11,
+         "name": "ヴェントベローチェ",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 1,
+         "name": "ガラデラパンテラ",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 6,
+         "name": "レバット",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 4,
+         "name": "ナムラミック",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 3,
+         "name": "メイショウセオト",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 12,
+         "name": "ブラックハニー",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 5,
+         "name": "プリンセスサクラ",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 9,
+         "name": "パワーマジック",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 8,
+         "name": "トニトゥルス",
+         "finish": 12,
+         "finish_text": "12"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 160,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 130,
+         "popularity": 2
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 550,
+         "popularity": 9
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 100,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "6-7",
+         "nums": [
+          6,
+          7
+         ],
+         "payout": 180,
+         "popularity": 1
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "7-10",
+         "nums": [
+          7,
+          10
+         ],
+         "payout": 210,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "6-7",
+         "nums": [
+          6,
+          7
+         ],
+         "payout": 190,
+         "popularity": 1
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "7-10",
+         "nums": [
+          7,
+          10
+         ],
+         "payout": 270,
+         "popularity": 1
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-10",
+         "nums": [
+          2,
+          10
+         ],
+         "payout": 1930,
+         "popularity": 21
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-7",
+         "nums": [
+          2,
+          7
+         ],
+         "payout": 1090,
+         "popularity": 11
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-10",
+         "nums": [
+          7,
+          10
+         ],
+         "payout": 150,
+         "popularity": 1
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-7-10",
+         "nums": [
+          2,
+          7,
+          10
+         ],
+         "payout": 3790,
+         "popularity": 13
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "7-10-2",
+         "nums": [
+          7,
+          10,
+          2
+         ],
+         "payout": 10000,
+         "popularity": 28
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112507",
+      "race_no": 7,
+      "race_name": "近いがうまい埼玉の卵賞特別(C3)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 2000,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 5,
+         "odds": 2.6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 7,
+         "name": "ルラクソント",
+         "pop": 5,
+         "odds": 9.4
+        },
+        "reason": "推し馬の継続（初回選定2026-10-19）。候補1頭中タイブレーク順位は1位。拡張の一般化（案9）で候補入り。直近好走（2026-07-16）から132日。前走10着・着差3.6秒・説明なし。過去5走の好走2回（同条件0回）。前走条件は2走前の内容で充足（割り引き拡大）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 7,
+         "name": "ルラクソント",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 5,
+         "name": "キャルドーン",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 4,
+         "name": "エコロルキナ",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 10,
+         "name": "ポケットシンデレラ",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 3,
+         "name": "エットトゥカム",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 6,
+         "name": "シェナハート",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 11,
+         "name": "ビーヴィーヴォ",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 1,
+         "name": "ジャストザヴァルス",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 2,
+         "name": "ヤマブキ",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 12,
+         "name": "パルメニデス",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 8,
+         "name": "スターコマチ",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 9,
+         "name": "シェナカレン",
+         "finish": 12,
+         "finish_text": "12"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 940,
+         "popularity": 5
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 430,
+         "popularity": 7
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "5",
+         "nums": [
+          5
+         ],
+         "payout": 170,
+         "popularity": 3
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 280,
+         "popularity": 5
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "5-6",
+         "nums": [
+          5,
+          6
+         ],
+         "payout": 1070,
+         "popularity": 4
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "5-7",
+         "nums": [
+          5,
+          7
+         ],
+         "payout": 950,
+         "popularity": 5
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "6-5",
+         "nums": [
+          6,
+          5
+         ],
+         "payout": 1960,
+         "popularity": 10
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "7-5",
+         "nums": [
+          7,
+          5
+         ],
+         "payout": 2670,
+         "popularity": 11
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-5",
+         "nums": [
+          4,
+          5
+         ],
+         "payout": 720,
+         "popularity": 10
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-7",
+         "nums": [
+          4,
+          7
+         ],
+         "payout": 1580,
+         "popularity": 18
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "5-7",
+         "nums": [
+          5,
+          7
+         ],
+         "payout": 430,
+         "popularity": 5
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "4-5-7",
+         "nums": [
+          4,
+          5,
+          7
+         ],
+         "payout": 3280,
+         "popularity": 15
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "7-5-4",
+         "nums": [
+          7,
+          5,
+          4
+         ],
+         "payout": 20740,
+         "popularity": 77
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112508",
+      "race_no": 8,
+      "race_name": "近いがうまい埼玉の豚肉賞特別(C1)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 14,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 6,
+        "fav": {
+         "num": 4,
+         "odds": 2.1
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 8,
+         "name": "ネイビーシンデレラ",
+         "pop": 7,
+         "odds": 27.0
+        },
+        "reason": "候補6頭中、1.4タイブレーク最上位。直近好走（2026-07-17）から131日。前走6着・着差0.7秒（1.0秒以内）。過去5走の好走2回（同条件0回）。人気落ち（前走3番人気→今回）。好走時の騎手（中山遥人）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 8,
+         "name": "ネイビーシンデレラ",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 10,
+         "name": "モンバイト",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 7,
+         "name": "カラフルロケット",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 2,
+         "name": "エレガントジュエリ",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 1,
+         "name": "コパノマデリン",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 9,
+         "name": "エイシンゾディアク",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 14,
+         "name": "キクノルタ",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 6,
+         "name": "レイナバローズ",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 13,
+         "name": "パロサント",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 11,
+         "name": "ウィンザーバローズ",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 5,
+         "name": "サノノタルマエ",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 3,
+         "name": "ビコーズウイキャン",
+         "finish": 12,
+         "finish_text": "12"
+        },
+        {
+         "num": 12,
+         "name": "フィラメント",
+         "finish": 13,
+         "finish_text": "13"
+        },
+        {
+         "num": 4,
+         "name": "フェルナンダ",
+         "finish": null,
+         "finish_text": "中止"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 2700,
+         "popularity": 7
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 400,
+         "popularity": 5
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 210,
+         "popularity": 3
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 650,
+         "popularity": 8
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "5-6",
+         "nums": [
+          5,
+          6
+         ],
+         "payout": 1300,
+         "popularity": 6
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "8-10",
+         "nums": [
+          8,
+          10
+         ],
+         "payout": 24590,
+         "popularity": 46
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "5-6",
+         "nums": [
+          5,
+          6
+         ],
+         "payout": 2680,
+         "popularity": 13
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "8-10",
+         "nums": [
+          8,
+          10
+         ],
+         "payout": 35930,
+         "popularity": 74
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-10",
+         "nums": [
+          7,
+          10
+         ],
+         "payout": 1930,
+         "popularity": 21
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-8",
+         "nums": [
+          7,
+          8
+         ],
+         "payout": 2130,
+         "popularity": 22
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-10",
+         "nums": [
+          8,
+          10
+         ],
+         "payout": 5150,
+         "popularity": 39
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "7-8-10",
+         "nums": [
+          7,
+          8,
+          10
+         ],
+         "payout": 27890,
+         "popularity": 75
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "8-10-7",
+         "nums": [
+          8,
+          10,
+          7
+         ],
+         "payout": 306150,
+         "popularity": 649
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112509",
+      "race_no": 9,
+      "race_name": "浦和ジョッキーズトライアルラウンド第1戦(C2)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 4,
+        "fav": {
+         "num": 8,
+         "odds": 4.0
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 9,
+          "name": "イッツオンリーラブ",
+          "pop": 8,
+          "odds": 19.6
+         }
+        },
+        "axis": {
+         "num": 9,
+         "name": "イッツオンリーラブ",
+         "pop": 8,
+         "odds": 19.6
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-10-23）から33日。前走11着・着差4.7秒・説明なし。過去5走の好走2回（同条件2回）。前走条件は2走前の内容で充足（割り引き拡大）。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 3,
+          "name": "ファイアスター"
+         },
+         {
+          "num": 8,
+          "name": "ニシノリピート"
+         },
+         {
+          "num": 10,
+          "name": "セイウンユズカ"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "９　単・複　各３０００円 / ９－３、８、１０　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 3000,
+         "umatan": 0,
+         "wide": 3000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 12000
+        },
+        "comment": "軸は前走11着・着差4.7秒・説明なし。人気の外側にいる分を取る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 10,
+         "name": "セイウンユズカ",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 1,
+         "name": "マデイニスルー",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 2,
+         "name": "セクシーウィドー",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 4,
+         "name": "ベストポスト",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 6,
+         "name": "チェスナットドレス",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 11,
+         "name": "タマモクロッシェ",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 9,
+         "name": "イッツオンリーラブ",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 5,
+         "name": "クラパッション",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 8,
+         "name": "ニシノリピート",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 12,
+         "name": "エルリオ",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 7,
+         "name": "ビューティビースト",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 3,
+         "name": "ファイアスター",
+         "finish": 12,
+         "finish_text": "12"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 850,
+         "popularity": 5
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "1",
+         "nums": [
+          1
+         ],
+         "payout": 1880,
+         "popularity": 11
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 280,
+         "popularity": 5
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 1180,
+         "popularity": 10
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "1-7",
+         "nums": [
+          1,
+          7
+         ],
+         "payout": 16420,
+         "popularity": 25
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "1-10",
+         "nums": [
+          1,
+          10
+         ],
+         "payout": 29000,
+         "popularity": 47
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "7-1",
+         "nums": [
+          7,
+          1
+         ],
+         "payout": 28740,
+         "popularity": 49
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "10-1",
+         "nums": [
+          10,
+          1
+         ],
+         "payout": 49320,
+         "popularity": 94
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-10",
+         "nums": [
+          1,
+          10
+         ],
+         "payout": 11130,
+         "popularity": 52
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-2",
+         "nums": [
+          1,
+          2
+         ],
+         "payout": 22700,
+         "popularity": 63
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-10",
+         "nums": [
+          2,
+          10
+         ],
+         "payout": 4690,
+         "popularity": 38
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "1-2-10",
+         "nums": [
+          1,
+          2,
+          10
+         ],
+         "payout": 288060,
+         "popularity": 196
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "10-1-2",
+         "nums": [
+          10,
+          1,
+          2
+         ],
+         "payout": 1695560,
+         "popularity": 1
+        }
+       ],
+       "settlement": {
+        "form": "通常型",
+        "stake": 12000,
+        "refund": 0,
+        "payout": 0,
+        "net": -12000,
+        "recovery_rate": 0.0,
+        "hits": [],
+        "hit_bets": [],
+        "axis_finish": 7,
+        "notes": ""
+       }
+      }
+     },
+     {
+      "race_id": "202642112510",
+      "race_no": 10,
+      "race_name": "近いがうまい埼玉の牛乳賞特別(B3)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1500,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 5,
+        "fav": {
+         "num": 8,
+         "odds": 1.6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 12,
+         "name": "リケアマカロニ",
+         "pop": 6,
+         "odds": 21.5
+        },
+        "reason": "候補5頭中、1.4タイブレーク最上位。直近好走（2026-08-24）から93日。前走5着（5着以内）。過去5走の好走1回（同条件1回）。条件回帰あり。苦→楽（距離短縮）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 8,
+         "name": "ウェーブスリープス",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 1,
+         "name": "エニーサンダー",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 9,
+         "name": "プレストエンペラー",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 12,
+         "name": "リケアマカロニ",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 2,
+         "name": "セイノスケ",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 3,
+         "name": "ヨタロー",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 6,
+         "name": "タッカーバリアント",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 11,
+         "name": "ルナフォルトゥーナ",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 10,
+         "name": "パブリックスフィア",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 7,
+         "name": "ツェルニー",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 5,
+         "name": "スノーライトニング",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 4,
+         "name": "アルマヴィーヴァ",
+         "finish": 12,
+         "finish_text": "12"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 160,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "1",
+         "nums": [
+          1
+         ],
+         "payout": 230,
+         "popularity": 3
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 130,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 420,
+         "popularity": 7
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "1-6",
+         "nums": [
+          1,
+          6
+         ],
+         "payout": 750,
+         "popularity": 2
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "1-8",
+         "nums": [
+          1,
+          8
+         ],
+         "payout": 940,
+         "popularity": 2
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "6-1",
+         "nums": [
+          6,
+          1
+         ],
+         "payout": 970,
+         "popularity": 3
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "8-1",
+         "nums": [
+          8,
+          1
+         ],
+         "payout": 1070,
+         "popularity": 3
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-8",
+         "nums": [
+          1,
+          8
+         ],
+         "payout": 370,
+         "popularity": 2
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-9",
+         "nums": [
+          1,
+          9
+         ],
+         "payout": 1470,
+         "popularity": 19
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-9",
+         "nums": [
+          8,
+          9
+         ],
+         "payout": 660,
+         "popularity": 8
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "1-8-9",
+         "nums": [
+          1,
+          8,
+          9
+         ],
+         "payout": 3140,
+         "popularity": 10
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "8-1-9",
+         "nums": [
+          8,
+          1,
+          9
+         ],
+         "payout": 7930,
+         "popularity": 23
+        }
+       ]
+      }
+     },
+     {
+      "race_id": "202642112511",
+      "race_no": 11,
+      "race_name": "浦和記念Jpn2",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 2000,
+      "field_size": 9,
+      "strategies": {
+       "densen14": {
+        "tier": "重賞・メイン",
+        "candidates": 3,
+        "fav": {
+         "num": 9,
+         "odds": 2.4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 3,
+         "name": "リケアカプチーノ",
+         "pop": 5,
+         "odds": 31.4
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-08）から17日。前走1着（5着以内）。過去5走の好走3回（同条件3回）。人気落ち（前走1番人気→今回）。好走時の騎手（吉原寛人）が今回も騎乗。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "ここぞ型",
+        "partners": [
+         {
+          "num": 6,
+          "name": "メイショウズイウン"
+         },
+         {
+          "num": 8,
+          "name": "モックモック"
+         },
+         {
+          "num": 9,
+          "name": "イッテラッシャイ"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "３　単・複　各５０００円 / ３－６、８、９　三連単１頭軸マ　各１００円",
+        "amounts": {
+         "tan": 5000,
+         "fuku": 5000,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 1800,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 11800
+        },
+        "comment": "前走は走って、人気が落ちた。落ちた分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 9,
+         "name": "イッテラッシャイ",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 1,
+         "name": "ナルカミ",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 8,
+         "name": "モックモック",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 6,
+         "name": "メイショウズイウン",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 3,
+         "name": "リケアカプチーノ",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 2,
+         "name": "ランリョウオー",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 7,
+         "name": "アルラ",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 5,
+         "name": "モコパンチ",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 4,
+         "name": "ルトンワージ",
+         "finish": 9,
+         "finish_text": "9"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 240,
+         "popularity": 1
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "1",
+         "nums": [
+          1
+         ],
+         "payout": 140,
+         "popularity": 3
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 140,
+         "popularity": 4
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 130,
+         "popularity": 2
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "1-8",
+         "nums": [
+          1,
+          8
+         ],
+         "payout": 390,
+         "popularity": 2
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "1-9",
+         "nums": [
+          1,
+          9
+         ],
+         "payout": 570,
+         "popularity": 4
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "8-1",
+         "nums": [
+          8,
+          1
+         ],
+         "payout": 650,
+         "popularity": 4
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "9-1",
+         "nums": [
+          9,
+          1
+         ],
+         "payout": 1030,
+         "popularity": 4
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-8",
+         "nums": [
+          1,
+          8
+         ],
+         "payout": 340,
+         "popularity": 6
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-9",
+         "nums": [
+          1,
+          9
+         ],
+         "payout": 290,
+         "popularity": 5
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-9",
+         "nums": [
+          8,
+          9
+         ],
+         "payout": 290,
+         "popularity": 4
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "1-8-9",
+         "nums": [
+          1,
+          8,
+          9
+         ],
+         "payout": 930,
+         "popularity": 4
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "9-1-8",
+         "nums": [
+          9,
+          1,
+          8
+         ],
+         "payout": 3140,
+         "popularity": 13
+        }
+       ],
+       "settlement": {
+        "form": "ここぞ型",
+        "stake": 11800,
+        "refund": 0,
+        "payout": 0,
+        "net": -11800,
+        "recovery_rate": 0.0,
+        "hits": [],
+        "hit_bets": [],
+        "axis_finish": 5,
+        "notes": ""
+       }
+      }
+     },
+     {
+      "race_id": "202642112512",
+      "race_no": 12,
+      "race_name": "近いがうまい埼玉の牛肉賞特別(B2B3)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 14,
+      "strategies": {
+       "densen14": {
+        "tier": "重賞・メイン",
+        "candidates": 4,
+        "fav": {
+         "num": 4,
+         "odds": 2.0
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 5,
+         "name": "ストゥディア",
+         "pop": 6,
+         "odds": 13.7
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-10-23）から33日。前走14着・前走クラスrank13＞今回9（格上）。過去5走の好走1回（同条件1回）。条件回帰あり。苦→楽（距離短縮）。好走時の騎手（木間塚龍）が今回も騎乗。案13により買わない（1番人気2.0倍が2.0倍以下）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": true,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 3,
+         "name": "マシュー",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 5,
+         "name": "ストゥディア",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 2,
+         "name": "ピーチピーチ",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 6,
+         "name": "イサチルカゼニタツ",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 7,
+         "name": "ダイバヤタガラス",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 10,
+         "name": "ジョセフィーナ",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 4,
+         "name": "ゴーオンパーパス",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 14,
+         "name": "ローアヴァンフレア",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 1,
+         "name": "ゴールドソニック",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 11,
+         "name": "カイトキング",
+         "finish": 10,
+         "finish_text": "10"
+        },
+        {
+         "num": 9,
+         "name": "バンボリーナ",
+         "finish": 11,
+         "finish_text": "11"
+        },
+        {
+         "num": 13,
+         "name": "ブレイヴルーラー",
+         "finish": 12,
+         "finish_text": "12"
+        },
+        {
+         "num": 8,
+         "name": "グレイスカリヨン",
+         "finish": 13,
+         "finish_text": "13"
+        },
+        {
+         "num": 12,
+         "name": "デザートウインド",
+         "finish": null,
+         "finish_text": "中止"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 460,
+         "popularity": 2
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 220,
+         "popularity": 3
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 250,
+         "popularity": 4
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "5",
+         "nums": [
+          5
+         ],
+         "payout": 590,
+         "popularity": 7
+        },
+        {
+         "bet_type": "wakuren",
+         "label": "枠連",
+         "combination": "3-4",
+         "nums": [
+          3,
+          4
+         ],
+         "payout": 630,
+         "popularity": 4
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "3-5",
+         "nums": [
+          3,
+          5
+         ],
+         "payout": 3060,
+         "popularity": 10
+        },
+        {
+         "bet_type": "wakutan",
+         "label": "枠単",
+         "combination": "3-4",
+         "nums": [
+          3,
+          4
+         ],
+         "payout": 1030,
+         "popularity": 4
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "3-5",
+         "nums": [
+          3,
+          5
+         ],
+         "payout": 5090,
+         "popularity": 16
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-3",
+         "nums": [
+          2,
+          3
+         ],
+         "payout": 520,
+         "popularity": 5
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-5",
+         "nums": [
+          2,
+          5
+         ],
+         "payout": 1140,
+         "popularity": 16
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-5",
+         "nums": [
+          3,
+          5
+         ],
+         "payout": 1140,
+         "popularity": 17
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-3-5",
+         "nums": [
+          2,
+          3,
+          5
+         ],
+         "payout": 4250,
+         "popularity": 15
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "3-5-2",
+         "nums": [
+          3,
+          5,
+          2
+         ],
+         "payout": 22800,
+         "popularity": 60
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

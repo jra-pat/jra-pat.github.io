@@ -1,7 +1,7 @@
 {
  "2026-11-28": {
   "date": "2026-11-28",
-  "generated_at": "2026-12-04 02:56:38 UTC+09:00",
+  "generated_at": "2026-12-04 08:05:33 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "jra": {
@@ -359,6 +359,127 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "通常の物差しでは漏れる馬だが、内容を見れば残るべき一頭だ。候補は一頭だけ。絞れたレースは迷わない。人事を尽くして天命を待つ。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "クシャナーダ",
+         "pop": 8,
+         "odds": 42.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "8番 単勝500円・複勝500円",
+        "reason": "M27スコア26.56でレース内1位（充足率0.706）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": null,
+         "notes": "購入成立・損失（中止）"
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "クシャナーダ",
+         "pop": 8,
+         "odds": 42.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも26.56で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はクシャナーダ（スコア26.56）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "クシャナーダ",
+         "pop": 8,
+         "odds": 42.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はクシャナーダ（スコア26.56）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -952,6 +1073,174 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "このレースで物差しに残ったのはこの馬だけだった。距離短縮で一変が怖いのはこういう馬だ。収支はロングスパンで考える。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ホーフアイゼン",
+         "pop": 5,
+         "odds": 19.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア42.65でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ホーフアイゼン",
+         "pop": 5,
+         "odds": 19.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア42.65でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ホーフアイゼン",
+         "pop": 5,
+         "odds": 19.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はホーフアイゼン（スコア42.65）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -3346,6 +3635,174 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "オーケーパートナー",
+         "pop": 1,
+         "odds": 2.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "16番 単勝500円・複勝500円",
+        "reason": "M27スコア56.25でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "オーケーパートナー",
+         "pop": 1,
+         "odds": 2.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "16番 単勝500円・複勝500円",
+        "reason": "M27スコア56.25でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "オーケーパートナー",
+         "pop": 1,
+         "odds": 2.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はオーケーパートナー（スコア56.25）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 3,
@@ -4045,6 +4502,137 @@
         "axis": null,
         "comment": "条件に合う軸がいない。記録だけしておく。"
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "レグルステソーロ",
+         "pop": 1,
+         "odds": 3.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "8番 単勝500円・複勝500円",
+        "reason": "M27スコア27.06でレース内1位（充足率0.944）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 550,
+         "net": -450,
+         "recovery_rate": 55.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "8",
+           "stake": 500,
+           "payout": 550,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "レグルステソーロ",
+         "pop": 1,
+         "odds": 3.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも27.06で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はレグルステソーロ（スコア27.06）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "レグルステソーロ",
+         "pop": 1,
+         "odds": 3.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はレグルステソーロ（スコア27.06）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "対象外",
         "candidates": 0,
@@ -4528,6 +5116,174 @@
         "verdict": "軸なし",
         "axis": null,
         "comment": "条件に合う軸がいない。記録だけしておく。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ドライブライン",
+         "pop": 3,
+         "odds": 6.0
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア48.53でレース内1位（充足率0.944）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ドライブライン",
+         "pop": 3,
+         "odds": 6.0
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア48.53でレース内1位（充足率0.944）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ドライブライン",
+         "pop": 3,
+         "odds": 6.0
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はドライブライン（スコア48.53）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -5026,6 +5782,115 @@
         "verdict": "軸なし",
         "axis": null,
         "comment": "条件に合う軸がいない。記録だけしておく。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "ファインハイト",
+         "pop": 2,
+         "odds": 3.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "7番 単勝500円・複勝500円",
+        "reason": "M27スコア32.81でレース内1位（充足率0.706）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "ファインハイト",
+         "pop": 2,
+         "odds": 3.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも32.81で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はファインハイト（スコア32.81）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "ファインハイト",
+         "pop": 2,
+         "odds": 3.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はファインハイト（スコア32.81）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -7189,6 +8054,174 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "タイセツナヒ",
+         "pop": 8,
+         "odds": 20.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "2番 単勝500円・複勝500円",
+        "reason": "M27スコア46.88でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "タイセツナヒ",
+         "pop": 8,
+         "odds": 20.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "2番 単勝500円・複勝500円",
+        "reason": "M27スコア46.88でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "タイセツナヒ",
+         "pop": 8,
+         "odds": 20.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はタイセツナヒ（スコア46.88）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 6,
@@ -8182,6 +9215,174 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "好走から日が浅く鮮度は十分。勢いのあるうちに買う。前走の走りがそのまま通用する条件。素直に買う。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 6,
+         "name": "ケイケイ",
+         "pop": 8,
+         "odds": 31.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "6番 単勝500円・複勝500円",
+        "reason": "M27スコア47.03でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 10,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 6,
+         "name": "ケイケイ",
+         "pop": 8,
+         "odds": 31.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "6番 単勝500円・複勝500円",
+        "reason": "M27スコア47.03でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 10,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 6,
+         "name": "ケイケイ",
+         "pop": 8,
+         "odds": 31.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はケイケイ（スコア47.03）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -10594,6 +11795,174 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "トゥーザムーン",
+         "pop": 8,
+         "odds": 33.1
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "7番 単勝500円・複勝500円",
+        "reason": "M27スコア57.19でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "トゥーザムーン",
+         "pop": 8,
+         "odds": 33.1
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "7番 単勝500円・複勝500円",
+        "reason": "M27スコア57.19でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "トゥーザムーン",
+         "pop": 8,
+         "odds": 33.1
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はトゥーザムーン（スコア57.19）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 7,
@@ -11601,6 +12970,126 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "この条件では崩れない馬。適性の裏付けが一番厚い。この馬は追いかけ続けている推し馬。凡走を挟んでも見限らないのが自分のやり方だ。楽しみにしている一戦だ。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 13,
+         "name": "カルパ",
+         "pop": 2,
+         "odds": 7.3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "13番 単勝500円・複勝500円",
+        "reason": "M27スコア30.88でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 13,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 13,
+         "name": "カルパ",
+         "pop": 2,
+         "odds": 7.3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも30.88で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はカルパ（スコア30.88）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 13,
+         "name": "カルパ",
+         "pop": 2,
+         "odds": 7.3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はカルパ（スコア30.88）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -17101,6 +18590,230 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 6,
+         "name": "キョウエイブリッサ",
+         "pop": 12,
+         "odds": 43.9
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "6番 単勝500円・複勝500円",
+        "reason": "M27スコア64.06でレース内1位（充足率1.0）。",
+        "comment": "スコア59.26以上の強判定。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 6,
+         "name": "キョウエイブリッサ",
+         "pop": 12,
+         "odds": 43.9
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "6番 単勝500円・複勝500円",
+        "reason": "M27スコア64.06でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "スコア59.26以上の強判定。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 6,
+         "name": "キョウエイブリッサ",
+         "pop": 12,
+         "odds": 43.9
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "6番 単勝500円・複勝500円",
+        "reason": "M27スコア64.06でレース内1位（充足率1.0）。強判定（59.26以上）。",
+        "comment": "スコア59.26以上の強判定。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "6",
+          "nums": [
+           6
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
+         "notes": ""
+        }
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 10,
+         "name": "シュトラウス",
+         "pop": 7,
+         "odds": 13.1
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "11R・重賞",
         "candidates": 8,
@@ -20048,6 +21761,137 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "ジワタネホ",
+         "pop": 4,
+         "odds": 11.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "16番 単勝500円・複勝500円",
+        "reason": "M27スコア25でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1750,
+         "net": 750,
+         "recovery_rate": 175.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "16",
+           "stake": 500,
+           "payout": 1750,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 3,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "ジワタネホ",
+         "pop": 4,
+         "odds": 11.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも25で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はジワタネホ（スコア25）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "ジワタネホ",
+         "pop": 4,
+         "odds": 11.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はジワタネホ（スコア25）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 10,
@@ -21145,6 +22989,127 @@
         "skipped13": false,
         "comment": "見限るにはまだ早い。推し馬は買い続ける。それが自分の競馬ですな。今日負けても明日勝てば良いのだ。"
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ソリドゥス",
+         "pop": 14,
+         "odds": 70.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア19.41でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 12,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ソリドゥス",
+         "pop": 14,
+         "odds": 70.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも19.41で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はソリドゥス（スコア19.41）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ソリドゥス",
+         "pop": 14,
+         "odds": 70.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はソリドゥス（スコア19.41）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "対象外",
         "candidates": 4,
@@ -21755,6 +23720,145 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "通常の物差しでは漏れる馬だが、内容を見れば残るべき一頭だ。間隔が詰まっているのは好材料。状態の良さで押す。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "ハルカカナタ",
+         "pop": 4,
+         "odds": 12.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "8番 単勝500円・複勝500円",
+        "reason": "M27スコア33.44でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 7500,
+         "net": 6500,
+         "recovery_rate": 750.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "8",
+           "stake": 500,
+           "payout": 3950,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "8",
+           "stake": 500,
+           "payout": 3550,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "ハルカカナタ",
+         "pop": 4,
+         "odds": 12.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも33.44で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はハルカカナタ（スコア33.44）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "ハルカカナタ",
+         "pop": 4,
+         "odds": 12.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はハルカカナタ（スコア33.44）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -22609,6 +24713,231 @@
         "skipped13": false,
         "comment": "前走も大きくは負けていない。あと一押しの条件が揃った。◎不動。"
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "フクノブルースカイ",
+         "pop": 5,
+         "odds": 16.9
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "M27スコア65.62でレース内1位（充足率1.0）。",
+        "comment": "スコア59.26以上の強判定。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "フクノブルースカイ",
+         "pop": 5,
+         "odds": 16.9
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "M27スコア65.62でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "スコア59.26以上の強判定。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "フクノブルースカイ",
+         "pop": 5,
+         "odds": 16.9
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "M27スコア65.62でレース内1位（充足率1.0）。強判定（59.26以上）。",
+        "comment": "スコア59.26以上の強判定。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 6,
+         "name": "ブラックミューズ",
+         "pop": 6,
+         "odds": 14.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "対象外",
         "candidates": 7,
@@ -22973,6 +25302,54 @@
         "verdict": "対象外",
         "note": "障害戦",
         "axis": null
+       },
+       "hananoyama12": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "障害競走のため対象外",
+        "comment": "障害競走は判定の対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "障害競走のため対象外",
+        "comment": "障害競走は判定の対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_gate": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "障害競走のため対象外",
+        "comment": "障害競走は判定の対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "障害競走のため対象外",
+        "comment": "障害競走は判定の対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "障害競走のため対象外",
+        "comment": "障害競走は判定の対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "status": "out_of_scope",
@@ -23404,6 +25781,194 @@
         "verdict": "軸なし",
         "axis": null,
         "comment": "条件に合う軸がいない。記録だけしておく。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 3,
+         "name": "エイカイコールマン",
+         "pop": 1,
+         "odds": 3.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "3番 単勝500円・複勝500円",
+        "reason": "M27スコア52.5でレース内1位（充足率0.706）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 550,
+         "net": -450,
+         "recovery_rate": 55.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "3",
+           "stake": 500,
+           "payout": 550,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 3,
+         "name": "エイカイコールマン",
+         "pop": 1,
+         "odds": 3.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "3番 単勝500円・複勝500円",
+        "reason": "M27スコア52.5でレース内1位（充足率0.706）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 550,
+         "net": -450,
+         "recovery_rate": 55.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "3",
+           "stake": 500,
+           "payout": 550,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 3,
+         "name": "エイカイコールマン",
+         "pop": 1,
+         "odds": 3.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はエイカイコールマン（スコア52.5）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "混戦",
@@ -23909,6 +26474,150 @@
         "verdict": "軸なし",
         "axis": null,
         "comment": "条件に合う軸がいない。記録だけしておく。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "エールドカナロア",
+         "pop": 4,
+         "odds": 8.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "4番 単勝500円・複勝500円",
+        "reason": "M27スコア40.59でレース内1位（充足率0.667）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "エールドカナロア",
+         "pop": 4,
+         "odds": 8.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "4番 単勝500円・複勝500円",
+        "reason": "M27スコア40.59でレース内1位（充足率0.667）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "エールドカナロア",
+         "pop": 4,
+         "odds": 8.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はエールドカナロア（スコア40.59）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "混戦",
@@ -26071,6 +28780,174 @@
          "axis_finish": 8,
          "notes": ""
         }
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "ゴーゴータカシ",
+         "pop": 12,
+         "odds": 33.2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "16番 単勝500円・複勝500円",
+        "reason": "M27スコア56.56でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 15,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "ゴーゴータカシ",
+         "pop": 12,
+         "odds": 33.2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "16番 単勝500円・複勝500円",
+        "reason": "M27スコア56.56でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 15,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 16,
+         "name": "ゴーゴータカシ",
+         "pop": 12,
+         "odds": 33.2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はゴーゴータカシ（スコア56.56）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "混戦",
@@ -28715,6 +31592,137 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "エスカレイト",
+         "pop": 7,
+         "odds": 14.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "8番 単勝500円・複勝500円",
+        "reason": "M27スコア25.12でレース内1位（充足率0.722）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 7,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "エスカレイト",
+         "pop": 7,
+         "odds": 14.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも25.12で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はエスカレイト（スコア25.12）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "エスカレイト",
+         "pop": 7,
+         "odds": 14.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はエスカレイト（スコア25.12）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 5,
+         "name": "カワキタマナレア",
+         "pop": 12,
+         "odds": 25.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 10,
@@ -30193,6 +33201,127 @@
          "axis_finish": 9,
          "notes": ""
         }
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "リメンバーヒム",
+         "pop": 4,
+         "odds": 6.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "7番 単勝500円・複勝500円",
+        "reason": "M27スコア37.5でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "リメンバーヒム",
+         "pop": 4,
+         "odds": 6.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも37.5で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はリメンバーヒム（スコア37.5）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "リメンバーヒム",
+         "pop": 4,
+         "odds": 6.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はリメンバーヒム（スコア37.5）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "混戦",
@@ -32822,6 +35951,219 @@
          "axis_finish": 4,
          "notes": ""
         }
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "セシリエプラージュ",
+         "pop": 4,
+         "odds": 12.2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "M27スコア58.24でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 6300,
+         "net": 5300,
+         "recovery_rate": 630.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 4800,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 1500,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "セシリエプラージュ",
+         "pop": 4,
+         "odds": 12.2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "M27スコア58.24でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 6300,
+         "net": 5300,
+         "recovery_rate": 630.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 4800,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 1500,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "セシリエプラージュ",
+         "pop": 4,
+         "odds": 12.2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はセシリエプラージュ（スコア58.24）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "アイルシャイン",
+         "pop": 4,
+         "odds": 10.9
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "混戦",
@@ -41201,6 +44543,173 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ネーロノワール",
+         "pop": 3,
+         "odds": 4.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "9番 単勝500円・複勝500円",
+        "reason": "M27スコア54.06でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 1000,
+         "payout": 1000,
+         "net": 0,
+         "recovery_rate": null,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": null,
+         "notes": "返還（取消）"
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ネーロノワール",
+         "pop": 3,
+         "odds": 4.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "9番 単勝500円・複勝500円",
+        "reason": "M27スコア54.06でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 1000,
+         "payout": 1000,
+         "net": 0,
+         "recovery_rate": null,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": null,
+         "notes": "返還（取消）"
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ネーロノワール",
+         "pop": 3,
+         "odds": 4.4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はネーロノワール（スコア54.06）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "11R・重賞",
         "candidates": 7,
@@ -44867,6 +48376,184 @@
          "axis_finish": 9,
          "notes": ""
         }
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 12,
+         "name": "ユメシバイ",
+         "pop": 13,
+         "odds": 26.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "12番 単勝500円・複勝500円",
+        "reason": "M27スコア54.41でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "12",
+          "nums": [
+           12
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "12",
+          "nums": [
+           12
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 14,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 12,
+         "name": "ユメシバイ",
+         "pop": 13,
+         "odds": 26.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "12番 単勝500円・複勝500円",
+        "reason": "M27スコア54.41でレース内1位（充足率1.0）。ゲート39.06以上。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "12",
+          "nums": [
+           12
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "12",
+          "nums": [
+           12
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 14,
+         "notes": ""
+        }
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 12,
+         "name": "ユメシバイ",
+         "pop": 13,
+         "odds": 26.7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はユメシバイ（スコア54.41）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 17,
+         "name": "ブルボンクイーン",
+         "pop": 15,
+         "odds": 27.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "対象外（3勝クラス未満またはクラス判定不能）",
+        "comment": "対象外（3勝クラス未満またはクラス判定不能）のため、対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "axis": null,
+        "note": "集大成予想1.0の対象期間外（2026-12-01開始）",
+        "comment": "集大成予想1.0は2026-12-01開始のため、このレースは対象外です。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "混戦",

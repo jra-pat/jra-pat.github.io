@@ -177,17 +177,6 @@
       .budget-custom .yen { font-weight: 700; }
       .budget-hint { margin: 8px 0 0; color: var(--ink-3); font-size: 12.5px; }
 
-      .go-btn {
-        width: 100%; border: 0; border-radius: 10px; cursor: pointer;
-        background: var(--accent); color: var(--accent-ink);
-        font-size: 17px; font-weight: 700; padding: 14px;
-        display: flex; align-items: center; justify-content: center; gap: 10px;
-      }
-      .go-btn:active { transform: translateY(1px); }
-      .go-btn:disabled { opacity: .5; cursor: not-allowed; }
-      .stale-note { display: none; margin-top: 10px; color: var(--warn-ink); background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 8px; padding: 8px 12px; font-size: 13px; }
-      .stale-note.show { display: block; }
-
       #result { margin-top: 30px; }
       .empty {
         border: 1.5px dashed var(--line-strong); border-radius: 12px;
@@ -283,7 +272,7 @@
   <body>
     <div class="wrap">
       <h1>作戦予想ジェネレーター <span class="version-badge">バージョン 0.1</span></h1>
-      <p class="lead">共有レースデータベースに入ったレースから、作戦エンジンが生成した予想を表示します。レースと作戦を選んでボタンを押すと、軸馬・相手・買い目・短評が出力されます。確定したレースはレース名の後ろに【確定】と表示し、買い目の後ろに結果と払戻しも表示します。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版のバックテスト情報で表示します。</p>
+      <p class="lead">共有レースデータベースに入ったレースから、作戦エンジンが生成した予想を表示します。レースと作戦を選ぶと、軸馬・相手・買い目・短評が自動で表示されます。確定したレースはレース名の後ろに【確定】と表示し、買い目の後ろに結果と払戻しも表示します。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版のバックテスト情報で表示します。</p>
       <div class="data-status" id="data-status" aria-live="polite">実データを読み込んでいます…</div>
 
       <!-- STEP 1 -->
@@ -334,16 +323,6 @@
           <span class="yen">円</span>
         </div>
         <p class="budget-hint">実データモードでは、金額はエンジンが出した標準の金額をそのまま表示します。予算による再配分は行わないため、このステップは無効化しています。</p>
-      </section>
-
-      <!-- STEP 4 -->
-      <section class="step" aria-labelledby="step4">
-        <div class="step-head">
-          <span class="step-num">4</span>
-          <h2 id="step4">予想を出す</h2>
-        </div>
-        <button class="go-btn" id="go-btn" type="button" disabled>予想を表示する</button>
-        <div class="stale-note" id="stale-note">選択が変わりました。「予想を表示する」を押すと、新しい条件で出力し直します。</div>
       </section>
 
       <!-- RESULT -->
@@ -461,14 +440,11 @@
       var selRace = document.getElementById("sel-race");
       var raceSummary = document.getElementById("race-summary");
       var strategyList = document.getElementById("strategy-list");
-      var goBtn = document.getElementById("go-btn");
-      var staleNote = document.getElementById("stale-note");
       var emptyState = document.getElementById("empty-state");
       var resultSlot = document.getElementById("result-slot");
       var dataStatus = document.getElementById("data-status");
       var generatedAtEl = document.getElementById("generated-at");
       var btInfo = document.getElementById("bt-info");
-      var generated = false;
 
       function el(tag, cls, text) {
         var e = document.createElement(tag);
@@ -658,13 +634,26 @@
         if (!iso) return;
         loadDay(iso).then(function (day) { updateRaceOptionLabels(day); refreshSummary(); });
       }
-      function markStale() {
-        if (generated) staleNote.classList.add("show");
+      /* 選択が変わったら、その場で予想を表示し直す */
+      function autoRender() {
+        var iso = selDate.value;
+        if (!iso || !indexData) return;
+        if (dayCache[iso]) {
+          renderResult();
+          return;
+        }
+        loadDay(iso).then(function (day) {
+          /* 読み込み中に選択が変わっていたら、現在の選択で表示する */
+          if (selDate.value !== iso) { autoRender(); return; }
+          updateRaceOptionLabels(day);
+          refreshSummary();
+          renderResult();
+        });
       }
 
-      selDate.addEventListener("change", function () { refreshTracks(); markStale(); });
-      selTrack.addEventListener("change", function () { refreshRaces(); markStale(); });
-      selRace.addEventListener("change", function () { refreshSummary(); markStale(); });
+      selDate.addEventListener("change", function () { refreshTracks(); autoRender(); });
+      selTrack.addEventListener("change", function () { refreshRaces(); autoRender(); });
+      selRace.addEventListener("change", function () { refreshSummary(); autoRender(); });
 
       /* ============ バックテスト情報パネル ============ */
       function btFor(strategyId) {
@@ -719,7 +708,7 @@
         var input = document.createElement("input");
         input.type = "radio"; input.name = "strategy"; input.value = s.id;
         if (i === 0) input.checked = true;
-        input.addEventListener("change", function () { markStale(); renderBtInfo(s.id); });
+        input.addEventListener("change", function () { renderBtInfo(s.id); autoRender(); });
         var texts = document.createElement("span");
         var nm = document.createElement("span"); nm.className = "s-name";
         nm.appendChild(document.createTextNode(s.name));
@@ -1128,23 +1117,8 @@
       function finish(card, body) {
         card.appendChild(body);
         resultSlot.appendChild(card);
-        generated = true;
-        staleNote.classList.remove("show");
         emptyState.style.display = "none";
-        card.scrollIntoView({ behavior: "smooth", block: "start" });
       }
-
-      goBtn.addEventListener("click", function () {
-        var iso = selDate.value;
-        if (!iso) return;
-        goBtn.disabled = true;
-        loadDay(iso).then(function (day) {
-          goBtn.disabled = false;
-          updateRaceOptionLabels(day);
-          refreshSummary();
-          renderResult();
-        });
-      });
 
       /* ============ 初期化：索引を読み、最新の日付を初期選択にする ============ */
       function init() {
@@ -1156,7 +1130,6 @@
           selDate.disabled = false;
           selTrack.disabled = false;
           selRace.disabled = false;
-          goBtn.disabled = false;
 
           var totalRaces = 0, totalBuy = 0, totalConfirmed = 0;
           json.dates.forEach(function (d) {
@@ -1177,9 +1150,10 @@
           }
           generatedAtEl.textContent = "データ生成日時：" + (json.generated_at || "—") + (json.engine ? "／" + json.engine : "");
 
-          emptyState.innerHTML = "まだ予想は表示されていません。<br>レースと作戦を選んで「予想を表示する」を押してください。";
+          emptyState.textContent = "予想を読み込んでいます…";
           refreshTracks();
           renderBtInfo(selectedStrategy().id);
+          autoRender();
         }).catch(function () {
           dataStatus.classList.add("err");
           dataStatus.textContent = "実データを読み込めませんでした（generator-data/index.json）。データが配置されると、ここに自動で読み込まれます。";

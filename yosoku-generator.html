@@ -114,11 +114,19 @@
       h1 { font-size: 30px; font-weight: 900; line-height: 1.25; margin: 2px 0 0; letter-spacing: .01em; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
       .version-badge { font-size: 12px; font-weight: 800; letter-spacing: .05em; background: var(--ink); color: var(--bg); border-radius: 999px; padding: 4px 12px; line-height: 1.4; white-space: nowrap; }
       @media (prefers-color-scheme: dark) { .version-badge { background: var(--accent); color: var(--accent-ink); } }
-      .lead { color: var(--ink-2); margin: 8px 0 16px; font-size: 14px; line-height: 1.8; }
+      .catchcopy {
+        font-size: clamp(34px, 9vw, 48px); font-weight: 900; line-height: 1.25;
+        letter-spacing: .02em; margin: 22px 0 8px; color: var(--ink);
+      }
+      .catchcopy::after {
+        content: ""; display: block; width: 56px; height: 5px; border-radius: 999px;
+        background: var(--accent); margin-top: 14px;
+      }
+      .lead { color: var(--ink-2); margin: 0 0 24px; font-size: 14.5px; line-height: 1.7; font-weight: 600; }
       .data-status {
         display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;
         border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
-        padding: 12px 16px; font-size: 13.5px; color: var(--ink-2); margin-bottom: 28px; line-height: 1.7;
+        padding: 12px 16px; font-size: 13px; color: var(--ink-2); margin: 36px 0 0; line-height: 1.7;
         box-shadow: var(--shadow-sm);
       }
       .data-status .ic { color: var(--accent); }
@@ -427,8 +435,8 @@
           <p class="author-credit">作者 <b>ゆめもぐら</b></p>
         </div>
       </div>
-      <p class="lead">作戦を選ぶと、その作戦の予想がその場で出ます。ここに載せているのは、長い年月をかけて検証し、裏付けの取れた作戦だけ。軸馬から相手、買い目まで自動で組み立て、レースが終われば結果と払戻しもそのまま表示します。中央競馬も地方競馬も、このページひとつで。</p>
-      <div class="data-status" id="data-status" aria-live="polite"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3.5V8h-4.5"/></svg></span><span>最新の出馬表を読み込んでいます…</span></div>
+      <p class="catchcopy">明日は明日の馬が勝つ</p>
+      <p class="lead">作戦を選べば、軸馬から買い目までその場で出ます。</p>
 
       <!-- STEP 1 -->
       <section class="step" aria-labelledby="step1">
@@ -496,7 +504,8 @@
         <div id="result-slot"></div>
       </section>
 
-      <p class="src-note">最新の出馬表をもとに予想を作っています（出馬表がそろったレースから順に表示します）<br><span id="generated-at"></span></p>
+      <div class="data-status" id="data-status" aria-live="polite"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3.5V8h-4.5"/></svg></span><span>最新の出馬表を読み込んでいます…</span></div>
+      <p class="src-note">最新の出馬表をもとに予想を作っています（出馬表がそろったレースから順に表示します）</p>
     </div>
 
     <script>
@@ -1609,16 +1618,13 @@
           });
           dataStatus.innerHTML = "";
           dataStatus.appendChild(iconEl("refresh"));
-          dataStatus.appendChild(document.createTextNode("読み込み完了："));
-          dataStatus.appendChild(el("strong", null, dates.length + "日分・" + totalRaces + "レース"));
-          dataStatus.appendChild(document.createTextNode("（うち電脳宙船1.4で「買う」判定 " + totalBuy + "レース" + (totalConfirmed ? "、結果確定 " + totalConfirmed + "レース" : "") + "）。最終更新："));
-          dataStatus.appendChild(el("strong", null, fmtUpdated(json.generated_at) + "更新"));
+          dataStatus.appendChild(el("strong", null, dates.length + "日分・" + totalRaces + "レースを掲載中"));
+          dataStatus.appendChild(document.createTextNode("（結果確定 " + totalConfirmed + "レース）／最終更新："));
+          dataStatus.appendChild(el("strong", null, fmtUpdated(json.generated_at)));
           if (json.future_dates_with_cards && json.future_dates_with_cards.length) {
-            dataStatus.appendChild(document.createTextNode("／先の開催日の出馬表もそろっています：" + json.future_dates_with_cards.map(fmtShortDate).join("、")));
-          } else {
-            dataStatus.appendChild(document.createTextNode("／先の開催日の出馬表はまだ入っていません。そろった日付から順に選べるようになります。"));
+            dataStatus.appendChild(document.createTextNode("／先の開催日も選べます：" + json.future_dates_with_cards.map(fmtShortDate).join("、")));
           }
-          generatedAtEl.textContent = "最終更新：" + fmtUpdated(json.generated_at) + "更新";
+          if (generatedAtEl) generatedAtEl.textContent = "最終更新：" + fmtUpdated(json.generated_at);
 
           emptyState.textContent = "予想を読み込んでいます…";
           refreshTracks();

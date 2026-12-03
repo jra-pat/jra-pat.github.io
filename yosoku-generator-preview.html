@@ -632,6 +632,21 @@
       .paper-table tbody tr:last-child td.mark-cell.buy-col { box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line), inset 0 -1px 0 var(--paper-buy-line); }
       .paper-table td.mark-cell.mark-axis { color: var(--accent-deep); }
       @media (prefers-color-scheme: dark) { .paper-table td.mark-cell.mark-axis { color: var(--accent); } }
+      /* 騎手・過去走の列（出馬表 entries の全頭分。印の有無に関係なく全行に出す） */
+      .paper-table th.jockey-col, .paper-table td.jockey-col {
+        width: 78px; min-width: 78px; max-width: 78px; padding: 4px 5px;
+        font-size: 11.5px; line-height: 1.4; text-align: center; vertical-align: middle;
+      }
+      .paper-table td.jockey-col { font-weight: 700; }
+      .paper-table .jockey-sub { display: block; font-size: 10px; font-weight: 600; color: var(--ink-3); line-height: 1.3; }
+      .paper-table th.past-col, .paper-table td.past-col {
+        width: 68px; min-width: 68px; max-width: 68px; padding: 4px 5px;
+        font-size: 10.5px; line-height: 1.4; text-align: left; vertical-align: middle;
+      }
+      .paper-table .past-line { display: block; white-space: nowrap; overflow: hidden; line-height: 1.4; }
+      .paper-table .past-line.past-fin { font-weight: 900; font-size: 12px; color: var(--ink); }
+      .paper-table .past-line.past-sub { color: var(--ink-2); }
+      .paper-note + .paper-table-wrap { margin-top: 10px; }
       .paper-empty { border: 2px dashed var(--line-strong); border-radius: 16px; padding: 34px 18px; text-align: center; color: var(--ink-3); font-size: 14.5px; background: var(--panel); line-height: 1.8; }
       .paper-empty .pe-title { font-size: 20px; font-weight: 900; color: var(--ink); margin-bottom: 6px; }
       /* スマホでもカード形式には組み替えず、新聞の表の形を保つ。
@@ -647,6 +662,8 @@
         .paper-table thead th.sys-col { width: 22px; min-width: 22px; max-width: 22px; padding: 5px 0 3px; }
         .paper-table thead th.sys-col .vert { font-size: 10.5px; max-height: 108px; }
         .paper-table td.mark-cell { width: 22px; min-width: 22px; max-width: 22px; padding: 2px 0; font-size: 15px; }
+        .paper-table th.jockey-col, .paper-table td.jockey-col { width: 66px; min-width: 66px; max-width: 66px; font-size: 10.5px; padding: 3px 4px; }
+        .paper-table th.past-col, .paper-table td.past-col { width: 60px; min-width: 60px; max-width: 60px; font-size: 10px; padding: 3px 4px; }
         .paper-buy-dot { width: 16px; height: 16px; font-size: 10px; }
       }
 
@@ -1415,10 +1432,45 @@
       function refreshTracks() {
         var entry = indexEntryForDate(selDate.value);
         var venues = entry ? entry.venues.map(function (v) { return v.venue; }) : [];
-        /* 競馬場は初期状態でその日の一覧の一番上を自動で選ぶ。レースは未選択のまま */
+        /* 競馬場は初期状態でその日の一覧の一番上を自動で選ぶ。
+           レースの初期選択は refreshRaces が決める（一番上／全確定ならメインレース） */
         fillSelect(selTrack, [""].concat(venues), function (v) { return v === "" ? "選んでください" : v; });
         selTrack.value = venues.length ? venues[0] : "";
         refreshRaces();
+      }
+      /* その競馬場のレースが全部確定しているか（索引の result が全レースに付いているか） */
+      function venueAllConfirmed(v) {
+        if (!v || !v.races || !v.races.length) return false;
+        for (var i = 0; i < v.races.length; i++) if (!v.races[i].result) return false;
+        return true;
+      }
+      /* メインレース（その場の中心レース）：データにメインの印があればそれを優先し、
+         無ければ 11R（中央のメインの定位置）、それも無ければ最終レース */
+      function mainRaceOf(v) {
+        if (!v || !v.races || !v.races.length) return null;
+        var i, r;
+        for (i = 0; i < v.races.length; i++) {
+          r = v.races[i];
+          if (r && (r.is_main || r.main || r.featured)) return r;
+        }
+        for (i = 0; i < v.races.length; i++) {
+          if (Number(v.races[i].race_no) === 11) return v.races[i];
+        }
+        var last = v.races[0];
+        for (i = 1; i < v.races.length; i++) {
+          if (Number(v.races[i].race_no) > Number(last.race_no)) last = v.races[i];
+        }
+        return last;
+      }
+      /* 初期選択するレース：全部確定している競馬場ではメインレース、
+         確定していないレースがある場合は一覧の一番上のレース */
+      function initialRaceNo(v) {
+        if (!v || !v.races || !v.races.length) return "";
+        if (venueAllConfirmed(v)) {
+          var m = mainRaceOf(v);
+          if (m) return String(m.race_no);
+        }
+        return String(v.races[0].race_no);
       }
       function raceOptionLabel(r, dayRace) {
         var label = r.race_no + "R";
@@ -1430,19 +1482,22 @@
       function refreshRaces() {
         var v = currentIndexVenue();
         selRace.innerHTML = "";
-        /* レースも未選択（プレースホルダー）が初期状態。本人が選ぶまで自動では選ばない */
-        var ph = document.createElement("option");
-        ph.value = ""; ph.textContent = "選んでください";
-        selRace.appendChild(ph);
-        if (v) {
+        if (v && v.races && v.races.length) {
           v.races.forEach(function (r) {
             var o = document.createElement("option");
             o.value = String(r.race_no);
             o.textContent = raceOptionLabel(r, null);
             selRace.appendChild(o);
           });
+          /* 初期選択：全部確定している競馬場ではメインレース、
+             それ以外は一覧の一番上のレースを選んだ状態にする */
+          selRace.value = initialRaceNo(v);
+        } else {
+          var ph = document.createElement("option");
+          ph.value = ""; ph.textContent = "選んでください";
+          selRace.appendChild(ph);
+          selRace.value = "";
         }
-        selRace.value = "";
         refreshSummary();
         ensureDayLoaded();
       }
@@ -2888,18 +2943,116 @@
         }
         return false;
       }
-      /* 行（馬）：出走頭数が分かれば馬番順に全頭分、分からなければ印・買い目・結果に現れた馬だけ */
+      /* 出馬表（entries）：そのレースの出走馬全頭の正本。印の有無に関係なく、
+         馬名・枠番・騎手・過去走はここから全頭分を出す。
+         項目名の揺れに備えて、代表的な別名も拾う */
+      function raceEntries(race) {
+        if (!race) return [];
+        var raw = race.entries || race.entry || race.entry_list || race.horses || race.runners || null;
+        if (!raw) return [];
+        if (Array.isArray(raw)) return raw;
+        if (typeof raw === "object") {
+          return Object.keys(raw).map(function (k) { return raw[k]; }).filter(function (e) { return e && typeof e === "object"; });
+        }
+        return [];
+      }
+      function entryNumOf(e) {
+        if (!e) return null;
+        var v = e.num != null ? e.num : (e.no != null ? e.no : (e.horse_number != null ? e.horse_number : (e.umaban != null ? e.umaban : e.number)));
+        var n = Number(v);
+        return isNaN(n) ? null : n;
+      }
+      function entryNameOf(e) {
+        if (!e) return "";
+        var v = e.name || e.horse_name || e.uma_name || "";
+        return v ? String(v) : "";
+      }
+      function entryFrameOf(e) {
+        if (!e) return null;
+        var v = e.frame != null ? e.frame : (e.waku != null ? e.waku : (e.gate != null ? e.gate : e.frame_no));
+        return v != null ? v : null;
+      }
+      function entryJockeyOf(e) {
+        if (!e) return "";
+        var j = e.jockey || e.jockey_name || e.rider || e.rider_name || "";
+        if (j && typeof j === "object") j = j.name || "";
+        return j ? String(j) : "";
+      }
+      function entryJockeySubOf(e) {
+        if (!e) return "";
+        var w = e.kinryo != null ? e.kinryo : (e.jockey_weight != null ? e.jockey_weight : e.burden);
+        if (w == null || w === "") return "";
+        return String(w) + "kg";
+      }
+      function entryPastOf(e) {
+        if (!e) return [];
+        var p = e.past || e.past_runs || e.pastRuns || e.past_races || e.history || e.recent || e.last_runs || e.form || null;
+        return Array.isArray(p) ? p.slice(0, 5) : [];
+      }
+      /* 過去走1走分の表示行（日付・競馬場／着順／距離など）。文字列で来た場合はそのまま1行にする */
+      function pastRunLines(run) {
+        if (run == null || run === "") return [];
+        if (typeof run === "string" || typeof run === "number") return [{ text: String(run), kind: "sub" }];
+        if (typeof run !== "object") return [];
+        if (typeof run.summary === "string" && run.summary) return [{ text: run.summary, kind: "sub" }];
+        if (typeof run.text === "string" && run.text) return [{ text: run.text, kind: "sub" }];
+        var lines = [];
+        var d = run.date || run.race_date || run.day || "";
+        var ds = "";
+        if (d) {
+          var dm = String(d).match(/(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+          ds = dm ? Number(dm[2]) + "/" + Number(dm[3]) : String(d);
+        }
+        var venue = run.venue || run.track || run.course || run.racecourse || run.place || "";
+        var l1 = [ds, venue ? String(venue) : ""].filter(function (x) { return x; }).join(" ");
+        if (l1) lines.push({ text: l1, kind: "sub" });
+        var fin = run.finish != null ? run.finish : (run.pos != null ? run.pos : (run.position != null ? run.position : (run.rank != null ? run.rank : (run.placing != null ? run.placing : run.order))));
+        if (fin != null && fin !== "") {
+          var fs = String(fin);
+          lines.push({ text: /着$/.test(fs) ? fs : fs + "着", kind: "fin" });
+        }
+        var surf = run.surface || run.track_type || run.surface_type || "";
+        var dist = run.distance != null ? run.distance : run.dist;
+        var l3 = [surf ? String(surf) : "", dist != null && dist !== "" ? String(dist) + "m" : ""].filter(function (x) { return x; }).join("");
+        if (!l3 && run.race_name) l3 = String(run.race_name);
+        if (!l3 && run.name) l3 = String(run.name);
+        if (l3) lines.push({ text: l3, kind: "sub" });
+        return lines;
+      }
+      /* 行（馬）：出馬表（entries）の全頭を正本にする。印が付いていない馬も含めて
+         出走馬全頭を行にし、馬名・騎手・過去走も全頭分を返す。
+         entries がまだ無いレースでは、出走頭数ぶんの行を作り、印・結果から分かる馬名で補う */
       function paperHorses(race, cols) {
         var byNum = {};
+        function slot(n) {
+          if (!byNum[n]) byNum[n] = { num: n, name: "", frame: null, jockey: "", jockeySub: "", past: [] };
+          return byNum[n];
+        }
         function reg(h) {
           if (!h || h.num == null) return;
           var n = Number(h.num);
           if (isNaN(n)) return;
-          if (!byNum[n]) byNum[n] = { num: n, name: "", frame: null };
-          if (h.name && !byNum[n].name) byNum[n].name = h.name;
-          if (h.frame != null && byNum[n].frame == null) byNum[n].frame = h.frame;
+          var s = slot(n);
+          if (h.name && !s.name) s.name = h.name;
+          if (h.frame != null && s.frame == null) s.frame = h.frame;
         }
-        cols.forEach(function (col) {
+        /* まず出馬表の全頭を登録する（馬名・枠番・騎手・過去走の正本） */
+        raceEntries(race).forEach(function (e) {
+          var n = entryNumOf(e);
+          if (n == null) return;
+          var s = slot(n);
+          var nm = entryNameOf(e);
+          if (nm) s.name = nm;
+          var fr = entryFrameOf(e);
+          if (fr != null) s.frame = fr;
+          var jk = entryJockeyOf(e);
+          if (jk) s.jockey = jk;
+          var js = entryJockeySubOf(e);
+          if (js) s.jockeySub = js;
+          var ps = entryPastOf(e);
+          if (ps.length) s.past = ps;
+        });
+        (cols || []).forEach(function (col) {
           var d = col.data;
           reg(d.axis); reg(d.axis2);
           (d.partners || []).forEach(reg);
@@ -2908,13 +3061,22 @@
         });
         if (race.result && race.result.finish) race.result.finish.forEach(reg);
         var size = Number(race.field_size) || 0;
-        var nums = [];
+        var seen = {}, nums = [];
+        Object.keys(byNum).forEach(function (k) { seen[Number(k)] = true; });
         if (size >= 2 && size <= 28) {
-          for (var i = 1; i <= size; i++) nums.push(i);
-        } else {
-          nums = Object.keys(byNum).map(Number).sort(function (a, b) { return a - b; });
+          for (var i = 1; i <= size; i++) seen[i] = true;
         }
-        return nums.map(function (n) { return byNum[n] || { num: n, name: "", frame: null }; });
+        nums = Object.keys(seen).map(Number).sort(function (a, b) { return a - b; });
+        return nums.map(function (n) { return slot(n); });
+      }
+      /* 騎手・過去走の列を出すかどうか（entries にデータがある列だけ出す） */
+      function paperEntryInfo(horses) {
+        var showJockey = false, pastCount = 0;
+        (horses || []).forEach(function (h) {
+          if (h.jockey) showJockey = true;
+          if (h.past && h.past.length > pastCount) pastCount = Math.min(5, h.past.length);
+        });
+        return { showJockey: showJockey, pastCount: pastCount };
       }
       /* 列（予想システム）のバックテスト回収率。作戦メタデータの行から引く（集大成は専用行から） */
       function paperRoiFor(col) {
@@ -2930,6 +3092,47 @@
         }
         var row = rowForDayKey(col.key, metaRegion());
         return row ? roiVal(row) : null;
+      }
+      /* 列（予想システム）の本番予想（実予想期間）の回収率。
+         index.json の live_stats（作戦キーごとの集計）から引く。データが無い列は null（表示は「—」） */
+      function liveStatForKey(key) {
+        if (!indexData || !indexData.live_stats || !key) return null;
+        var region = currentRegion() === "nar" ? "nar" : "jra";
+        var ls = indexData.live_stats;
+        var i, s;
+        if (Array.isArray(ls)) {
+          for (i = 0; i < ls.length; i++) {
+            s = ls[i];
+            if (s && s.strategy_key === key && s.region === region) return s;
+          }
+          for (i = 0; i < ls.length; i++) {
+            s = ls[i];
+            if (s && s.strategy_key === key && !s.region) return s;
+          }
+          return null;
+        }
+        if (typeof ls === "object") {
+          var v = ls[key];
+          if (!v) return null;
+          if (Array.isArray(v)) {
+            for (i = 0; i < v.length; i++) if (v[i] && v[i].region === region) return v[i];
+            return v[0] || null;
+          }
+          return v[region] || v;
+        }
+        return null;
+      }
+      function paperLiveRoiFor(col) {
+        if (!col) return null;
+        var s = liveStatForKey(col.key);
+        if (!s) {
+          /* 集大成など、行経由でキーが引ける場合はそちらでも探す */
+          var row = rowForDayKey(col.key, metaRegion());
+          s = row ? liveStatFor(row) : null;
+        }
+        if (!s) return null;
+        var v = s.recovery_rate != null ? s.recovery_rate : (s.roi != null ? s.roi : s.rate);
+        return (v != null && !isNaN(Number(v))) ? Number(v) : null;
       }
       function renderPaper() {
         if (!paperSlot) return;
@@ -2956,24 +3159,85 @@
           return;
         }
         var cols = paperColumns(race);
+        /* 行は出走馬全頭（印のない馬も含む）。列は印のあるシステムだけ */
+        var horses = paperHorses(race, cols);
         var card = el("div", "paper-card");
         var body = el("div", "paper-body");
-        if (!cols.length) {
-          body.appendChild(el("p", "paper-note", "このレースには、印の付いた予想システムがありません。印が付いたシステムだけがここに並びます。"));
+        if (!horses.length) {
+          body.appendChild(el("p", "paper-note", "このレースの出馬表はまだありません。"));
           card.appendChild(body);
           paperSlot.appendChild(card);
           return;
         }
-        var horses = paperHorses(race, cols);
+        var entryInfo = paperEntryInfo(horses);
+        var pastHeads = ["前走", "2走前", "3走前", "4走前", "5走前"];
+        if (!cols.length) {
+          body.appendChild(el("p", "paper-note", "このレースには、印の付いた予想システムがありません。出走馬全頭の馬柱を表示しています。"));
+        }
+        /* 騎手・過去走の列（全頭分）：見出しはヘッダー行ぶんを縦にまたぎ、印の列の左に置く */
+        function infoHeadCells(tr, span) {
+          if (entryInfo.showJockey) {
+            var thJ = el("th", "jockey-col", "騎手");
+            if (span > 1) thJ.rowSpan = span;
+            tr.appendChild(thJ);
+          }
+          for (var pi = 0; pi < entryInfo.pastCount; pi++) {
+            var thP = el("th", "past-col", pastHeads[pi]);
+            if (span > 1) thP.rowSpan = span;
+            tr.appendChild(thP);
+          }
+        }
+        function infoBodyCells(tr, h) {
+          if (entryInfo.showJockey) {
+            var tdJ = el("td", "jockey-col");
+            tdJ.appendChild(document.createTextNode(h.jockey || ""));
+            if (h.jockeySub) tdJ.appendChild(el("span", "jockey-sub", h.jockeySub));
+            tr.appendChild(tdJ);
+          }
+          for (var pi = 0; pi < entryInfo.pastCount; pi++) {
+            var tdP = el("td", "past-col");
+            var run = h.past ? h.past[pi] : null;
+            pastRunLines(run).forEach(function (ln) {
+              tdP.appendChild(el("span", "past-line past-" + ln.kind, ln.text));
+            });
+            tr.appendChild(tdP);
+          }
+        }
         /* 表（広い画面） */
         var wrap = el("div", "paper-table-wrap");
         var table = el("table", "paper-table");
-        table.setAttribute("aria-label", "馬柱：印のある予想システムの印一覧（買い目ありは列の背景色が変わります）");
+        table.setAttribute("aria-label", "馬柱：出走馬全頭の馬名・騎手・過去走と、印のある予想システムの印一覧（買い目ありは列の背景色が変わります）");
         var thead = document.createElement("thead");
+        if (!cols.length) {
+          var trH0 = document.createElement("tr");
+          trH0.appendChild(el("th", "horse-col", "馬番・馬名"));
+          infoHeadCells(trH0, 1);
+          thead.appendChild(trH0);
+          table.appendChild(thead);
+          var tbody0 = document.createElement("tbody");
+          horses.forEach(function (h) {
+            var tr0 = document.createElement("tr");
+            var tdH0 = el("td", "horse-col");
+            var ph0 = el("span", "p-horse");
+            ph0.appendChild(el("span", "umaban" + frameClass(h.frame), h.num + "番"));
+            ph0.appendChild(el("span", "p-horse-name", h.name || ""));
+            tdH0.appendChild(ph0);
+            tr0.appendChild(tdH0);
+            infoBodyCells(tr0, h);
+            tbody0.appendChild(tr0);
+          });
+          table.appendChild(tbody0);
+          wrap.appendChild(table);
+          body.appendChild(wrap);
+          card.appendChild(body);
+          paperSlot.appendChild(card);
+          return;
+        }
         /* 一番上の選択行：チェックボックスで、詳細と予想を見るシステムを選ぶ */
         var trSel = document.createElement("tr");
         trSel.className = "select-row";
         trSel.appendChild(el("th", "horse-col", "選択"));
+        infoHeadCells(trSel, 5);
         cols.forEach(function (col) {
           var isSelS = paperSelectedKey === col.key;
           var thS = el("th", "sys-check" + (col.hasBuy ? " buy-head" : "") + (isSelS ? " selected" : ""));
@@ -3012,6 +3276,19 @@
           trRoi.appendChild(thR);
         });
         thead.appendChild(trRoi);
+        /* バックテスト回収率の行のすぐ下に、本番予想（実予想期間）の回収率の行 */
+        var trLive = document.createElement("tr");
+        trLive.className = "roi-row live-row";
+        trLive.appendChild(el("th", "horse-col", "本番予想回収率"));
+        cols.forEach(function (col) {
+          var isSelL = paperSelectedKey === col.key;
+          var liveRoi = paperLiveRoiFor(col);
+          var thL = el("th", "roi-cell" + (col.hasBuy ? " buy-head" : "") + (isSelL ? " selected" : ""));
+          thL.title = col.full + "の本番予想回収率：" + fmtRoi(liveRoi);
+          thL.appendChild(el("span", "vert", fmtRoi(liveRoi)));
+          trLive.appendChild(thL);
+        });
+        thead.appendChild(trLive);
         var tr2 = document.createElement("tr");
         tr2.className = "buy-row";
         tr2.appendChild(el("th", "horse-col", "買い目"));
@@ -3033,9 +3310,12 @@
           var tdH = el("td", "horse-col");
           var ph = el("span", "p-horse");
           ph.appendChild(el("span", "umaban" + frameClass(h.frame), h.num + "番"));
-          ph.appendChild(el("span", "p-horse-name", h.name || "—"));
+          /* 馬名は省略も「—」もせず、出馬表の全頭分をそのまま出す */
+          ph.appendChild(el("span", "p-horse-name", h.name || ""));
           tdH.appendChild(ph);
           tr.appendChild(tdH);
+          /* 騎手・過去走も印の有無に関係なく全頭分を出す。空白になるのは印の列だけ */
+          infoBodyCells(tr, h);
           cols.forEach(function (col) {
             var mark = paperMarkFor(col, h.num);
             var td = el("td", "mark-cell" + (col.hasBuy ? " buy-col" : "") + (paperSelectedKey === col.key ? " selected-col" : "") + (mark === "◎" ? " mark-axis" : ""), mark);
@@ -3171,6 +3451,10 @@
         (function () {
           function reg(h) { if (h && h.num != null && h.frame != null) frameByNum[String(h.num)] = h.frame; }
           if (!race) return;
+          raceEntries(race).forEach(function (e) {
+            var en = entryNumOf(e), ef = entryFrameOf(e);
+            if (en != null && ef != null) frameByNum[String(en)] = ef;
+          });
           var dd = race.strategies && race.strategies[dayKey || "densen14"];
           if (dd) {
             reg(dd.axis); reg(dd.axis2);
@@ -3682,7 +3966,9 @@
           fillSelect(selDate, dates, function (v) { return fmtDateJP(v); });
           if (dates.length) {
             /* 初期表示の日付は「開いた日（今日）」。今日が一覧に無いときだけ最新の日付にする。
-               競馬場は refreshTracks がその日の一番上を自動で選び、レースは未選択のままにする */
+               競馬場は refreshTracks がその日の一番上を自動で選び、レースは refreshRaces が
+               一番上のレース（その競馬場が全部確定している場合はメインレース）を自動で選ぶ。
+               作戦は全部閉じたままにし、自動では開かない */
             var nowD = new Date();
             var todayIso = nowD.getFullYear() + "-" + ("0" + (nowD.getMonth() + 1)).slice(-2) + "-" + ("0" + nowD.getDate()).slice(-2);
             selDate.value = dates.indexOf(todayIso) >= 0 ? todayIso : dates[dates.length - 1];

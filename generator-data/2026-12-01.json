@@ -1,7 +1,7 @@
 {
  "2026-12-01": {
   "date": "2026-12-01",
-  "generated_at": "2026-12-04 02:56:38 UTC+09:00",
+  "generated_at": "2026-12-04 08:05:33 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -12,7 +12,7 @@
     ],
     "sires": [
      "ビーチパトロール",
-     "ベストウォーリア",
+     "タワーオブロンドン",
      "フリオーソ"
     ]
    }
@@ -1337,6 +1337,303 @@
          "notes": "相手2番が返還のためその組み合わせは返還"
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "アイトカコイトカ",
+         "pop": 5,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア32.5でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "アイトカコイトカ",
+         "pop": 5,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも32.5で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はアイトカコイトカ（スコア32.5）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "アイトカコイトカ",
+         "pop": 5,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はアイトカコイトカ（スコア32.5）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 5,
+         "name": "ラブリーヨシノ",
+         "pop": 4,
+         "odds": 7.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 1,
+         "name": "アイトカコイトカ",
+         "pop": 5,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 5,
+          "name": "ラブリーヨシノ",
+          "pop": 4,
+          "odds": null
+         },
+         {
+          "num": 3,
+          "name": "コーントップス",
+          "pop": 13,
+          "odds": null
+         },
+         {
+          "num": 10,
+          "name": "シャンクドール",
+          "pop": 3,
+          "odds": null
+         },
+         {
+          "num": 2,
+          "name": "ジコン",
+          "pop": 1,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-5",
+          "nums": [
+           1,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-5",
+          "nums": [
+           1,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-3",
+          "nums": [
+           1,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-3",
+          "nums": [
+           1,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-10",
+          "nums": [
+           1,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-10",
+          "nums": [
+           1,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-2",
+          "nums": [
+           1,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-2",
+          "nums": [
+           1,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "1 単・複 各3,000円 / 1－5、3、10、2 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 2000,
+         "payout": 2000,
+         "net": -10000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": "相手2番が返還のためその組み合わせは返還"
+        }
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 6,
@@ -2293,6 +2590,279 @@
         "skipped13": false,
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ダーカザンブラック",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "2番 単勝500円・複勝500円",
+        "reason": "M27スコア33.82でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ダーカザンブラック",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも33.82で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はダーカザンブラック（スコア33.82）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ダーカザンブラック",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はダーカザンブラック（スコア33.82）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 13,
+         "name": "フェアリーマイア",
+         "pop": 12,
+         "odds": 96.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 2,
+         "name": "ダーカザンブラック",
+         "pop": 2,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 13,
+          "name": "フェアリーマイア",
+          "pop": 12,
+          "odds": null
+         },
+         {
+          "num": 5,
+          "name": "ローゼンナイツ",
+          "pop": 1,
+          "odds": null
+         },
+         {
+          "num": 12,
+          "name": "ショウナンマナ",
+          "pop": 14,
+          "odds": null
+         },
+         {
+          "num": 7,
+          "name": "シャークコパ",
+          "pop": 8,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-13",
+          "nums": [
+           2,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-13",
+          "nums": [
+           2,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-5",
+          "nums": [
+           2,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-5",
+          "nums": [
+           2,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-12",
+          "nums": [
+           2,
+           12
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-12",
+          "nums": [
+           2,
+           12
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-7",
+          "nums": [
+           2,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-7",
+          "nums": [
+           2,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "2 単・複 各3,000円 / 2－13、5、12、7 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "対象外",
         "candidates": 8,
@@ -2562,6 +3132,269 @@
         "verdict": "軸なし",
         "axis": null,
         "comment": "条件に合う軸がいない。記録だけしておく。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "アイラニフラワー",
+         "pop": 9,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "4番 単勝500円・複勝500円",
+        "reason": "M27スコア31.59でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "アイラニフラワー",
+         "pop": 9,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも31.59で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はアイラニフラワー（スコア31.59）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "アイラニフラワー",
+         "pop": 9,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はアイラニフラワー（スコア31.59）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 8,
+         "name": "ミスタービードル",
+         "pop": 3,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 4,
+          "name": "アイラニフラワー",
+          "pop": 9,
+          "odds": null
+         },
+         {
+          "num": 10,
+          "name": "アルダヴァイン",
+          "pop": 1,
+          "odds": null
+         },
+         {
+          "num": 7,
+          "name": "テラノマティアス",
+          "pop": 4,
+          "odds": null
+         },
+         {
+          "num": 2,
+          "name": "ネクターサイン",
+          "pop": 8,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "8-4",
+          "nums": [
+           8,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "8-4",
+          "nums": [
+           8,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "8-10",
+          "nums": [
+           8,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "8-10",
+          "nums": [
+           8,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "8-7",
+          "nums": [
+           8,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "8-7",
+          "nums": [
+           8,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "8-2",
+          "nums": [
+           8,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "8-2",
+          "nums": [
+           8,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "8 単・複 各3,000円 / 8－4、10、7、2 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -3788,6 +4621,362 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "スターオブクラフト",
+         "pop": 4,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "M27スコア26.47でレース内1位（充足率0.778）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1850,
+         "net": 850,
+         "recovery_rate": 185.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 1250,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 600,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "スターオブクラフト",
+         "pop": 4,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも26.47で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はスターオブクラフト（スコア26.47）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "スターオブクラフト",
+         "pop": 4,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はスターオブクラフト（スコア26.47）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ピタゴラ",
+         "pop": 8,
+         "odds": 15.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 11,
+         "name": "スターオブクラフト",
+         "pop": 4,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 9,
+          "name": "ピタゴラ",
+          "pop": 8,
+          "odds": null
+         },
+         {
+          "num": 12,
+          "name": "ミナスフレイバー",
+          "pop": 1,
+          "odds": null
+         },
+         {
+          "num": 13,
+          "name": "アベニンスターチス",
+          "pop": 2,
+          "odds": null
+         },
+         {
+          "num": 4,
+          "name": "ラブラビ",
+          "pop": 9,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-9",
+          "nums": [
+           11,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-9",
+          "nums": [
+           11,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-12",
+          "nums": [
+           11,
+           12
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-12",
+          "nums": [
+           11,
+           12
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-13",
+          "nums": [
+           11,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-13",
+          "nums": [
+           11,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-4",
+          "nums": [
+           11,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-4",
+          "nums": [
+           11,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "11 単・複 各3,000円 / 11－9、12、13、4 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 24100,
+         "net": 10100,
+         "recovery_rate": 172.1,
+         "hits": [
+          "単勝",
+          "複勝",
+          "ワイド",
+          "馬連"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "11",
+           "stake": 3000,
+           "payout": 7500,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "11",
+           "stake": 3000,
+           "payout": 3600,
+           "part": "main"
+          },
+          {
+           "bet_type": "ワイド",
+           "combination": "11-9",
+           "stake": 1000,
+           "payout": 8700,
+           "part": "main"
+          },
+          {
+           "bet_type": "馬連",
+           "combination": "11-12",
+           "stake": 1000,
+           "payout": 2500,
+           "part": "main"
+          },
+          {
+           "bet_type": "ワイド",
+           "combination": "11-12",
+           "stake": 1000,
+           "payout": 1800,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 2,
@@ -4771,6 +5960,279 @@
         "skipped13": false,
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ディアギレフ",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "2番 単勝500円・複勝500円",
+        "reason": "M27スコア31.25でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ディアギレフ",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも31.25で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はディアギレフ（スコア31.25）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ディアギレフ",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はディアギレフ（スコア31.25）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 8,
+         "name": "スズノグレイス",
+         "pop": 3,
+         "odds": 6.1
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 2,
+         "name": "ディアギレフ",
+         "pop": 2,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 8,
+          "name": "スズノグレイス",
+          "pop": 3,
+          "odds": null
+         },
+         {
+          "num": 7,
+          "name": "ヤマジュンハッピ",
+          "pop": 11,
+          "odds": null
+         },
+         {
+          "num": 1,
+          "name": "ピーチサワー",
+          "pop": 9,
+          "odds": null
+         },
+         {
+          "num": 10,
+          "name": "アレステリオス",
+          "pop": 1,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-8",
+          "nums": [
+           2,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-8",
+          "nums": [
+           2,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-7",
+          "nums": [
+           2,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-7",
+          "nums": [
+           2,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-1",
+          "nums": [
+           2,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-1",
+          "nums": [
+           2,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-10",
+          "nums": [
+           2,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-10",
+          "nums": [
+           2,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "2 単・複 各3,000円 / 2－8、7、1、10 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "対象外",
         "candidates": 3,
@@ -5219,6 +6681,116 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "チュウオーレオ",
+         "pop": 5,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア16.47でレース内1位（充足率0.667）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "チュウオーレオ",
+         "pop": 5,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも16.47で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はチュウオーレオ（スコア16.47）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "チュウオーレオ",
+         "pop": 5,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はチュウオーレオ（スコア16.47）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "skip",
+        "verdict": "見送り",
+        "axis": null,
+        "partners": [],
+        "marks": [],
+        "form": null,
+        "comment": "台帳に購入記録が無いため、購入見送りです（この日の材料が無いため、印の内訳は表示できません）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -5759,6 +7331,126 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ボイラーハウス",
+         "pop": 6,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "1番 単勝500円・複勝500円",
+        "reason": "M27スコア27.18でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ボイラーハウス",
+         "pop": 6,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも27.18で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はボイラーハウス（スコア27.18）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "ボイラーハウス",
+         "pop": 6,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はボイラーハウス（スコア27.18）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 3,
+         "name": "ジュンウィンダム",
+         "pop": 4,
+         "odds": 12.3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "status": "skip",
+        "verdict": "見送り",
+        "axis": null,
+        "partners": [],
+        "marks": [],
+        "form": null,
+        "comment": "台帳に購入記録が無いため、購入見送りです（この日の材料が無いため、印の内訳は表示できません）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -7073,6 +8765,386 @@
          "notes": ""
         }
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "サイモンナイスラン",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "M27スコア26.67でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1500,
+         "net": 500,
+         "recovery_rate": 150.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 850,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "11",
+           "stake": 500,
+           "payout": 650,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "サイモンナイスラン",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも26.67で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はサイモンナイスラン（スコア26.67）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "サイモンナイスラン",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はサイモンナイスラン（スコア26.67）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 14,
+         "name": "ホウオウチェスター",
+         "pop": 10,
+         "odds": 42.5
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "14番 単勝500円・複勝500円",
+        "reason": "基準好走（2026-05-20・195日前・3着）を持ち、直近2走は9着・8着。1.2の成立条件タグは⑦。",
+        "comment": "花の山1.2の条件に合う馬を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "14",
+          "nums": [
+           14
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "14",
+          "nums": [
+           14
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 7,
+         "notes": ""
+        }
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 11,
+         "name": "サイモンナイスラン",
+         "pop": 2,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 14,
+          "name": "ホウオウチェスター",
+          "pop": 10,
+          "odds": null
+         },
+         {
+          "num": 5,
+          "name": "ノアサンサン",
+          "pop": 1,
+          "odds": null
+         },
+         {
+          "num": 7,
+          "name": "アフリカンブラック",
+          "pop": 5,
+          "odds": null
+         },
+         {
+          "num": 10,
+          "name": "ノビシロ",
+          "pop": 6,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-14",
+          "nums": [
+           11,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-14",
+          "nums": [
+           11,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-5",
+          "nums": [
+           11,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-5",
+          "nums": [
+           11,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-7",
+          "nums": [
+           11,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-7",
+          "nums": [
+           11,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "11-10",
+          "nums": [
+           11,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "11-10",
+          "nums": [
+           11,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "11 単・複 各3,000円 / 11－14、5、7、10 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 9000,
+         "net": -5000,
+         "recovery_rate": 64.3,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "11",
+           "stake": 3000,
+           "payout": 5100,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "11",
+           "stake": 3000,
+           "payout": 3900,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
+       },
        "densen14_full": {
         "tier": "混戦",
         "candidates": 5,
@@ -8009,6 +10081,269 @@
         "skipped13": false,
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
        },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "ポリループ",
+         "pop": 1,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "4番 単勝500円・複勝500円",
+        "reason": "M27スコア18.82でレース内1位（充足率0.778）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "ポリループ",
+         "pop": 1,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも18.82で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はポリループ（スコア18.82）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "ポリループ",
+         "pop": 1,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はポリループ（スコア18.82）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 4,
+         "name": "ポリループ",
+         "pop": 1,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 10,
+          "name": "ヨシノリラ",
+          "pop": 4,
+          "odds": null
+         },
+         {
+          "num": 11,
+          "name": "チュラブレイズ",
+          "pop": 5,
+          "odds": null
+         },
+         {
+          "num": 6,
+          "name": "イオリ",
+          "pop": 6,
+          "odds": null
+         },
+         {
+          "num": 8,
+          "name": "ハッピーメモリー",
+          "pop": 11,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-10",
+          "nums": [
+           4,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-10",
+          "nums": [
+           4,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-11",
+          "nums": [
+           4,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-11",
+          "nums": [
+           4,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-6",
+          "nums": [
+           4,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-6",
+          "nums": [
+           4,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-8",
+          "nums": [
+           4,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-8",
+          "nums": [
+           4,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "4 単・複 各3,000円 / 4－10、11、6、8 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
        "densen14_full": {
         "tier": "対象外",
         "candidates": 3,
@@ -8548,6 +10883,279 @@
         "verdict": "見送り",
         "skipped13": false,
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 13,
+         "name": "トゥーナウィッシュ",
+         "pop": 13,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "13番 単勝500円・複勝500円",
+        "reason": "M27スコア37.5でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 13,
+         "name": "トゥーナウィッシュ",
+         "pop": 13,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも37.5で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はトゥーナウィッシュ（スコア37.5）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 13,
+         "name": "トゥーナウィッシュ",
+         "pop": 13,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はトゥーナウィッシュ（スコア37.5）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "キタノファーンヒル",
+         "pop": 1,
+         "odds": 2.3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 1,
+         "name": "キタノファーンヒル",
+         "pop": 1,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 7,
+          "name": "アヴェルス",
+          "pop": 5,
+          "odds": null
+         },
+         {
+          "num": 14,
+          "name": "ラインシルバー",
+          "pop": 7,
+          "odds": null
+         },
+         {
+          "num": 3,
+          "name": "エイシンリーガル",
+          "pop": 3,
+          "odds": null
+         },
+         {
+          "num": 13,
+          "name": "トゥーナウィッシュ",
+          "pop": 13,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "通常形",
+        "shobu": 2,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-7",
+          "nums": [
+           1,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-7",
+          "nums": [
+           1,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-14",
+          "nums": [
+           1,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-14",
+          "nums": [
+           1,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-3",
+          "nums": [
+           1,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-3",
+          "nums": [
+           1,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-13",
+          "nums": [
+           1,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-13",
+          "nums": [
+           1,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "1 単・複 各3,000円 / 1－7、14、3、13 馬連・ワイド 各1,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "対象外",
@@ -9886,6 +12494,2255 @@
          "hits": [],
          "hit_bets": [],
          "axis_finish": 8,
+         "notes": ""
+        }
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ゼルトザーム",
+         "pop": 10,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "9番 単勝500円・複勝500円",
+        "reason": "M27スコア30.63でレース内1位（充足率1.0）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 9,
+         "notes": ""
+        }
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ゼルトザーム",
+         "pop": 10,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも30.63で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はゼルトザーム（スコア30.63）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ゼルトザーム",
+         "pop": 10,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はゼルトザーム（スコア30.63）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 1,
+         "name": "キエティスム",
+         "pop": 7,
+         "odds": 35.6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 2,
+         "name": "アレスグート",
+         "pop": 4,
+         "odds": null
+        },
+        "partners": [
+         {
+          "num": 4,
+          "name": "サンラザール",
+          "pop": 1,
+          "odds": null
+         },
+         {
+          "num": 8,
+          "name": "ヨシノダイセン",
+          "pop": 2,
+          "odds": null
+         },
+         {
+          "num": 10,
+          "name": "ブレスワード",
+          "pop": 3,
+          "odds": null
+         },
+         {
+          "num": 3,
+          "name": "ケイアイメキラ",
+          "pop": 5,
+          "odds": null
+         },
+         {
+          "num": 7,
+          "name": "ピックアップライン",
+          "pop": 6,
+          "odds": null
+         },
+         {
+          "num": 1,
+          "name": "キエティスム",
+          "pop": 7,
+          "odds": null
+         },
+         {
+          "num": 5,
+          "name": "モズロックンロール",
+          "pop": 8,
+          "odds": null
+         },
+         {
+          "num": 6,
+          "name": "バッケンレコード",
+          "pop": 9,
+          "odds": null
+         }
+        ],
+        "marks": [],
+        "form": "大勝負形",
+        "shobu": 4,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 10000,
+         "fuku": 10000,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 16800,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 36800
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 10000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 10000,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-4-8",
+          "nums": [
+           2,
+           4,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-4-10",
+          "nums": [
+           2,
+           4,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-4-3",
+          "nums": [
+           2,
+           4,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-4-7",
+          "nums": [
+           2,
+           4,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-4-1",
+          "nums": [
+           2,
+           4,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-4-5",
+          "nums": [
+           2,
+           4,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-4-6",
+          "nums": [
+           2,
+           4,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-8-4",
+          "nums": [
+           2,
+           8,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-8-10",
+          "nums": [
+           2,
+           8,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-8-3",
+          "nums": [
+           2,
+           8,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-8-7",
+          "nums": [
+           2,
+           8,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-8-1",
+          "nums": [
+           2,
+           8,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-8-5",
+          "nums": [
+           2,
+           8,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-8-6",
+          "nums": [
+           2,
+           8,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-10-4",
+          "nums": [
+           2,
+           10,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-10-8",
+          "nums": [
+           2,
+           10,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-10-3",
+          "nums": [
+           2,
+           10,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-10-7",
+          "nums": [
+           2,
+           10,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-10-1",
+          "nums": [
+           2,
+           10,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-10-5",
+          "nums": [
+           2,
+           10,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-10-6",
+          "nums": [
+           2,
+           10,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-3-4",
+          "nums": [
+           2,
+           3,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-3-8",
+          "nums": [
+           2,
+           3,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-3-10",
+          "nums": [
+           2,
+           3,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-3-7",
+          "nums": [
+           2,
+           3,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-3-1",
+          "nums": [
+           2,
+           3,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-3-5",
+          "nums": [
+           2,
+           3,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-3-6",
+          "nums": [
+           2,
+           3,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-7-4",
+          "nums": [
+           2,
+           7,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-7-8",
+          "nums": [
+           2,
+           7,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-7-10",
+          "nums": [
+           2,
+           7,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-7-3",
+          "nums": [
+           2,
+           7,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-7-1",
+          "nums": [
+           2,
+           7,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-7-5",
+          "nums": [
+           2,
+           7,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-7-6",
+          "nums": [
+           2,
+           7,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-1-4",
+          "nums": [
+           2,
+           1,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-1-8",
+          "nums": [
+           2,
+           1,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-1-10",
+          "nums": [
+           2,
+           1,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-1-3",
+          "nums": [
+           2,
+           1,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-1-7",
+          "nums": [
+           2,
+           1,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-1-5",
+          "nums": [
+           2,
+           1,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-1-6",
+          "nums": [
+           2,
+           1,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-5-4",
+          "nums": [
+           2,
+           5,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-5-8",
+          "nums": [
+           2,
+           5,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-5-10",
+          "nums": [
+           2,
+           5,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-5-3",
+          "nums": [
+           2,
+           5,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-5-7",
+          "nums": [
+           2,
+           5,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-5-1",
+          "nums": [
+           2,
+           5,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-5-6",
+          "nums": [
+           2,
+           5,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-6-4",
+          "nums": [
+           2,
+           6,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-6-8",
+          "nums": [
+           2,
+           6,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-6-10",
+          "nums": [
+           2,
+           6,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-6-3",
+          "nums": [
+           2,
+           6,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-6-7",
+          "nums": [
+           2,
+           6,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-6-1",
+          "nums": [
+           2,
+           6,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "2-6-5",
+          "nums": [
+           2,
+           6,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-2-8",
+          "nums": [
+           4,
+           2,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-2-10",
+          "nums": [
+           4,
+           2,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-2-3",
+          "nums": [
+           4,
+           2,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-2-7",
+          "nums": [
+           4,
+           2,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-2-1",
+          "nums": [
+           4,
+           2,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-2-5",
+          "nums": [
+           4,
+           2,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-2-6",
+          "nums": [
+           4,
+           2,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-2-4",
+          "nums": [
+           8,
+           2,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-2-10",
+          "nums": [
+           8,
+           2,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-2-3",
+          "nums": [
+           8,
+           2,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-2-7",
+          "nums": [
+           8,
+           2,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-2-1",
+          "nums": [
+           8,
+           2,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-2-5",
+          "nums": [
+           8,
+           2,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-2-6",
+          "nums": [
+           8,
+           2,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-2-4",
+          "nums": [
+           10,
+           2,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-2-8",
+          "nums": [
+           10,
+           2,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-2-3",
+          "nums": [
+           10,
+           2,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-2-7",
+          "nums": [
+           10,
+           2,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-2-1",
+          "nums": [
+           10,
+           2,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-2-5",
+          "nums": [
+           10,
+           2,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-2-6",
+          "nums": [
+           10,
+           2,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-2-4",
+          "nums": [
+           3,
+           2,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-2-8",
+          "nums": [
+           3,
+           2,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-2-10",
+          "nums": [
+           3,
+           2,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-2-7",
+          "nums": [
+           3,
+           2,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-2-1",
+          "nums": [
+           3,
+           2,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-2-5",
+          "nums": [
+           3,
+           2,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-2-6",
+          "nums": [
+           3,
+           2,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-2-4",
+          "nums": [
+           7,
+           2,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-2-8",
+          "nums": [
+           7,
+           2,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-2-10",
+          "nums": [
+           7,
+           2,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-2-3",
+          "nums": [
+           7,
+           2,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-2-1",
+          "nums": [
+           7,
+           2,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-2-5",
+          "nums": [
+           7,
+           2,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-2-6",
+          "nums": [
+           7,
+           2,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-2-4",
+          "nums": [
+           1,
+           2,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-2-8",
+          "nums": [
+           1,
+           2,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-2-10",
+          "nums": [
+           1,
+           2,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-2-3",
+          "nums": [
+           1,
+           2,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-2-7",
+          "nums": [
+           1,
+           2,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-2-5",
+          "nums": [
+           1,
+           2,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-2-6",
+          "nums": [
+           1,
+           2,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-2-4",
+          "nums": [
+           5,
+           2,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-2-8",
+          "nums": [
+           5,
+           2,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-2-10",
+          "nums": [
+           5,
+           2,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-2-3",
+          "nums": [
+           5,
+           2,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-2-7",
+          "nums": [
+           5,
+           2,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-2-1",
+          "nums": [
+           5,
+           2,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-2-6",
+          "nums": [
+           5,
+           2,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-2-4",
+          "nums": [
+           6,
+           2,
+           4
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-2-8",
+          "nums": [
+           6,
+           2,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-2-10",
+          "nums": [
+           6,
+           2,
+           10
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-2-3",
+          "nums": [
+           6,
+           2,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-2-7",
+          "nums": [
+           6,
+           2,
+           7
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-2-1",
+          "nums": [
+           6,
+           2,
+           1
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-2-5",
+          "nums": [
+           6,
+           2,
+           5
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-8-2",
+          "nums": [
+           4,
+           8,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-10-2",
+          "nums": [
+           4,
+           10,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-3-2",
+          "nums": [
+           4,
+           3,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-7-2",
+          "nums": [
+           4,
+           7,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-1-2",
+          "nums": [
+           4,
+           1,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-5-2",
+          "nums": [
+           4,
+           5,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "4-6-2",
+          "nums": [
+           4,
+           6,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-4-2",
+          "nums": [
+           8,
+           4,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-10-2",
+          "nums": [
+           8,
+           10,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-3-2",
+          "nums": [
+           8,
+           3,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-7-2",
+          "nums": [
+           8,
+           7,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-1-2",
+          "nums": [
+           8,
+           1,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-5-2",
+          "nums": [
+           8,
+           5,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-6-2",
+          "nums": [
+           8,
+           6,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-4-2",
+          "nums": [
+           10,
+           4,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-8-2",
+          "nums": [
+           10,
+           8,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-3-2",
+          "nums": [
+           10,
+           3,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-7-2",
+          "nums": [
+           10,
+           7,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-1-2",
+          "nums": [
+           10,
+           1,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-5-2",
+          "nums": [
+           10,
+           5,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "10-6-2",
+          "nums": [
+           10,
+           6,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-4-2",
+          "nums": [
+           3,
+           4,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-8-2",
+          "nums": [
+           3,
+           8,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-10-2",
+          "nums": [
+           3,
+           10,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-7-2",
+          "nums": [
+           3,
+           7,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-1-2",
+          "nums": [
+           3,
+           1,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-5-2",
+          "nums": [
+           3,
+           5,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-6-2",
+          "nums": [
+           3,
+           6,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-4-2",
+          "nums": [
+           7,
+           4,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-8-2",
+          "nums": [
+           7,
+           8,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-10-2",
+          "nums": [
+           7,
+           10,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-3-2",
+          "nums": [
+           7,
+           3,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-1-2",
+          "nums": [
+           7,
+           1,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-5-2",
+          "nums": [
+           7,
+           5,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "7-6-2",
+          "nums": [
+           7,
+           6,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-4-2",
+          "nums": [
+           1,
+           4,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-8-2",
+          "nums": [
+           1,
+           8,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-10-2",
+          "nums": [
+           1,
+           10,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-3-2",
+          "nums": [
+           1,
+           3,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-7-2",
+          "nums": [
+           1,
+           7,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-5-2",
+          "nums": [
+           1,
+           5,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "1-6-2",
+          "nums": [
+           1,
+           6,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-4-2",
+          "nums": [
+           5,
+           4,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-8-2",
+          "nums": [
+           5,
+           8,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-10-2",
+          "nums": [
+           5,
+           10,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-3-2",
+          "nums": [
+           5,
+           3,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-7-2",
+          "nums": [
+           5,
+           7,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-1-2",
+          "nums": [
+           5,
+           1,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "5-6-2",
+          "nums": [
+           5,
+           6,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-4-2",
+          "nums": [
+           6,
+           4,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-8-2",
+          "nums": [
+           6,
+           8,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-10-2",
+          "nums": [
+           6,
+           10,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-3-2",
+          "nums": [
+           6,
+           3,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-7-2",
+          "nums": [
+           6,
+           7,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-1-2",
+          "nums": [
+           6,
+           1,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-5-2",
+          "nums": [
+           6,
+           5,
+           2
+          ],
+          "stake": 100,
+          "part": "main"
+         }
+        ],
+        "bets_text": "2 単・複 各10,000円 / 2－4、8、10、3、7、1、5、6 三連単マルチ",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "settlement": {
+         "form": "単複＋三連単マルチ型",
+         "stake": 36800,
+         "refund": 0,
+         "payout": 0,
+         "net": -36800,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 6,
          "notes": ""
         }
        },
@@ -14303,6 +19160,166 @@
         "verdict": "見送り",
         "skipped13": true,
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       },
+       "m27": {
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 5,
+         "name": "ヨシイチ",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "5番 単勝500円・複勝500円",
+        "reason": "M27スコア31.69でレース内1位（充足率0.706）。",
+        "comment": "強判定はいないため、スコア首位を推す。",
+        "predicted_at": "2026-12-04T08:05:33+09:00",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ]
+       },
+       "m27_gate": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 5,
+         "name": "ヨシイチ",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "スコア首位でも31.69で、ゲート39.06未満のため見送り。",
+        "reason": "スコア首位はヨシイチ（スコア31.69）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "m27_strong": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 5,
+         "name": "ヨシイチ",
+         "pop": 2,
+         "odds": null
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "強判定（スコア59.26以上）の馬がいないため見送り。",
+        "reason": "スコア首位はヨシイチ（スコア31.69）。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 7,
+         "name": "ファーストメイト",
+         "pop": 9,
+         "odds": 73.8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "jinsei20": {
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う候補がいないため見送り。",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
+       },
+       "shusei": {
+        "axis": {
+         "num": 5,
+         "name": "ヨシイチ",
+         "pop": 2,
+         "odds": null
+        },
+        "partners": [],
+        "marks": [],
+        "form": "単複のみ",
+        "shobu": 3,
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 6000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "5 単・複 各3,000円",
+        "predicted_at": "2026-12-04T08:05:33+09:00"
        },
        "densen14_full": {
         "tier": "重賞・メイン",

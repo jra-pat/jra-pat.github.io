@@ -27,6 +27,8 @@
         --taikou: #1d4e9e;
         --score-track: #e7ece7;
         --chip: #eef1ee;
+        --confirmed-bg: #b4232a;
+        --confirmed-ink: #ffffff;
         --shadow: 0 1px 3px rgba(20, 40, 28, .08);
       }
       @media (prefers-color-scheme: dark) {
@@ -49,6 +51,8 @@
           --taikou: #7fb0f5;
           --score-track: #2c332e;
           --chip: #262d29;
+          --confirmed-bg: #d6454d;
+          --confirmed-ink: #ffffff;
           --shadow: none;
         }
       }
@@ -107,6 +111,12 @@
         background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong);
       }
       .status-badge.buy { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+      .status-badge.confirmed { background: var(--confirmed-bg); color: var(--confirmed-ink); border-color: var(--confirmed-bg); }
+      .confirmed-badge {
+        display: inline-block; margin-left: 10px; vertical-align: 3px;
+        font-size: 12.5px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
+        background: var(--confirmed-bg); color: var(--confirmed-ink);
+      }
 
       .strategy-list { display: grid; gap: 8px; }
       .strategy-list label {
@@ -220,6 +230,41 @@
       .bet-line .amt { white-space: nowrap; }
       .bet-total { margin-top: 8px; text-align: right; font-weight: 800; font-size: 15px; }
 
+      .result-box { margin-top: 16px; border: 1.5px solid var(--line-strong); border-radius: 10px; padding: 14px 16px; background: var(--panel); }
+      .result-box-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+      .result-box-head h3 { margin: 0; font-size: 15px; }
+      .result-box-head .confirmed-badge { margin-left: 0; vertical-align: 0; }
+      .hit-badge {
+        font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
+        background: var(--accent); color: var(--accent-ink);
+      }
+      .miss-badge {
+        font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
+        background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong);
+      }
+      .result-sub { font-size: 12.5px; font-weight: 800; letter-spacing: .04em; color: var(--ink-2); margin: 12px 0 4px; }
+      .result-sub:first-of-type { margin-top: 4px; }
+      .finish-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+      .finish-row:first-of-type { border-top: 0; }
+      .finish-pos {
+        flex: none; min-width: 40px; text-align: center;
+        background: var(--chip); border-radius: 5px; font-weight: 800; font-size: 12.5px; padding: 1px 6px;
+      }
+      .finish-row.axis-hit .finish-pos { background: var(--accent); color: var(--accent-ink); }
+      .finish-row .axis-note { font-size: 12px; font-weight: 800; color: var(--accent); }
+      .payout-row { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+      .payout-row .p-kind { font-weight: 700; flex: none; }
+      .payout-row .p-combo { color: var(--ink-2); }
+      .payout-row .p-amt { white-space: nowrap; font-weight: 700; }
+      .payout-row .p-pop { color: var(--ink-3); font-size: 12.5px; font-weight: 400; }
+      .payout-row.is-hit .p-kind::after { content: " 的中"; color: var(--accent); font-size: 12px; font-weight: 800; }
+      .payout-others .payout-row { font-size: 13px; color: var(--ink-2); }
+      .settle-line { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+      .settle-line .kind { font-weight: 700; flex: none; }
+      .settle-line .amt { white-space: nowrap; }
+      .settle-line.total { font-weight: 800; font-size: 15px; }
+      .settle-note { margin: 8px 0 0; font-size: 13px; color: var(--ink-2); }
+
       .none-box { text-align: center; padding: 26px 12px 10px; }
       .none-box .none-title { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
       .none-box p { color: var(--ink-2); font-size: 13.5px; margin: 0; }
@@ -238,7 +283,7 @@
   <body>
     <div class="wrap">
       <h1>作戦予想ジェネレーター <span class="version-badge">バージョン 0.1</span></h1>
-      <p class="lead">共有レースデータベースに入ったレースから、作戦エンジンが生成した予想を表示します。レースと作戦を選んでボタンを押すと、軸馬・相手・買い目・短評が出力されます。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版のバックテスト情報で表示します。</p>
+      <p class="lead">共有レースデータベースに入ったレースから、作戦エンジンが生成した予想を表示します。レースと作戦を選んでボタンを押すと、軸馬・相手・買い目・短評が出力されます。確定したレースはレース名の後ろに【確定】と表示し、買い目の後ろに結果と払戻しも表示します。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版のバックテスト情報で表示します。</p>
       <div class="data-status" id="data-status" aria-live="polite">実データを読み込んでいます…</div>
 
       <!-- STEP 1 -->
@@ -536,12 +581,51 @@
         fillSelect(selTrack, venues);
         refreshRaces();
       }
+      function raceOptionLabel(r, dayRace) {
+        var label = r.race_no + "R";
+        var name = r.race_name || (dayRace && dayRace.race_name) || "";
+        if (name) label += " " + name;
+        if (r.result) label += "【確定】";
+        return label;
+      }
       function refreshRaces() {
         var v = currentIndexVenue();
-        var races = v ? v.races.map(function (r) { return String(r.race_no); }) : [];
-        fillSelect(selRace, races, function (x) { return x + "R"; });
+        selRace.innerHTML = "";
+        if (v) {
+          v.races.forEach(function (r) {
+            var o = document.createElement("option");
+            o.value = String(r.race_no);
+            o.textContent = raceOptionLabel(r, null);
+            selRace.appendChild(o);
+          });
+        }
         refreshSummary();
         ensureDayLoaded();
+      }
+      /* 日別JSONが届いたら、レース名を補ってコンボボックスの表記を更新する */
+      function updateRaceOptionLabels(day) {
+        var v = currentIndexVenue();
+        if (!v || !day) return;
+        var byNo = {};
+        v.races.forEach(function (r) { byNo[String(r.race_no)] = r; });
+        for (var i = 0; i < selRace.options.length; i++) {
+          var opt = selRace.options[i];
+          var r = byNo[opt.value];
+          if (!r) continue;
+          var dayRace = null;
+          for (var a = 0; a < (day.venues || []).length && !dayRace; a++) {
+            if (day.venues[a].venue !== selTrack.value) continue;
+            var races = day.venues[a].races || [];
+            for (var b = 0; b < races.length; b++) {
+              if (String(races[b].race_no) === opt.value) { dayRace = races[b]; break; }
+            }
+          }
+          opt.textContent = raceOptionLabel(r, dayRace);
+        }
+      }
+      function indexHasResult() {
+        var r = currentIndexRace();
+        return !!(r && r.result);
       }
       function refreshSummary() {
         raceSummary.innerHTML = "";
@@ -564,12 +648,15 @@
           var badge = el("span", "status-badge" + (st === "buy" ? " buy" : ""), "電脳宙船1.4：" + (STATUS_LABEL[st] || st));
           raceSummary.appendChild(badge);
         }
+        if (indexHasResult() || (race && race.result)) {
+          raceSummary.appendChild(el("span", "status-badge confirmed", "【確定】"));
+        }
         renderBtInfo(selectedStrategy().id);
       }
       function ensureDayLoaded() {
         var iso = selDate.value;
         if (!iso) return;
-        loadDay(iso).then(function () { refreshSummary(); });
+        loadDay(iso).then(function (day) { updateRaceOptionLabels(day); refreshSummary(); });
       }
       function markStale() {
         if (generated) staleNote.classList.add("show");
@@ -712,6 +799,184 @@
         if (a.total) box.appendChild(el("div", "bet-total", "合計 " + fmtYen(a.total)));
         return box;
       }
+      /* ============ 結果・払戻（確定レース） ============ */
+      var BET_TYPE_LABELS = {
+        tan: "単勝", fuku: "複勝", wakuren: "枠連", umaren: "馬連", umatan: "馬単",
+        wide: "ワイド", sanrenpuku: "三連複", sanrentan: "三連単",
+        honsen_umaren: "本線・馬連", honsen_umatan: "本線・馬単", honsen_wide: "本線・ワイド",
+        honsen_sanrenpuku: "本線・三連複", honsen_sanrentan: "本線・三連単"
+      };
+      function betTypeLabel(t) {
+        if (!t) return "";
+        return BET_TYPE_LABELS[t] || t;
+      }
+      function fmtRate(v) {
+        if (v == null || v === "") return null;
+        if (typeof v === "string") return v.indexOf("%") >= 0 ? v : v + "%";
+        var n = Number(v);
+        if (isNaN(n)) return String(v);
+        if (n <= 10) return String(Math.round(n * 1000) / 10).replace(/\.0$/, "") + "%";
+        return String(Math.round(n * 10) / 10).replace(/\.0$/, "") + "%";
+      }
+      function fmtSignedYen(n) {
+        var v = Number(n);
+        if (isNaN(v)) return String(n);
+        return (v > 0 ? "+" : "") + v.toLocaleString("ja-JP") + "円";
+      }
+      function payoutComboText(p) {
+        if (p.combination) return String(p.combination);
+        if (p.nums && p.nums.length) return p.nums.join("-");
+        return "";
+      }
+      function resultBox(race, d) {
+        var res = race && race.result;
+        if (!res) return null;
+        var settlement = res.settlement || (d && d.settlement) || null;
+        var hasFinish = !!(res.finish && res.finish.length);
+        var hasPayouts = !!(res.payouts && res.payouts.length);
+        if (!hasFinish && !hasPayouts && !settlement) return null;
+
+        var box = el("div", "result-box");
+        var headRow = el("div", "result-box-head");
+        headRow.appendChild(el("h3", null, "結果"));
+        headRow.appendChild(el("span", "confirmed-badge", "【確定】"));
+        var isHit = !!(settlement && settlement.hits && settlement.hits.length);
+        if (settlement) {
+          headRow.appendChild(el("span", isHit ? "hit-badge" : "miss-badge", isHit ? "的中" : "不的中"));
+        }
+        box.appendChild(headRow);
+
+        /* 着順（上位3頭） */
+        if (hasFinish) {
+          box.appendChild(el("div", "result-sub", "着順"));
+          var sorted = res.finish.slice().sort(function (a, b) {
+            var fa = Number(a.finish), fb = Number(b.finish);
+            if (!isNaN(fa) && !isNaN(fb)) return fa - fb;
+            if (!isNaN(fa)) return -1;
+            if (!isNaN(fb)) return 1;
+            return 0;
+          });
+          var top = sorted.filter(function (f) {
+            var n = Number(f.finish);
+            return !isNaN(n) && n >= 1 && n <= 3;
+          });
+          if (!top.length) top = sorted.slice(0, 3);
+          top.slice(0, 3).forEach(function (f) {
+            var isAxis = !!(d && d.axis && Number(d.axis.num) === Number(f.num));
+            var row = el("div", "finish-row" + (isAxis ? " axis-hit" : ""));
+            row.appendChild(el("span", "finish-pos", f.finish_text || (f.finish != null ? f.finish + "着" : "—")));
+            row.appendChild(el("span", "umaban", f.num + "番"));
+            row.appendChild(el("span", "horse-name", f.name || ""));
+            if (isAxis) row.appendChild(el("span", "axis-note", "軸馬"));
+            box.appendChild(row);
+          });
+        }
+
+        /* 払戻（買った券種を中心に） */
+        if (hasPayouts) {
+          box.appendChild(el("div", "result-sub", "払戻"));
+          var boughtTypes = {}, boughtLabels = {};
+          var amounts = (d && d.amounts) || {};
+          Object.keys(amounts).forEach(function (k) {
+            if (!amounts[k]) return;
+            boughtTypes[k] = true;
+            boughtTypes[k.replace(/^honsen_/, "")] = true;
+            var lb = betTypeLabel(k);
+            if (lb) boughtLabels[lb] = true;
+            var baseLb = betTypeLabel(k.replace(/^honsen_/, ""));
+            if (baseLb) boughtLabels[baseLb] = true;
+          });
+          if (settlement && settlement.hit_bets) {
+            settlement.hit_bets.forEach(function (h) {
+              if (h.bet_type) {
+                boughtTypes[h.bet_type] = true;
+                var lb2 = betTypeLabel(h.bet_type);
+                if (lb2) boughtLabels[lb2] = true;
+              }
+            });
+          }
+          var hasBoughtInfo = Object.keys(boughtTypes).length > 0;
+          function isBought(p) {
+            if (!hasBoughtInfo) return true;
+            if (p.bet_type && boughtTypes[p.bet_type]) return true;
+            if (p.label && boughtLabels[p.label]) return true;
+            return false;
+          }
+          function isHitPayout(p) {
+            if (!settlement || !settlement.hit_bets) return false;
+            return settlement.hit_bets.some(function (h) {
+              if (h.bet_type && p.bet_type && h.bet_type !== p.bet_type) {
+                if (betTypeLabel(h.bet_type) !== (p.label || betTypeLabel(p.bet_type))) return false;
+              }
+              var hc = h.combination || (h.nums ? h.nums.join("-") : "");
+              var pc = payoutComboText(p);
+              if (hc && pc) return String(hc) === String(pc);
+              return !!(h.bet_type && p.bet_type);
+            });
+          }
+          function payoutRow(p, hit) {
+            var row = el("div", "payout-row" + (hit ? " is-hit" : ""));
+            var left = el("span", null);
+            left.appendChild(el("span", "p-kind", p.label || betTypeLabel(p.bet_type)));
+            var combo = payoutComboText(p);
+            if (combo) left.appendChild(el("span", "p-combo", " " + combo));
+            row.appendChild(left);
+            var right = el("span", "p-amt", p.payout != null ? fmtYen(p.payout) : "—");
+            if (p.popularity != null) right.appendChild(el("span", "p-pop", "（" + p.popularity + "番人気）"));
+            row.appendChild(right);
+            return row;
+          }
+          var primary = [], others = [];
+          res.payouts.forEach(function (p) { (isBought(p) ? primary : others).push(p); });
+          if (!primary.length) { primary = others; others = []; }
+          primary.forEach(function (p) { box.appendChild(payoutRow(p, isHitPayout(p))); });
+          if (others.length) {
+            box.appendChild(el("div", "result-sub", "その他の払戻"));
+            var ow = el("div", "payout-others");
+            others.forEach(function (p) { ow.appendChild(payoutRow(p, isHitPayout(p))); });
+            box.appendChild(ow);
+          }
+        }
+
+        /* 精算（買い目があるレースのみ） */
+        if (settlement) {
+          box.appendChild(el("div", "result-sub", "この作戦の精算"));
+          if (settlement.hits && settlement.hits.length) {
+            box.appendChild(el("p", "settle-note", "的中：" + settlement.hits.join("、")));
+          } else {
+            box.appendChild(el("p", "settle-note", "的中した買い目はありませんでした。"));
+          }
+          if (settlement.hit_bets && settlement.hit_bets.length) {
+            settlement.hit_bets.forEach(function (h) {
+              var row = el("div", "settle-line");
+              var combo = h.combination || (h.nums ? h.nums.join("-") : "");
+              row.appendChild(el("span", "kind", betTypeLabel(h.bet_type) + (combo ? " " + combo : "")));
+              row.appendChild(el("span", "amt", h.payout != null ? "払戻 " + fmtYen(h.payout) : ""));
+              box.appendChild(row);
+            });
+          }
+          function settleRow(label, value, cls) {
+            if (value == null) return;
+            var row = el("div", "settle-line" + (cls ? " " + cls : ""));
+            row.appendChild(el("span", "kind", label));
+            row.appendChild(el("span", "amt", value));
+            box.appendChild(row);
+          }
+          if (settlement.stake != null) settleRow("購入", fmtYen(settlement.stake));
+          if (settlement.refund != null && Number(settlement.refund) > 0) settleRow("返還", fmtYen(settlement.refund));
+          if (settlement.payout != null) settleRow("払戻合計", fmtYen(settlement.payout), "total");
+          if (settlement.net != null) settleRow("収支", fmtSignedYen(settlement.net));
+          var rateText = fmtRate(settlement.recovery_rate);
+          if (rateText) settleRow("回収率", rateText);
+          if (settlement.axis_finish != null && settlement.axis_finish !== "") {
+            box.appendChild(el("p", "settle-note", "軸馬の着順：" + settlement.axis_finish + "着"));
+          }
+          if (settlement.form) {
+            box.appendChild(el("p", "settle-note", "買い目形式：" + settlement.form));
+          }
+        }
+        return box;
+      }
       function reasonBox(d) {
         if (!d.reason) return null;
         var box = el("div", "reason-box");
@@ -748,7 +1013,11 @@
         var head = el("div", "result-head");
         var metaText = fmtDateJP(selDate.value) + (race && raceCondText(race) ? "／" + raceCondText(race) : "");
         head.appendChild(el("div", "r-meta", metaText));
-        head.appendChild(el("div", "r-name", selTrack.value + selRace.value + "R" + (race && race.race_name ? " " + race.race_name : "")));
+        var nameEl = el("div", "r-name", selTrack.value + selRace.value + "R" + (race && race.race_name ? " " + race.race_name : ""));
+        if (indexHasResult() || (race && race.result)) {
+          nameEl.appendChild(el("span", "confirmed-badge", "【確定】"));
+        }
+        head.appendChild(nameEl);
         head.appendChild(el("span", "r-strategy", strategyDisplayName(strategy)));
         card.appendChild(head);
 
@@ -786,6 +1055,7 @@
         var idxStatus = indexStatus();
         if (idxStatus === "not_generated" || !race) {
           body.appendChild(noneBox("未生成", "このレースは出走馬データがそろっていないため、まだ予想を生成できていません。データが入ると自動で表示できるようになります。"));
+          var resG0 = resultBox(race, null); if (resG0) body.appendChild(resG0);
           finish(card, body);
           return;
         }
@@ -793,23 +1063,27 @@
         var d = race.strategies && race.strategies.densen14;
         if (!d) {
           body.appendChild(noneBox("未生成", "このレースは出走馬データがそろっていないため、まだ予想を生成できていません。データが入ると自動で表示できるようになります。"));
+          var resG1 = resultBox(race, null); if (resG1) body.appendChild(resG1);
           finish(card, body);
           return;
         }
 
         if (d.status === "unavailable") {
           body.appendChild(noneBox("データなし", "このレースは判定に必要なデータがそろっていないため、予想を表示できません。"));
+          var resU = resultBox(race, d); if (resU) body.appendChild(resU);
           finish(card, body);
           return;
         }
         if (d.status === "out_of_scope") {
           body.appendChild(noneBox("対象外", "このレースは電脳宙船1.4の対象外です" + (d.note ? "（" + d.note + "）" : "") + "。"));
+          var resO = resultBox(race, d); if (resO) body.appendChild(resO);
           finish(card, body);
           return;
         }
         if (d.status === "no_axis") {
           body.appendChild(noneBox("軸なし", d.comment || "条件に合う軸馬がいないため、このレースは軸なしです。"));
           var rb0 = reasonBox(d); if (rb0) body.appendChild(rb0);
+          var resN = resultBox(race, d); if (resN) body.appendChild(resN);
           finish(card, body);
           return;
         }
@@ -817,6 +1091,7 @@
           body.appendChild(noneBox("見送り", d.comment || "軸候補はいますが、今回は買いどころではないため見送ります。"));
           if (d.axis) body.appendChild(axisBox(d, "軸候補"));
           var rb1 = reasonBox(d); if (rb1) body.appendChild(rb1);
+          var resS = resultBox(race, d); if (resS) body.appendChild(resS);
           finish(card, body);
           return;
         }
@@ -843,6 +1118,7 @@
           }
         }
         body.appendChild(betBox(d));
+        var resB = resultBox(race, d); if (resB) body.appendChild(resB);
         var rb2 = reasonBox(d); if (rb2) body.appendChild(rb2);
         if (day && day.generated_at) {
           body.appendChild(el("p", "foot-note", "この日の予想の生成日時：" + day.generated_at + "／エンジン：" + (day.engine || "電脳宙船1.4")));
@@ -862,8 +1138,9 @@
         var iso = selDate.value;
         if (!iso) return;
         goBtn.disabled = true;
-        loadDay(iso).then(function () {
+        loadDay(iso).then(function (day) {
           goBtn.disabled = false;
+          updateRaceOptionLabels(day);
           refreshSummary();
           renderResult();
         });
@@ -881,14 +1158,17 @@
           selRace.disabled = false;
           goBtn.disabled = false;
 
-          var totalRaces = 0, totalBuy = 0;
+          var totalRaces = 0, totalBuy = 0, totalConfirmed = 0;
           json.dates.forEach(function (d) {
             if (d.counts) { totalRaces += d.counts.races || 0; totalBuy += d.counts.buy || 0; }
+            (d.venues || []).forEach(function (v) {
+              (v.races || []).forEach(function (r) { if (r.result) totalConfirmed++; });
+            });
           });
           dataStatus.innerHTML = "";
           dataStatus.appendChild(document.createTextNode("実データ読込済み："));
           dataStatus.appendChild(el("strong", null, dates.length + "日分・" + totalRaces + "レース"));
-          dataStatus.appendChild(document.createTextNode("（うち電脳宙船1.4で「買う」判定 " + totalBuy + "レース）。データ生成日時："));
+          dataStatus.appendChild(document.createTextNode("（うち電脳宙船1.4で「買う」判定 " + totalBuy + "レース" + (totalConfirmed ? "、結果確定 " + totalConfirmed + "レース" : "") + "）。データ生成日時："));
           dataStatus.appendChild(el("strong", null, json.generated_at || "—"));
           if (json.future_dates_with_cards && json.future_dates_with_cards.length) {
             dataStatus.appendChild(document.createTextNode("／未来日の出馬表あり：" + json.future_dates_with_cards.join("、")));

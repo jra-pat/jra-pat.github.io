@@ -1,7 +1,7 @@
 {
  "2026-12-02": {
   "date": "2026-12-02",
-  "generated_at": "2026-12-03 23:32:40 UTC+09:00",
+  "generated_at": "2026-12-03 23:49:28 UTC+09:00",
   "engine": "電脳宙船1.4（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -253,6 +253,213 @@
          "total": 12000
         },
         "comment": "好走したときの条件に戻ってきた。ここが狙い。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 9,
+         "name": "ルセルマンダムール",
+         "finish": 1,
+         "finish_text": "1"
+        },
+        {
+         "num": 8,
+         "name": "ローズプリンセス",
+         "finish": 2,
+         "finish_text": "2"
+        },
+        {
+         "num": 2,
+         "name": "ケンオーシャン",
+         "finish": 3,
+         "finish_text": "3"
+        },
+        {
+         "num": 6,
+         "name": "マルチライセンス",
+         "finish": 4,
+         "finish_text": "4"
+        },
+        {
+         "num": 5,
+         "name": "リアンフォール",
+         "finish": 5,
+         "finish_text": "5"
+        },
+        {
+         "num": 7,
+         "name": "アルマヴィーナス",
+         "finish": 6,
+         "finish_text": "6"
+        },
+        {
+         "num": 3,
+         "name": "デスタン",
+         "finish": 7,
+         "finish_text": "7"
+        },
+        {
+         "num": 1,
+         "name": "ニシノモリミチ",
+         "finish": 8,
+         "finish_text": "8"
+        },
+        {
+         "num": 4,
+         "name": "シャインベック",
+         "finish": 9,
+         "finish_text": "9"
+        },
+        {
+         "num": 10,
+         "name": "ワインダークシー",
+         "finish": 10,
+         "finish_text": "10"
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 2440,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 200,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 1580,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 580,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "8-9",
+         "nums": [
+          8,
+          9
+         ],
+         "payout": 27880,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "9-8",
+         "nums": [
+          9,
+          8
+         ],
+         "payout": 62830,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-8",
+         "nums": [
+          2,
+          8
+         ],
+         "payout": 3620,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-9",
+         "nums": [
+          2,
+          9
+         ],
+         "payout": 1440,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-9",
+         "nums": [
+          8,
+          9
+         ],
+         "payout": 3800,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-8-9",
+         "nums": [
+          2,
+          8,
+          9
+         ],
+         "payout": 44960,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "9-8-2",
+         "nums": [
+          9,
+          8,
+          2
+         ],
+         "payout": 439800,
+         "popularity": null
+        }
+       ],
+       "settlement": {
+        "form": "通常型",
+        "stake": 12000,
+        "refund": 0,
+        "payout": 6000,
+        "net": -6000,
+        "recovery_rate": 50.0,
+        "hits": [
+         "複勝"
+        ],
+        "hit_bets": [
+         {
+          "bet_type": "複勝",
+          "combination": "2",
+          "stake": 3000,
+          "payout": 6000,
+          "part": "main"
+         }
+        ],
+        "axis_finish": 3,
+        "notes": ""
        }
       }
      },

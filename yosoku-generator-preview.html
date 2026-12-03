@@ -580,10 +580,10 @@
       .paper-detail-head { font-size: 15px; font-weight: 900; color: var(--accent-deep); display: flex; align-items: center; gap: 8px; }
       .paper-table thead th.sys-col.selected { background: var(--accent); color: var(--accent-ink); box-shadow: inset 0 0 0 2px var(--accent-deep); }
       .paper-table thead tr.buy-row th.selected { background: var(--accent); box-shadow: inset 0 0 0 2px var(--accent-deep); }
-      .paper-table thead tr.select-row th { background: var(--bg-soft); padding: 4px 0; }
-      .paper-table thead tr.select-row th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
-      .paper-table thead tr.select-row th.selected { background: var(--accent); box-shadow: inset 0 0 0 2px var(--accent-deep); }
-      .paper-table thead tr.select-row th.selected .paper-check { accent-color: var(--accent-ink); }
+      .paper-table tfoot tr.select-row th { background: var(--bg-soft); padding: 4px 0; border-bottom: 0; border-top: 1.5px solid var(--line-strong); }
+      .paper-table tfoot tr.select-row th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
+      .paper-table tfoot tr.select-row th.selected { background: var(--accent); box-shadow: inset 0 0 0 2px var(--accent-deep); }
+      .paper-table tfoot tr.select-row th.selected .paper-check { accent-color: var(--accent-ink); }
       .paper-check { width: 19px; height: 19px; min-height: 0; margin: 0; accent-color: var(--accent); cursor: pointer; vertical-align: middle; }
       .paper-table thead tr.roi-row th { background: var(--bg-soft); padding: 3px 0 4px; }
       .paper-table thead tr.roi-row th.roi-cell { width: 24px; min-width: 24px; max-width: 24px; font-size: 10px; }
@@ -3251,27 +3251,6 @@
           wrap.scrollLeft = paperScrollLeft;
           return;
         }
-        /* 一番上の選択行：チェックボックスで、詳細と予想を見るシステムを選ぶ */
-        var trSel = document.createElement("tr");
-        trSel.className = "select-row";
-        trSel.appendChild(el("th", "horse-col", "選択"));
-        jockeyHeadCell(trSel, 5);
-        cols.forEach(function (col) {
-          var isSelS = paperSelectedKey === col.key;
-          var thS = el("th", "sys-check" + (col.hasBuy ? " buy-head" : "") + (isSelS ? " selected" : ""));
-          var cb = document.createElement("input");
-          cb.type = "checkbox";
-          cb.className = "paper-check";
-          cb.checked = isSelS;
-          cb.setAttribute("aria-label", col.full + "の詳細と予想を表示");
-          (function (k) {
-            cb.addEventListener("click", function (ev) { ev.preventDefault(); selectPaperColumn(k); });
-          })(col.key);
-          thS.appendChild(cb);
-          trSel.appendChild(thS);
-        });
-        pastHeadCells(trSel, 5);
-        thead.appendChild(trSel);
         var tr1 = document.createElement("tr");
         tr1.appendChild(el("th", "horse-col", "馬番・馬名"));
         cols.forEach(function (col) {
@@ -3346,6 +3325,29 @@
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
+        /* 一番下の選択行：馬の行が全部終わった後に置き、チェックボックスで詳細と予想を見るシステムを選ぶ */
+        var tfoot = document.createElement("tfoot");
+        var trSel = document.createElement("tr");
+        trSel.className = "select-row";
+        trSel.appendChild(el("th", "horse-col", "選択"));
+        jockeyHeadCell(trSel, 1);
+        cols.forEach(function (col) {
+          var isSelS = paperSelectedKey === col.key;
+          var thS = el("th", "sys-check" + (col.hasBuy ? " buy-head" : "") + (isSelS ? " selected" : ""));
+          var cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.className = "paper-check";
+          cb.checked = isSelS;
+          cb.setAttribute("aria-label", col.full + "の詳細と予想を表示");
+          (function (k) {
+            cb.addEventListener("click", function (ev) { ev.preventDefault(); selectPaperColumn(k); });
+          })(col.key);
+          thS.appendChild(cb);
+          trSel.appendChild(thS);
+        });
+        pastHeadCells(trSel, 1);
+        tfoot.appendChild(trSel);
+        table.appendChild(tfoot);
         wrap.appendChild(table);
         body.appendChild(wrap);
         /* スマホでもカード形式には組み替えず、この表の形のまま表示する */
@@ -3396,11 +3398,11 @@
         var stillThere = false;
         cols.forEach(function (c) { if (c.key === paperSelectedKey) stillThere = true; });
         if (!paperSelectedKey || !stillThere) {
-          paperDetailSlot.appendChild(el("div", "paper-select-hint", "上の表の選択行で、見たいシステムにチェックを入れると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
+          paperDetailSlot.appendChild(el("div", "paper-select-hint", "表の一番下の選択行で、見たいシステムにチェックを入れると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
           return;
         }
         if (sel.closed) {
-          paperDetailSlot.appendChild(el("div", "paper-select-hint", "上の表の選択行で、見たいシステムにチェックを入れると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
+          paperDetailSlot.appendChild(el("div", "paper-select-hint", "表の一番下の選択行で、見たいシステムにチェックを入れると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
           return;
         }
         var labels = paperColumnLabels(paperSelectedKey);

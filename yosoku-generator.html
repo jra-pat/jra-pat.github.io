@@ -729,8 +729,23 @@
         { slug: "m27", display_name: "Mの法則27版1.0（強判定のみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "強判定のみ", form: "単複のみ", region: "central", roi: 104.6, n: 138, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27.html" },
         { slug: "m27-nar", display_name: "Mの法則27版1.0・地方版（強判定のみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "強判定のみ", form: "単複のみ", region: "local", roi: 29.2, n: 12, tier: "参考", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27-nar.html" },
         { slug: "mmogura7", display_name: "復刻電脳Mモグラ7.0", family_id: "mmogura", display_family_name: "電脳Mモグラ", variant_label: "7.0", form: "単複のみ", region: "central", roi: 80.9, n: 540, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-mmogura7.html" },
-        { slug: "mmogura7-nar", display_name: "復刻電脳Mモグラ7.0・地方版", family_id: "mmogura", display_family_name: "電脳Mモグラ", variant_label: "7.0", form: "単複のみ", region: "local", roi: 87.4, n: 269, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-mmogura7-nar.html" }
+        { slug: "mmogura7-nar", display_name: "復刻電脳Mモグラ7.0・地方版", family_id: "mmogura", display_family_name: "電脳Mモグラ", variant_label: "7.0", form: "単複のみ", region: "local", roi: 87.4, n: 269, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-mmogura7-nar.html" },
+        { slug: "shusei", display_name: "集大成予想1.0", family_id: "shusei", display_family_name: "集大成予想", variant_label: "1.0（バックテスト）", form: "単複のみ", region: "central", roi: 89.2, n: 795, tier: null, stage: 3, strategy_page: "https://jra-pat.github.io/strategy-shusei.html" },
+        { slug: "shusei", display_name: "集大成予想1.0", family_id: "shusei", display_family_name: "集大成予想", variant_label: "1.0（バックテスト）", form: "単複のみ", region: "local", roi: 62.4, n: 92, tier: null, stage: 3, strategy_page: "https://jra-pat.github.io/strategy-shusei.html" }
       ];
+      /* 集大成予想のバックテスト値（strategies.json の行に値が入っていない場合の保険）。
+         本来の値は strategies.json が正で、値が入っていればそちらを優先する */
+      var SHUSEI_BT_FALLBACK = { central: { roi: 89.2, n: 795 }, local: { roi: 62.4, n: 92 } };
+      function applyShuseiBtFallback(rows) {
+        if (!rows) return;
+        rows.forEach(function (r) {
+          if (!isShuseiRow(r)) return;
+          var fb = SHUSEI_BT_FALLBACK[r.region];
+          if (!fb) return;
+          if (r.roi == null) r.roi = fb.roi;
+          if (r.n == null) r.n = fb.n;
+        });
+      }
       var SHUSEI_PAGE = "https://jra-pat.github.io/strategy-shusei.html";
 
       var metaRows = null;          // strategies.json の行（読めなければ FALLBACK_ROWS）
@@ -831,18 +846,20 @@
       function buildFamilies(rows) {
         var map = {}, order = [];
         rows.forEach(function (r) {
-          /* 集大成予想は strategies.json に行を持っても通常ファミリーとして並べない。
-             従来どおり末尾の専用エントリー（専用ページへのリンク・買い目マスクなし）で扱い、重複させない */
-          if (isShuseiRow(r)) return;
-          if (!map[r.family_id]) {
-            map[r.family_id] = { id: r.family_id, name: r.display_family_name || r.family_name || r.family_id, rows: [] };
-            order.push(r.family_id);
+          /* 集大成予想も strategies.json の行を通常の作戦と同じように使う
+             （回収率パネルも他の作戦と同じ作法で出す）。並びだけは従来どおり一番下に置く */
+          var fid = isShuseiRow(r) ? "shusei" : r.family_id;
+          if (!map[fid]) {
+            map[fid] = { id: fid, name: r.display_family_name || r.family_name || fid, rows: [] };
+            if (fid === "shusei") map[fid].shusei = true;
+            order.push(fid);
           }
-          map[r.family_id].rows.push(r);
+          map[fid].rows.push(r);
         });
-        families = order.map(function (fid) { return map[fid]; });
-        /* 集大成予想は全ファミリーの後（リストの一番下） */
-        families.push({ id: "shusei", name: "集大成予想", rows: [], shusei: true });
+        families = order.filter(function (fid) { return fid !== "shusei"; }).map(function (fid) { return map[fid]; });
+        /* 集大成予想は全ファミリーの後（リストの一番下）。データに行が無い場合も位置は保つ */
+        if (map["shusei"]) families.push(map["shusei"]);
+        else families.push({ id: "shusei", name: "集大成予想", rows: [], shusei: true });
       }
       /* 版（variant_label）のキー。無い行は「標準」として扱う */
       function versionKeyOf(r) { return (r.variant_label != null && r.variant_label !== "") ? String(r.variant_label) : "標準"; }
@@ -908,7 +925,6 @@
           sel.slug = null;
         }
         var fam = familyById(sel.familyId);
-        if (fam.shusei) { sel.version = null; sel.slug = null; return; }
         var mregion = metaRegion();
         var vers = familyVersions(fam, mregion);
         if (!sel.version || vers.indexOf(sel.version) < 0) {
@@ -930,7 +946,7 @@
         if (sel.closed) return null;
         ensureSelection();
         var fam = familyById(sel.familyId);
-        if (!fam || fam.shusei || !sel.slug) return null;
+        if (!fam || !sel.slug) return null;
         var rows = familyRowsForRegion(fam, metaRegion());
         for (var i = 0; i < rows.length; i++) if (rows[i].slug === sel.slug) return rows[i];
         return rows[0] || null;
@@ -1685,17 +1701,19 @@
         btInfo.innerHTML = "";
         var title = el("p", "bt-title");
         title.appendChild(iconEl("chart"));
-        if (isShuseiSelected()) {
-          title.appendChild(document.createTextNode("集大成予想1.0について"));
+        var row = selectedRow();
+        if (!row) {
+          /* 集大成予想の行がデータに無いときだけ、作戦ページへのリンクのみ出す
+             （行があるときは下の通常パネルで、他の作戦と同じ作法で表示する） */
+          title.appendChild(document.createTextNode("バックテスト情報"));
           btInfo.appendChild(title);
-          btInfo.appendChild(el("p", "bt-nopage", "複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
-          var linkS = el("a", "bt-link", "作戦ページ（集大成予想）↗");
-          linkS.href = SHUSEI_PAGE; linkS.target = "_blank"; linkS.rel = "noopener noreferrer";
-          btInfo.appendChild(linkS);
+          if (isShuseiSelected()) {
+            var linkS = el("a", "bt-link", "作戦ページ（集大成予想）↗");
+            linkS.href = SHUSEI_PAGE; linkS.target = "_blank"; linkS.rel = "noopener noreferrer";
+            btInfo.appendChild(linkS);
+          }
           return;
         }
-        var row = selectedRow();
-        if (!row) { btInfo.appendChild(title); return; }
         title.appendChild(document.createTextNode("バックテスト情報（" + (row.region === "local" ? "地方版" : "中央版") + "）"));
         btInfo.appendChild(title);
 
@@ -2559,15 +2577,6 @@
 
         (function () {
           var strip = el("div", "result-bt");
-          if (shuseiSel) {
-            strip.appendChild(document.createTextNode("集大成予想1.0は複数の作戦を優先順位で組み合わせた予想です。"));
-            strip.appendChild(document.createTextNode("　"));
-            var aS = el("a", null, "作戦ページ（集大成予想）↗");
-            aS.href = SHUSEI_PAGE; aS.target = "_blank"; aS.rel = "noopener noreferrer";
-            strip.appendChild(aS);
-            body.appendChild(strip);
-            return;
-          }
           if (!row) return;
           strip.appendChild(document.createTextNode("バックテスト回収率 "));
           strip.appendChild(el("strong", null, fmtRoi(roiVal(row))));
@@ -2973,6 +2982,7 @@
           var keepFamily = sel.familyId, keepVersion = sel.version, keepSlug = sel.slug;
           metaRows = json.strategies;
           metaDataAsOf = json.data_as_of || null;
+          applyShuseiBtFallback(metaRows);
           buildFamilies(metaRows);
           if (keepFamily && familyById(keepFamily)) {
             sel.familyId = keepFamily;

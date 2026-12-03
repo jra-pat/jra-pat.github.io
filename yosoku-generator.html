@@ -181,6 +181,9 @@
       }
       .race-summary strong { font-size: 19px; font-weight: 900; }
       .race-summary .cond { color: var(--ink-2); font-weight: 600; }
+      .publish-note { margin: 8px 2px 0; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; font-weight: 600; }
+      .predicted-at { display: flex; align-items: center; gap: 6px; margin: 0 0 12px; font-size: 12.5px; font-weight: 700; color: var(--ink-3); line-height: 1.6; }
+      .predicted-at .ic { width: 15px; height: 15px; color: var(--ink-3); flex: none; }
       .status-badge {
         display: inline-flex; align-items: center; gap: 5px;
         font-size: 12.5px; font-weight: 800; border-radius: 999px; padding: 4px 13px;
@@ -638,6 +641,7 @@
           </div>
         </div>
         <div class="race-summary" id="race-summary" aria-live="polite"></div>
+        <p class="publish-note">予想はレース前日20時頃に一括で公開予定です。システムの稼働状況により、公開が前後する場合があります。</p>
       </section>
 
       <!-- STEP 2 -->
@@ -963,6 +967,7 @@
       var ICONS = {
         target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>',
         calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+        clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
         pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>',
         flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4.5c4-2 7 2 14 0v9c-7 2-10-2-14 0"/></svg>',
         chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6M11 20V5M17 20v-9"/><path d="M3 20h18"/></svg>',
@@ -1004,6 +1009,33 @@
           if (m[5] && m[5] !== "00") out += Number(m[5]) + "分";
         }
         return out;
+      }
+      /* 予想日時を「○月○日 ○時○分」の形にする（分は常に2桁で示す） */
+      function fmtPredictedAt(s) {
+        if (!s) return null;
+        var m = String(s).match(/(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?:[T ](\d{1,2}):(\d{2}))?/);
+        if (!m) {
+          var dt = new Date(s);
+          if (isNaN(dt.getTime())) return null;
+          return (dt.getMonth() + 1) + "月" + dt.getDate() + "日 " + dt.getHours() + "時" + ("0" + dt.getMinutes()).slice(-2) + "分";
+        }
+        var out = Number(m[2]) + "月" + Number(m[3]) + "日";
+        if (m[4] != null) {
+          out += " " + Number(m[4]) + "時" + ("0" + Number(m[5] || 0)).slice(-2) + "分";
+        }
+        return out;
+      }
+      /* 予想カード用の「予想日時」行。レコードの predicted_at を優先し、
+         無ければ日別データの generated_at で代用する。どちらも無ければ表示しない（null） */
+      function predictedAtEl(record, day) {
+        var raw = (record && record.predicted_at) || (day && day.generated_at) || null;
+        if (!raw) return null;
+        var label = fmtPredictedAt(raw);
+        if (!label) return null;
+        var p = el("p", "predicted-at");
+        p.appendChild(iconEl("clock"));
+        p.appendChild(document.createTextNode("予想日時：" + label));
+        return p;
       }
       function fmtShortDate(iso) {
         var p = String(iso).split("-");
@@ -2486,12 +2518,13 @@
           if (!sd) {
             var pubSh = publishScheduleLabel(selDate.value);
             body.appendChild(noneBox(pubSh || "まもなく公開予定", pubSh
-              ? "集大成予想1.0の予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。公開されると、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"
+              ? "集大成予想1.0の予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。システムの稼働状況により、公開が前後する場合があります。公開されると、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"
               : "集大成予想1.0の予想はまだ公開されていません。公開されると、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"));
             var resSh0 = resultBox(race, null); if (resSh0) body.appendChild(resSh0);
             finish(card, body);
             return;
           }
+          var predSh = predictedAtEl(sd, day); if (predSh) body.appendChild(predSh);
           if (sd.status === "unavailable") {
             body.appendChild(noneBox("表示できません", "このレースは判定に必要な情報がそろっていないため、予想を表示できません。"));
             var resShU = resultBox(race, sd); if (resShU) body.appendChild(resShU);
@@ -2552,7 +2585,7 @@
         if (!dayKey) {
           var pubP = publishScheduleLabel(selDate.value);
           body.appendChild(noneBox(pubP || "準備中", pubP
-            ? currentDisplayName() + "の予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。公開されると、ここに軸馬と買い目が表示されます。バックテストの回収率は上のパネルで確認できます。"
+            ? currentDisplayName() + "の予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。システムの稼働状況により、公開が前後する場合があります。公開されると、ここに軸馬と買い目が表示されます。バックテストの回収率は上のパネルで確認できます。"
             : currentDisplayName() + "の予想はまだ公開されていません。バックテストの回収率は上のパネルで確認できます。"));
           var resP = resultBox(race, null); if (resP) body.appendChild(resP);
           finish(card, body);
@@ -2563,7 +2596,7 @@
         if (idxStatus === "not_generated" || !race) {
           var pubG0 = publishScheduleLabel(selDate.value);
           body.appendChild(noneBox(pubG0 || "まもなく公開予定", pubG0
-            ? "このレースの予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。公開されると、ここに軸馬と買い目が表示されます。"
+            ? "このレースの予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。システムの稼働状況により、公開が前後する場合があります。公開されると、ここに軸馬と買い目が表示されます。"
             : "このレースの予想はまだ公開されていません。公開されると、ここに軸馬と買い目が表示されます。"));
           var resG0 = resultBox(race, null); if (resG0) body.appendChild(resG0);
           finish(card, body);
@@ -2574,13 +2607,14 @@
         if (!d) {
           var pubG1 = publishScheduleLabel(selDate.value);
           body.appendChild(noneBox(pubG1 || "まもなく公開予定", pubG1
-            ? "このレースの" + currentDisplayName() + "の予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。公開されると、ここに軸馬と買い目が表示されます。"
+            ? "このレースの" + currentDisplayName() + "の予想はまだ公開されていません。予想は最終予想が出そろってから、レース前日20時頃に一括で公開されます。システムの稼働状況により、公開が前後する場合があります。公開されると、ここに軸馬と買い目が表示されます。"
             : "このレースの" + currentDisplayName() + "の予想はまだ公開されていません。公開されると、ここに軸馬と買い目が表示されます。"));
           var resG1 = resultBox(race, null); if (resG1) body.appendChild(resG1);
           finish(card, body);
           return;
         }
 
+        var predD = predictedAtEl(d, day); if (predD) body.appendChild(predD);
         if (d.status === "unavailable") {
           body.appendChild(noneBox("表示できません", "このレースは判定に必要な情報がそろっていないため、予想を表示できません。"));
           var resU = resultBox(race, d); if (resU) body.appendChild(resU);

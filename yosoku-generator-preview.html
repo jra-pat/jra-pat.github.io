@@ -57,6 +57,9 @@
         --hit-line: #b07d10;
         --buy-bg: #b07d10;
         --buy-ink: #ffffff;
+        --paper-buy-bg: #fff0b3;
+        --paper-buy-head-bg: #ffe27a;
+        --paper-buy-line: #d9a400;
       }
       @media (prefers-color-scheme: dark) {
         :root {
@@ -103,6 +106,9 @@
           --hit-line: #e3b94e;
           --buy-bg: #e3b94e;
           --buy-ink: #1a1400;
+          --paper-buy-bg: #4a3d0d;
+          --paper-buy-head-bg: #5f4d10;
+          --paper-buy-line: #e3b94e;
         }
       }
       * { box-sizing: border-box; }
@@ -586,6 +592,7 @@
       .paper-legend .pl-item { display: inline-flex; align-items: center; gap: 5px; }
       .paper-legend .pl-mark { font-size: 16px; font-weight: 900; color: var(--ink); line-height: 1; }
       .paper-legend .pl-buy { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: var(--buy-bg); color: var(--buy-ink); font-size: 11.5px; font-weight: 900; flex: none; }
+      .paper-legend .pl-buy-col { display: inline-block; width: 22px; height: 18px; border-radius: 4px; background: var(--paper-buy-bg); border: 1.5px solid var(--paper-buy-line); flex: none; vertical-align: middle; }
       .paper-note { margin: 0 0 12px; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; font-weight: 600; }
       .paper-table-wrap { overflow-x: auto; max-width: 100%; border: 1.5px solid var(--line-strong); border-radius: 8px; -webkit-overflow-scrolling: touch; background: var(--panel); }
       /* 紙の競馬新聞のような表：行＝馬、列＝予想システム1つにつき1列。
@@ -597,9 +604,9 @@
       .paper-table thead th { background: var(--bg-soft); color: var(--ink); font-weight: 900; }
       .paper-table thead th.sys-col { width: 24px; min-width: 24px; max-width: 24px; padding: 6px 0 4px; }
       .paper-table thead th.sys-col .vert { writing-mode: vertical-rl; text-orientation: mixed; font-size: 11px; letter-spacing: 0; line-height: 1.2; max-height: 118px; white-space: nowrap; display: inline-block; overflow: hidden; }
-      .paper-table thead th.buy-head { background: var(--hit-bg); }
+      .paper-table thead th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
       .paper-table thead tr.buy-row th { background: var(--bg-soft); padding: 2px 0 4px; height: 24px; }
-      .paper-table thead tr.buy-row th.buy-head { background: var(--hit-bg); }
+      .paper-table thead tr.buy-row th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
       .paper-buy-dot { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: var(--buy-bg); color: var(--buy-ink); font-size: 10.5px; font-weight: 900; line-height: 1; }
       .paper-table th.horse-col, .paper-table td.horse-col {
         position: sticky; left: 0; z-index: 1; text-align: left; width: 118px; min-width: 118px; max-width: 132px;
@@ -610,9 +617,10 @@
       .paper-table .p-horse .umaban { flex: none; font-size: 11px; padding: 1px 5px; border-radius: 5px; }
       .paper-table .p-horse-name { font-weight: 800; font-size: 12.5px; line-height: 1.3; word-break: break-all; }
       .paper-table td.mark-cell { width: 24px; min-width: 24px; max-width: 24px; padding: 3px 0; font-size: 16px; font-weight: 900; line-height: 1.25; color: var(--ink); }
-      .paper-table td.mark-cell.buy-col { background: var(--hit-bg); }
+      .paper-table td.mark-cell.buy-col { background: var(--paper-buy-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
+      .paper-table tbody tr:last-child td.mark-cell.buy-col { box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line), inset 0 -1px 0 var(--paper-buy-line); }
       .paper-table td.mark-cell.mark-axis { color: var(--accent-deep); }
-      @media (prefers-color-scheme: dark) { .paper-table td.mark-cell.mark-axis { color: var(--accent); } .paper-table td.mark-cell.buy-col, .paper-table thead th.buy-head, .paper-table thead tr.buy-row th.buy-head { background: var(--hit-bg); } }
+      @media (prefers-color-scheme: dark) { .paper-table td.mark-cell.mark-axis { color: var(--accent); } }
       .paper-empty { border: 2px dashed var(--line-strong); border-radius: 16px; padding: 34px 18px; text-align: center; color: var(--ink-3); font-size: 14.5px; background: var(--panel); line-height: 1.8; }
       .paper-empty .pe-title { font-size: 20px; font-weight: 900; color: var(--ink); margin-bottom: 6px; }
       /* スマホでもカード形式には組み替えず、新聞の表の形を保つ。
@@ -2686,8 +2694,10 @@
         return false;
       }
       /* ============ 競馬新聞モード ============ */
-      /* 通常表示（選んだ1システムの予想）と、競馬新聞モード（全システムの印の一覧表）を切り替える。
-         新聞モードは選択中の作戦に依存しないため、作戦を閉じた状態でも表示できる */
+      /* 通常表示（選んだ1システムの予想）と、競馬新聞モード（印のあるシステムだけの印一覧表）を切り替える。
+         新聞モードは選択中の作戦に依存しないため、作戦を閉じた状態でも表示できる。
+         列は、そのレースで印が1つでも付いたシステムだけを並べ、買い目あり（status=buy）の列は
+         ヘッダーから各行まで列全体の背景色を変えて分かるようにする */
       var viewMode = "normal";
       function setViewMode(mode) {
         viewMode = mode === "paper" ? "paper" : "normal";
@@ -2736,6 +2746,27 @@
         if (m) return Number(m[1]) * 10 + (m[2] === "big" ? 1 : (m[2] === "full" ? 2 : 0));
         return 5000;
       }
+      function paperHasAnyMark(col) {
+        if (!col || !col.data) return false;
+        var d = col.data;
+        if (d.marks && d.marks.length) {
+          for (var mi = 0; mi < d.marks.length; mi++) {
+            if (d.marks[mi] && d.marks[mi].num != null) return true;
+          }
+        }
+        if (d.axis && d.axis.num != null) return true;
+        if (d.axis2 && d.axis2.num != null) return true;
+        if (d.honsen) {
+          if (d.honsen.pair && d.honsen.pair.length) return true;
+          if (d.honsen.third && d.honsen.third.num != null) return true;
+        }
+        if (d.partners && d.partners.length) return true;
+        /* 買い目に含まれる馬は●として表示されるため、それも印ありとして扱う */
+        for (var n = 1; n <= 28; n++) {
+          if (paperMarkFor(col, n)) return true;
+        }
+        return false;
+      }
       function paperColumns(race) {
         if (!race || !race.strategies) return [];
         return Object.keys(race.strategies).filter(function (k) {
@@ -2749,6 +2780,9 @@
           var labels = paperColumnLabels(k);
           var hasBuy = d.status ? d.status === "buy" : (statusForKey(k) === "buy");
           return { key: k, data: d, full: labels.full, short: labels.short, hasBuy: hasBuy, status: d.status || statusForKey(k) };
+        }).filter(function (col) {
+          /* 印が1つも付いていないシステムは列に出さない */
+          return paperHasAnyMark(col);
         });
       }
       /* そのシステムがその馬に付けた印。
@@ -2825,11 +2859,12 @@
           legend.appendChild(item);
         });
         var buyItem = el("span", "pl-item");
+        buyItem.appendChild(el("span", "pl-buy-col"));
         buyItem.appendChild(el("span", "pl-buy", "買"));
-        buyItem.appendChild(document.createTextNode("買い目ありのシステム（列）"));
+        buyItem.appendChild(document.createTextNode("買い目ありのシステム（列の背景色が変わります）"));
         legend.appendChild(buyItem);
         var shItem = el("span", "pl-item");
-        shItem.appendChild(document.createTextNode("集大成予想は元の印（◎○▲△☆など）をそのまま表示。空白は印なし"));
+        shItem.appendChild(document.createTextNode("印のあるシステムだけを表示。集大成予想は元の印（◎○▲△☆など）をそのまま表示。空白はその馬への印なし"));
         legend.appendChild(shItem);
         return legend;
       }
@@ -2844,7 +2879,7 @@
         if (!selTrack.value || !selRace.value) {
           var emptyU = el("div", "paper-empty");
           emptyU.appendChild(el("div", "pe-title", "競馬場とレースを選んでください"));
-          emptyU.appendChild(el("p", null, "レースを選ぶと、そのレースについて全予想システムの印を一覧で見られます。"));
+          emptyU.appendChild(el("p", null, "レースを選ぶと、そのレースで印の付いた予想システムの印を一覧で見られます。"));
           paperSlot.appendChild(emptyU);
           return;
         }
@@ -2854,7 +2889,7 @@
           emptyP.appendChild(el("div", "pe-title", pubE || "競馬新聞はまだありません"));
           emptyP.appendChild(el("p", null, !day
             ? "この日の出馬表を読み込んでいます。読み込みが終わると、そのレースの競馬新聞が表示されます。"
-            : "このレースの予想はまだ公開されていません。公開されると、全予想システムの印を一覧で見られます。"));
+            : "このレースの予想はまだ公開されていません。公開されると、印のある予想システムの印を一覧で見られます。"));
           paperSlot.appendChild(emptyP);
           return;
         }
@@ -2868,24 +2903,25 @@
         var nameEl = el("div", "r-name", selTrack.value + selRace.value + "R" + (race.race_name ? " " + race.race_name : ""));
         if (indexHasResult() || race.result) nameEl.appendChild(confirmedBadgeEl("confirmed-badge"));
         head.appendChild(nameEl);
-        var modeTag = el("span", "paper-mode-tag", "競馬新聞モード：全予想システムの印");
+        var modeTag = el("span", "paper-mode-tag", "競馬新聞モード：印のあるシステムのみ");
         head.appendChild(modeTag);
         card.appendChild(head);
         var body = el("div", "paper-body");
         if (!cols.length) {
-          body.appendChild(el("p", "paper-note", "このレースには、まだ表示できる予想システムの印がありません。"));
+          body.appendChild(paperLegendEl());
+          body.appendChild(el("p", "paper-note", "このレースには、印の付いた予想システムがありません。印が付いたシステムだけがここに並びます。"));
           card.appendChild(body);
           paperSlot.appendChild(card);
           return;
         }
         body.appendChild(paperLegendEl());
         var buyCount = cols.filter(function (c) { return c.hasBuy; }).length;
-        body.appendChild(el("p", "paper-note", "このレースで買い目があるシステムは " + buyCount + " / " + cols.length + " です（金色の「買」が付いた列）。馬名は、印・買い目・結果に現れた馬について表示します。"));
+        body.appendChild(el("p", "paper-note", "印のあるシステム " + cols.length + " 件を表示しています。そのうち買い目があるシステムは " + buyCount + " 件で、列の背景色を変えて表示しています。馬名は、印・買い目・結果に現れた馬について表示します。"));
         var horses = paperHorses(race, cols);
         /* 表（広い画面） */
         var wrap = el("div", "paper-table-wrap");
         var table = el("table", "paper-table");
-        table.setAttribute("aria-label", "競馬新聞：全予想システムの印一覧");
+        table.setAttribute("aria-label", "競馬新聞：印のある予想システムの印一覧（買い目ありは列の背景色が変わります）");
         var thead = document.createElement("thead");
         var tr1 = document.createElement("tr");
         var thHorse = el("th", "horse-col", "馬番・馬名");

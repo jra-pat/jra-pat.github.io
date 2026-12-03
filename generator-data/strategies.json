@@ -1,0 +1,2568 @@
+{
+ "generated_at": "2026-12-04T00:13:35+09:00",
+ "data_as_of": "2026-12-03",
+ "data_latest_month": "2026-11",
+ "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。",
+ "roi_bands": [
+  "100%以上",
+  "85〜100%",
+  "85%未満"
+ ],
+ "row_count": 128,
+ "strategies": [
+  {
+   "name": "E：昇級惨敗の次走",
+   "slug": "angle-e",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 146.2,
+   "n": 68,
+   "class85": "A",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    90.1,
+    211.0
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-angle-e.html"
+  },
+  {
+   "name": "人生苦楽2.0",
+   "slug": "jinsei20",
+   "region": "central",
+   "region_label": "中央",
+   "group": "人生苦楽系",
+   "form": "単複のみ",
+   "roi": 118.6,
+   "n": 1348,
+   "class85": "A",
+   "tier": "本評価",
+   "label85": "A",
+   "ci95": [
+    94.6,
+    143.4
+   ],
+   "roi_band": "100%以上",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-jinsei20.html"
+  },
+  {
+   "name": "人生苦楽・番手型",
+   "slug": "jinsei-bante",
+   "region": "central",
+   "region_label": "中央",
+   "group": "人生苦楽系",
+   "form": "単複のみ",
+   "roi": 143.2,
+   "n": 36,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    42.0,
+    274.4
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-jinsei-bante.html"
+  },
+  {
+   "name": "人生苦楽・中距離型",
+   "slug": "jinsei-chukyori",
+   "region": "central",
+   "region_label": "中央",
+   "group": "人生苦楽系",
+   "form": "単複のみ",
+   "roi": 149.9,
+   "n": 727,
+   "class85": "A",
+   "tier": "本評価",
+   "label85": "A",
+   "ci95": [
+    110.6,
+    193.5
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-jinsei-chukyori.html"
+  },
+  {
+   "name": "花の山1.2",
+   "slug": "hananoyama12",
+   "region": "central",
+   "region_label": "中央",
+   "group": "花の山系",
+   "form": "単複のみ",
+   "roi": 106.6,
+   "n": 4279,
+   "class85": "A",
+   "tier": "本評価",
+   "label85": "A",
+   "ci95": [
+    93.6,
+    121.5
+   ],
+   "roi_band": "100%以上",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama12.html"
+  },
+  {
+   "name": "Mの法則27版1.0（強判定のみ）",
+   "slug": "m27",
+   "region": "central",
+   "region_label": "中央",
+   "group": "Mの法則系",
+   "form": "単複のみ",
+   "roi": 104.6,
+   "n": 138,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    48.7,
+    164.7
+   ],
+   "roi_band": "100%以上",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-m27.html"
+  },
+  {
+   "name": "人気より実力・改",
+   "slug": "cmp-a",
+   "region": "central",
+   "region_label": "中央",
+   "group": "人気より実力系",
+   "form": "単複のみ",
+   "roi": 83.3,
+   "n": 3969,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    77.6,
+    89.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-cmp-a.html"
+  },
+  {
+   "name": "実力馬・休養明け",
+   "slug": "wasure2",
+   "region": "central",
+   "region_label": "中央",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 84.8,
+   "n": 339,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    66.9,
+    102.3
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-wasure2.html"
+  },
+  {
+   "name": "人気より実力（強サイン）",
+   "slug": "cmp-b",
+   "region": "central",
+   "region_label": "中央",
+   "group": "人気より実力系",
+   "form": "単複のみ",
+   "roi": 80.4,
+   "n": 3198,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    74.3,
+    86.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-cmp-b.html"
+  },
+  {
+   "name": "C：鞍上強化",
+   "slug": "angle-c",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 93.0,
+   "n": 592,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    79.4,
+    107.7
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-angle-c.html"
+  },
+  {
+   "name": "鞍上強化・立て直し",
+   "slug": "anglec-interval",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 106.2,
+   "n": 221,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    81.8,
+    133.2
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-anglec-interval.html"
+  },
+  {
+   "name": "花の山1.1（3勝以上・全数検証）",
+   "slug": "hananoyama11-3win",
+   "region": "central",
+   "region_label": "中央",
+   "group": "花の山系",
+   "form": "単複のみ",
+   "roi": 95.0,
+   "n": 3965,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    81.7,
+    110.2
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama11-3win.html"
+  },
+  {
+   "name": "忘れられた実力馬",
+   "slug": "wasure1",
+   "region": "central",
+   "region_label": "中央",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 83.4,
+   "n": 937,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    71.4,
+    95.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-wasure1.html"
+  },
+  {
+   "name": "花の山1.1（メイン級・全期間）",
+   "slug": "hananoyama11-main",
+   "region": "central",
+   "region_label": "中央",
+   "group": "花の山系",
+   "form": "単複のみ",
+   "roi": 92.9,
+   "n": 2095,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    73.0,
+    114.9
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama11-main.html"
+  },
+  {
+   "name": "作戦A-E合算",
+   "slug": "angles",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 86.7,
+   "n": 1126,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    77.2,
+    96.8
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-angles.html"
+  },
+  {
+   "name": "花の山1.1（未勝利・2勝除外・全数検証）",
+   "slug": "hananoyama11-ex",
+   "region": "central",
+   "region_label": "中央",
+   "group": "花の山系",
+   "form": "単複のみ",
+   "roi": 86.8,
+   "n": 11727,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    79.7,
+    94.8
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama11-ex.html"
+  },
+  {
+   "name": "復刻電脳Mモグラ7.0",
+   "slug": "mmogura7",
+   "region": "central",
+   "region_label": "中央",
+   "group": "Mモグラ系",
+   "form": "単複のみ",
+   "roi": 80.9,
+   "n": 540,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    69.8,
+    90.4
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-mmogura7.html"
+  },
+  {
+   "name": "復刻電脳Mモグラ7.1",
+   "slug": "mmogura71",
+   "region": "central",
+   "region_label": "中央",
+   "group": "Mモグラ系",
+   "form": "単複のみ",
+   "roi": 94.7,
+   "n": 515,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    84.0,
+    105.9
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-mmogura71.html"
+  },
+  {
+   "name": "復刻電脳Mモグラ7.1（exclude・参考）",
+   "slug": "mmogura71-ex",
+   "region": "central",
+   "region_label": "中央",
+   "group": "Mモグラ系",
+   "form": "単複のみ",
+   "roi": 95.9,
+   "n": 342,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    82.0,
+    109.7
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-mmogura71-ex.html"
+  },
+  {
+   "name": "花の山1.1（全レース・全数検証）",
+   "slug": "hananoyama11-all",
+   "region": "central",
+   "region_label": "中央",
+   "group": "花の山系",
+   "form": "単複のみ",
+   "roi": 84.9,
+   "n": 18614,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    79.3,
+    91.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama11-all.html"
+  },
+  {
+   "name": "実力馬・範囲拡大",
+   "slug": "wasurewide",
+   "region": "central",
+   "region_label": "中央",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 78.5,
+   "n": 881,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    68.4,
+    88.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-wasurewide.html"
+  },
+  {
+   "name": "AE混合",
+   "slug": "angle-fukugo",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 59.6,
+   "n": 83,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    30.1,
+    94.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-angle-fukugo.html"
+  },
+  {
+   "name": "タイムランクA",
+   "slug": "timerank",
+   "region": "central",
+   "region_label": "中央",
+   "group": "タイムランク系",
+   "form": "単複のみ",
+   "roi": 97.7,
+   "n": 4091,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    83.0,
+    116.0
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-timerank.html"
+  },
+  {
+   "name": "タイムランクA（コース一致）",
+   "slug": "timerank",
+   "region": "central",
+   "region_label": "中央",
+   "group": "タイムランク系",
+   "form": "単複のみ",
+   "roi": 87.6,
+   "n": 293,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    65.2,
+    117.7
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-timerank.html"
+  },
+  {
+   "name": "タイムランクA（馬場状態一致）",
+   "slug": "timerank",
+   "region": "central",
+   "region_label": "中央",
+   "group": "タイムランク系",
+   "form": "単複のみ",
+   "roi": 90.8,
+   "n": 955,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    72.9,
+    111.4
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-timerank.html"
+  },
+  {
+   "name": "タイムランクA（コース・馬場とも一致）",
+   "slug": "timerank",
+   "region": "central",
+   "region_label": "中央",
+   "group": "タイムランク系",
+   "form": "単複のみ",
+   "roi": 91.3,
+   "n": 156,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    61.4,
+    138.9
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-timerank.html"
+  },
+  {
+   "name": "B：昇級圧勝馬",
+   "slug": "angle-b",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 56.7,
+   "n": 47,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    20.9,
+    101.4
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-angle-b.html"
+  },
+  {
+   "name": "人気より実力",
+   "slug": "ninki1",
+   "region": "central",
+   "region_label": "中央",
+   "group": "人気より実力系",
+   "form": "単複のみ",
+   "roi": 88.8,
+   "n": 2037,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    81.4,
+    96.4
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-ninki1.html"
+  },
+  {
+   "name": "Mの法則27版1.0（全体）",
+   "slug": "m27",
+   "region": "central",
+   "region_label": "中央",
+   "group": "Mの法則系",
+   "form": "単複のみ",
+   "roi": 76.3,
+   "n": 863,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    58.9,
+    93.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-m27.html"
+  },
+  {
+   "name": "Mの法則27版1.0（ゲート超えのみ）",
+   "slug": "m27",
+   "region": "central",
+   "region_label": "中央",
+   "group": "Mの法則系",
+   "form": "単複のみ",
+   "roi": 76.6,
+   "n": 632,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    58.1,
+    95.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-m27.html"
+  },
+  {
+   "name": "A：末脚の隠れた速さ",
+   "slug": "angle-a",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 68.2,
+   "n": 483,
+   "class85": "B",
+   "tier": "暫定",
+   "label85": "暫定B",
+   "ci95": [
+    54.6,
+    83.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-angle-a.html"
+  },
+  {
+   "name": "実力馬・条件回帰",
+   "slug": "wasure3",
+   "region": "central",
+   "region_label": "中央",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 69.9,
+   "n": 454,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    55.6,
+    86.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-wasure3.html"
+  },
+  {
+   "name": "D：単独逃げ",
+   "slug": "angle-d",
+   "region": "central",
+   "region_label": "中央",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 87.5,
+   "n": 12,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    12.5,
+    194.6
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-angle-d.html"
+  },
+  {
+   "name": "交互のリズム",
+   "slug": "rhythm",
+   "region": "central",
+   "region_label": "中央",
+   "group": "その他",
+   "form": "単複のみ",
+   "roi": 68.3,
+   "n": 663,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    53.8,
+    84.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-rhythm.html"
+  },
+  {
+   "name": "穴馬はまた穴開ける",
+   "slug": "anauma",
+   "region": "central",
+   "region_label": "中央",
+   "group": "その他",
+   "form": "単複のみ",
+   "roi": 54.0,
+   "n": 639,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    34.7,
+    76.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-anauma.html"
+  },
+  {
+   "name": "前走逃げ損ね",
+   "slug": "nige",
+   "region": "central",
+   "region_label": "中央",
+   "group": "その他",
+   "form": "単複のみ",
+   "roi": 108.8,
+   "n": 139,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    49.4,
+    192.0
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nige.html"
+  },
+  {
+   "name": "Muse式・展開の空白",
+   "slug": "tenkai",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 78.3,
+   "n": 13001,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    72.9,
+    84.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tenkai.html"
+  },
+  {
+   "name": "Muse式・勝ち型再現",
+   "slug": "kachigata",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 70.7,
+   "n": 2408,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    64.9,
+    76.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-kachigata.html"
+  },
+  {
+   "name": "Muse式・一鞍入魂",
+   "slug": "tanki",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 68.2,
+   "n": 12909,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    62.1,
+    74.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tanki.html"
+  },
+  {
+   "name": "ChatGPT式・能力評価",
+   "slug": "hyoka",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 72.2,
+   "n": 1194,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    65.1,
+    79.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-hyoka.html"
+  },
+  {
+   "name": "Genspark式・本命崩し（証拠と地形v2）",
+   "slug": "honmei",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 67.4,
+   "n": 520,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    49.9,
+    86.5
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-honmei.html"
+  },
+  {
+   "name": "Genspark式・本命崩し（代替選定・人気1-3）",
+   "slug": "honmei-alt-ninki",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 85.2,
+   "n": 237,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    70.6,
+    100.4
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-honmei-alt-ninki.html"
+  },
+  {
+   "name": "Genspark式・本命崩し（代替選定・オッズ比）",
+   "slug": "honmei-alt-odds",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 67.4,
+   "n": 520,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    49.9,
+    86.5
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-honmei-alt-odds.html"
+  },
+  {
+   "name": "Claude式・叩き二走目",
+   "slug": "tataki2",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 70.7,
+   "n": 500,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    60.2,
+    81.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tataki2.html"
+  },
+  {
+   "name": "Claude式・叩き二走目（対照群）",
+   "slug": "tataki2-control",
+   "region": "central",
+   "region_label": "中央",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 78.7,
+   "n": 69793,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    77.9,
+    79.5
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tataki2-control.html"
+  },
+  {
+   "name": "電脳宙船1.0(単複のみ)",
+   "slug": "densen",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 72.4,
+   "n": 9003,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    67.7,
+    76.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen.html"
+  },
+  {
+   "name": "電脳宙船1.0(フル)",
+   "slug": "densen-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 68.0,
+   "n": 4052,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    61.9,
+    74.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen-full.html"
+  },
+  {
+   "name": "電脳宙船1.1(単複のみ)",
+   "slug": "densen11",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 74.2,
+   "n": 6111,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    68.8,
+    80.3
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen11.html"
+  },
+  {
+   "name": "電脳宙船1.1(フル)",
+   "slug": "densen11-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 71.3,
+   "n": 2760,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    63.6,
+    79.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen11-full.html"
+  },
+  {
+   "name": "電脳宙船1.2(単複のみ)",
+   "slug": "densen12",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 72.6,
+   "n": 9991,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    67.1,
+    78.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12.html"
+  },
+  {
+   "name": "電脳宙船1.2(フル)",
+   "slug": "densen12-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 71.5,
+   "n": 4292,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    65.3,
+    78.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-full.html"
+  },
+  {
+   "name": "電脳宙船1.3(単複のみ)",
+   "slug": "densen13",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 76.5,
+   "n": 7944,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    69.7,
+    83.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13.html"
+  },
+  {
+   "name": "電脳宙船1.3(フル)",
+   "slug": "densen13-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 75.1,
+   "n": 3392,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    67.9,
+    82.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-full.html"
+  },
+  {
+   "name": "電脳宙船1.4(単複のみ)",
+   "slug": "densen14",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 76.1,
+   "n": 9101,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    71.8,
+    80.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14.html"
+  },
+  {
+   "name": "電脳宙船1.5(単複のみ)",
+   "slug": "densen15",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": null,
+   "n": null,
+   "class85": null,
+   "tier": null,
+   "label85": null,
+   "ci95": null,
+   "roi_band": null,
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen15.html"
+  },
+  {
+   "name": "電脳宙船1.4(フル)",
+   "slug": "densen14-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 74.7,
+   "n": 3432,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    69.1,
+    80.5
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-full.html"
+  },
+  {
+   "name": "電脳宙船1.5(フル)",
+   "slug": "densen15-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 75.2,
+   "n": 859,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    58.2,
+    94.3
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen15-full.html"
+  },
+  {
+   "name": "電脳宙船1.2(大勝負)(単複のみ)",
+   "slug": "densen12-big",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "大勝負（単複のみ）",
+   "roi": 91.0,
+   "n": 180,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    57.9,
+    129.3
+   ],
+   "roi_band": "85〜100%",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-big.html"
+  },
+  {
+   "name": "電脳宙船1.2(大勝負)(フル)",
+   "slug": "densen12-big-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "大勝負（フル）",
+   "roi": 88.3,
+   "n": 180,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    57.6,
+    122.6
+   ],
+   "roi_band": "85〜100%",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-big-full.html"
+  },
+  {
+   "name": "電脳宙船1.3(大勝負)(単複のみ)",
+   "slug": "densen13-big",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "大勝負（単複のみ）",
+   "roi": 108.0,
+   "n": 83,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    58.2,
+    160.7
+   ],
+   "roi_band": "100%以上",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-big.html"
+  },
+  {
+   "name": "電脳宙船1.3(大勝負)(フル)",
+   "slug": "densen13-big-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "大勝負（フル）",
+   "roi": 96.5,
+   "n": 83,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    51.4,
+    144.9
+   ],
+   "roi_band": "85〜100%",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-big-full.html"
+  },
+  {
+   "name": "電脳宙船1.4(大勝負)(単複のみ)",
+   "slug": "densen14-big",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "大勝負（単複のみ）",
+   "roi": 75.7,
+   "n": 128,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    42.4,
+    113.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-big.html"
+  },
+  {
+   "name": "電脳宙船1.4(大勝負)(フル)",
+   "slug": "densen14-big-full",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "大勝負（フル）",
+   "roi": 79.5,
+   "n": 128,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    45.3,
+    120.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-big-full.html"
+  },
+  {
+   "name": "電脳宙船1.0(混戦形)",
+   "slug": "densen-konsen",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 72.8,
+   "n": 3587,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    64.6,
+    80.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.1(混戦形)",
+   "slug": "densen11-konsen",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 78.1,
+   "n": 2384,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    67.7,
+    90.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen11-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.2(混戦形)",
+   "slug": "densen12-konsen",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 72.3,
+   "n": 3755,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    63.7,
+    82.4
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.3(混戦形)",
+   "slug": "densen13-konsen",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 75.2,
+   "n": 2950,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    64.8,
+    86.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.4(混戦形)",
+   "slug": "densen14-konsen",
+   "region": "central",
+   "region_label": "中央",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 76.6,
+   "n": 3213,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    69.6,
+    85.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-konsen.html"
+  },
+  {
+   "name": "復刻電脳Mモグラ7.0・地方版",
+   "slug": "mmogura7-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "Mモグラ系",
+   "form": "単複のみ",
+   "roi": 87.4,
+   "n": 269,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    75.3,
+    101.0
+   ],
+   "roi_band": "85〜100%",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-mmogura7-nar.html"
+  },
+  {
+   "name": "復刻電脳Mモグラ7.1・地方版",
+   "slug": "mmogura71-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "Mモグラ系",
+   "form": "単複のみ",
+   "roi": 102.7,
+   "n": 85,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    64.3,
+    150.2
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-mmogura71-nar.html"
+  },
+  {
+   "name": "復刻電脳Mモグラ7.1・地方版（exclude・参考）",
+   "slug": "mmogura71-nar-ex",
+   "region": "local",
+   "region_label": "地方",
+   "group": "Mモグラ系",
+   "form": "単複のみ",
+   "roi": 104.8,
+   "n": 76,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    65.6,
+    158.9
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-mmogura71-nar-ex.html"
+  },
+  {
+   "name": "実力馬・範囲拡大・地方版",
+   "slug": "wasurewidenar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 81.4,
+   "n": 415,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    69.0,
+    94.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-wasurewidenar.html"
+  },
+  {
+   "name": "作戦A-E合算（地方）",
+   "slug": "nar-angles",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 80.9,
+   "n": 687,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    67.6,
+    95.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar-angles.html"
+  },
+  {
+   "name": "A：末脚の隠れた速さ・地方版",
+   "slug": "nar-angle-a",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 82.5,
+   "n": 312,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    61.4,
+    103.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar-angle-a.html"
+  },
+  {
+   "name": "B：昇級圧勝馬・地方版",
+   "slug": "nar-angle-b",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 0.0,
+   "n": 3,
+   "class85": "B",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar-angle-b.html"
+  },
+  {
+   "name": "C：鞍上強化・地方版",
+   "slug": "nar-angle-c",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 83.9,
+   "n": 307,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    65.8,
+    105.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar-angle-c.html"
+  },
+  {
+   "name": "D：単独逃げ・地方版",
+   "slug": "nar-angle-d",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 0.0,
+   "n": 7,
+   "class85": "B",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar-angle-d.html"
+  },
+  {
+   "name": "E：昇級惨敗の次走・地方版",
+   "slug": "nar-angle-e",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 66.5,
+   "n": 91,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    41.0,
+    92.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar-angle-e.html"
+  },
+  {
+   "name": "AE混合・地方版",
+   "slug": "nar-angle-fukugo",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 93.0,
+   "n": 40,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    33.6,
+    179.4
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar-angle-fukugo.html"
+  },
+  {
+   "name": "鞍上強化・立て直し・地方版",
+   "slug": "anglec-interval-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "角度系",
+   "form": "単複のみ",
+   "roi": 86.2,
+   "n": 300,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    71.9,
+    100.7
+   ],
+   "roi_band": "85〜100%",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-anglec-interval-nar.html"
+  },
+  {
+   "name": "人気より実力・改・地方版",
+   "slug": "cmp-nar-a",
+   "region": "local",
+   "region_label": "地方",
+   "group": "人気より実力系",
+   "form": "単複のみ",
+   "roi": 75.3,
+   "n": 6218,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    71.3,
+    79.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-cmp-nar-a.html"
+  },
+  {
+   "name": "人気より実力（強サイン）・地方版",
+   "slug": "cmp-nar-b",
+   "region": "local",
+   "region_label": "地方",
+   "group": "人気より実力系",
+   "form": "単複のみ",
+   "roi": 75.7,
+   "n": 4645,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    71.1,
+    80.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-cmp-nar-b.html"
+  },
+  {
+   "name": "人気より実力・地方版",
+   "slug": "ninki-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "人気より実力系",
+   "form": "単複のみ",
+   "roi": 72.2,
+   "n": 5452,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    68.5,
+    76.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-ninki-nar.html"
+  },
+  {
+   "name": "実力馬・休養明け・地方版",
+   "slug": "wasure2nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 70.5,
+   "n": 273,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    54.9,
+    86.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-wasure2nar.html"
+  },
+  {
+   "name": "花の山1.2・地方版",
+   "slug": "hananoyama12-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "花の山系",
+   "form": "単複のみ",
+   "roi": 79.2,
+   "n": 693,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    58.7,
+    101.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama12-nar.html"
+  },
+  {
+   "name": "花の山1.1・地方版",
+   "slug": "hananoyama11-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "花の山系",
+   "form": "単複のみ",
+   "roi": 80.1,
+   "n": 4518,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    69.4,
+    91.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama11-nar.html"
+  },
+  {
+   "name": "実力馬・地方版",
+   "slug": "nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 62.2,
+   "n": 578,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    45.3,
+    82.4
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nar.html"
+  },
+  {
+   "name": "交互のリズム・地方版",
+   "slug": "rhythm-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "その他",
+   "form": "単複のみ",
+   "roi": 69.6,
+   "n": 2590,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    62.7,
+    76.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-rhythm-nar.html"
+  },
+  {
+   "name": "実力馬・条件回帰・地方版",
+   "slug": "wasure3nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "実力馬系",
+   "form": "単複のみ",
+   "roi": 64.5,
+   "n": 379,
+   "class85": "B",
+   "tier": "暫定",
+   "label85": "暫定B",
+   "ci95": [
+    53.4,
+    76.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-wasure3nar.html"
+  },
+  {
+   "name": "穴馬はまた穴開ける・地方版",
+   "slug": "anauma-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "その他",
+   "form": "単複のみ",
+   "roi": 58.2,
+   "n": 1570,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    47.7,
+    70.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-anauma-nar.html"
+  },
+  {
+   "name": "Mの法則27版1.0・地方版（全体）",
+   "slug": "m27-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "Mの法則系",
+   "form": "単複のみ",
+   "roi": 60.6,
+   "n": 288,
+   "class85": "B",
+   "tier": "暫定",
+   "label85": "暫定B",
+   "ci95": [
+    42.3,
+    76.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-m27-nar.html"
+  },
+  {
+   "name": "Mの法則27版1.0・地方版（ゲート超えのみ）",
+   "slug": "m27-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "Mの法則系",
+   "form": "単複のみ",
+   "roi": 59.6,
+   "n": 90,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    34.9,
+    96.5
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-m27-nar.html"
+  },
+  {
+   "name": "前走逃げ損ね・地方版",
+   "slug": "nige-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "その他",
+   "form": "単複のみ",
+   "roi": 32.3,
+   "n": 88,
+   "class85": "B",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    17.3,
+    50.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-nige-nar.html"
+  },
+  {
+   "name": "人生苦楽2.0・地方版",
+   "slug": "jinsei20-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "人生苦楽系",
+   "form": "単複のみ",
+   "roi": 66.8,
+   "n": 75,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    17.0,
+    147.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-jinsei20-nar.html"
+  },
+  {
+   "name": "人生苦楽・番手型・地方版",
+   "slug": "jinsei-bante-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "人生苦楽系",
+   "form": "単複のみ",
+   "roi": 41.9,
+   "n": 24,
+   "class85": "B",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    9.8,
+    82.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-jinsei-bante-nar.html"
+  },
+  {
+   "name": "人生苦楽・中距離型・地方版",
+   "slug": "jinsei-chukyori-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "人生苦楽系",
+   "form": "単複のみ",
+   "roi": 26.6,
+   "n": 47,
+   "class85": "B",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    11.3,
+    42.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-jinsei-chukyori-nar.html"
+  },
+  {
+   "name": "Muse式・展開の空白・地方版",
+   "slug": "tenkai-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 68.3,
+   "n": 6802,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    63.9,
+    73.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tenkai-nar.html"
+  },
+  {
+   "name": "Muse式・勝ち型再現・地方版",
+   "slug": "kachigata-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 73.5,
+   "n": 2614,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    68.1,
+    79.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-kachigata-nar.html"
+  },
+  {
+   "name": "Muse式・一鞍入魂・地方版",
+   "slug": "tanki-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 68.1,
+   "n": 21786,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    64.8,
+    71.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tanki-nar.html"
+  },
+  {
+   "name": "ChatGPT式・能力評価・地方版",
+   "slug": "hyoka-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 77.5,
+   "n": 2596,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    74.0,
+    81.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-hyoka-nar.html"
+  },
+  {
+   "name": "Genspark式・本命崩し（証拠と地形v2）・地方版",
+   "slug": "honmei-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 62.7,
+   "n": 1797,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    52.5,
+    73.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-honmei-nar.html"
+  },
+  {
+   "name": "Genspark式・本命崩し（代替選定・人気1-3）・地方版",
+   "slug": "honmei-nar-alt-ninki",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 78.8,
+   "n": 562,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    69.6,
+    89.3
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-honmei-nar-alt-ninki.html"
+  },
+  {
+   "name": "Genspark式・本命崩し（代替選定・オッズ比）・地方版",
+   "slug": "honmei-nar-alt-odds",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 64.5,
+   "n": 1782,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    54.2,
+    75.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-honmei-nar-alt-odds.html"
+  },
+  {
+   "name": "Claude式・叩き二走目・地方版",
+   "slug": "tataki2-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 100.3,
+   "n": 52,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    61.4,
+    143.6
+   ],
+   "roi_band": "100%以上",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tataki2-nar.html"
+  },
+  {
+   "name": "Claude式・叩き二走目・地方版（対照群）",
+   "slug": "tataki2-nar-control",
+   "region": "local",
+   "region_label": "地方",
+   "group": "AI式系",
+   "form": "単複のみ",
+   "roi": 77.7,
+   "n": 19987,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    76.1,
+    79.3
+   ],
+   "roi_band": "85%未満",
+   "stage": 3,
+   "strategy_page": "https://jra-pat.github.io/strategy-tataki2-nar-control.html"
+  },
+  {
+   "name": "電脳宙船1.0・地方版",
+   "slug": "densen-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "基本形",
+   "roi": 71.0,
+   "n": 6520,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    64.6,
+    77.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen-nar.html"
+  },
+  {
+   "name": "電脳宙船1.1・地方版(単複のみ)",
+   "slug": "densen11-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 72.8,
+   "n": 5843,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    66.0,
+    80.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen11-nar.html"
+  },
+  {
+   "name": "電脳宙船1.1・地方版(フル)",
+   "slug": "densen11-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 71.4,
+   "n": 1512,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    60.7,
+    83.5
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen11-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.2・地方版(単複のみ)",
+   "slug": "densen12-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 67.0,
+   "n": 7559,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    60.8,
+    73.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-nar.html"
+  },
+  {
+   "name": "電脳宙船1.2・地方版(フル)",
+   "slug": "densen12-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 70.1,
+   "n": 1843,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    60.5,
+    82.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.3・地方版(単複のみ)",
+   "slug": "densen13-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 68.3,
+   "n": 7868,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    61.1,
+    75.9
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-nar.html"
+  },
+  {
+   "name": "電脳宙船1.3・地方版(フル)",
+   "slug": "densen13-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 70.3,
+   "n": 1903,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    58.3,
+    85.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.4・地方版(単複のみ)",
+   "slug": "densen14-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": 66.8,
+   "n": 8984,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    62.1,
+    72.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-nar.html"
+  },
+  {
+   "name": "電脳宙船1.5・地方版(単複のみ)",
+   "slug": "densen15-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "単複のみ",
+   "roi": null,
+   "n": null,
+   "class85": null,
+   "tier": null,
+   "label85": null,
+   "ci95": null,
+   "roi_band": null,
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen15-nar.html"
+  },
+  {
+   "name": "電脳宙船1.4・地方版(フル)",
+   "slug": "densen14-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 65.9,
+   "n": 1704,
+   "class85": "B",
+   "tier": "本評価",
+   "label85": "B",
+   "ci95": [
+    57.4,
+    75.0
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.5・地方版(フル)",
+   "slug": "densen15-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "フル",
+   "roi": 85.0,
+   "n": 181,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    68.1,
+    107.9
+   ],
+   "roi_band": "85〜100%",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen15-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.2(大勝負）・地方版（単複のみ）",
+   "slug": "densen12-big-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "大勝負（単複のみ）",
+   "roi": 81.7,
+   "n": 104,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    32.9,
+    139.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-big-nar.html"
+  },
+  {
+   "name": "電脳宙船1.2(大勝負）・地方版（フル）",
+   "slug": "densen12-big-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "大勝負（フル）",
+   "roi": 76.8,
+   "n": 104,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    37.4,
+    125.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-big-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.3(大勝負）・地方版（単複のみ）",
+   "slug": "densen13-big-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "大勝負（単複のみ）",
+   "roi": 92.6,
+   "n": 94,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    27.4,
+    168.2
+   ],
+   "roi_band": "85〜100%",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-big-nar.html"
+  },
+  {
+   "name": "電脳宙船1.3(大勝負）・地方版（フル）",
+   "slug": "densen13-big-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "大勝負（フル）",
+   "roi": 65.6,
+   "n": 94,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    21.6,
+    116.2
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-big-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.4(大勝負）・地方版（単複のみ）",
+   "slug": "densen14-big-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "大勝負（単複のみ）",
+   "roi": 91.9,
+   "n": 83,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    32.3,
+    170.9
+   ],
+   "roi_band": "85〜100%",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-big-nar.html"
+  },
+  {
+   "name": "電脳宙船1.4(大勝負）・地方版（フル）",
+   "slug": "densen14-big-nar-full",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "大勝負（フル）",
+   "roi": 76.4,
+   "n": 83,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    30.7,
+    133.1
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-big-nar-full.html"
+  },
+  {
+   "name": "電脳宙船1.0・地方版(混戦形)",
+   "slug": "densen-nar-konsen",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 71.5,
+   "n": 1050,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    59.9,
+    85.3
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen-nar-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.1・地方版(混戦形)",
+   "slug": "densen11-nar-konsen",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 76.5,
+   "n": 959,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    61.7,
+    92.6
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen11-nar-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.2・地方版(混戦形)",
+   "slug": "densen12-nar-konsen",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 79.8,
+   "n": 1164,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    65.4,
+    95.5
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen12-nar-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.3・地方版(混戦形)",
+   "slug": "densen13-nar-konsen",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 89.2,
+   "n": 1192,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    73.0,
+    108.7
+   ],
+   "roi_band": "85〜100%",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen13-nar-konsen.html"
+  },
+  {
+   "name": "電脳宙船1.4・地方版(混戦形)",
+   "slug": "densen14-nar-konsen",
+   "region": "local",
+   "region_label": "地方",
+   "group": "電脳宙船系",
+   "form": "混戦形",
+   "roi": 74.7,
+   "n": 1290,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    63.9,
+    86.3
+   ],
+   "roi_band": "85%未満",
+   "stage": 1,
+   "strategy_page": "https://jra-pat.github.io/strategy-densen14-nar-konsen.html"
+  },
+  {
+   "name": "Mの法則27版1.0・地方版（強判定のみ）",
+   "slug": "m27-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "Mの法則系",
+   "form": "単複のみ",
+   "roi": 29.2,
+   "n": 12,
+   "class85": "B",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    0.0,
+    40.8
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-m27-nar.html"
+  }
+ ]
+}

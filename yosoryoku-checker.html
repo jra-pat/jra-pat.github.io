@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>予想力チェッカー</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      :root {
+        --bg: #f4f6f4;
+        --surface: #ffffff;
+        --surface-2: #eef1ee;
+        --ink: #1b2420;
+        --ink-2: #48544d;
+        --ink-3: #75817a;
+        --line: #dde3dd;
+        --line-strong: #c3cec4;
+        --green: #14663c;
+        --green-dark: #0d4d2c;
+        --green-tint: #e6f2e9;
+        --amber: #9a6206;
+        --amber-tint: #faf0da;
+        --red: #a83226;
+        --red-tint: #f9e9e6;
+        --gray-tint: #ecefec;
+        --radius: 10px;
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+      }
+      .num { font-variant-numeric: tabular-nums; }
+
+      .wrap { max-width: 880px; margin: 0 auto; padding: 20px 16px 56px; }
+
+      /* ---------- lead ---------- */
+      .lead { padding: 10px 2px 4px; }
+      .lead h1 {
+        font-size: 26px; line-height: 1.4; margin: 0 0 10px; font-weight: 700; letter-spacing: .01em;
+      }
+      .lead h1 .accent { color: var(--green); }
+      .lead p { margin: 0 0 8px; color: var(--ink-2); max-width: 42em; }
+      .lead .note-60 {
+        display: flex; gap: 8px; align-items: flex-start;
+        background: var(--amber-tint); border: 1px solid #ecd9ac;
+        border-radius: var(--radius); padding: 10px 12px; margin-top: 14px;
+        font-size: 13.5px; color: #5f450a;
+      }
+      .lead .note-60 strong { white-space: nowrap; }
+
+      /* ---------- cards & sections ---------- */
+      .card {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 18px; margin-top: 18px;
+      }
+      .card h2 { font-size: 17px; margin: 0 0 6px; font-weight: 700; }
+      .card .sub { color: var(--ink-2); font-size: 13.5px; margin: 0 0 12px; }
+      .step-tag {
+        display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .08em;
+        color: var(--green-dark); background: var(--green-tint);
+        border-radius: 4px; padding: 2px 8px; margin-bottom: 8px;
+      }
+
+      /* ---------- import ---------- */
+      .dropzone {
+        border: 1.5px dashed var(--line-strong); border-radius: var(--radius);
+        padding: 26px 16px; text-align: center; background: #fbfcfb;
+        transition: border-color .15s, background .15s;
+      }
+      .dropzone.drag { border-color: var(--green); background: var(--green-tint); }
+      .dropzone .dz-main { font-weight: 700; margin: 0 0 4px; }
+      .dropzone .dz-sub { color: var(--ink-3); font-size: 13px; margin: 0 0 14px; }
+      .btn-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+      .btn {
+        appearance: none; border: 1px solid var(--line-strong); background: var(--surface);
+        color: var(--ink); border-radius: 8px; padding: 10px 18px;
+        font-size: 14.5px; font-weight: 600; cursor: pointer; min-height: 44px;
+        font-family: inherit;
+      }
+      .btn:hover { border-color: var(--ink-3); }
+      .btn.primary { background: var(--green); border-color: var(--green); color: #fff; }
+      .btn.primary:hover { background: var(--green-dark); }
+      .btn.danger { color: var(--red); border-color: #dfa49d; }
+      .btn.danger.armed { background: var(--red); border-color: var(--red); color: #fff; }
+      .btn.small { min-height: 38px; padding: 6px 14px; font-size: 13.5px; }
+      .btn:disabled { opacity: .45; cursor: default; }
+      .import-msg { margin-top: 12px; font-size: 14px; min-height: 1.2em; text-align: center; }
+      .import-msg.ok { color: var(--green-dark); font-weight: 600; }
+      .import-msg.err { color: var(--red); font-weight: 600; }
+      .howto { margin-top: 14px; font-size: 13.5px; color: var(--ink-2); }
+      .howto summary { cursor: pointer; font-weight: 600; color: var(--ink); padding: 6px 0; }
+      .howto ol { margin: 6px 0 2px; padding-left: 1.4em; }
+      .howto li { margin-bottom: 6px; }
+      .howto li strong { color: var(--ink); }
+      .howto .guide-note {
+        background: var(--amber-tint); border: 1px solid #ecd9ac; border-radius: 8px;
+        padding: 10px 12px; margin: 12px 0 4px; color: #5f450a; font-size: 13px;
+      }
+      .howto .guide-note strong { color: #5f450a; }
+
+      /* ---------- mapping ---------- */
+      #mappingCard { display: none; }
+      #mappingCard.open { display: block; }
+      .map-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 12px 0; }
+      .map-field label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+      .map-field label .req { color: var(--red); font-size: 11.5px; margin-left: 4px; }
+      .map-field label .opt { color: var(--ink-3); font-size: 11.5px; margin-left: 4px; font-weight: 400; }
+      .map-field select {
+        width: 100%; padding: 8px 10px; border: 1px solid var(--line-strong);
+        border-radius: 6px; font-size: 14px; background: var(--surface); color: var(--ink);
+        font-family: inherit; min-height: 40px;
+      }
+      .map-check { display: flex; align-items: center; gap: 8px; font-size: 14px; margin: 4px 0 10px; }
+      .map-check input { width: 20px; height: 20px; }
+      .preview-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; margin: 10px 0 14px; }
+      table { border-collapse: collapse; width: 100%; }
+      .preview-wrap table { font-size: 12px; white-space: nowrap; }
+      .preview-wrap th, .preview-wrap td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+      .preview-wrap th { background: var(--surface-2); font-weight: 700; }
+      .map-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+      .map-warn { font-size: 13px; color: var(--red); min-height: 1.2em; margin: 6px 0; font-weight: 600; }
+
+      /* ---------- verdict ---------- */
+      #results { display: none; }
+      #results.open { display: block; }
+      .verdict { border-radius: var(--radius); padding: 20px 18px; margin-top: 18px; border: 1px solid var(--line); background: var(--surface); }
+      .verdict.v-strong { background: var(--green-tint); border-color: #b7d8c2; }
+      .verdict.v-watch { background: var(--amber-tint); border-color: #ecd9ac; }
+      .verdict.v-chance { background: var(--gray-tint); border-color: var(--line-strong); }
+      .verdict.v-lack { background: var(--surface); }
+      .verdict .v-label { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--ink-2); margin: 0 0 4px; }
+      .verdict .v-title { font-size: 30px; font-weight: 800; line-height: 1.25; margin: 0 0 6px; }
+      .verdict.v-strong .v-title { color: var(--green-dark); }
+      .verdict.v-watch .v-title { color: var(--amber); }
+      .verdict.v-chance .v-title { color: var(--ink-2); }
+      .verdict .v-desc { margin: 0; color: var(--ink); font-size: 14.5px; max-width: 44em; }
+      .ci-scale { margin: 20px 0 4px; }
+      .ci-track { position: relative; height: 34px; }
+      .ci-band {
+        position: absolute; top: 9px; height: 16px; border-radius: 8px;
+        background: rgba(20, 102, 60, .28); border: 1px solid rgba(20, 102, 60, .45);
+      }
+      .verdict.v-watch .ci-band { background: rgba(154, 98, 6, .25); border-color: rgba(154, 98, 6, .45); }
+      .verdict.v-chance .ci-band { background: rgba(72, 84, 77, .18); border-color: rgba(72, 84, 77, .4); }
+      .ci-line100 { position: absolute; top: 2px; bottom: 2px; width: 2px; background: var(--ink); }
+      .ci-dot {
+        position: absolute; top: 17px; width: 14px; height: 14px; border-radius: 50%;
+        background: var(--ink); border: 2.5px solid #fff; transform: translate(-50%, -50%);
+        box-shadow: 0 0 0 1px rgba(0,0,0,.25);
+      }
+      .ci-axis { position: relative; height: 18px; font-size: 11.5px; color: var(--ink-2); }
+      .ci-axis span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+      .ci-axis .a100 { font-weight: 700; color: var(--ink); }
+      .ci-caption { font-size: 12.5px; color: var(--ink-2); margin: 2px 0 0; }
+
+      /* ---------- stats ---------- */
+      .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+      .tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+      .tile .t-label { font-size: 12px; color: var(--ink-2); margin: 0 0 2px; }
+      .tile .t-value { font-size: 21px; font-weight: 800; line-height: 1.3; margin: 0; }
+      .tile .t-sub { font-size: 12px; color: var(--ink-3); margin: 2px 0 0; }
+      .tile.hero .t-value { color: var(--green-dark); font-size: 26px; }
+
+      .bd-table { font-size: 13.5px; }
+      .bd-table th, .bd-table td { padding: 7px 8px; border-bottom: 1px solid var(--line); }
+      .bd-table thead th { color: var(--ink-2); font-size: 12px; font-weight: 700; text-align: right; }
+      .bd-table thead th:first-child { text-align: left; }
+      .bd-table tbody td { text-align: right; }
+      .bd-table tbody td:first-child { text-align: left; font-weight: 600; }
+      .bd-table tfoot td { text-align: right; font-weight: 800; border-top: 2px solid var(--line-strong); border-bottom: none; }
+      .bd-table tfoot td:first-child { text-align: left; }
+      .rate-good { color: var(--green-dark); font-weight: 700; }
+      .rate-bad { color: var(--red); }
+      .bd-scroll { overflow-x: auto; }
+
+      /* ---------- records ---------- */
+      .rec-table { font-size: 12.5px; }
+      .rec-table th, .rec-table td { padding: 6px 6px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+      .rec-table thead th { color: var(--ink-2); font-size: 11.5px; }
+      .rec-table td.r, .rec-table th.r { text-align: right; }
+      .rec-table .combo { word-break: break-all; }
+      .hit { color: var(--green-dark); font-weight: 700; }
+      .data-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; align-items: center; }
+      .data-meta { font-size: 13px; color: var(--ink-2); margin: 0; }
+
+      .foot-notes { margin-top: 26px; font-size: 12.5px; color: var(--ink-3); }
+      .foot-notes h3 { font-size: 13px; color: var(--ink-2); margin: 0 0 6px; }
+      .foot-notes p { margin: 0 0 6px; }
+      .empty-note {
+        border: 1px dashed var(--line-strong); border-radius: var(--radius);
+        padding: 18px; text-align: center; color: var(--ink-2); margin-top: 18px; background: var(--surface);
+      }
+
+      @media (max-width: 640px) {
+        .wrap { padding: 14px 12px 48px; }
+        .lead h1 { font-size: 22px; }
+        .card { padding: 14px; }
+        .map-grid { grid-template-columns: 1fr; }
+        .tiles { grid-template-columns: repeat(2, 1fr); }
+        .tile.hero { grid-column: span 2; }
+        .verdict .v-title { font-size: 25px; }
+        .rec-table .hide-sp { display: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+
+      <div class="lead">
+        <h1>その回収率は、<span class="accent">実力</span>ですか。<br />それとも偶然ですか。</h1>
+        <p>即PAT／Club A-PATから公式にダウンロードできる投票履歴CSVを取り込むと、あなたの馬券の回収率と的中率を集計し、1点ごとの払戻倍率のばらつきから「偶然では説明しにくい水準かどうか」を統計的に判定します。</p>
+        <div class="note-60">
+          <strong>60日の壁</strong>
+          <span>IPATで買い目明細のCSVが取れるのは過去60日分だけです。だからこのツールは、取り込んだ記録をこのブラウザの中に蓄積していく設計です。月に1回CSVを落として取り込めば、消える前の明細をすべて残せます（同じ行の二重取り込みは自動で防ぎます）。</span>
+        </div>
+      </div>
+
+      <!-- STEP 1: import -->
+      <section class="card" aria-label="CSV取り込み">
+        <span class="step-tag">STEP 1</span>
+        <h2>投票履歴CSVを取り込む</h2>
+        <p class="sub">ファイルはこのブラウザの中だけで読みます。サーバーには送信しません。</p>
+        <div class="dropzone" id="dropzone">
+          <p class="dz-main">CSVファイルをここにドロップ</p>
+          <p class="dz-sub">または下のボタンから選択してください（.csv / .txt、Shift_JIS・UTF-8対応）</p>
+          <div class="btn-row">
+            <button class="btn primary" id="pickFileBtn" type="button">CSVファイルを選ぶ</button>
+            <button class="btn" id="sampleBtn" type="button">サンプルCSVで試す</button>
+          </div>
+          <input type="file" id="fileInput" accept=".csv,.txt,text/csv,text/plain" hidden />
+        </div>
+        <p class="import-msg" id="importMsg" role="status"></p>
+        <details class="howto">
+          <summary>CSVファイルの取り方</summary>
+          <ol>
+            <li><strong>パソコンサイトで操作します。</strong>CSVが取れるのはパソコンサイトだけです（スマートフォンサイトでの取得は公式に案内されていません）。スマホの場合はブラウザの「PC版サイト」表示で試すか、パソコンで操作してください。</li>
+            <li><strong>「JRA投票照会サービス」（own.jra.jp）にアクセス</strong>し、即PAT／Club A-PATの認証情報でログインします。Club JRA-Netの「各種情報照会」からも同じ照会ができます。</li>
+            <li><strong>「投票内容照会」を開きます。</strong></li>
+            <li><strong>期間を指定して照会します。</strong>取れるのは過去60日分までです（情報は発売日の21時以降に更新されます）。</li>
+            <li><strong>「CSVダウンロード」でファイルを保存します。</strong></li>
+            <li><strong>保存したファイルを、このツールの取り込みエリアに読み込ませてください。</strong>列の並びは次のステップで対応づけるので、そのままで構いません。集計だけのCSV（月別・競馬場別の合計）ではなく、買い目単位の明細CSVを使ってください。判定には1点ごとの購入金額と払戻金額が必要です。</li>
+          </ol>
+          <p class="guide-note"><strong>注意：</strong>60日を過ぎると明細は取れなくなります。消える前に残すためにも、月に1回CSVを落としてこのツールに取り込み、記録を蓄積していくのがおすすめです（同じCSVをもう一度入れても二重には数えません）。</p>
+        </details>
+      </section>
+
+      <!-- STEP 2: mapping -->
+      <section class="card" id="mappingCard" aria-label="列の対応づけ">
+        <span class="step-tag">STEP 2</span>
+        <h2>列の対応づけ</h2>
+        <p class="sub">CSVのどの列が何の項目かを確認してください。自動で推測した対応が入っています。この対応は保存され、次回からは自動で適用されます。</p>
+        <label class="map-check"><input type="checkbox" id="hasHeader" checked /> 1行目を見出し（列名）として扱う</label>
+        <div class="map-grid" id="mapGrid"></div>
+        <p class="map-warn" id="mapWarn"></p>
+        <p class="sub" style="margin-bottom:6px;">取り込みプレビュー（先頭5行）</p>
+        <div class="preview-wrap"><table id="previewTable"></table></div>
+        <div class="map-actions">
+          <button class="btn primary" id="doImportBtn" type="button">この対応で取り込む</button>
+          <button class="btn" id="cancelImportBtn" type="button">やめる</button>
+        </div>
+      </section>
+
+      <!-- results -->
+      <div id="results">
+        <div class="verdict" id="verdictCard">
+          <p class="v-label">判定 ― 回収率は偶然か、実力か</p>
+          <p class="v-title" id="vTitle">―</p>
+          <p class="v-desc" id="vDesc"></p>
+          <div class="ci-scale" id="ciScale">
+            <div class="ci-track">
+              <div class="ci-band" id="ciBand"></div>
+              <div class="ci-line100" id="ciLine100"></div>
+              <div class="ci-dot" id="ciDot"></div>
+            </div>
+            <div class="ci-axis" id="ciAxis"></div>
+          </div>
+          <p class="ci-caption" id="ciCaption"></p>
+        </div>
+
+        <div class="tiles" id="tiles"></div>
+
+        <section class="card" aria-label="月別集計">
+          <h2>月別の内訳</h2>
+          <div class="bd-scroll"><table class="bd-table" id="monthTable"></table></div>
+        </section>
+
+        <section class="card" aria-label="式別集計">
+          <h2>式別の内訳</h2>
+          <p class="sub">どの式別で稼ぎ、どの式別で落としているか。判定の前に、まずここが一番の材料になります。</p>
+          <div class="bd-scroll"><table class="bd-table" id="typeTable"></table></div>
+        </section>
+
+        <section class="card" aria-label="競馬場別集計">
+          <h2>競馬場別の内訳</h2>
+          <div class="bd-scroll"><table class="bd-table" id="venueTable"></table></div>
+        </section>
+
+        <section class="card" aria-label="記録一覧とデータ管理">
+          <h2>蓄積中の記録</h2>
+          <p class="data-meta" id="dataMeta"></p>
+          <div class="bd-scroll" style="margin-top:10px;">
+            <table class="rec-table" id="recTable"></table>
+          </div>
+          <p class="sub" id="recMore" style="margin-top:8px;"></p>
+          <div class="data-actions">
+            <button class="btn small" id="exportBtn" type="button">蓄積データをCSVで書き出す</button>
+            <button class="btn small danger" id="resetBtn" type="button">記録をすべて消す</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="empty-note" id="emptyNote">
+        まだ記録がありません。上のSTEP 1からCSVを取り込むと、ここに判定と集計が出ます。<br />
+        まずは「サンプルCSVで試す」で、取り込みから判定までの流れを触ってみてください。
+      </div>
+
+      <div class="foot-notes">
+        <h3>判定の方法について</h3>
+        <p>判定は、1点ごとの払戻倍率（払戻金額÷購入金額）の分布から、回収率の平均とそのばらつきを求め、95%信頼区間を決定的に計算したものです。乱数によるシミュレーションは使っていないので、同じデータからは常に同じ判定が出ます。区間の下限が100%を超えれば「実力の疑い強い」、上限が100%を下回れば現時点では偶然の範囲（＝控除率の壁を越えられていない）とし、区間が100%をまたぐ場合は「様子見」とします。件数が30点未満の場合は判定を保留し「データ不足」と表示します。</p>
+        <p>信頼区間は近似計算です。1点に購入金額が極端に偏っている場合や、超高額配当が1点だけ混ざっている場合は、区間が実態より狭く（または広く）出ることがあります。あくまで「偶然か実力か」を見分ける目安として使ってください。</p>
+        <p>データはこのブラウザの localStorage にのみ保存されます。別のブラウザや端末とは共有されません。大事な履歴は「蓄積データをCSVで書き出す」で手元にも残しておくことをおすすめします。</p>
+      </div>
+
+    </main>
+<script>
+(function () {
+  'use strict';
+
+  var LS_RECORDS = 'yosoryoku.records.v1';
+  var LS_MAPPING = 'yosoryoku.mapping.v1';
+
+  var FIELDS = [
+    { key: 'date',   label: '日付',       required: true,  keys: ['日付', '年月日', '開催日', '投票日', '購入日', 'date'] },
+    { key: 'venue',  label: '競馬場',     required: false, keys: ['競馬場', '場名', '開催場', '場', 'venue'] },
+    { key: 'race',   label: 'レース番号', required: false, keys: ['レース', 'レース番号', 'レースno', 'ｒ', 'r'] },
+    { key: 'type',   label: '式別',       required: false, keys: ['式別', '券種', '賭式', '馬券種別', 'type'] },
+    { key: 'combo',  label: '買い目',     required: false, keys: ['買い目', '組合せ', '組み合わせ', '馬番', 'combo'] },
+    { key: 'stake',  label: '購入金額',   required: true,  keys: ['購入金額', '購入額', '購入金', '金額', '投票金額', 'stake'] },
+    { key: 'payout', label: '払戻金額',   required: true,  keys: ['払戻金額', '払戻金', '払い戻し', '払戻', '配当金', 'payout'] }
+  ];
+
+  var records = loadRecords();
+  var pending = null; /* { rows: [[...]], fileName: string } */
+  var resetArmed = false, resetTimer = null;
+
+  /* ---------------- storage ---------------- */
+  function loadRecords() {
+    try {
+      var raw = localStorage.getItem(LS_RECORDS);
+      if (!raw) return [];
+      var arr = JSON.parse(raw);
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  }
+  function saveRecords() {
+    try { localStorage.setItem(LS_RECORDS, JSON.stringify(records)); } catch (e) {}
+  }
+  function loadMapping() {
+    try {
+      var raw = localStorage.getItem(LS_MAPPING);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+  function saveMapping(m) {
+    try { localStorage.setItem(LS_MAPPING, JSON.stringify(m)); } catch (e) {}
+  }
+
+  /* ---------------- csv parsing ---------------- */
+  function parseCSV(text) {
+    var rows = [], row = [], field = '', inQ = false, i, c;
+    text = text.replace(/^\uFEFF/, '');
+    for (i = 0; i < text.length; i++) {
+      c = text.charAt(i);
+      if (inQ) {
+        if (c === '"') {
+          if (text.charAt(i + 1) === '"') { field += '"'; i++; }
+          else inQ = false;
+        } else field += c;
+      } else if (c === '"') {
+        inQ = true;
+      } else if (c === ',') {
+        row.push(field); field = '';
+      } else if (c === '\n') {
+        row.push(field); field = ''; rows.push(row); row = [];
+      } else if (c === '\r') {
+        /* ignore, handled by \n */
+      } else field += c;
+    }
+    if (field !== '' || row.length > 0) { row.push(field); rows.push(row); }
+    return rows.filter(function (r) {
+      return !(r.length === 1 && r[0].trim() === '');
+    });
+  }
+
+  function decodeBuffer(buf) {
+    try { return new TextDecoder('utf-8', { fatal: true }).decode(buf); }
+    catch (e) {
+      try { return new TextDecoder('shift-jis').decode(buf); }
+      catch (e2) { return new TextDecoder('utf-8').decode(buf); }
+    }
+  }
+
+  /* ---------------- value normalization ---------------- */
+  function parseAmount(v) {
+    if (v == null) return null;
+    var s = String(v).replace(/[,，\s¥￥円]/g, '').replace(/[０-９]/g, function (ch) {
+      return String.fromCharCode(ch.charCodeAt(0) - 0xFEE0);
+    });
+    if (s === '' || s === '-') return 0;
+    var n = Number(s);
+    return isFinite(n) ? n : null;
+  }
+  function parseDate(v) {
+    if (v == null) return null;
+    var s = String(v).trim().replace(/[０-９]/g, function (ch) {
+      return String.fromCharCode(ch.charCodeAt(0) - 0xFEE0);
+    });
+    var m = s.match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);
+    if (!m) {
+      var m2 = s.match(/^(\d{4})(\d{2})(\d{2})$/);
+      if (m2) m = m2; else return null;
+    }
+    var y = +m[1], mo = +m[2], d = +m[3];
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    function p(x) { return (x < 10 ? '0' : '') + x; }
+    return y + '-' + p(mo) + '-' + p(d);
+  }
+  function fmtDate(iso) { return iso.replace(/-/g, '/'); }
+  function fmtYen(n) { return Math.round(n).toLocaleString('ja-JP') + '円'; }
+  function fmtPct(x, digits) { return (x * 100).toFixed(digits == null ? 1 : digits) + '%'; }
+
+  /* ---------------- mapping ---------------- */
+  function normHeader(h) {
+    return String(h == null ? '' : h).toLowerCase().replace(/[\s　_ー\-]/g, '');
+  }
+  function guessMapping(headers) {
+    var used = {}, result = {};
+    FIELDS.forEach(function (f) {
+      var found = -1, j, k;
+      for (j = 0; j < headers.length && found < 0; j++) {
+        if (used[j]) continue;
+        var h = normHeader(headers[j]);
+        for (k = 0; k < f.keys.length; k++) {
+          if (h === normHeader(f.keys[k]) || h.indexOf(normHeader(f.keys[k])) >= 0) { found = j; break; }
+        }
+      }
+      if (found >= 0) used[found] = true;
+      result[f.key] = found;
+    });
+    return result;
+  }
+
+  var mapGrid = document.getElementById('mapGrid');
+  function buildMappingUI(colCount, headers, initial) {
+    mapGrid.innerHTML = '';
+    FIELDS.forEach(function (f) {
+      var div = document.createElement('div');
+      div.className = 'map-field';
+      var lab = document.createElement('label');
+      lab.setAttribute('for', 'map-' + f.key);
+      lab.textContent = f.label;
+      var tag = document.createElement('span');
+      tag.className = f.required ? 'req' : 'opt';
+      tag.textContent = f.required ? '必須' : '任意';
+      lab.appendChild(tag);
+      var sel = document.createElement('select');
+      sel.id = 'map-' + f.key;
+      var optNone = document.createElement('option');
+      optNone.value = '-1'; optNone.textContent = '（対応づけない）';
+      sel.appendChild(optNone);
+      for (var j = 0; j < colCount; j++) {
+        var o = document.createElement('option');
+        o.value = String(j);
+        var h = headers && headers[j] ? String(headers[j]).trim() : '';
+        o.textContent = '列' + (j + 1) + (h ? '：' + h : '');
+        sel.appendChild(o);
+      }
+      sel.value = String(initial && initial[f.key] != null ? initial[f.key] : -1);
+      div.appendChild(lab); div.appendChild(sel);
+      mapGrid.appendChild(div);
+    });
+  }
+  function readMappingUI() {
+    var m = {};
+    FIELDS.forEach(function (f) {
+      var sel = document.getElementById('map-' + f.key);
+      m[f.key] = sel ? parseInt(sel.value, 10) : -1;
+    });
+    return m;
+  }
+
+  function renderPreview(rows, hasHeader) {
+    var table = document.getElementById('previewTable');
+    table.innerHTML = '';
+    var start = 0;
+    if (hasHeader && rows.length > 0) {
+      var thead = document.createElement('thead');
+      var tr = document.createElement('tr');
+      rows[0].forEach(function (c) {
+        var th = document.createElement('th'); th.textContent = c; tr.appendChild(th);
+      });
+      thead.appendChild(tr); table.appendChild(thead);
+      start = 1;
+    }
+    var tbody = document.createElement('tbody');
+    var shown = 0;
+    for (var i = start; i < rows.length && shown < 5; i++, shown++) {
+      var tr2 = document.createElement('tr');
+      rows[i].forEach(function (c) {
+        var td = document.createElement('td'); td.textContent = c; tr2.appendChild(td);
+      });
+      tbody.appendChild(tr2);
+    }
+    table.appendChild(tbody);
+  }
+
+  /* ---------------- import flow ---------------- */
+  var mappingCard = document.getElementById('mappingCard');
+  var importMsg = document.getElementById('importMsg');
+  var hasHeaderChk = document.getElementById('hasHeader');
+
+  function setMsg(text, cls) {
+    importMsg.textContent = text || '';
+    importMsg.className = 'import-msg' + (cls ? ' ' + cls : '');
+  }
+
+  function openMapping(rows, fileName) {
+    if (!rows || rows.length === 0) { setMsg('CSVにデータ行がありませんでした。', 'err'); return; }
+    pending = { rows: rows, fileName: fileName };
+    var saved = loadMapping();
+    if (saved && saved.hasHeader != null) hasHeaderChk.checked = !!saved.hasHeader;
+    refreshMappingUI();
+    mappingCard.classList.add('open');
+    mappingCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    setMsg('');
+  }
+
+  function refreshMappingUI() {
+    if (!pending) return;
+    var rows = pending.rows;
+    var hasHeader = hasHeaderChk.checked;
+    var colCount = 0;
+    rows.forEach(function (r) { if (r.length > colCount) colCount = r.length; });
+    var headers = hasHeader ? rows[0] : null;
+    var saved = loadMapping();
+    var initial = null;
+    if (saved && saved.map) {
+      var ok = true;
+      FIELDS.forEach(function (f) {
+        var v = saved.map[f.key];
+        if (v != null && v >= colCount) ok = false;
+      });
+      if (ok) initial = saved.map;
+    }
+    if (!initial && headers) initial = guessMapping(headers);
+    buildMappingUI(colCount, headers, initial);
+    renderPreview(rows, hasHeader);
+    document.getElementById('mapWarn').textContent = '';
+  }
+
+  hasHeaderChk.addEventListener('change', refreshMappingUI);
+
+  document.getElementById('cancelImportBtn').addEventListener('click', function () {
+    pending = null;
+    mappingCard.classList.remove('open');
+    setMsg('取り込みをやめました。');
+  });
+
+  function recordKey(r) {
+    return [r.date, r.venue, r.race, r.type, r.combo, r.stake, r.payout].join('|');
+  }
+
+  document.getElementById('doImportBtn').addEventListener('click', function () {
+    if (!pending) return;
+    var m = readMappingUI();
+    var warn = document.getElementById('mapWarn');
+    var missing = [];
+    FIELDS.forEach(function (f) { if (f.required && (m[f.key] == null || m[f.key] < 0)) missing.push(f.label); });
+    if (missing.length > 0) {
+      warn.textContent = '必須の列が未対応です：' + missing.join('、');
+      return;
+    }
+    warn.textContent = '';
+    var hasHeader = hasHeaderChk.checked;
+    var start = hasHeader ? 1 : 0;
+    var seen = {};
+    records.forEach(function (r) { seen[recordKey(r)] = true; });
+    var added = 0, dup = 0, invalid = 0;
+    for (var i = start; i < pending.rows.length; i++) {
+      var row = pending.rows[i];
+      function cell(key) {
+        var idx = m[key];
+        return idx == null || idx < 0 ? '' : (row[idx] == null ? '' : String(row[idx]).trim());
+      }
+      var date = parseDate(cell('date'));
+      var stake = parseAmount(cell('stake'));
+      var payout = parseAmount(cell('payout'));
+      if (!date || stake == null || payout == null) { invalid++; continue; }
+      var rec = {
+        date: date,
+        venue: cell('venue') || '（不明）',
+        race: cell('race'),
+        type: cell('type') || '（不明）',
+        combo: cell('combo'),
+        stake: stake,
+        payout: payout
+      };
+      var k = recordKey(rec);
+      if (seen[k]) { dup++; continue; }
+      seen[k] = true;
+      records.push(rec);
+      added++;
+    }
+    records.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+    saveRecords();
+    saveMapping({ map: m, hasHeader: hasHeader });
+    pending = null;
+    mappingCard.classList.remove('open');
+    var msg = added + '件を取り込みました。';
+    if (dup > 0) msg += '（重複 ' + dup + '件はスキップ）';
+    if (invalid > 0) msg += '（読み取れない行 ' + invalid + '件は除外）';
+    setMsg(msg, added > 0 ? 'ok' : '');
+    render();
+  });
+
+  /* ---------------- file loading ---------------- */
+  var fileInput = document.getElementById('fileInput');
+  document.getElementById('pickFileBtn').addEventListener('click', function () { fileInput.click(); });
+  fileInput.addEventListener('change', function () {
+    if (fileInput.files && fileInput.files[0]) loadFile(fileInput.files[0]);
+    fileInput.value = '';
+  });
+  function loadFile(file) {
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var text = decodeBuffer(reader.result);
+        openMapping(parseCSV(text), file.name);
+      } catch (e) {
+        setMsg('ファイルの読み込みに失敗しました。', 'err');
+      }
+    };
+    reader.onerror = function () { setMsg('ファイルの読み込みに失敗しました。', 'err'); };
+    reader.readAsArrayBuffer(file);
+  }
+  var dz = document.getElementById('dropzone');
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    dz.addEventListener(ev, function (e) { e.preventDefault(); dz.classList.add('drag'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    dz.addEventListener(ev, function (e) { e.preventDefault(); dz.classList.remove('drag'); });
+  });
+  dz.addEventListener('drop', function (e) {
+    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    if (f) loadFile(f);
+  });
+
+  /* ---------------- sample data ---------------- */
+  document.getElementById('sampleBtn').addEventListener('click', function () {
+    openMapping(parseCSV(buildSampleCSV()), 'サンプルCSV');
+  });
+
+  function buildSampleCSV() {
+    /* 決定的な疑似乱数（デモ専用データの生成にのみ使用。判定計算には使いません） */
+    var seed = 20261203;
+    function rnd() { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
+    function pick(arr) { return arr[Math.floor(rnd() * arr.length)]; }
+    var allVenues = ['東京', '中山', '阪神', '京都', '中京'];
+    var types = [
+      { name: '単勝', w: 34, hit: 0.37, lo: 1.5, hi: 4.7 },
+      { name: '複勝', w: 32, hit: 0.54, lo: 1.1, hi: 3.3 },
+      { name: 'ワイド', w: 14, hit: 0.30, lo: 1.6, hi: 6.0 },
+      { name: '馬連', w: 10, hit: 0.20, lo: 2.5, hi: 8.5 },
+      { name: '馬単', w: 4, hit: 0.13, lo: 4.0, hi: 14.0 },
+      { name: '3連複', w: 6, hit: 0.15, lo: 3.0, hi: 12.0 }
+    ];
+    var bag = [];
+    types.forEach(function (t) { for (var i = 0; i < t.w; i++) bag.push(t); });
+    var lines = ['日付,競馬場,レース,式別,買い目,購入金額,払戻金額'];
+    var days = ['2026-10-03', '2026-10-04', '2026-10-10', '2026-10-11', '2026-10-17', '2026-10-18',
+                '2026-10-24', '2026-10-25', '2026-10-31', '2026-11-01', '2026-11-07', '2026-11-08',
+                '2026-11-14', '2026-11-15', '2026-11-21', '2026-11-22', '2026-11-28', '2026-11-29',
+                '2026-12-05', '2026-12-06', '2026-12-12', '2026-12-13', '2026-12-19', '2026-12-20'];
+    var stakes = [100, 100, 100, 200, 200, 300];
+    for (var d = 0; d < days.length; d++) {
+      /* その日の開催は3場まで */
+      var dayVenues = allVenues.slice();
+      for (var s2 = dayVenues.length - 1; s2 > 0; s2--) {
+        var x = Math.floor(rnd() * (s2 + 1));
+        var tmp = dayVenues[s2]; dayVenues[s2] = dayVenues[x]; dayVenues[x] = tmp;
+      }
+      dayVenues = dayVenues.slice(0, 3);
+      var n = 15 + Math.floor(rnd() * 4);
+      var usedRaces = {};
+      for (var j = 0; j < n; j++) {
+        var t = pick(bag);
+        var venue = pick(dayVenues);
+        var race, guard = 0;
+        do { race = 1 + Math.floor(rnd() * 12); guard++; } while (usedRaces[venue + race + t.name] && guard < 20);
+        usedRaces[venue + race + t.name] = true;
+        var stake = pick(stakes);
+        var combo;
+        var a = 1 + Math.floor(rnd() * 16), b, c;
+        do { b = 1 + Math.floor(rnd() * 16); } while (b === a);
+        do { c = 1 + Math.floor(rnd() * 16); } while (c === a || c === b);
+        if (t.name === '単勝' || t.name === '複勝') combo = String(a);
+        else if (t.name === '馬単') combo = a + '→' + b;
+        else if (t.name === '3連複') combo = [a, b, c].sort(function (x, y) { return x - y; }).join('-');
+        else combo = [a, b].sort(function (x, y) { return x - y; }).join('-');
+        var payout = 0;
+        if (rnd() < t.hit) {
+          var mult = t.lo + rnd() * (t.hi - t.lo);
+          payout = Math.round(stake * mult / 10) * 10;
+        }
+        lines.push([days[d], venue, race + 'R', t.name, combo, stake, payout].join(','));
+      }
+    }
+    return lines.join('\n');
+  }
+
+  /* ---------------- statistics & judgment ---------------- */
+  function summarize(list) {
+    var stake = 0, payout = 0, hits = 0;
+    list.forEach(function (r) {
+      stake += r.stake; payout += r.payout;
+      if (r.payout > 0) hits++;
+    });
+    return {
+      n: list.length, stake: stake, payout: payout, hits: hits,
+      rate: stake > 0 ? payout / stake : 0,
+      hitRate: list.length > 0 ? hits / list.length : 0,
+      profit: payout - stake
+    };
+  }
+
+  /* 1点ごとの払戻倍率から、回収率（金額加重平均）の95%信頼区間を決定的に計算する。
+     有効サンプルサイズ（Kish）で購入額の偏りを補正する。乱数は使わない。 */
+  function judge(list) {
+    var s = summarize(list);
+    var out = { summary: s, mean: s.rate, lo: null, hi: null, verdict: 'lack' };
+    if (s.n === 0 || s.stake <= 0) return out;
+    var sw = 0, sw2 = 0, i, r, w;
+    for (i = 0; i < list.length; i++) { w = list[i].stake; sw += w; sw2 += w * w; }
+    var mean = s.rate, num = 0;
+    for (i = 0; i < list.length; i++) {
+      r = list[i].stake > 0 ? list[i].payout / list[i].stake : 0;
+      w = list[i].stake;
+      num += w * (r - mean) * (r - mean);
+    }
+    var variance = num / sw;
+    var nEff = (sw * sw) / sw2;
+    var se = Math.sqrt(variance / Math.max(nEff, 1));
+    out.lo = Math.max(0, mean - 1.96 * se);
+    out.hi = mean + 1.96 * se;
+    out.se = se;
+    if (s.n < 30) out.verdict = 'lack';
+    else if (out.lo > 1) out.verdict = 'strong';
+    else if (out.hi < 1) out.verdict = 'chance';
+    else out.verdict = 'watch';
+    return out;
+  }
+
+  /* ---------------- rendering ---------------- */
+  var resultsEl = document.getElementById('results');
+  var emptyNote = document.getElementById('emptyNote');
+
+  function rateCell(rate) {
+    var cls = rate >= 1 ? 'rate-good' : 'rate-bad';
+    return '<span class="' + cls + '">' + fmtPct(rate) + '</span>';
+  }
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function buildBreakdown(tableId, rows, total) {
+    var t = document.getElementById(tableId);
+    var html = '<thead><tr><th>区分</th><th>点数</th><th>購入金額</th><th>払戻金額</th><th>回収率</th><th>的中率</th></tr></thead><tbody>';
+    rows.forEach(function (row) {
+      var s = row.summary;
+      html += '<tr><td>' + esc(row.label) + '</td>' +
+        '<td class="num">' + s.n.toLocaleString('ja-JP') + '</td>' +
+        '<td class="num">' + fmtYen(s.stake) + '</td>' +
+        '<td class="num">' + fmtYen(s.payout) + '</td>' +
+        '<td class="num">' + rateCell(s.rate) + '</td>' +
+        '<td class="num">' + fmtPct(s.hitRate) + '</td></tr>';
+    });
+    html += '</tbody>';
+    if (total) {
+      html += '<tfoot><tr><td>合計</td>' +
+        '<td class="num">' + total.n.toLocaleString('ja-JP') + '</td>' +
+        '<td class="num">' + fmtYen(total.stake) + '</td>' +
+        '<td class="num">' + fmtYen(total.payout) + '</td>' +
+        '<td class="num">' + rateCell(total.rate) + '</td>' +
+        '<td class="num">' + fmtPct(total.hitRate) + '</td></tr></tfoot>';
+    }
+    t.innerHTML = html;
+  }
+
+  function groupRows(keyFn, sortFn) {
+    var groups = {};
+    records.forEach(function (r) {
+      var k = keyFn(r);
+      if (!groups[k]) groups[k] = [];
+      groups[k].push(r);
+    });
+    var rows = Object.keys(groups).map(function (k) {
+      return { label: k, summary: summarize(groups[k]) };
+    });
+    rows.sort(sortFn);
+    return rows;
+  }
+
+  function renderVerdict(j) {
+    var card = document.getElementById('verdictCard');
+    var title = document.getElementById('vTitle');
+    var desc = document.getElementById('vDesc');
+    var s = j.summary;
+    card.className = 'verdict v-' + j.verdict;
+    if (j.verdict === 'strong') {
+      title.textContent = '実力の疑い強い';
+      desc.textContent = '回収率 ' + fmtPct(j.mean) + '（95%信頼区間 ' + fmtPct(j.lo) + '〜' + fmtPct(j.hi) + '）。区間の下限が100%を超えています。' +
+        s.n + '点の買い目全体で見ると、この成績が偶然のばらつきだけで出る可能性は低い水準です。ただし過去の実力は将来を保証しません。条件別（式別・競馬場別）の内訳で、どこが牽引しているかを確認してください。';
+    } else if (j.verdict === 'watch') {
+      title.textContent = '様子見';
+      desc.textContent = '回収率 ' + fmtPct(j.mean) + '（95%信頼区間 ' + fmtPct(j.lo) + '〜' + fmtPct(j.hi) + '）。区間が100%をまたいでいて、現時点の ' +
+        s.n + '点では「実力」と「偶然」を切り分けられません。記録を蓄積して点数が増えれば、区間は狭まっていきます。';
+    } else if (j.verdict === 'chance') {
+      title.textContent = '偶然の範囲内';
+      desc.textContent = '回収率 ' + fmtPct(j.mean) + '（95%信頼区間 ' + fmtPct(j.lo) + '〜' + fmtPct(j.hi) + '）。区間の上限が100%を下回っています。' +
+        '現時点の成績は、控除率のある馬券で偶然に起こる範囲と区別がつきません。式別・競馬場別の内訳で、落としている区分を先に潰すのが近道です。';
+    } else {
+      title.textContent = 'データ不足';
+      desc.textContent = '現在 ' + s.n + '点。判定には最低30点が必要です（あと ' + Math.max(0, 30 - s.n) + '点）。' +
+        'IPATの明細は60日で消えるので、月1回の取り込みで蓄積してください。点数が増えるほど判定は確かになります。';
+    }
+    /* CI scale */
+    var scale = document.getElementById('ciScale');
+    if (j.lo == null) { scale.style.display = 'none'; document.getElementById('ciCaption').textContent = ''; return; }
+    scale.style.display = '';
+    var max = Math.max(2, j.hi * 1.15);
+    function pos(x) { return (x / max) * 100; }
+    document.getElementById('ciBand').style.left = pos(j.lo) + '%';
+    document.getElementById('ciBand').style.width = Math.max(1.5, pos(j.hi) - pos(j.lo)) + '%';
+    document.getElementById('ciLine100').style.left = pos(1) + '%';
+    document.getElementById('ciDot').style.left = pos(j.mean) + '%';
+    var axis = document.getElementById('ciAxis');
+    axis.innerHTML = '';
+    [[0, '0%'], [1, '100%（損益分岐）'], [max, Math.round(max * 100) + '%']].forEach(function (pair, idx) {
+      var sp = document.createElement('span');
+      sp.style.left = pos(pair[0]) + '%';
+      if (idx === 0) sp.style.transform = 'translateX(0)';
+      if (idx === 2) sp.style.transform = 'translateX(-100%)';
+      if (idx === 1) sp.className = 'a100';
+      sp.textContent = pair[1];
+      axis.appendChild(sp);
+    });
+    document.getElementById('ciCaption').textContent =
+      '帯＝回収率の95%信頼区間（' + fmtPct(j.lo) + '〜' + fmtPct(j.hi) + '）、点＝現在の回収率 ' + fmtPct(j.mean) +
+      '、縦線＝100%。根拠：' + s.n + '点の買い目。';
+  }
+
+  function render() {
+    if (records.length === 0) {
+      resultsEl.classList.remove('open');
+      emptyNote.style.display = '';
+      return;
+    }
+    resultsEl.classList.add('open');
+    emptyNote.style.display = 'none';
+
+    var j = judge(records);
+    var s = j.summary;
+    renderVerdict(j);
+
+    var profitCls = s.profit >= 0 ? 'rate-good' : 'rate-bad';
+    document.getElementById('tiles').innerHTML =
+      '<div class="tile hero"><p class="t-label">回収率</p><p class="t-value num">' + fmtPct(s.rate) + '</p>' +
+      '<p class="t-sub">信頼区間 ' + (j.lo == null ? '―' : fmtPct(j.lo) + '〜' + fmtPct(j.hi)) + '</p></div>' +
+      '<div class="tile"><p class="t-label">総購入金額</p><p class="t-value num">' + fmtYen(s.stake) + '</p>' +
+      '<p class="t-sub">総払戻 ' + fmtYen(s.payout) + '</p></div>' +
+      '<div class="tile"><p class="t-label">収支</p><p class="t-value num ' + profitCls + '">' + (s.profit >= 0 ? '+' : '') + fmtYen(s.profit) + '</p>' +
+      '<p class="t-sub">　</p></div>' +
+      '<div class="tile"><p class="t-label">買い目点数</p><p class="t-value num">' + s.n.toLocaleString('ja-JP') + '点</p>' +
+      '<p class="t-sub">　</p></div>' +
+      '<div class="tile"><p class="t-label">的中率</p><p class="t-value num">' + fmtPct(s.hitRate) + '</p>' +
+      '<p class="t-sub">' + s.hits.toLocaleString('ja-JP') + '点が払戻あり</p></div>' +
+      '<div class="tile"><p class="t-label">1点平均購入額</p><p class="t-value num">' + fmtYen(s.stake / s.n) + '</p>' +
+      '<p class="t-sub">　</p></div>';
+
+    buildBreakdown('monthTable',
+      groupRows(function (r) { return r.date.slice(0, 7).replace('-', '年') + '月'; },
+        function (a, b) { return a.label < b.label ? -1 : 1; }), s);
+    buildBreakdown('typeTable',
+      groupRows(function (r) { return r.type; },
+        function (a, b) { return b.summary.stake - a.summary.stake; }), null);
+    buildBreakdown('venueTable',
+      groupRows(function (r) { return r.venue; },
+        function (a, b) { return b.summary.stake - a.summary.stake; }), null);
+
+    /* records list: newest first, latest 50 */
+    var sorted = records.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    var show = sorted.slice(0, 50);
+    var html = '<thead><tr><th>日付</th><th>場</th><th class="hide-sp">R</th><th>式別</th><th>買い目</th><th class="r">購入</th><th class="r">払戻</th></tr></thead><tbody>';
+    show.forEach(function (r) {
+      html += '<tr><td class="num">' + fmtDate(r.date) + '</td><td>' + esc(r.venue) + '</td>' +
+        '<td class="hide-sp num">' + esc(r.race) + '</td><td>' + esc(r.type) + '</td>' +
+        '<td class="combo">' + esc(r.combo) + '</td>' +
+        '<td class="r num">' + r.stake.toLocaleString('ja-JP') + '</td>' +
+        '<td class="r num' + (r.payout > 0 ? ' hit' : '') + '">' + r.payout.toLocaleString('ja-JP') + '</td></tr>';
+    });
+    html += '</tbody>';
+    document.getElementById('recTable').innerHTML = html;
+    document.getElementById('recMore').textContent =
+      sorted.length > 50 ? '最新50件を表示しています（全' + sorted.length + '件）。' : '';
+    document.getElementById('dataMeta').textContent =
+      '全 ' + s.n.toLocaleString('ja-JP') + '件 ／ 期間：' + fmtDate(records[0].date) + ' 〜 ' + fmtDate(records[records.length - 1].date) +
+      ' ／ 保存先：このブラウザの localStorage';
+  }
+
+  /* ---------------- export & reset ---------------- */
+  document.getElementById('exportBtn').addEventListener('click', function () {
+    if (records.length === 0) return;
+    var lines = ['日付,競馬場,レース,式別,買い目,購入金額,払戻金額'];
+    function csvEsc(v) {
+      var s = String(v == null ? '' : v);
+      return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+    }
+    records.forEach(function (r) {
+      lines.push([r.date, r.venue, r.race, r.type, r.combo, r.stake, r.payout].map(csvEsc).join(','));
+    });
+    var blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'yosoryoku_backup.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  });
+
+  var resetBtn = document.getElementById('resetBtn');
+  resetBtn.addEventListener('click', function () {
+    if (!resetArmed) {
+      resetArmed = true;
+      resetBtn.textContent = '本当にすべて消しますか？（もう一度押すと実行）';
+      resetBtn.classList.add('armed');
+      resetTimer = setTimeout(function () {
+        resetArmed = false;
+        resetBtn.textContent = '記録をすべて消す';
+        resetBtn.classList.remove('armed');
+      }, 4000);
+      return;
+    }
+    clearTimeout(resetTimer);
+    resetArmed = false;
+    records = [];
+    saveRecords();
+    try { localStorage.removeItem(LS_MAPPING); } catch (e) {}
+    resetBtn.textContent = '記録をすべて消す';
+    resetBtn.classList.remove('armed');
+    setMsg('記録をすべて消しました。');
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

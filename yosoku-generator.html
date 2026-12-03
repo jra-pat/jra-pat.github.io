@@ -184,6 +184,16 @@
       .bet-line .comb { text-align: right; min-width: 0; }
       .bet-line .amt { color: var(--ink-2); font-size: 12.5px; white-space: nowrap; }
       .bet-total { margin-top: 8px; text-align: right; font-weight: 800; font-size: 14px; }
+      .bet-summary {
+        margin: 4px 0 12px; padding: 10px 12px;
+        background: var(--panel); border: 1px solid var(--line);
+        border-radius: 8px; font-size: 13.5px; line-height: 1.7; color: var(--ink);
+      }
+      .bet-summary .bs-label {
+        display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .06em;
+        background: var(--accent); color: var(--accent-ink);
+        border-radius: 5px; padding: 1px 8px; margin-right: 8px; vertical-align: 1px;
+      }
 
       .axis-box { display: flex; gap: 12px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
       .axis-tag { flex: none; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 12.5px; border-radius: 6px; padding: 3px 10px; }
@@ -510,7 +520,7 @@
 
       var STRATEGIES = [
         { id: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△を付け、勝負度が高いレースは買い目の組み立ても表示" },
-        { id: "m27", name: "Mの法則27版1.0", desc: "スコア順に印とスコアを表示し、馬ごとに短評を添える" },
+        { id: "m27", name: "Mの法則27版1.0", desc: "スコア順に印とスコアを表示。買い目は◎を軸に、集大成と同じ組み立て方で出す" },
         { id: "hana", name: "花の山1.2", desc: "条件に該当した馬だけを選定馬として表示し、単勝・複勝を出す" },
         { id: "jinsei", name: "人生苦楽2.0", desc: "苦→楽の条件替わりに該当した馬だけを選定し、単勝・複勝を出す" },
         { id: "mogura", name: "電脳Mモグラ7.0", desc: "判定条件に該当した馬だけを選定し、単勝・複勝を出す" },
@@ -739,7 +749,99 @@
         return { bets: bets, total: "合計 " + fmtYen(budget.yen) + "（予算どおり）", note: null };
       }
 
-      function betBox(title, bets, total, shobu, note) {
+      /* ============ 総括の生成 ============ */
+      function totalPoints(rawBets) {
+        var n = 0;
+        rawBets.forEach(function (b) { n += parseComb(b.comb).length; });
+        return n;
+      }
+      function kindsText(rawBets) {
+        return rawBets.map(function (b) { return b.kind; }).join("・");
+      }
+      function summaryShusei(d, budget, insufficient) {
+        var axis = d.marks[0];
+        var pts = totalPoints(d.bets);
+        var trust;
+        if (d.shobu >= 4) trust = "勝負度は高く、◎" + axis.name + "への信頼を厚く置いた組み立てです";
+        else if (d.shobu === 3) trust = "勝負度は中程度で、◎" + axis.name + "を軸に据えつつ相手にも広げた組み立てです";
+        else trust = "勝負度は控えめで、◎" + axis.name + "を中心にしながら無理のない範囲で押さえた組み立てです";
+        var second;
+        if (insufficient) {
+          second = "買い目は" + kindsText(d.bets) + "の全" + pts + "点ありますが、予算" + fmtYen(budget.yen) + "では1点100円でも収まらないため、今回は金額を配分していません。";
+        } else {
+          second = "買い目は" + kindsText(d.bets) + "の全" + pts + "点で、予算" + fmtYen(budget.yen) + "を100円単位で配分しています。軸の単複を土台に、印の相手へ流して取る形です。";
+        }
+        return trust + "。" + second;
+      }
+      function summarySingle(strategyName, picks, budget, insufficient) {
+        var names = picks.map(function (m) { return m.name; }).join("、");
+        var first;
+        if (picks.length === 1) first = strategyName + "で該当したのは" + names + "の1頭のみです";
+        else first = strategyName + "で該当したのは" + names + "の" + picks.length + "頭です";
+        var second;
+        if (insufficient) {
+          second = "いずれも単勝・複勝で受ける形ですが、全" + (picks.length * 2) + "点となり予算" + fmtYen(budget.yen) + "では収まらないため、今回は金額を配分していません。";
+        } else if (picks.length === 1) {
+          second = "その単勝・複勝に予算" + fmtYen(budget.yen) + "を半分ずつ配分し、1頭で受ける形にしています。";
+        } else {
+          second = "いずれも単勝・複勝で受け、予算" + fmtYen(budget.yen) + "を単勝側・複勝側に半分ずつ分けて、頭数で均等に配分しています。";
+        }
+        return first + "。" + second;
+      }
+      function summaryChusen(d, budget, insufficient) {
+        var pts = totalPoints(d.bets);
+        var oppNames = d.opponents.slice().sort(function (a, b) { return a.num - b.num; }).map(function (o) { return o.name; }).join("、");
+        var first = "軸馬" + d.axis.name + "を固定し、相手は" + oppNames + "の" + d.opponents.length + "頭に絞りました";
+        var second;
+        if (insufficient) {
+          second = kindsText(d.bets) + "の全" + pts + "点で組み立てていますが、予算" + fmtYen(budget.yen) + "では1点100円でも収まらないため、今回は金額を配分していません。";
+        } else {
+          second = kindsText(d.bets) + "の全" + pts + "点に予算" + fmtYen(budget.yen) + "を配分し、軸が来る形を相手の範囲で拾う狙いです。";
+        }
+        return first + "。" + second;
+      }
+      function m27Strong(rows) {
+        return rows.filter(function (r) { return r.score >= 59.26; });
+      }
+      // M27の買い目: 集大成の券種構成・組み立て方をそのまま使い、馬番だけをM27の印（◎○▲△）の馬に入れ替える
+      function buildM27RawBets(race) {
+        var map = {};
+        race.shusei.marks.forEach(function (m, i) {
+          if (race.m27.rows[i]) map[String(m.num)] = race.m27.rows[i].num;
+        });
+        return race.shusei.bets.map(function (b) {
+          var comb = String(b.comb).replace(/\d+/g, function (n) {
+            return Object.prototype.hasOwnProperty.call(map, n) ? String(map[n]) : n;
+          });
+          return { kind: b.kind, comb: comb };
+        });
+      }
+      function summaryM27(rows, rawBets, budget, insufficient) {
+        var top = rows[0];
+        var strong = m27Strong(rows);
+        var gap = rows.length > 1 ? (top.score - rows[1].score) : 0;
+        var opps = rows.slice(1).map(function (r) { return r.name; }).join("、");
+        var pts = totalPoints(rawBets);
+        var first;
+        if (strong.length && gap >= 3) {
+          first = "スコア" + top.score.toFixed(1) + "で強判定（59.26以上）に達し、2位との差も" + gap.toFixed(1) + "点ある◎" + top.name + "を軸にしました。軸への信頼は厚めです";
+        } else if (strong.length) {
+          first = "スコア" + top.score.toFixed(1) + "で強判定（59.26以上）に達した◎" + top.name + "を軸にしました。2位との差は" + gap.toFixed(1) + "点と大きくはないため、相手は" + opps + "まで広げています";
+        } else if (gap >= 3) {
+          first = "強判定には届きませんが、スコア首位で2位に" + gap.toFixed(1) + "点差を付けた◎" + top.name + "を軸にしました。相手は" + opps + "へ広げて受けます";
+        } else {
+          first = "強判定（59.26以上）に達した馬はおらず、スコア首位の◎" + top.name + "（" + top.score.toFixed(1) + "）を軸にしました。2位との差は" + gap.toFixed(1) + "点と開きが小さいため、相手は" + opps + "まで広げて受ける形です";
+        }
+        var second;
+        if (insufficient) {
+          second = "買い目は集大成と同じ組み立て方で" + kindsText(rawBets) + "の全" + pts + "点ありますが、予算" + fmtYen(budget.yen) + "では1点100円でも収まらないため、今回は金額を配分していません。";
+        } else {
+          second = "買い目は集大成と同じ組み立て方で、" + kindsText(rawBets) + "の全" + pts + "点に予算" + fmtYen(budget.yen) + "を100円単位で配分しています。";
+        }
+        return first + "。" + second;
+      }
+
+      function betBox(title, bets, total, shobu, note, summary) {
         var box = el("div", "bet-box");
         var h = el("h3", null, title);
         if (shobu) {
@@ -749,6 +851,13 @@
           h.appendChild(badge);
         }
         box.appendChild(h);
+        if (summary) {
+          var sum = el("div", "bet-summary");
+          var lab = el("span", "bs-label", "総括");
+          sum.appendChild(lab);
+          sum.appendChild(document.createTextNode(summary));
+          box.appendChild(sum);
+        }
         bets.forEach(function (b) {
           var row = el("div", "bet-line");
           row.appendChild(el("span", "kind", b.kind));
@@ -802,7 +911,7 @@
           });
           var budgetS = currentBudget();
           var builtS = buildAssemblyBets(d.bets, budgetS);
-          body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetS.yen) + "）", builtS.bets, builtS.total, d.shobu, builtS.note));
+          body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetS.yen) + "）", builtS.bets, builtS.total, d.shobu, builtS.note, summaryShusei(d, budgetS, !builtS.total)));
         } else if (strategy.id === "m27") {
           var d2 = race.m27;
           d2.rows.forEach(function (m, idx) {
@@ -821,7 +930,12 @@
             row.appendChild(main);
             body.appendChild(row);
           });
-          body.appendChild(el("p", "foot-note", "※ スコア59.26以上が強判定の目安です（サンプル値）。このレースでは" + (d2.rows[0].score >= 59.26 ? "◎が強判定に達しています。" : "強判定に達した馬はいません。")));
+          var budgetM = currentBudget();
+          var rawM = buildM27RawBets(race);
+          var builtM = buildAssemblyBets(rawM, budgetM);
+          var strongM = m27Strong(d2.rows);
+          body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetM.yen) + "）", builtM.bets, builtM.total, 0, builtM.note, summaryM27(d2.rows, rawM, budgetM, !builtM.total)));
+          body.appendChild(el("p", "foot-note", "※ スコア59.26以上が強判定の目安です（サンプル値）。買い目はM27の印を使い、◎を軸に集大成と同じ券種構成・組み立て方で組んでいます。このレースでは" + (strongM.length ? "強判定の馬が" + strongM.length + "頭います。" : "強判定に達した馬はいません。")));
         } else if (SINGLE_KEYS[strategy.id]) {
           var d3 = race[SINGLE_KEYS[strategy.id]];
           if (!d3.picks.length) {
@@ -842,7 +956,7 @@
             });
             var budget1 = currentBudget();
             var built1 = buildSingleBets(d3.picks, budget1);
-            body.appendChild(betBox("買い目（選定馬）／予算 " + fmtYen(budget1.yen), built1.bets, built1.total, 0, built1.note));
+            body.appendChild(betBox("買い目（選定馬）／予算 " + fmtYen(budget1.yen), built1.bets, built1.total, 0, built1.note, summarySingle(strategy.name, d3.picks, budget1, !built1.total)));
           }
         } else if (strategy.id === "chusen") {
           var d4 = race.chusen;
@@ -867,7 +981,7 @@
           body.appendChild(oppList);
           var budgetC = currentBudget();
           var builtC = buildAssemblyBets(d4.bets, budgetC);
-          body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetC.yen) + "）", builtC.bets, builtC.total, 0, builtC.note));
+          body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetC.yen) + "）", builtC.bets, builtC.total, 0, builtC.note, summaryChusen(d4, budgetC, !builtC.total)));
         }
 
         body.appendChild(el("p", "foot-note", "サンプルデータによる出力イメージです。実際の予想はレース当日のデータで生成されます。"));

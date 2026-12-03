@@ -64,18 +64,17 @@
         line-height: 1.65;
       }
       button, select, input { min-height: 44px; font: inherit; }
+      button:disabled, input:disabled { opacity: .45; cursor: not-allowed; }
       .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 56px; }
 
-      .note-lock {
-        margin-top: 16px; border: 1px solid var(--line-strong); border-radius: 10px;
-        background: var(--bg-soft); padding: 18px 16px; text-align: center;
-      }
-      .note-lock .nl-title { font-size: 15px; font-weight: 800; margin: 0 0 4px; }
-      .note-lock p { margin: 0; color: var(--ink-2); font-size: 13px; }
-      .demo-note { margin-top: 22px; color: var(--ink-3); font-size: 11.5px; text-align: center; }
-
       h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: .02em; }
-      .lead { color: var(--ink-2); margin: 0 0 24px; font-size: 14px; }
+      .lead { color: var(--ink-2); margin: 0 0 14px; font-size: 14px; }
+      .data-status {
+        border: 1px solid var(--line); border-radius: 10px; background: var(--bg-soft);
+        padding: 10px 14px; font-size: 13px; color: var(--ink-2); margin-bottom: 24px; line-height: 1.7;
+      }
+      .data-status strong { color: var(--ink); }
+      .data-status.err { border-color: var(--warn-line); background: var(--warn-bg); color: var(--warn-ink); }
 
       .step { margin-bottom: 26px; }
       .step-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
@@ -85,6 +84,7 @@
         display: inline-flex; align-items: center; justify-content: center;
         font-size: 13px; font-weight: 700; align-self: center;
       }
+      .step-num.off { background: var(--ink-3); }
       .step-head h2 { font-size: 16px; margin: 0; }
       .step-head p { margin: 0; color: var(--ink-3); font-size: 12.5px; }
 
@@ -94,12 +94,19 @@
         width: 100%; padding: 8px 10px; border: 1px solid var(--line-strong);
         border-radius: 8px; background: var(--panel); color: var(--ink);
       }
+      .field select:disabled { opacity: .5; }
       .race-summary {
         margin-top: 10px; padding: 10px 14px; background: var(--bg-soft);
         border: 1px solid var(--line); border-radius: 8px; font-size: 13.5px;
+        display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
       }
       .race-summary strong { font-size: 15px; }
       .race-summary .cond { color: var(--ink-2); }
+      .status-badge {
+        font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
+        background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong);
+      }
+      .status-badge.buy { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 
       .strategy-list { display: grid; gap: 8px; }
       .strategy-list label {
@@ -111,6 +118,12 @@
       .strategy-list input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--accent); flex: none; }
       .strategy-list .s-name { font-weight: 700; font-size: 15px; display: block; }
       .strategy-list .s-desc { color: var(--ink-2); font-size: 12.5px; display: block; }
+      .s-tag {
+        display: inline-block; font-size: 11px; font-weight: 800; border-radius: 999px;
+        padding: 1px 9px; margin-left: 8px; vertical-align: 2px;
+        background: var(--accent); color: var(--accent-ink);
+      }
+      .s-tag.soon { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
 
       .bt-info {
         margin-top: 12px; border: 1px solid var(--line); border-radius: 10px;
@@ -145,7 +158,6 @@
         border: 1px solid var(--line-strong); background: var(--panel); color: var(--ink);
         border-radius: 999px; padding: 8px 16px; cursor: pointer; font-weight: 700;
       }
-      .preset-btn.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
       .budget-custom { display: flex; align-items: center; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
       .budget-custom label { font-size: 12.5px; color: var(--ink-2); font-weight: 700; }
       .budget-custom input {
@@ -154,7 +166,6 @@
       }
       .budget-custom .yen { font-weight: 700; }
       .budget-hint { margin: 8px 0 0; color: var(--ink-3); font-size: 12.5px; }
-      .bet-note { margin-top: 10px; color: var(--warn-ink); background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 8px; padding: 8px 12px; font-size: 13px; }
 
       .go-btn {
         width: 100%; border: 0; border-radius: 10px; cursor: pointer;
@@ -163,6 +174,7 @@
         display: flex; align-items: center; justify-content: center; gap: 10px;
       }
       .go-btn:active { transform: translateY(1px); }
+      .go-btn:disabled { opacity: .5; cursor: not-allowed; }
       .stale-note { display: none; margin-top: 10px; color: var(--warn-ink); background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 8px; padding: 8px 12px; font-size: 13px; }
       .stale-note.show { display: block; }
 
@@ -178,59 +190,42 @@
       .result-head .r-strategy { display: inline-block; margin-top: 6px; background: var(--accent); color: var(--accent-ink); font-size: 12.5px; font-weight: 700; border-radius: 999px; padding: 3px 12px; }
       .result-body { padding: 16px 18px 18px; }
 
-      .mark-row { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
-      .mark-row:last-of-type { border-bottom: 0; }
-      .mark {
-        flex: none; width: 40px; height: 40px; border-radius: 50%;
-        display: flex; align-items: center; justify-content: center;
-        font-size: 21px; font-weight: 800; border: 2px solid var(--line-strong); color: var(--ink-2);
-        background: var(--panel);
-      }
-      .mark.m-honmei { border-color: var(--honmei); color: var(--honmei); }
-      .mark.m-taikou { border-color: var(--taikou); color: var(--taikou); }
-      .mark-main { flex: 1; min-width: 0; }
       .horse-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
       .umaban { background: var(--chip); border-radius: 5px; font-weight: 700; font-size: 12.5px; padding: 1px 8px; }
       .horse-name { font-size: 17px; font-weight: 800; }
       .horse-sub { color: var(--ink-2); font-size: 12.5px; }
-      .score-badge { font-weight: 800; color: var(--accent); font-size: 14px; white-space: nowrap; }
       .comment { color: var(--ink-2); font-size: 13.5px; margin-top: 3px; }
-      .score-bar { height: 7px; background: var(--score-track); border-radius: 99px; margin-top: 7px; overflow: hidden; }
-      .score-bar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+      .mark-main { flex: 1; min-width: 0; }
 
-      .bet-box { margin-top: 16px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
-      .bet-box h3 { margin: 0 0 8px; font-size: 14px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-      .shobu { font-size: 12px; background: var(--honmei); color: #fff; border-radius: 999px; padding: 2px 10px; font-weight: 700; }
-      @media (prefers-color-scheme: dark) { .shobu { color: #2a0d0f; background: var(--honmei); } }
-      .bet-line { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
-      .bet-line:first-of-type { border-top: 0; }
-      .bet-line .kind { font-weight: 700; flex: none; }
-      .bet-line .comb { text-align: right; min-width: 0; }
-      .bet-line .amt { color: var(--ink-2); font-size: 12.5px; white-space: nowrap; }
-      .bet-total { margin-top: 8px; text-align: right; font-weight: 800; font-size: 14px; }
-      .bet-summary {
-        margin: 4px 0 12px; padding: 10px 12px;
-        background: var(--panel); border: 1px solid var(--line);
-        border-radius: 8px; font-size: 13.5px; line-height: 1.7; color: var(--ink);
-      }
-      .bet-summary .bs-label {
-        display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .06em;
-        background: var(--accent); color: var(--accent-ink);
-        border-radius: 5px; padding: 1px 8px; margin-right: 8px; vertical-align: 1px;
-      }
-
-      .axis-box { display: flex; gap: 12px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
-      .axis-tag { flex: none; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 12.5px; border-radius: 6px; padding: 3px 10px; }
+      .axis-box { display: flex; gap: 12px; align-items: flex-start; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+      .axis-tag { flex: none; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 12.5px; border-radius: 6px; padding: 3px 10px; margin-top: 2px; }
+      .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+      .meta-chip { border: 1px solid var(--line-strong); border-radius: 999px; padding: 3px 12px; font-size: 12.5px; background: var(--panel); color: var(--ink-2); }
+      .meta-chip b { color: var(--ink); }
       .opp-title { font-size: 13px; font-weight: 700; color: var(--ink-2); margin: 14px 0 6px; }
       .opp-list { display: flex; flex-wrap: wrap; gap: 8px; }
       .opp-chip { border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; font-size: 13.5px; background: var(--panel); }
       .opp-chip b { font-size: 14.5px; }
+
+      .reason-box { margin-top: 14px; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--panel); }
+      .reason-box .rb-label { font-size: 11.5px; font-weight: 800; letter-spacing: .06em; color: var(--ink-2); display: block; margin-bottom: 4px; }
+      .reason-box p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+
+      .bet-box { margin-top: 16px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+      .bet-box h3 { margin: 0 0 8px; font-size: 14px; }
+      .bet-text-line { padding: 6px 0; border-top: 1px dashed var(--line); font-size: 14px; font-weight: 700; }
+      .bet-text-line:first-of-type { border-top: 0; }
+      .bet-line { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+      .bet-line .kind { font-weight: 700; flex: none; }
+      .bet-line .amt { white-space: nowrap; }
+      .bet-total { margin-top: 8px; text-align: right; font-weight: 800; font-size: 15px; }
 
       .none-box { text-align: center; padding: 26px 12px 10px; }
       .none-box .none-title { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
       .none-box p { color: var(--ink-2); font-size: 13.5px; margin: 0; }
 
       .foot-note { margin-top: 14px; color: var(--ink-3); font-size: 12px; }
+      .src-note { margin-top: 22px; color: var(--ink-3); font-size: 11.5px; text-align: center; line-height: 1.7; }
 
       @media (max-width: 560px) {
         .race-selects { grid-template-columns: 1fr 1fr; }
@@ -243,27 +238,28 @@
   <body>
     <div class="wrap">
       <h1>作戦予想ジェネレーター</h1>
-      <p class="lead">レースと予想システム（作戦）と予算を選んでボタンを押すと、その作戦の流儀で予想印・買い目・短評が出力されます。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版の作戦とバックテスト情報で表示します。買い目の金額は、合計が予算ちょうどになるよう配分されます。</p>
+      <p class="lead">共有レースデータベースに入ったレースから、作戦エンジンが生成した予想を表示します。レースと作戦を選んでボタンを押すと、軸馬・相手・買い目・短評が出力されます。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版のバックテスト情報で表示します。</p>
+      <div class="data-status" id="data-status" aria-live="polite">実データを読み込んでいます…</div>
 
       <!-- STEP 1 -->
       <section class="step" aria-labelledby="step1">
         <div class="step-head">
           <span class="step-num">1</span>
           <h2 id="step1">レースを選ぶ</h2>
-          <p>日付 → 競馬場 → レース番号</p>
+          <p>日付 → 競馬場 → レース番号（データがあるレースだけ選べます）</p>
         </div>
         <div class="race-selects">
           <div class="field">
             <label for="sel-date">日付</label>
-            <select id="sel-date"></select>
+            <select id="sel-date" disabled></select>
           </div>
           <div class="field">
             <label for="sel-track">競馬場</label>
-            <select id="sel-track"></select>
+            <select id="sel-track" disabled></select>
           </div>
           <div class="field">
             <label for="sel-race">レース</label>
-            <select id="sel-race"></select>
+            <select id="sel-race" disabled></select>
           </div>
         </div>
         <div class="race-summary" id="race-summary" aria-live="polite"></div>
@@ -282,17 +278,17 @@
       <!-- STEP 3 -->
       <section class="step" aria-labelledby="step3">
         <div class="step-head">
-          <span class="step-num">3</span>
+          <span class="step-num off">3</span>
           <h2 id="step3">予算を指定する</h2>
-          <p>買い目の合計が予算ちょうどになります</p>
+          <p>実データでは使いません</p>
         </div>
         <div class="budget-presets" id="budget-presets" role="group" aria-label="予算プリセット"></div>
         <div class="budget-custom">
           <label for="budget-input">自由入力</label>
-          <input id="budget-input" type="number" inputmode="numeric" min="100" step="100" value="1000" />
+          <input id="budget-input" type="number" inputmode="numeric" min="100" step="100" value="1000" disabled />
           <span class="yen">円</span>
         </div>
-        <p class="budget-hint">金額は100円単位で配分します。100円未満の端数がある入力は、100円単位に切り捨てて計算します。</p>
+        <p class="budget-hint">実データモードでは、金額はエンジンが出した標準の金額をそのまま表示します。予算による再配分は行わないため、このステップは無効化しています。</p>
       </section>
 
       <!-- STEP 4 -->
@@ -301,627 +297,31 @@
           <span class="step-num">4</span>
           <h2 id="step4">予想を出す</h2>
         </div>
-        <button class="go-btn" id="go-btn" type="button">予想を表示する</button>
+        <button class="go-btn" id="go-btn" type="button" disabled>予想を表示する</button>
         <div class="stale-note" id="stale-note">選択が変わりました。「予想を表示する」を押すと、新しい条件で出力し直します。</div>
       </section>
 
       <!-- RESULT -->
       <section id="result" aria-live="polite">
-        <div class="empty" id="empty-state">まだ予想は表示されていません。<br>レースと作戦を選んで「予想を表示する」を押してください。</div>
+        <div class="empty" id="empty-state">実データを読み込んでいます…</div>
         <div id="result-slot"></div>
       </section>
 
-      <p class="demo-note">レースデータはデモ表示です（実データ接続は準備中）</p>
+      <p class="src-note">共有レースデータベースの実データで生成しています（データが入ったレースから順に表示）<br><span id="generated-at"></span></p>
     </div>
 
     <script>
       "use strict";
 
-      /* ============ サンプルデータ ============ */
-      var RACES = [
-        {
-          id: "nakayama-11",
-          date: "2026年12月6日（日）",
-          track: "中山",
-          raceNo: 11,
-          name: "ディセンバーステークス",
-          cond: "芝1800m・オープン・16頭立て",
-          shusei: {
-            shobu: 3,
-            marks: [
-              { mark: "◎", num: 7, name: "サンライズホープ", sub: "牡5・57kg・横山武史", comment: "前走は直線で前が壁になりながらも脚を伸ばした立て直しの一戦。間隔を空けて状態は上向きで、この条件なら決め手が生きる。" },
-              { mark: "○", num: 3, name: "ベルクレスタ", sub: "牝4・55kg・C.ルメール", comment: "中山の坂を苦にしない先行力が強み。人気と実力の開きが小さく、軸としては堅い。" },
-              { mark: "▲", num: 12, name: "グランオフィシエ", sub: "牡4・57kg・戸崎圭太", comment: "スコアは低めだが、前走の上がりはメンバー最速。展開ひとつで突っ込んでくる。" },
-              { mark: "△", num: 5, name: "ミストラルウィンド", sub: "牡6・58kg・田辺裕信", comment: "叩き2走目で一変があるタイプ。人気ほど弱くはないので押さえる。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "7番", amt: "500円" },
-              { kind: "複勝", comb: "7番", amt: "500円" },
-              { kind: "ワイド", comb: "3−7、5−7、7−12", amt: "各300円" }
-            ],
-            total: "合計 1,900円"
-          },
-          m27: {
-            rows: [
-              { num: 7, name: "サンライズホープ", sub: "牡5・横山武史", score: 62.4, comment: "種牡馬・騎手・前走内容の3項目で高評価。閾値59.26を超える強判定。" },
-              { num: 3, name: "ベルクレスタ", sub: "牝4・C.ルメール", score: 57.8, comment: "騎手評価は高いが、前走の着順でわずかに届かず。" },
-              { num: 12, name: "グランオフィシエ", sub: "牡4・戸崎圭太", score: 54.1, comment: "末脚の評価は上位。展開待ちの分だけ割り引いた。" },
-              { num: 9, name: "オーロラテイル", sub: "牝5・松山弘平", score: 49.6, comment: "血統面は合うが、間隔が詰まっている点を嫌った。" }
-            ]
-          },
-          hana: {
-            picks: [
-              { num: 7, name: "サンライズホープ", sub: "牡5・横山武史", comment: "花の山1.2の条件（前走の立て直し＋間隔）に合致。今回は買うタイミング。" }
-            ]
-          },
-          jinsei: { picks: [] },
-          mogura: {
-            picks: [
-              { num: 12, name: "グランオフィシエ", sub: "牡4・戸崎圭太", comment: "苦から楽への条件替わりが明確。前走の末脚がそのまま生きる組み合わせ。" },
-              { num: 5, name: "ミストラルウィンド", sub: "牡6・田辺裕信", comment: "叩き2走目の上積みが見込める。人気の盲点になっている。" }
-            ]
-          },
-          chusen: {
-            axis: { num: 7, name: "サンライズホープ", sub: "牡5・横山武史", comment: "鮮度と決め手を兼ね備えた軸。前走の内容から、今回は相手を絞って攻める形にする。" },
-            opponents: [
-              { num: 3, name: "ベルクレスタ" },
-              { num: 5, name: "ミストラルウィンド" },
-              { num: 9, name: "オーロラテイル" },
-              { num: 12, name: "グランオフィシエ" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "7 − 3・5・9・12", amt: "各300円" },
-              { kind: "ワイド", comb: "7 − 3・5・9・12", amt: "各200円" },
-              { kind: "三連複", comb: "7 − 3・5・9・12 − 3・5・9・12", amt: "各100円" }
-            ],
-            total: "合計 2,600円"
-          }
-        },
-        {
-          id: "hanshin-11",
-          date: "2026年12月6日（日）",
-          track: "阪神",
-          raceNo: 11,
-          name: "チャンピオンズカップ",
-          cond: "ダート1800m・G1・15頭立て",
-          shusei: {
-            shobu: 5,
-            marks: [
-              { mark: "◎", num: 8, name: "デルマアストラル", sub: "牡4・57kg・川田将雅", comment: "前走は砂を被って参考外。クリーンな競馬なら能力はメンバー最上位で、今回は勝負気配が強い。" },
-              { mark: "○", num: 2, name: "ペイシャエス", sub: "牡5・57kg・菅原明良", comment: "阪神ダートの適性は実証済み。先行して粘る形なら崩れない。" },
-              { mark: "▲", num: 11, name: "サンライズジパング", sub: "牡3・56kg・坂井瑠星", comment: "3歳馬の勢いを買う。前走の時計は古馬相手でも通用する数字だった。" },
-              { mark: "△", num: 6, name: "クラウンプライド", sub: "牡5・57kg・M.デムーロ", comment: "海外遠征帰りで割り引きは必要だが、地力は確か。押さえまで。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "8番", amt: "1,000円" },
-              { kind: "複勝", comb: "8番", amt: "1,000円" },
-              { kind: "馬連", comb: "2−8、8−11", amt: "各500円" },
-              { kind: "ワイド", comb: "2−8、6−8、8−11", amt: "各300円" }
-            ],
-            total: "合計 3,900円"
-          },
-          m27: {
-            rows: [
-              { num: 8, name: "デルマアストラル", sub: "牡4・川田将雅", score: 66.9, comment: "全項目で高水準。強判定の中でも上位のスコア。" },
-              { num: 11, name: "サンライズジパング", sub: "牡3・坂井瑠星", score: 58.3, comment: "成長分が乗り、あと少しで強判定の域。" },
-              { num: 2, name: "ペイシャエス", sub: "牡5・菅原明良", score: 55.0, comment: "コース適性は高いが、相手関係で一歩届かず。" },
-              { num: 6, name: "クラウンプライド", sub: "牡5・M.デムーロ", score: 47.2, comment: "遠征帰りの間隔を嫌って低めの評価。" }
-            ]
-          },
-          hana: { picks: [] },
-          jinsei: {
-            picks: [
-              { num: 11, name: "サンライズジパング", sub: "牡3・坂井瑠星", comment: "苦（斤量増）から楽（自厩舎の得意条件）への替わりがはっきりしている。" }
-            ]
-          },
-          mogura: { picks: [] },
-          chusen: {
-            axis: { num: 8, name: "デルマアストラル", sub: "牡4・川田将雅", comment: "能力最上位を軸に固定。相手は先行勢と勢いのある3歳馬へ寄せる。" },
-            opponents: [
-              { num: 2, name: "ペイシャエス" },
-              { num: 6, name: "クラウンプライド" },
-              { num: 11, name: "サンライズジパング" },
-              { num: 14, name: "ハギノアレグリアス" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "8 − 2・6・11・14", amt: "各400円" },
-              { kind: "三連複", comb: "8 − 2・6・11・14 − 2・6・11・14", amt: "各100円" }
-            ],
-            total: "合計 2,200円"
-          }
-        },
-        {
-          id: "chukyo-10",
-          date: "2026年12月6日（日）",
-          track: "中京",
-          raceNo: 10,
-          name: "知立特別",
-          cond: "芝1200m・2勝クラス・14頭立て",
-          shusei: {
-            shobu: 2,
-            marks: [
-              { mark: "◎", num: 4, name: "ルミエールダンス", sub: "牝4・54kg・西村淳也", comment: "左回りの短距離に替わって一変した前走。条件がそのまま続く今回は軸に据える。" },
-              { mark: "○", num: 10, name: "タイセイブレイズ", sub: "牡4・57kg・吉田隼人", comment: "安定した先行力。人気先行気味だが相手筆頭は妥当。" },
-              { mark: "▲", num: 1, name: "ミエノキャンバス", sub: "牝3・53kg・角田大和", comment: "最内枠を引いてロスなく運べる。斤量差を生かせれば。" },
-              { mark: "△", num: 13, name: "サウンドリアン", sub: "牡5・57kg・幸英明", comment: "ムラはあるがハマれば速い。押さえの一頭。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "4番", amt: "500円" },
-              { kind: "複勝", comb: "4番", amt: "500円" }
-            ],
-            total: "合計 1,000円"
-          },
-          m27: {
-            rows: [
-              { num: 4, name: "ルミエールダンス", sub: "牝4・西村淳也", score: 56.7, comment: "コース替わりの加点が効いた。強判定には一歩届かない。" },
-              { num: 10, name: "タイセイブレイズ", sub: "牡4・吉田隼人", score: 52.3, comment: "安定感はあるが決め手の項目が平凡。" },
-              { num: 1, name: "ミエノキャンバス", sub: "牝3・角田大和", score: 50.8, comment: "斤量面の評価が高い。枠も味方した。" },
-              { num: 13, name: "サウンドリアン", sub: "牡5・幸英明", score: 44.9, comment: "気性面の不安定さで評価を下げた。" }
-            ]
-          },
-          hana: {
-            picks: [
-              { num: 4, name: "ルミエールダンス", sub: "牝4・西村淳也", comment: "条件合致が続く2戦目。花の山1.2の狙いどおりのタイミング。" }
-            ]
-          },
-          jinsei: {
-            picks: [
-              { num: 1, name: "ミエノキャンバス", sub: "牝3・角田大和", comment: "距離短縮と斤量減が重なる「楽」への替わり。人気薄なら妙味がある。" }
-            ]
-          },
-          mogura: {
-            picks: [
-              { num: 4, name: "ルミエールダンス", sub: "牝4・西村淳也", comment: "前走の内容がこの作戦の条件に合致。続けて狙える。" }
-            ]
-          },
-          chusen: {
-            axis: { num: 4, name: "ルミエールダンス", sub: "牝4・西村淳也", comment: "条件継続の軸。相手は先行勢を中心に広げすぎない。" },
-            opponents: [
-              { num: 1, name: "ミエノキャンバス" },
-              { num: 10, name: "タイセイブレイズ" },
-              { num: 13, name: "サウンドリアン" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "4 − 1・10・13", amt: "各300円" },
-              { kind: "ワイド", comb: "4 − 1・10・13", amt: "各200円" }
-            ],
-            total: "合計 1,500円"
-          }
-        },
-        {
-          id: "ooi-11",
-          date: "2026年12月7日（月）",
-          track: "大井",
-          raceNo: 11,
-          name: "勝島王冠",
-          cond: "ダート1800m・SII・13頭立て（地方）",
-          shusei: {
-            shobu: 4,
-            marks: [
-              { mark: "◎", num: 9, name: "ライトウォーリア", sub: "牡5・56kg・本橋孝太", comment: "大井1800mは庭と言っていい条件。前走の負けは展開ひとつで、立て直して今回は勝負。" },
-              { mark: "○", num: 4, name: "ミックファイア", sub: "牡4・56kg・御神本訓史", comment: "地元のエース格。軸馬との力関係は接近している。" },
-              { mark: "▲", num: 7, name: "スピーディキック", sub: "牝4・54kg・藤本現暉", comment: "牝馬ながら末脚は確か。流れが速くなれば浮上する。" },
-              { mark: "△", num: 2, name: "セイカメテオポリス", sub: "牡6・57kg・矢野貴之", comment: "ベテランの味。3着押さえに置いておきたい。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "9番", amt: "500円" },
-              { kind: "複勝", comb: "9番", amt: "500円" },
-              { kind: "馬連", comb: "4−9、7−9", amt: "各400円" }
-            ],
-            total: "合計 1,800円"
-          },
-          m27: {
-            rows: [
-              { num: 9, name: "ライトウォーリア", sub: "牡5・本橋孝太", score: 60.8, comment: "コース実績と騎手評価で強判定ラインを突破。" },
-              { num: 4, name: "ミックファイア", sub: "牡4・御神本訓史", score: 58.9, comment: "あと一歩。相手関係の項目で僅差の2位。" },
-              { num: 7, name: "スピーディキック", sub: "牝4・藤本現暉", score: 51.5, comment: "末脚評価は高いが距離実績で割り引いた。" },
-              { num: 2, name: "セイカメテオポリス", sub: "牡6・矢野貴之", score: 46.3, comment: "年齢面の減点が響いた。" }
-            ]
-          },
-          hana: { picks: [] },
-          jinsei: { picks: [] },
-          mogura: {
-            picks: [
-              { num: 9, name: "ライトウォーリア", sub: "牡5・本橋孝太", comment: "前走の敗因がはっきりしていて、今回は条件が「楽」に寄る。モグラの条件に合致。" }
-            ]
-          },
-          chusen: {
-            axis: { num: 9, name: "ライトウォーリア", sub: "牡5・本橋孝太", comment: "地元条件の軸。相手は地力上位に絞る。" },
-            opponents: [
-              { num: 2, name: "セイカメテオポリス" },
-              { num: 4, name: "ミックファイア" },
-              { num: 7, name: "スピーディキック" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "9 − 2・4・7", amt: "各400円" },
-              { kind: "ワイド", comb: "9 − 2・4・7", amt: "各200円" }
-            ],
-            total: "合計 1,800円"
-          }
-        },
-        {
-          id: "kawasaki-11",
-          date: "2026年12月7日（月）",
-          track: "川崎",
-          raceNo: 11,
-          name: "スパーキングオールスターチャレンジ",
-          cond: "ダート1600m・SIII・12頭立て（地方）",
-          shusei: {
-            shobu: 3,
-            marks: [
-              { mark: "◎", num: 6, name: "エルデューク", sub: "牡5・56kg・山崎誠士", comment: "川崎1600mの先行力はメンバー随一。前走の敗因は出遅れだけで、五分に出れば軸でいい。" },
-              { mark: "○", num: 9, name: "ヒーローコール", sub: "牡4・56kg・笹川翼", comment: "末脚の切れは上位。流れが速くなれば差し切る場面まである。" },
-              { mark: "▲", num: 3, name: "プレストアルファ", sub: "牡6・57kg・本田正重", comment: "地力はあるが気分屋。ハマったときの破壊力だけ買う。" },
-              { mark: "△", num: 11, name: "ノーヴァレンダ", sub: "牝4・54kg・今野忠成", comment: "斤量差を生かして食い込むタイプ。3着押さえに置く。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "6番", amt: "500円" },
-              { kind: "複勝", comb: "6番", amt: "500円" },
-              { kind: "ワイド", comb: "3−6、6−9、6−11", amt: "各300円" }
-            ],
-            total: "合計 1,900円"
-          },
-          m27: {
-            rows: [
-              { num: 6, name: "エルデューク", sub: "牡5・山崎誠士", score: 61.2, comment: "コース実績と騎手評価が揃って強判定ラインを突破。" },
-              { num: 9, name: "ヒーローコール", sub: "牡4・笹川翼", score: 55.4, comment: "末脚評価は高いが先行勢との兼ね合いで2位。" },
-              { num: 3, name: "プレストアルファ", sub: "牡6・本田正重", score: 50.1, comment: "気性面の不安定さで評価を下げた。" },
-              { num: 11, name: "ノーヴァレンダ", sub: "牝4・今野忠成", score: 47.8, comment: "斤量面は加点だが相手関係で届かず。" }
-            ]
-          },
-          hana: {
-            picks: [
-              { num: 6, name: "エルデューク", sub: "牡5・山崎誠士", comment: "前走の敗因がはっきりしていて、条件は好転。花の山1.2・地方版の条件に合致。" }
-            ]
-          },
-          jinsei: { picks: [] },
-          mogura: {
-            picks: [
-              { num: 9, name: "ヒーローコール", sub: "牡4・笹川翼", comment: "苦（外枠）から楽（内寄りの枠）への替わり。前走の末脚が生きる。" }
-            ]
-          },
-          chusen: {
-            axis: { num: 6, name: "エルデューク", sub: "牡5・山崎誠士", comment: "先行力を軸に固定。相手は差し馬と地力馬へ寄せる。" },
-            opponents: [
-              { num: 3, name: "プレストアルファ" },
-              { num: 9, name: "ヒーローコール" },
-              { num: 11, name: "ノーヴァレンダ" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "6 − 3・9・11", amt: "各400円" },
-              { kind: "ワイド", comb: "6 − 3・9・11", amt: "各200円" }
-            ],
-            total: "合計 1,800円"
-          }
-        },
-        {
-          id: "funabashi-11",
-          date: "2026年12月8日（火）",
-          track: "船橋",
-          raceNo: 11,
-          name: "船橋記念",
-          cond: "ダート1000m・SII・11頭立て（地方）",
-          shusei: {
-            shobu: 2,
-            marks: [
-              { mark: "◎", num: 5, name: "サンダーゼウス", sub: "牡5・56kg・森泰斗", comment: "船橋1000mのダッシュ力は抜けている。スタートさえ決まれば押し切れる。" },
-              { mark: "○", num: 8, name: "コパノフィーリング", sub: "牝5・54kg・本橋孝太", comment: "短距離の安定感は高い。軸馬の相手としては堅い。" },
-              { mark: "▲", num: 2, name: "リュウノアンジュ", sub: "牝4・54kg・岡村健司", comment: "内枠からロスなく運べる。斤量差も味方する。" },
-              { mark: "△", num: 10, name: "シャインセイコー", sub: "牡6・57kg・山中悠希", comment: "ムラはあるが一発がある。押さえまで。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "5番", amt: "500円" },
-              { kind: "複勝", comb: "5番", amt: "500円" }
-            ],
-            total: "合計 1,000円"
-          },
-          m27: {
-            rows: [
-              { num: 5, name: "サンダーゼウス", sub: "牡5・森泰斗", score: 58.1, comment: "スピード評価は断トツ。強判定には一歩届かない。" },
-              { num: 8, name: "コパノフィーリング", sub: "牝5・本橋孝太", score: 53.6, comment: "安定感はあるが決め手の項目が平凡。" },
-              { num: 2, name: "リュウノアンジュ", sub: "牝4・岡村健司", score: 49.9, comment: "枠と斤量の加点が効いた。" },
-              { num: 10, name: "シャインセイコー", sub: "牡6・山中悠希", score: 45.2, comment: "近走の不安定さで評価を下げた。" }
-            ]
-          },
-          hana: { picks: [] },
-          jinsei: {
-            picks: [
-              { num: 2, name: "リュウノアンジュ", sub: "牝4・岡村健司", comment: "距離短縮と内枠が重なる「楽」への替わり。人気薄なら妙味がある。" }
-            ]
-          },
-          mogura: { picks: [] },
-          chusen: {
-            axis: { num: 5, name: "サンダーゼウス", sub: "牡5・森泰斗", comment: "ダッシュ力を軸に固定し、相手は絞って受ける。" },
-            opponents: [
-              { num: 2, name: "リュウノアンジュ" },
-              { num: 8, name: "コパノフィーリング" },
-              { num: 10, name: "シャインセイコー" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "5 − 2・8・10", amt: "各300円" },
-              { kind: "ワイド", comb: "5 − 2・8・10", amt: "各200円" }
-            ],
-            total: "合計 1,500円"
-          }
-        },
-        {
-          id: "urawa-11",
-          date: "2026年12月8日（火）",
-          track: "浦和",
-          raceNo: 11,
-          name: "ゴールドカップ",
-          cond: "ダート1400m・SII・12頭立て（地方）",
-          shusei: {
-            shobu: 3,
-            marks: [
-              { mark: "◎", num: 7, name: "ツウカイリアル", sub: "牡5・56kg・吉留孝司", comment: "浦和1400mの立ち回りは職人芸。前走は展開が向かず、今回は好位から運べる。" },
-              { mark: "○", num: 4, name: "アマネセール", sub: "牝4・54kg・橋本直哉", comment: "小回りコースへの適性が高い。相手筆頭は妥当。" },
-              { mark: "▲", num: 10, name: "ビービーガウディ", sub: "牡4・56kg・半澤慶実", comment: "末脚は確か。流れひとつで突っ込んでくる。" },
-              { mark: "△", num: 1, name: "エイシンホユプ", sub: "牡6・57kg・福原杏", comment: "最内枠から粘る形なら残れる。押さえに置く。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "7番", amt: "500円" },
-              { kind: "複勝", comb: "7番", amt: "500円" },
-              { kind: "馬連", comb: "4−7、7−10", amt: "各400円" }
-            ],
-            total: "合計 1,800円"
-          },
-          m27: {
-            rows: [
-              { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", score: 59.8, comment: "コース適性と騎手評価で強判定ラインをわずかに突破。" },
-              { num: 4, name: "アマネセール", sub: "牝4・橋本直哉", score: 54.7, comment: "適性は高いが勝ち味の項目で一歩届かず。" },
-              { num: 10, name: "ビービーガウディ", sub: "牡4・半澤慶実", score: 51.0, comment: "末脚評価は上位。展開待ちの分だけ割り引いた。" },
-              { num: 1, name: "エイシンホユプ", sub: "牡6・福原杏", score: 46.9, comment: "年齢面の減点が響いた。" }
-            ]
-          },
-          hana: {
-            picks: [
-              { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", comment: "前走の敗因が展開だけに集約できる。花の山1.2・地方版の狙いどおりのタイミング。" }
-            ]
-          },
-          jinsei: { picks: [] },
-          mogura: {
-            picks: [
-              { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", comment: "苦（外を回る競馬）から楽（好位取り）への替わりが見込める。モグラ・地方版の条件に合致。" },
-              { num: 10, name: "ビービーガウディ", sub: "牡4・半澤慶実", comment: "叩き2走目の上積みが見込める。人気の盲点になっている。" }
-            ]
-          },
-          chusen: {
-            axis: { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", comment: "立ち回りの上手さを軸に固定。相手は適性馬へ絞る。" },
-            opponents: [
-              { num: 1, name: "エイシンホユプ" },
-              { num: 4, name: "アマネセール" },
-              { num: 10, name: "ビービーガウディ" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "7 − 1・4・10", amt: "各400円" },
-              { kind: "ワイド", comb: "7 − 1・4・10", amt: "各200円" }
-            ],
-            total: "合計 1,800円"
-          }
-        },
-        {
-          id: "kasamatsu-10",
-          date: "2026年12月9日（水）",
-          track: "笠松",
-          raceNo: 10,
-          name: "笠松グランプリ",
-          cond: "ダート1400m・SPI・10頭立て（地方）",
-          shusei: {
-            shobu: 4,
-            marks: [
-              { mark: "◎", num: 8, name: "イイネイイネイイネ", sub: "牡4・56kg・渡邊竜也", comment: "笠松のエース格。前走は休み明けで余裕残しだった分、叩いた今回は勝負になる。" },
-              { mark: "○", num: 5, name: "ヒロノシュンスケ", sub: "牡5・56kg・筒井勇介", comment: "地元では崩れないタイプ。相手としては堅い。" },
-              { mark: "▲", num: 3, name: "エイシンユニコーン", sub: "牝4・54kg・深澤杏花", comment: "軽量を生かした逃げ粘りに注意。展開が向けば。" },
-              { mark: "△", num: 9, name: "サツキブーケ", sub: "牝5・54kg・大原浩司", comment: "末脚は確か。3着押さえに置いておきたい。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "8番", amt: "500円" },
-              { kind: "複勝", comb: "8番", amt: "500円" },
-              { kind: "ワイド", comb: "3−8、5−8、8−9", amt: "各300円" }
-            ],
-            total: "合計 1,900円"
-          },
-          m27: {
-            rows: [
-              { num: 8, name: "イイネイイネイイネ", sub: "牡4・渡邊竜也", score: 63.5, comment: "地元実績と騎手評価が高水準。強判定の中でも上位のスコア。" },
-              { num: 5, name: "ヒロノシュンスケ", sub: "牡5・筒井勇介", score: 56.2, comment: "安定感はあるが決め手で差がついた。" },
-              { num: 3, name: "エイシンユニコーン", sub: "牝4・深澤杏花", score: 50.6, comment: "斤量面の加点が効いた。" },
-              { num: 9, name: "サツキブーケ", sub: "牝5・大原浩司", score: 47.1, comment: "相手関係の項目で届かず。" }
-            ]
-          },
-          hana: {
-            picks: [
-              { num: 8, name: "イイネイイネイイネ", sub: "牡4・渡邊竜也", comment: "叩き2走目で条件が揃う。花の山1.2・地方版の条件に合致。" }
-            ]
-          },
-          jinsei: {
-            picks: [
-              { num: 3, name: "エイシンユニコーン", sub: "牝4・深澤杏花", comment: "斤量減と距離短縮が重なる「楽」への替わり。人気薄の盲点。" }
-            ]
-          },
-          mogura: { picks: [] },
-          chusen: {
-            axis: { num: 8, name: "イイネイイネイイネ", sub: "牡4・渡邊竜也", comment: "地元のエースを軸に固定。相手は先行勢と末脚馬へ寄せる。" },
-            opponents: [
-              { num: 3, name: "エイシンユニコーン" },
-              { num: 5, name: "ヒロノシュンスケ" },
-              { num: 9, name: "サツキブーケ" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "8 − 3・5・9", amt: "各400円" },
-              { kind: "ワイド", comb: "8 − 3・5・9", amt: "各200円" }
-            ],
-            total: "合計 1,800円"
-          }
-        },
-        {
-          id: "sonoda-11",
-          date: "2026年12月9日（水）",
-          track: "園田",
-          raceNo: 11,
-          name: "園田金盃",
-          cond: "ダート1870m・重賞・12頭立て（地方）",
-          shusei: {
-            shobu: 3,
-            marks: [
-              { mark: "◎", num: 4, name: "ジンギ", sub: "牡6・57kg・田中学", comment: "園田の長距離は庭。前走は相手が強く、ここでは地力が一枚上になる。" },
-              { mark: "○", num: 7, name: "エイシンクエーサー", sub: "牡5・56kg・下原理", comment: "スタミナ勝負に強い。軸馬とのマッチレース含み。" },
-              { mark: "▲", num: 11, name: "ラッキードリーム", sub: "牡4・56kg・吉村智洋", comment: "勢いのある4歳馬。距離延長がどうかだけ。" },
-              { mark: "△", num: 2, name: "ツムラビッグバン", sub: "牡7・57kg・大山真吾", comment: "ベテランの味。流れが落ち着けば残れる。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "4番", amt: "500円" },
-              { kind: "複勝", comb: "4番", amt: "500円" },
-              { kind: "馬連", comb: "4−7、4−11", amt: "各400円" }
-            ],
-            total: "合計 1,800円"
-          },
-          m27: {
-            rows: [
-              { num: 4, name: "ジンギ", sub: "牡6・田中学", score: 60.1, comment: "コース実績と距離適性で強判定ラインを突破。" },
-              { num: 7, name: "エイシンクエーサー", sub: "牡5・下原理", score: 57.3, comment: "スタミナ評価は互角。騎手評価で僅差の2位。" },
-              { num: 11, name: "ラッキードリーム", sub: "牡4・吉村智洋", score: 52.8, comment: "成長分は買えるが距離実績で割り引いた。" },
-              { num: 2, name: "ツムラビッグバン", sub: "牡7・大山真吾", score: 45.7, comment: "年齢面の減点が響いた。" }
-            ]
-          },
-          hana: { picks: [] },
-          jinsei: { picks: [] },
-          mogura: {
-            picks: [
-              { num: 4, name: "ジンギ", sub: "牡6・田中学", comment: "相手関係が「楽」に替わる一戦。モグラ・地方版の条件に合致。" }
-            ]
-          },
-          chusen: {
-            axis: { num: 4, name: "ジンギ", sub: "牡6・田中学", comment: "地力上位を軸に固定。相手はスタミナ型へ絞る。" },
-            opponents: [
-              { num: 2, name: "ツムラビッグバン" },
-              { num: 7, name: "エイシンクエーサー" },
-              { num: 11, name: "ラッキードリーム" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "4 − 2・7・11", amt: "各400円" },
-              { kind: "三連複", comb: "4 − 2・7・11 − 2・7・11", amt: "各100円" }
-            ],
-            total: "合計 1,500円"
-          }
-        },
-        {
-          id: "saga-10",
-          date: "2026年12月10日（木）",
-          track: "佐賀",
-          raceNo: 10,
-          name: "九州大賞典",
-          cond: "ダート2000m・重賞・11頭立て（地方）",
-          shusei: {
-            shobu: 2,
-            marks: [
-              { mark: "◎", num: 6, name: "テイエムサウスダン", sub: "牡6・57kg・山口勲", comment: "佐賀2000mの実績は文句なし。前走の内容からも衰えは見えず、軸でいい。" },
-              { mark: "○", num: 3, name: "シルトプレ", sub: "牡4・56kg・飛田愛斗", comment: "末脚の伸びはメンバー上位。展開が向けば差し込む。" },
-              { mark: "▲", num: 9, name: "ウインヒストリオン", sub: "牡5・56kg・竹吉徹", comment: "地力はあるが勝ち味に遅い。相手まで。" },
-              { mark: "△", num: 1, name: "パドトロワ", sub: "牡7・57kg・金山昇馬", comment: "内枠から粘る形なら。3着押さえに置く。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "6番", amt: "500円" },
-              { kind: "複勝", comb: "6番", amt: "500円" }
-            ],
-            total: "合計 1,000円"
-          },
-          m27: {
-            rows: [
-              { num: 6, name: "テイエムサウスダン", sub: "牡6・山口勲", score: 57.9, comment: "コース実績は断トツ。強判定には一歩届かない。" },
-              { num: 3, name: "シルトプレ", sub: "牡4・飛田愛斗", score: 53.2, comment: "末脚評価は高いが先行勢との兼ね合いで2位。" },
-              { num: 9, name: "ウインヒストリオン", sub: "牡5・竹吉徹", score: 49.4, comment: "勝ち味の項目で評価を下げた。" },
-              { num: 1, name: "パドトロワ", sub: "牡7・金山昇馬", score: 44.6, comment: "年齢面の減点が響いた。" }
-            ]
-          },
-          hana: {
-            picks: [
-              { num: 6, name: "テイエムサウスダン", sub: "牡6・山口勲", comment: "得意条件への回帰で条件が揃う。花の山1.2・地方版の条件に合致。" }
-            ]
-          },
-          jinsei: { picks: [] },
-          mogura: { picks: [] },
-          chusen: {
-            axis: { num: 6, name: "テイエムサウスダン", sub: "牡6・山口勲", comment: "コース実績を軸に固定し、相手は絞って受ける。" },
-            opponents: [
-              { num: 1, name: "パドトロワ" },
-              { num: 3, name: "シルトプレ" },
-              { num: 9, name: "ウインヒストリオン" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "6 − 1・3・9", amt: "各300円" },
-              { kind: "ワイド", comb: "6 − 1・3・9", amt: "各200円" }
-            ],
-            total: "合計 1,500円"
-          }
-        },
-        {
-          id: "kochi-11",
-          date: "2026年12月10日（木）",
-          track: "高知",
-          raceNo: 11,
-          name: "黒船賞選考競走",
-          cond: "ダート1400m・準重賞・12頭立て（地方）",
-          shusei: {
-            shobu: 3,
-            marks: [
-              { mark: "◎", num: 10, name: "ガルボマンボ", sub: "牡5・56kg・赤岡修次", comment: "高知のエース格。前走は出遅れて参考外で、五分に出れば力は抜けている。" },
-              { mark: "○", num: 5, name: "プリフロオールイン", sub: "牡4・56kg・宮川実", comment: "安定した先行力。軸馬の相手としては堅い。" },
-              { mark: "▲", num: 7, name: "エースレイジング", sub: "牡4・56kg・岡村卓弥", comment: "末脚は確か。流れが速くなれば浮上する。" },
-              { mark: "△", num: 3, name: "ユピテルルークス", sub: "牝4・54kg・妹尾浩一朗", comment: "斤量差を生かして食い込むタイプ。押さえに置く。" }
-            ],
-            bets: [
-              { kind: "単勝", comb: "10番", amt: "500円" },
-              { kind: "複勝", comb: "10番", amt: "500円" },
-              { kind: "ワイド", comb: "3−10、5−10、7−10", amt: "各300円" }
-            ],
-            total: "合計 1,900円"
-          },
-          m27: {
-            rows: [
-              { num: 10, name: "ガルボマンボ", sub: "牡5・赤岡修次", score: 61.7, comment: "地元実績と騎手評価が揃って強判定ラインを突破。" },
-              { num: 5, name: "プリフロオールイン", sub: "牡4・宮川実", score: 55.9, comment: "安定感はあるが決め手で差がついた。" },
-              { num: 7, name: "エースレイジング", sub: "牡4・岡村卓弥", score: 51.3, comment: "末脚評価は上位。展開待ちの分だけ割り引いた。" },
-              { num: 3, name: "ユピテルルークス", sub: "牝4・妹尾浩一朗", score: 48.0, comment: "斤量面は加点だが相手関係で届かず。" }
-            ]
-          },
-          hana: { picks: [] },
-          jinsei: {
-            picks: [
-              { num: 10, name: "ガルボマンボ", sub: "牡5・赤岡修次", comment: "前走の敗因（出遅れ）が一過性で、条件は「楽」に寄る。苦楽2.0・地方版の条件に合致。" }
-            ]
-          },
-          mogura: {
-            picks: [
-              { num: 7, name: "エースレイジング", sub: "牡4・岡村卓弥", comment: "叩き2走目の上積みが見込める。モグラ・地方版の条件に合致。" }
-            ]
-          },
-          chusen: {
-            axis: { num: 10, name: "ガルボマンボ", sub: "牡5・赤岡修次", comment: "地元のエースを軸に固定。相手は先行勢と末脚馬へ寄せる。" },
-            opponents: [
-              { num: 3, name: "ユピテルルークス" },
-              { num: 5, name: "プリフロオールイン" },
-              { num: 7, name: "エースレイジング" }
-            ],
-            bets: [
-              { kind: "馬連", comb: "10 − 3・5・7", amt: "各400円" },
-              { kind: "ワイド", comb: "10 − 3・5・7", amt: "各200円" }
-            ],
-            total: "合計 1,800円"
-          }
-        }
-      ];
-
+      /* ============ 作戦一覧（実データ対応は電脳宙船1.4のみ） ============ */
       var STRATEGIES = [
-        { id: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△と短評を表示。買い目の詳細は有料noteで公開" },
-        { id: "m27", name: "Mの法則27版1.0", desc: "スコア順に印とスコアを表示。買い目は強判定（スコア59.26以上）の馬、いなければスコア首位の馬の単勝・複勝" },
-        { id: "hana", name: "花の山1.2", desc: "条件に該当した馬だけを選定馬として表示し、単勝・複勝を出す" },
-        { id: "jinsei", name: "人生苦楽2.0", desc: "苦→楽の条件替わりに該当した馬だけを選定し、単勝・複勝を出す" },
-        { id: "mogura", name: "電脳Mモグラ7.0", desc: "判定条件に該当した馬だけを選定し、単勝・複勝を出す" },
-        { id: "chusen", name: "電脳宙船1.4", desc: "軸馬と相手馬による買い目の組み立てを表示" }
+        { id: "chusen", key: "densen14", name: "電脳宙船1.4", desc: "軸馬と相手馬による買い目の組み立てを表示。共有レースDBの実データで生成", live: true },
+        { id: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△と短評を表示。買い目の詳細は有料noteで公開", live: false },
+        { id: "m27", name: "Mの法則27版1.0", desc: "スコア順に印とスコアを表示。買い目は強判定（スコア59.26以上）の馬、いなければスコア首位の馬の単勝・複勝", live: false },
+        { id: "hana", name: "花の山1.2", desc: "条件に該当した馬だけを選定馬として表示し、単勝・複勝を出す", live: false },
+        { id: "jinsei", name: "人生苦楽2.0", desc: "苦→楽の条件替わりに該当した馬だけを選定し、単勝・複勝を出す", live: false },
+        { id: "mogura", name: "電脳Mモグラ7.0", desc: "判定条件に該当した馬だけを選定し、単勝・複勝を出す", live: false }
       ];
-      var SINGLE_KEYS = { hana: "hana", jinsei: "jinsei", mogura: "mogura" };
 
       /* ============ バックテスト情報（ブログの作戦別ページ掲載値） ============ */
       var BACKTEST = {
@@ -1005,24 +405,12 @@
         }
       };
 
-      /* 地方競馬の競馬場（地方版の作戦・バックテスト情報に切り替える対象） */
-      var LOCAL_TRACKS = ["大井", "川崎", "船橋", "浦和", "笠松", "園田", "佐賀", "高知", "盛岡", "水沢", "金沢", "名古屋", "姫路", "門別", "帯広"];
-      function raceRegion(race) {
-        if (!race) return "jra";
-        return LOCAL_TRACKS.indexOf(race.track) !== -1 ? "nar" : "jra";
-      }
-      function btFor(strategyId) {
-        var bt = BACKTEST[strategyId];
-        if (!bt) return null;
-        if (raceRegion(currentRace()) === "nar" && bt.nar) return bt.nar;
-        return bt;
-      }
-      function strategyDisplayName(strategy) {
-        if (raceRegion(currentRace()) === "nar") return strategy.name + "（地方版）";
-        return strategy.name;
-      }
+      /* ============ 実データ読み込み ============ */
+      var DATA_BASE = "generator-data/";
+      var indexData = null;        // index.json
+      var dayCache = {};           // date -> 日別JSONの {<date>: {...}}
+      var dayLoading = {};         // date -> Promise
 
-      /* ============ UI 構築 ============ */
       var selDate = document.getElementById("sel-date");
       var selTrack = document.getElementById("sel-track");
       var selRace = document.getElementById("sel-race");
@@ -1032,13 +420,108 @@
       var staleNote = document.getElementById("stale-note");
       var emptyState = document.getElementById("empty-state");
       var resultSlot = document.getElementById("result-slot");
+      var dataStatus = document.getElementById("data-status");
+      var generatedAtEl = document.getElementById("generated-at");
+      var btInfo = document.getElementById("bt-info");
       var generated = false;
 
-      function uniq(arr) {
-        var out = [];
-        arr.forEach(function (v) { if (out.indexOf(v) === -1) out.push(v); });
-        return out;
+      function el(tag, cls, text) {
+        var e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text != null) e.textContent = text;
+        return e;
       }
+      function fmtYen(n) { return Number(n).toLocaleString("ja-JP") + "円"; }
+      function fmtDateJP(iso) {
+        var p = String(iso).split("-");
+        if (p.length !== 3) return iso;
+        var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+        var w = ["日", "月", "火", "水", "木", "金", "土"][d.getDay()];
+        return Number(p[0]) + "年" + Number(p[1]) + "月" + Number(p[2]) + "日（" + w + "）";
+      }
+      function fetchJSON(url) {
+        return fetch(url, { cache: "no-cache" }).then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        });
+      }
+      function loadDay(iso) {
+        if (dayCache[iso]) return Promise.resolve(dayCache[iso]);
+        if (dayLoading[iso]) return dayLoading[iso];
+        dayLoading[iso] = fetchJSON(DATA_BASE + iso + ".json").then(function (json) {
+          dayCache[iso] = json[iso] || null;
+          return dayCache[iso];
+        }).catch(function () {
+          dayCache[iso] = null;
+          return null;
+        });
+        return dayLoading[iso];
+      }
+
+      /* index.json から現在の選択に対応する情報を引く */
+      function indexEntryForDate(iso) {
+        if (!indexData) return null;
+        for (var i = 0; i < indexData.dates.length; i++) {
+          if (indexData.dates[i].date === iso) return indexData.dates[i];
+        }
+        return null;
+      }
+      function currentIndexVenue() {
+        var entry = indexEntryForDate(selDate.value);
+        if (!entry) return null;
+        for (var i = 0; i < entry.venues.length; i++) {
+          if (entry.venues[i].venue === selTrack.value) return entry.venues[i];
+        }
+        return null;
+      }
+      function currentIndexRace() {
+        var v = currentIndexVenue();
+        if (!v) return null;
+        for (var i = 0; i < v.races.length; i++) {
+          if (String(v.races[i].race_no) === selRace.value) return v.races[i];
+        }
+        return null;
+      }
+      function currentRegion() {
+        var v = currentIndexVenue();
+        return v ? v.region : "jra";
+      }
+      function indexStatus() {
+        var r = currentIndexRace();
+        if (!r || !r.strategies) return null;
+        return r.strategies.densen14 || null;
+      }
+      /* 日別JSONから現在のレース詳細を引く */
+      function currentDayRace(day) {
+        if (!day || !day.venues) return null;
+        for (var i = 0; i < day.venues.length; i++) {
+          if (day.venues[i].venue !== selTrack.value) continue;
+          var races = day.venues[i].races || [];
+          for (var j = 0; j < races.length; j++) {
+            if (String(races[j].race_no) === selRace.value) return races[j];
+          }
+        }
+        return null;
+      }
+      function raceCondText(race) {
+        if (!race) return "";
+        var parts = [];
+        if (race.start_time) parts.push("発走 " + race.start_time);
+        if (race.surface && race.distance) parts.push(race.surface + race.distance + "m");
+        if (race.field_size) parts.push(race.field_size + "頭立て");
+        return parts.join("・");
+      }
+
+      var STATUS_LABEL = {
+        buy: "買う",
+        skip: "見送り",
+        no_axis: "軸なし",
+        out_of_scope: "対象外",
+        not_generated: "未生成",
+        unavailable: "データなし"
+      };
+
+      /* ============ セレクタ構築 ============ */
       function fillSelect(sel, values, labelFn) {
         sel.innerHTML = "";
         values.forEach(function (v) {
@@ -1047,88 +530,101 @@
           sel.appendChild(o);
         });
       }
-      function currentRace() {
-        for (var i = 0; i < RACES.length; i++) {
-          var r = RACES[i];
-          if (r.date === selDate.value && r.track === selTrack.value && String(r.raceNo) === selRace.value) return r;
-        }
-        return null;
-      }
       function refreshTracks() {
-        var tracks = uniq(RACES.filter(function (r) { return r.date === selDate.value; }).map(function (r) { return r.track; }));
-        fillSelect(selTrack, tracks);
+        var entry = indexEntryForDate(selDate.value);
+        var venues = entry ? entry.venues.map(function (v) { return v.venue; }) : [];
+        fillSelect(selTrack, venues);
         refreshRaces();
       }
       function refreshRaces() {
-        var races = RACES.filter(function (r) { return r.date === selDate.value && r.track === selTrack.value; });
-        fillSelect(selRace, races.map(function (r) { return String(r.raceNo); }), function (v) { return v + "R"; });
+        var v = currentIndexVenue();
+        var races = v ? v.races.map(function (r) { return String(r.race_no); }) : [];
+        fillSelect(selRace, races, function (x) { return x + "R"; });
         refreshSummary();
+        ensureDayLoaded();
       }
       function refreshSummary() {
-        var r = currentRace();
-        if (!r) { raceSummary.textContent = ""; return; }
         raceSummary.innerHTML = "";
+        var day = dayCache[selDate.value];
+        var race = currentDayRace(day);
         var strong = document.createElement("strong");
-        strong.textContent = r.track + r.raceNo + "R " + r.name;
-        var cond = document.createElement("span");
-        cond.className = "cond";
-        cond.textContent = "　" + r.date + "／" + r.cond;
-        raceSummary.appendChild(strong);
-        raceSummary.appendChild(cond);
-        if (window.__btReady) renderBtInfo(selectedStrategy().id);
+        if (race) {
+          strong.textContent = selTrack.value + race.race_no + "R " + (race.race_name || "");
+          raceSummary.appendChild(strong);
+          var cond = el("span", "cond", fmtDateJP(selDate.value) + (raceCondText(race) ? "／" + raceCondText(race) : ""));
+          raceSummary.appendChild(cond);
+        } else {
+          strong.textContent = selTrack.value + selRace.value + "R";
+          raceSummary.appendChild(strong);
+          var cond2 = el("span", "cond", fmtDateJP(selDate.value) + "／レース詳細を読み込み中…");
+          raceSummary.appendChild(cond2);
+        }
+        var st = indexStatus();
+        if (st) {
+          var badge = el("span", "status-badge" + (st === "buy" ? " buy" : ""), "電脳宙船1.4：" + (STATUS_LABEL[st] || st));
+          raceSummary.appendChild(badge);
+        }
+        renderBtInfo(selectedStrategy().id);
+      }
+      function ensureDayLoaded() {
+        var iso = selDate.value;
+        if (!iso) return;
+        loadDay(iso).then(function () { refreshSummary(); });
       }
       function markStale() {
         if (generated) staleNote.classList.add("show");
       }
 
-      fillSelect(selDate, uniq(RACES.map(function (r) { return r.date; })));
       selDate.addEventListener("change", function () { refreshTracks(); markStale(); });
       selTrack.addEventListener("change", function () { refreshRaces(); markStale(); });
       selRace.addEventListener("change", function () { refreshSummary(); markStale(); });
-      refreshTracks();
 
-      var btInfo = document.getElementById("bt-info");
-      function btEl(tag, cls, text) {
-        var e = document.createElement(tag);
-        if (cls) e.className = cls;
-        if (text != null) e.textContent = text;
-        return e;
+      /* ============ バックテスト情報パネル ============ */
+      function btFor(strategyId) {
+        var bt = BACKTEST[strategyId];
+        if (!bt) return null;
+        if (currentRegion() === "nar" && bt.nar) return bt.nar;
+        return bt;
+      }
+      function strategyDisplayName(strategy) {
+        if (currentRegion() === "nar") return strategy.name + "（地方版）";
+        return strategy.name;
       }
       function renderBtInfo(strategyId) {
         var bt = btFor(strategyId);
         btInfo.innerHTML = "";
         if (!bt) return;
-        btInfo.appendChild(btEl("p", "bt-title", raceRegion(currentRace()) === "nar" ? "バックテスト情報（地方版）" : "バックテスト情報"));
+        btInfo.appendChild(el("p", "bt-title", currentRegion() === "nar" ? "バックテスト情報（地方版）" : "バックテスト情報"));
         if (bt.noPage) {
-          btInfo.appendChild(btEl("p", "bt-nopage", bt.noPage));
-          btInfo.appendChild(btEl("p", "bt-disclaimer", "※ 集大成予想1.0は複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
+          btInfo.appendChild(el("p", "bt-nopage", bt.noPage));
+          btInfo.appendChild(el("p", "bt-disclaimer", "※ 集大成予想1.0は複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
           return;
         }
-        var stats = btEl("div", "bt-stats");
-        var s1 = btEl("div", "bt-stat");
-        s1.appendChild(btEl("span", "bt-label", "期待回収率（バックテスト）"));
-        s1.appendChild(btEl("span", "bt-value bt-rate", bt.rate));
-        if (bt.rateNote) s1.appendChild(btEl("span", "bt-sub", bt.rateNote));
+        var stats = el("div", "bt-stats");
+        var s1 = el("div", "bt-stat");
+        s1.appendChild(el("span", "bt-label", "期待回収率（バックテスト）"));
+        s1.appendChild(el("span", "bt-value bt-rate", bt.rate));
+        if (bt.rateNote) s1.appendChild(el("span", "bt-sub", bt.rateNote));
         stats.appendChild(s1);
-        var s2 = btEl("div", "bt-stat");
-        s2.appendChild(btEl("span", "bt-label", "バックテスト期間"));
-        s2.appendChild(btEl("span", "bt-value", bt.period));
-        if (bt.periodNote) s2.appendChild(btEl("span", "bt-sub", bt.periodNote));
+        var s2 = el("div", "bt-stat");
+        s2.appendChild(el("span", "bt-label", "バックテスト期間"));
+        s2.appendChild(el("span", "bt-value", bt.period));
+        if (bt.periodNote) s2.appendChild(el("span", "bt-sub", bt.periodNote));
         stats.appendChild(s2);
-        var s3 = btEl("div", "bt-stat");
-        s3.appendChild(btEl("span", "bt-label", "検証件数"));
-        s3.appendChild(btEl("span", "bt-value", bt.count));
+        var s3 = el("div", "bt-stat");
+        s3.appendChild(el("span", "bt-label", "検証件数"));
+        s3.appendChild(el("span", "bt-value", bt.count));
         stats.appendChild(s3);
         btInfo.appendChild(stats);
-        if (bt.method) btInfo.appendChild(btEl("p", "bt-method", bt.method));
+        if (bt.method) btInfo.appendChild(el("p", "bt-method", bt.method));
         if (bt.url) {
-          var link = btEl("a", "bt-link", "作戦ページ（バックテスト詳細）↗");
+          var link = el("a", "bt-link", "作戦ページ（バックテスト詳細）↗");
           link.href = bt.url;
           link.target = "_blank";
           link.rel = "noopener noreferrer";
           btInfo.appendChild(link);
         }
-        btInfo.appendChild(btEl("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。"));
+        btInfo.appendChild(el("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。"));
       }
 
       STRATEGIES.forEach(function (s, i) {
@@ -1138,293 +634,121 @@
         if (i === 0) input.checked = true;
         input.addEventListener("change", function () { markStale(); renderBtInfo(s.id); });
         var texts = document.createElement("span");
-        var nm = document.createElement("span"); nm.className = "s-name"; nm.textContent = s.name;
+        var nm = document.createElement("span"); nm.className = "s-name";
+        nm.appendChild(document.createTextNode(s.name));
+        var tag = el("span", "s-tag" + (s.live ? "" : " soon"), s.live ? "実データ対応" : "準備中");
+        nm.appendChild(tag);
         var ds = document.createElement("span"); ds.className = "s-desc"; ds.textContent = s.desc;
         texts.appendChild(nm); texts.appendChild(ds);
         label.appendChild(input); label.appendChild(texts);
         strategyList.appendChild(label);
       });
-      renderBtInfo(STRATEGIES[0].id);
-      window.__btReady = true;
-
-      /* ============ 予算 ============ */
-      var budgetInput = document.getElementById("budget-input");
-      var budgetPresets = document.getElementById("budget-presets");
-      var PRESETS = [500, 1000, 3000, 5000, 10000];
-      function fmtYen(n) { return n.toLocaleString("ja-JP") + "円"; }
-      function currentBudget() {
-        var raw = parseInt(budgetInput.value, 10);
-        if (isNaN(raw) || raw < 100) raw = 1000;
-        var units = Math.floor(raw / 100);
-        if (units < 1) units = 1;
-        return { yen: units * 100, units: units };
-      }
-      function syncPresets() {
-        var yen = currentBudget().yen;
-        var btns = budgetPresets.querySelectorAll(".preset-btn");
-        for (var i = 0; i < btns.length; i++) {
-          btns[i].classList.toggle("active", parseInt(btns[i].getAttribute("data-amount"), 10) === yen);
-        }
-      }
-      PRESETS.forEach(function (amt) {
-        var b = document.createElement("button");
-        b.type = "button";
-        b.className = "preset-btn";
-        b.setAttribute("data-amount", String(amt));
-        b.textContent = fmtYen(amt);
-        b.addEventListener("click", function () {
-          budgetInput.value = String(amt);
-          syncPresets();
-          markStale();
-        });
-        budgetPresets.appendChild(b);
-      });
-      budgetInput.addEventListener("input", function () { syncPresets(); markStale(); });
-      budgetInput.addEventListener("change", function () {
-        budgetInput.value = String(currentBudget().yen);
-        syncPresets();
-      });
-      syncPresets();
 
       function selectedStrategy() {
         var checked = document.querySelector('input[name="strategy"]:checked');
-        for (var i = 0; i < STRATEGIES.length; i++) if (STRATEGIES[i].id === checked.value) return STRATEGIES[i];
+        for (var i = 0; i < STRATEGIES.length; i++) if (checked && STRATEGIES[i].id === checked.value) return STRATEGIES[i];
         return STRATEGIES[0];
       }
 
+      /* ============ 予算（実データモードでは無効） ============ */
+      var budgetInput = document.getElementById("budget-input");
+      var budgetPresets = document.getElementById("budget-presets");
+      [500, 1000, 3000, 5000, 10000].forEach(function (amt) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "preset-btn";
+        b.textContent = fmtYen(amt);
+        b.disabled = true;
+        budgetPresets.appendChild(b);
+      });
+
       /* ============ 出力レンダリング ============ */
-      function el(tag, cls, text) {
-        var e = document.createElement(tag);
-        if (cls) e.className = cls;
-        if (text != null) e.textContent = text;
-        return e;
-      }
-      function horseLine(num, name, sub, extra) {
+      function horseLine(num, name, sub) {
         var line = el("div", "horse-line");
         line.appendChild(el("span", "umaban", num + "番"));
         line.appendChild(el("span", "horse-name", name));
         if (sub) line.appendChild(el("span", "horse-sub", sub));
-        if (extra) line.appendChild(extra);
         return line;
       }
-      /* ============ 予算配分 ============ */
-      // 買い目文字列を1点ごとの組み合わせラベルに展開する
-      // 例: "3−7、5−7" → 2点 / "7 − 3・5・9" → 軸流し3点 / "7 − 3・5・9 − 3・5・9" → 三連複3点
-      function parseComb(comb) {
-        var s = String(comb);
-        if (s.indexOf("、") !== -1) {
-          return s.split("、").map(function (x) { return x.trim(); }).filter(function (x) { return x; });
-        }
-        if (s.indexOf("・") !== -1) {
-          var norm = s.replace(/−/g, "-").replace(/－/g, "-");
-          var segs = norm.split("-").map(function (x) { return x.trim(); });
-          var axis = segs[0];
-          var opps = segs[1].split("・").map(function (x) { return x.trim(); }).filter(function (x) { return x; });
-          if (segs.length >= 3) {
-            var out = [];
-            for (var i = 0; i < opps.length; i++) {
-              for (var j = i + 1; j < opps.length; j++) out.push(axis + "−" + opps[i] + "−" + opps[j]);
-            }
-            return out;
-          }
-          return opps.map(function (o) { return axis + "−" + o; });
-        }
-        return [s];
+      function axisSub(axis) {
+        var parts = [];
+        if (axis.pop != null) parts.push(axis.pop + "番人気");
+        if (axis.odds != null) parts.push("単勝" + axis.odds + "倍");
+        return parts.join("・");
       }
-      // totalUnits（100円単位の個数）を count 点へ均等配分し、端数は先の点から+100円ずつ配る
-      function distributeYen(totalUnits, count) {
-        var base = Math.floor(totalUnits / count);
-        var rem = totalUnits - base * count;
-        var out = [];
-        for (var i = 0; i < count; i++) out.push((base + (i < rem ? 1 : 0)) * 100);
-        return out;
-      }
-      // 組み立て買い目（集大成・宙船）: 全点に100円単位で配分し、合計を予算に一致させる
-      function buildAssemblyBets(rawBets, budget) {
-        var lines = rawBets.map(function (b) {
-          return { kind: b.kind, comb: b.comb, labels: parseComb(b.comb) };
+      function oppChips(list) {
+        var wrap = el("div", "opp-list");
+        list.slice().sort(function (a, b) { return a.num - b.num; }).forEach(function (o) {
+          var chip = el("span", "opp-chip");
+          chip.appendChild(el("b", null, o.num + "番 "));
+          chip.appendChild(document.createTextNode(o.name));
+          wrap.appendChild(chip);
         });
-        var totalPoints = 0;
-        lines.forEach(function (l) { totalPoints += l.labels.length; });
-        if (totalPoints > budget.units) {
-          return {
-            bets: lines.map(function (l) { return { kind: l.kind, comb: l.comb, amt: "" }; }),
-            total: null,
-            note: "この組み立ては全" + totalPoints + "点あり、1点100円でも最低" + fmtYen(totalPoints * 100) + "が必要です。予算" + fmtYen(budget.yen) + "では収まらないため、金額は配分していません。予算を上げるか、別の作戦でお試しください。"
-          };
-        }
-        var amounts = distributeYen(budget.units, totalPoints);
-        var idx = 0;
-        var bets = lines.map(function (l) {
-          var slice = amounts.slice(idx, idx + l.labels.length);
-          idx += l.labels.length;
-          var lineTotal = 0;
-          slice.forEach(function (a) { lineTotal += a; });
-          var uniform = true;
-          slice.forEach(function (a) { if (a !== slice[0]) uniform = false; });
-          if (uniform) {
-            return { kind: l.kind, comb: l.comb, amt: (l.labels.length > 1 ? "各" : "") + fmtYen(slice[0]) };
-          }
-          var detailed = l.labels.map(function (label, i) { return label + " " + fmtYen(slice[i]); }).join("、");
-          return { kind: l.kind, comb: detailed, amt: "計" + fmtYen(lineTotal) };
-        });
-        return { bets: bets, total: "合計 " + fmtYen(budget.yen) + "（予算どおり）", note: null };
+        return wrap;
       }
-      // 単独作戦: 予算を単勝側・複勝側に半分ずつ分け、それぞれの範囲で選定馬へ均等配分
-      function buildSingleBets(picks, budget) {
-        var n = picks.length;
-        if (n * 2 > budget.units) {
-          return {
-            bets: picks.map(function (m) { return { kind: "単勝・複勝", comb: m.num + "番 " + m.name, amt: "" }; }),
-            total: null,
-            note: "選定馬" + n + "頭の単勝・複勝は全" + (n * 2) + "点あり、1点100円でも最低" + fmtYen(n * 200) + "が必要です。予算" + fmtYen(budget.yen) + "では収まらないため、金額は配分していません。"
-          };
-        }
-        var winUnits = Math.ceil(budget.units / 2);
-        var placeUnits = budget.units - winUnits;
-        var winAmts = distributeYen(winUnits, n);
-        var placeAmts = distributeYen(placeUnits, n);
-        var bets = picks.map(function (m, i) {
-          return { kind: "単勝・複勝", comb: m.num + "番 " + m.name, amt: "単勝" + fmtYen(winAmts[i]) + "・複勝" + fmtYen(placeAmts[i]) };
-        });
-        return { bets: bets, total: "合計 " + fmtYen(budget.yen) + "（予算どおり）", note: null };
-      }
-
-      /* ============ 総括の生成 ============ */
-      function totalPoints(rawBets) {
-        var n = 0;
-        rawBets.forEach(function (b) { n += parseComb(b.comb).length; });
-        return n;
-      }
-      function kindsText(rawBets) {
-        return rawBets.map(function (b) { return b.kind; }).join("・");
-      }
-      function summaryShusei(d, budget, insufficient) {
-        var axis = d.marks[0];
-        var pts = totalPoints(d.bets);
-        var trust;
-        if (d.shobu >= 4) trust = "勝負度は高く、◎" + axis.name + "への信頼を厚く置いた組み立てです";
-        else if (d.shobu === 3) trust = "勝負度は中程度で、◎" + axis.name + "を軸に据えつつ相手にも広げた組み立てです";
-        else trust = "勝負度は控えめで、◎" + axis.name + "を中心にしながら無理のない範囲で押さえた組み立てです";
-        var second;
-        if (insufficient) {
-          second = "買い目は" + kindsText(d.bets) + "の全" + pts + "点ありますが、予算" + fmtYen(budget.yen) + "では1点100円でも収まらないため、今回は金額を配分していません。";
-        } else {
-          second = "買い目は" + kindsText(d.bets) + "の全" + pts + "点で、予算" + fmtYen(budget.yen) + "を100円単位で配分しています。軸の単複を土台に、印の相手へ流して取る形です。";
-        }
-        return trust + "。" + second;
-      }
-      function summarySingle(strategyName, picks, budget, insufficient) {
-        var names = picks.map(function (m) { return m.name; }).join("、");
-        var first;
-        if (picks.length === 1) first = strategyName + "で該当したのは" + names + "の1頭のみです";
-        else first = strategyName + "で該当したのは" + names + "の" + picks.length + "頭です";
-        var second;
-        if (insufficient) {
-          second = "いずれも単勝・複勝で受ける形ですが、全" + (picks.length * 2) + "点となり予算" + fmtYen(budget.yen) + "では収まらないため、今回は金額を配分していません。";
-        } else if (picks.length === 1) {
-          second = "その単勝・複勝に予算" + fmtYen(budget.yen) + "を半分ずつ配分し、1頭で受ける形にしています。";
-        } else {
-          second = "いずれも単勝・複勝で受け、予算" + fmtYen(budget.yen) + "を単勝側・複勝側に半分ずつ分けて、頭数で均等に配分しています。";
-        }
-        return first + "。" + second;
-      }
-      function summaryChusen(d, budget, insufficient) {
-        var pts = totalPoints(d.bets);
-        var oppNames = d.opponents.slice().sort(function (a, b) { return a.num - b.num; }).map(function (o) { return o.name; }).join("、");
-        var first = "軸馬" + d.axis.name + "を固定し、相手は" + oppNames + "の" + d.opponents.length + "頭に絞りました";
-        var second;
-        if (insufficient) {
-          second = kindsText(d.bets) + "の全" + pts + "点で組み立てていますが、予算" + fmtYen(budget.yen) + "では1点100円でも収まらないため、今回は金額を配分していません。";
-        } else {
-          second = kindsText(d.bets) + "の全" + pts + "点に予算" + fmtYen(budget.yen) + "を配分し、軸が来る形を相手の範囲で拾う狙いです。";
-        }
-        return first + "。" + second;
-      }
-      function m27Strong(rows) {
-        return rows.filter(function (r) { return r.score >= 59.26; });
-      }
-      // M27の買い目: バックテスト／フォワードで裏付けのある買い方は単勝・複勝。
-      // 強判定（スコア59.26以上）の馬がいればその馬、いなければスコア首位の馬を対象にする
-      function m27Target(rows) {
-        var strong = m27Strong(rows);
-        return strong.length ? strong[0] : rows[0];
-      }
-      function summaryM27(rows, budget, insufficient) {
-        var top = rows[0];
-        var strong = m27Strong(rows);
-        var target = strong.length ? strong[0] : top;
-        var gap = rows.length > 1 ? (top.score - rows[1].score) : 0;
-        var first;
-        if (strong.length) {
-          first = "強判定（スコア59.26以上）に達した" + target.name + "（スコア" + target.score.toFixed(1) + "）が買い目の対象です";
-          if (gap >= 3) first += "。スコアも首位で、2位との差は" + gap.toFixed(1) + "点あります";
-          else first += "。ただし2位との差は" + gap.toFixed(1) + "点と大きくはありません";
-        } else {
-          first = "強判定（スコア59.26以上）に達した馬はいないため、スコア首位の" + top.name + "（スコア" + top.score.toFixed(1) + "）を買い目の対象にします";
-          if (gap >= 3) first += "。2位とは" + gap.toFixed(1) + "点の開きがあります";
-          else first += "。2位との差は" + gap.toFixed(1) + "点と開きは小さいです";
-        }
-        var second;
-        if (insufficient) {
-          second = "買い方はM27のバックテスト／フォワードで裏付けのある単勝・複勝で受ける形ですが、予算" + fmtYen(budget.yen) + "では単勝・複勝の2点でも収まらないため、今回は金額を配分していません。";
-        } else {
-          second = "買い方はM27のバックテスト／フォワードで裏付けのある単勝・複勝で受け、予算" + fmtYen(budget.yen) + "を単勝側・複勝側へ半分ずつ配分しています。";
-        }
-        return first + "。" + second;
-      }
-
-      function betBox(title, bets, total, shobu, note, summary) {
+      var AMOUNT_LABELS = [
+        ["tan", "単勝"], ["fuku", "複勝"], ["umaren", "馬連"], ["umatan", "馬単"],
+        ["wide", "ワイド"], ["sanrentan", "三連単"],
+        ["honsen_umaren", "本線・馬連"], ["honsen_wide", "本線・ワイド"], ["honsen_sanrentan", "本線・三連単"]
+      ];
+      function betBox(d) {
         var box = el("div", "bet-box");
-        var h = el("h3", null, title);
-        if (shobu) {
-          var stars = "";
-          for (var i = 0; i < 5; i++) stars += i < shobu ? "★" : "☆";
-          var badge = el("span", "shobu", "勝負度 " + stars);
-          h.appendChild(badge);
+        box.appendChild(el("h3", null, "買い目（エンジン標準の金額）"));
+        if (d.bets_text) {
+          d.bets_text.split(" / ").forEach(function (line) {
+            if (line.trim()) box.appendChild(el("div", "bet-text-line", line.trim()));
+          });
         }
-        box.appendChild(h);
-        if (summary) {
-          var sum = el("div", "bet-summary");
-          var lab = el("span", "bs-label", "総括");
-          sum.appendChild(lab);
-          sum.appendChild(document.createTextNode(summary));
-          box.appendChild(sum);
-        }
-        bets.forEach(function (b) {
-          var row = el("div", "bet-line");
-          row.appendChild(el("span", "kind", b.kind));
-          var comb = el("span", "comb");
-          if (b.amt) {
-            comb.appendChild(document.createTextNode(b.comb + "　"));
-            comb.appendChild(el("span", "amt", b.amt));
-          } else {
-            comb.appendChild(document.createTextNode(b.comb));
+        var a = d.amounts || {};
+        AMOUNT_LABELS.forEach(function (pair) {
+          var v = a[pair[0]];
+          if (v) {
+            var row = el("div", "bet-line");
+            row.appendChild(el("span", "kind", pair[1]));
+            row.appendChild(el("span", "amt", fmtYen(v)));
+            box.appendChild(row);
           }
-          row.appendChild(comb);
-          box.appendChild(row);
         });
-        if (note) box.appendChild(el("div", "bet-note", note));
-        if (total) box.appendChild(el("div", "bet-total", total));
+        if (a.total) box.appendChild(el("div", "bet-total", "合計 " + fmtYen(a.total)));
         return box;
       }
-      function markClass(mark) {
-        if (mark === "◎") return "mark m-honmei";
-        if (mark === "○") return "mark m-taikou";
-        return "mark";
+      function reasonBox(d) {
+        if (!d.reason) return null;
+        var box = el("div", "reason-box");
+        box.appendChild(el("span", "rb-label", "判定の理由"));
+        box.appendChild(el("p", null, d.reason));
+        return box;
       }
-      var MARKS = ["◎", "○", "▲", "△"];
+      function noneBox(title, text) {
+        var none = el("div", "none-box");
+        none.appendChild(el("div", "none-title", title));
+        none.appendChild(el("p", null, text));
+        return none;
+      }
+      function axisBox(d, tagText) {
+        var box = el("div", "axis-box");
+        box.appendChild(el("span", "axis-tag", tagText));
+        var main = el("div", "mark-main");
+        main.appendChild(horseLine(d.axis.num, d.axis.name, axisSub(d.axis)));
+        if (d.comment) {
+          var c = el("p", "comment", d.comment); c.style.margin = "3px 0 0";
+          main.appendChild(c);
+        }
+        box.appendChild(main);
+        return box;
+      }
 
       function renderResult() {
-        var race = currentRace();
         var strategy = selectedStrategy();
-        if (!race) return;
+        var day = dayCache[selDate.value];
+        var race = currentDayRace(day);
         resultSlot.innerHTML = "";
 
         var card = el("div", "result-card");
         var head = el("div", "result-head");
-        head.appendChild(el("div", "r-meta", race.date + "／" + race.cond));
-        head.appendChild(el("div", "r-name", race.track + race.raceNo + "R " + race.name));
+        var metaText = fmtDateJP(selDate.value) + (race && raceCondText(race) ? "／" + raceCondText(race) : "");
+        head.appendChild(el("div", "r-meta", metaText));
+        head.appendChild(el("div", "r-name", selTrack.value + selRace.value + "R" + (race && race.race_name ? " " + race.race_name : "")));
         head.appendChild(el("span", "r-strategy", strategyDisplayName(strategy)));
         card.appendChild(head);
 
@@ -1438,7 +762,7 @@
             strip.appendChild(document.createTextNode("バックテスト情報："));
             strip.appendChild(el("strong", null, bt.noPage));
           } else {
-            strip.appendChild(document.createTextNode(raceRegion(race) === "nar" ? "バックテスト（地方版）：期待回収率 " : "バックテスト：期待回収率 "));
+            strip.appendChild(document.createTextNode(currentRegion() === "nar" ? "バックテスト（地方版）：期待回収率 " : "バックテスト：期待回収率 "));
             strip.appendChild(el("strong", null, bt.rate));
             if (bt.rateNote) strip.appendChild(document.createTextNode("（" + bt.rateNote + "）"));
             strip.appendChild(document.createTextNode("／期間 " + bt.period + (bt.periodNote ? "（" + bt.periodNote + "）" : "") + "／" + bt.count));
@@ -1453,95 +777,79 @@
           body.appendChild(strip);
         })();
 
-        if (strategy.id === "shusei") {
-          var d = race.shusei;
-          d.marks.forEach(function (m) {
-            var row = el("div", "mark-row");
-            row.appendChild(el("div", markClass(m.mark), m.mark));
-            var main = el("div", "mark-main");
-            main.appendChild(horseLine(m.num, m.name, m.sub));
-            main.appendChild(el("p", "comment", m.comment));
-            main.querySelector(".comment").style.margin = "3px 0 0";
-            row.appendChild(main);
-            body.appendChild(row);
-          });
-          var lock = el("div", "note-lock");
-          lock.appendChild(el("p", "nl-title", "買い目の詳細は有料noteで公開しています"));
-          lock.appendChild(el("p", null, "集大成予想1.0の買い目（組み合わせ・金額・勝負度）は有料noteの内容のため、ここでは印と短評のみ表示しています。"));
-          body.appendChild(lock);
-        } else if (strategy.id === "m27") {
-          var d2 = race.m27;
-          d2.rows.forEach(function (m, idx) {
-            var row = el("div", "mark-row");
-            row.appendChild(el("div", markClass(MARKS[idx]), MARKS[idx]));
-            var main = el("div", "mark-main");
-            var badge = el("span", "score-badge", "スコア " + m.score.toFixed(1));
-            main.appendChild(horseLine(m.num, m.name, m.sub, badge));
-            main.appendChild(el("p", "comment", m.comment));
-            main.querySelector(".comment").style.margin = "3px 0 0";
-            var bar = el("div", "score-bar");
-            var fill = document.createElement("i");
-            fill.style.width = Math.min(100, m.score) + "%";
-            bar.appendChild(fill);
-            main.appendChild(bar);
-            row.appendChild(main);
-            body.appendChild(row);
-          });
-          var budgetM = currentBudget();
-          var targetM = m27Target(d2.rows);
-          var builtM = buildSingleBets([{ num: targetM.num, name: targetM.name }], budgetM);
-          var strongM = m27Strong(d2.rows);
-          body.appendChild(betBox("買い目（単勝・複勝）／予算 " + fmtYen(budgetM.yen), builtM.bets, builtM.total, 0, builtM.note, summaryM27(d2.rows, budgetM, !builtM.total)));
-          body.appendChild(el("p", "foot-note", "※ スコア59.26以上が強判定の目安です。買い目はM27のバックテスト／フォワードで裏付けのある単勝・複勝で、対象は" + (strongM.length ? "強判定に達した" + targetM.name : "スコア首位の" + targetM.name) + "です。"));
-        } else if (SINGLE_KEYS[strategy.id]) {
-          var d3 = race[SINGLE_KEYS[strategy.id]];
-          if (!d3.picks.length) {
-            var none = el("div", "none-box");
-            none.appendChild(el("div", "none-title", "該当馬なし"));
-            none.appendChild(el("p", null, strategyDisplayName(strategy) + "の条件に合致する馬は、このレースにはいませんでした。無理に買わず、見送りがこの作戦の形です。"));
-            body.appendChild(none);
-          } else {
-            d3.picks.forEach(function (m) {
-              var row = el("div", "mark-row");
-              row.appendChild(el("div", "mark m-honmei", "◎"));
-              var main = el("div", "mark-main");
-              main.appendChild(horseLine(m.num, m.name, m.sub));
-              var c = el("p", "comment", m.comment); c.style.margin = "3px 0 0";
-              main.appendChild(c);
-              row.appendChild(main);
-              body.appendChild(row);
-            });
-            var budget1 = currentBudget();
-            var built1 = buildSingleBets(d3.picks, budget1);
-            body.appendChild(betBox("買い目（選定馬）／予算 " + fmtYen(budget1.yen), built1.bets, built1.total, 0, built1.note, summarySingle(strategyDisplayName(strategy), d3.picks, budget1, !built1.total)));
-          }
-        } else if (strategy.id === "chusen") {
-          var d4 = race.chusen;
-          var axisBox = el("div", "axis-box");
-          axisBox.appendChild(el("span", "axis-tag", "軸馬"));
-          var axisMain = el("div", "mark-main");
-          axisMain.appendChild(horseLine(d4.axis.num, d4.axis.name, d4.axis.sub));
-          var ac = el("p", "comment", d4.axis.comment); ac.style.margin = "3px 0 0";
-          axisMain.appendChild(ac);
-          axisBox.appendChild(axisMain);
-          body.appendChild(axisBox);
-
-          body.appendChild(el("div", "opp-title", "相手馬（馬番順）"));
-          var oppList = el("div", "opp-list");
-          d4.opponents.slice().sort(function (a, b) { return a.num - b.num; }).forEach(function (o) {
-            var chip = el("span", "opp-chip");
-            var b = el("b", null, o.num + "番 ");
-            chip.appendChild(b);
-            chip.appendChild(document.createTextNode(o.name));
-            oppList.appendChild(chip);
-          });
-          body.appendChild(oppList);
-          var budgetC = currentBudget();
-          var builtC = buildAssemblyBets(d4.bets, budgetC);
-          body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetC.yen) + "）", builtC.bets, builtC.total, 0, builtC.note, summaryChusen(d4, budgetC, !builtC.total)));
+        if (!strategy.live) {
+          body.appendChild(noneBox("準備中", strategyDisplayName(strategy) + "は実データ接続の準備中です。現在、実データで予想を表示できるのは電脳宙船1.4のみです。"));
+          finish(card, body);
+          return;
         }
 
-        body.appendChild(el("p", "foot-note", "レースデータはデモ表示です（実データ接続は準備中）。"));
+        var idxStatus = indexStatus();
+        if (idxStatus === "not_generated" || !race) {
+          body.appendChild(noneBox("未生成", "このレースは出走馬データがそろっていないため、まだ予想を生成できていません。データが入ると自動で表示できるようになります。"));
+          finish(card, body);
+          return;
+        }
+
+        var d = race.strategies && race.strategies.densen14;
+        if (!d) {
+          body.appendChild(noneBox("未生成", "このレースは出走馬データがそろっていないため、まだ予想を生成できていません。データが入ると自動で表示できるようになります。"));
+          finish(card, body);
+          return;
+        }
+
+        if (d.status === "unavailable") {
+          body.appendChild(noneBox("データなし", "このレースは判定に必要なデータがそろっていないため、予想を表示できません。"));
+          finish(card, body);
+          return;
+        }
+        if (d.status === "out_of_scope") {
+          body.appendChild(noneBox("対象外", "このレースは電脳宙船1.4の対象外です" + (d.note ? "（" + d.note + "）" : "") + "。"));
+          finish(card, body);
+          return;
+        }
+        if (d.status === "no_axis") {
+          body.appendChild(noneBox("軸なし", d.comment || "条件に合う軸馬がいないため、このレースは軸なしです。"));
+          var rb0 = reasonBox(d); if (rb0) body.appendChild(rb0);
+          finish(card, body);
+          return;
+        }
+        if (d.status === "skip") {
+          body.appendChild(noneBox("見送り", d.comment || "軸候補はいますが、今回は買いどころではないため見送ります。"));
+          if (d.axis) body.appendChild(axisBox(d, "軸候補"));
+          var rb1 = reasonBox(d); if (rb1) body.appendChild(rb1);
+          finish(card, body);
+          return;
+        }
+
+        /* status === "buy" */
+        var chips = el("div", "meta-chips");
+        if (d.tier) { var c1 = el("span", "meta-chip"); c1.appendChild(document.createTextNode("区分 ")); c1.appendChild(el("b", null, d.tier)); chips.appendChild(c1); }
+        if (d.form) { var c2 = el("span", "meta-chip"); c2.appendChild(document.createTextNode("形 ")); c2.appendChild(el("b", null, d.form)); chips.appendChild(c2); }
+        if (d.verdict) { var c3 = el("span", "meta-chip"); c3.appendChild(document.createTextNode("判定 ")); c3.appendChild(el("b", null, d.verdict)); chips.appendChild(c3); }
+        if (chips.childNodes.length) body.appendChild(chips);
+
+        if (d.axis) body.appendChild(axisBox(d, "軸馬"));
+
+        if (d.partners && d.partners.length) {
+          body.appendChild(el("div", "opp-title", "相手馬（馬番順）"));
+          body.appendChild(oppChips(d.partners));
+        }
+        if (d.honsen && d.honsen.pair && d.honsen.pair.length) {
+          body.appendChild(el("div", "opp-title", "本線"));
+          body.appendChild(oppChips(d.honsen.pair));
+          if (d.honsen.third) {
+            body.appendChild(el("div", "opp-title", "本線・3頭目"));
+            body.appendChild(oppChips([d.honsen.third]));
+          }
+        }
+        body.appendChild(betBox(d));
+        var rb2 = reasonBox(d); if (rb2) body.appendChild(rb2);
+        if (day && day.generated_at) {
+          body.appendChild(el("p", "foot-note", "この日の予想の生成日時：" + day.generated_at + "／エンジン：" + (day.engine || "電脳宙船1.4")));
+        }
+        finish(card, body);
+      }
+      function finish(card, body) {
         card.appendChild(body);
         resultSlot.appendChild(card);
         generated = true;
@@ -1550,7 +858,57 @@
         card.scrollIntoView({ behavior: "smooth", block: "start" });
       }
 
-      goBtn.addEventListener("click", renderResult);
+      goBtn.addEventListener("click", function () {
+        var iso = selDate.value;
+        if (!iso) return;
+        goBtn.disabled = true;
+        loadDay(iso).then(function () {
+          goBtn.disabled = false;
+          refreshSummary();
+          renderResult();
+        });
+      });
+
+      /* ============ 初期化：索引を読み、最新の日付を初期選択にする ============ */
+      function init() {
+        fetchJSON(DATA_BASE + "index.json").then(function (json) {
+          indexData = json;
+          var dates = json.dates.map(function (d) { return d.date; });
+          fillSelect(selDate, dates, function (v) { return fmtDateJP(v); });
+          if (dates.length) selDate.value = dates[dates.length - 1];
+          selDate.disabled = false;
+          selTrack.disabled = false;
+          selRace.disabled = false;
+          goBtn.disabled = false;
+
+          var totalRaces = 0, totalBuy = 0;
+          json.dates.forEach(function (d) {
+            if (d.counts) { totalRaces += d.counts.races || 0; totalBuy += d.counts.buy || 0; }
+          });
+          dataStatus.innerHTML = "";
+          dataStatus.appendChild(document.createTextNode("実データ読込済み："));
+          dataStatus.appendChild(el("strong", null, dates.length + "日分・" + totalRaces + "レース"));
+          dataStatus.appendChild(document.createTextNode("（うち電脳宙船1.4で「買う」判定 " + totalBuy + "レース）。データ生成日時："));
+          dataStatus.appendChild(el("strong", null, json.generated_at || "—"));
+          if (json.future_dates_with_cards && json.future_dates_with_cards.length) {
+            dataStatus.appendChild(document.createTextNode("／未来日の出馬表あり：" + json.future_dates_with_cards.join("、")));
+          } else {
+            dataStatus.appendChild(document.createTextNode("／未来日の出馬表はまだ入っていません。入った日付から順に選べるようになります。"));
+          }
+          generatedAtEl.textContent = "データ生成日時：" + (json.generated_at || "—") + (json.engine ? "／" + json.engine : "");
+
+          emptyState.innerHTML = "まだ予想は表示されていません。<br>レースと作戦を選んで「予想を表示する」を押してください。";
+          refreshTracks();
+          renderBtInfo(selectedStrategy().id);
+        }).catch(function () {
+          dataStatus.classList.add("err");
+          dataStatus.textContent = "実データを読み込めませんでした（generator-data/index.json）。データが配置されると、ここに自動で読み込まれます。";
+          emptyState.textContent = "実データがまだ読み込めていません。データの配置後に再読み込みしてください。";
+          renderBtInfo(selectedStrategy().id);
+        });
+      }
+      renderBtInfo(STRATEGIES[0].id);
+      init();
     </script>
   </body>
 </html>

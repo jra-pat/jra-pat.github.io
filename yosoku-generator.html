@@ -5,55 +5,78 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;800;900&display=swap" rel="stylesheet" />
     <title>作戦予想ジェネレーター</title>
     <style>
       :root {
         color-scheme: light dark;
-        --bg: #ffffff;
-        --bg-soft: #f6f7f5;
+        --bg: #eef1ee;
+        --bg-soft: #f4f6f3;
         --panel: #ffffff;
         --line: #dde2dc;
-        --line-strong: #b9c4b9;
-        --ink: #1c2420;
-        --ink-2: #48544c;
-        --ink-3: #77837a;
-        --accent: #17603c;
+        --line-strong: #aebbae;
+        --ink: #16211a;
+        --ink-2: #3f4d43;
+        --ink-3: #71806f;
+        --accent: #0e6b3a;
+        --accent-deep: #084c29;
         --accent-ink: #ffffff;
-        --accent-soft: #e8f2ec;
+        --accent-soft: #e4f2e8;
+        --gold: #b07d10;
         --warn-bg: #fdf3e3;
         --warn-line: #e5cf9f;
         --warn-ink: #7a5a17;
-        --honmei: #c22730;
-        --taikou: #1d4e9e;
         --score-track: #e7ece7;
-        --chip: #eef1ee;
+        --chip: #edf1ec;
         --confirmed-bg: #b4232a;
         --confirmed-ink: #ffffff;
-        --shadow: 0 1px 3px rgba(20, 40, 28, .08);
+        --shadow: 0 10px 30px rgba(16, 46, 28, .13), 0 2px 6px rgba(16, 46, 28, .08);
+        --shadow-sm: 0 2px 8px rgba(16, 46, 28, .09);
+        --rate-high-bg: #0b5a30;
+        --rate-high-ink: #ffffff;
+        --rate-high-tint: #e7f4ec;
+        --rate-mid-bg: #dcefe2;
+        --rate-mid-ink: #14532d;
+        --rate-mid-tint: #f2f8f3;
+        --rate-low-bg: #e8ece9;
+        --rate-low-ink: #5c6a60;
+        --rate-low-tint: #fbfcfb;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #141816;
+          --bg: #10140f;
           --bg-soft: #1b201d;
           --panel: #1e2421;
           --line: #333b36;
-          --line-strong: #4a554d;
-          --ink: #eef2ee;
-          --ink-2: #b7c2b9;
-          --ink-3: #8b978e;
+          --line-strong: #55645a;
+          --ink: #f2f6f1;
+          --ink-2: #c2cec3;
+          --ink-3: #93a294;
           --accent: #4cc084;
+          --accent-deep: #8fe0b2;
           --accent-ink: #0d2417;
           --accent-soft: #22392c;
+          --gold: #e3b94e;
           --warn-bg: #38300f;
           --warn-line: #6b5c24;
           --warn-ink: #ecd28a;
-          --honmei: #ff7a80;
-          --taikou: #7fb0f5;
           --score-track: #2c332e;
           --chip: #262d29;
           --confirmed-bg: #d6454d;
           --confirmed-ink: #ffffff;
-          --shadow: none;
+          --shadow: 0 10px 30px rgba(0,0,0,.4);
+          --shadow-sm: none;
+          --rate-high-bg: #2f9e5f;
+          --rate-high-ink: #08130c;
+          --rate-high-tint: #1d3325;
+          --rate-mid-bg: #2c4a35;
+          --rate-mid-ink: #bfe6cb;
+          --rate-mid-tint: #1c2620;
+          --rate-low-bg: #2c332e;
+          --rate-low-ink: #a7b3a8;
+          --rate-low-tint: #1e2421;
         }
       }
       * { box-sizing: border-box; }
@@ -62,223 +85,339 @@
         margin: 0;
         background: var(--bg);
         color: var(--ink);
-        font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Noto Sans JP", Meiryo, sans-serif;
-        font-size: 15px;
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+        font-size: 15.5px;
         line-height: 1.65;
       }
       button, select, input { min-height: 44px; font: inherit; }
       button:disabled, input:disabled { opacity: .45; cursor: not-allowed; }
-      .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 56px; }
+      .num, .amt, .p-amt, .bt-value { font-variant-numeric: tabular-nums; }
+      .wrap { max-width: 780px; margin: 0 auto; padding: 26px 16px 64px; }
 
-      h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: .02em; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-      .version-badge { font-size: 12px; font-weight: 800; letter-spacing: .04em; background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 3px 10px; line-height: 1.4; white-space: nowrap; }
-      .lead { color: var(--ink-2); margin: 0 0 14px; font-size: 14px; }
-      .data-status {
-        border: 1px solid var(--line); border-radius: 10px; background: var(--bg-soft);
-        padding: 10px 14px; font-size: 13px; color: var(--ink-2); margin-bottom: 24px; line-height: 1.7;
-      }
-      .data-status strong { color: var(--ink); }
-      .data-status.err { border-color: var(--warn-line); background: var(--warn-bg); color: var(--warn-ink); }
+      /* ---------- アイコン ---------- */
+      .ic { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 20px; height: 20px; }
+      .ic svg { width: 100%; height: 100%; display: block; }
+      .ic.sm { width: 16px; height: 16px; }
+      .ic.lg { width: 24px; height: 24px; }
 
-      .step { margin-bottom: 26px; }
-      .step-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
-      .step-num {
-        flex: none; width: 24px; height: 24px; border-radius: 50%;
+      /* ---------- ヘッダー ---------- */
+      .page-head { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 6px; }
+      .title-mark {
+        flex: none; width: 52px; height: 52px; border-radius: 14px;
         background: var(--accent); color: var(--accent-ink);
         display: inline-flex; align-items: center; justify-content: center;
-        font-size: 13px; font-weight: 700; align-self: center;
+        box-shadow: var(--shadow-sm);
       }
-      .step-num.off { background: var(--ink-3); }
-      .step-head h2 { font-size: 16px; margin: 0; }
-      .step-head p { margin: 0; color: var(--ink-3); font-size: 12.5px; }
+      .title-mark svg { width: 30px; height: 30px; }
+      h1 { font-size: 30px; font-weight: 900; line-height: 1.25; margin: 2px 0 0; letter-spacing: .01em; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+      .version-badge { font-size: 12px; font-weight: 800; letter-spacing: .05em; background: var(--ink); color: var(--bg); border-radius: 999px; padding: 4px 12px; line-height: 1.4; white-space: nowrap; }
+      @media (prefers-color-scheme: dark) { .version-badge { background: var(--accent); color: var(--accent-ink); } }
+      .lead { color: var(--ink-2); margin: 8px 0 16px; font-size: 14px; line-height: 1.8; }
+      .data-status {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;
+        border: 1px solid var(--line); border-radius: 12px; background: var(--panel);
+        padding: 12px 16px; font-size: 13.5px; color: var(--ink-2); margin-bottom: 28px; line-height: 1.7;
+        box-shadow: var(--shadow-sm);
+      }
+      .data-status .ic { color: var(--accent); }
+      .data-status strong { color: var(--ink); font-size: 14.5px; }
+      .data-status.err { border-color: var(--warn-line); background: var(--warn-bg); color: var(--warn-ink); }
 
+      /* ---------- ステップ共通 ---------- */
+      .step { margin-bottom: 30px; }
+      .step-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+      .step-num {
+        flex: none; width: 34px; height: 34px; border-radius: 10px;
+        background: var(--accent); color: var(--accent-ink);
+        display: inline-flex; align-items: center; justify-content: center;
+        font-size: 17px; font-weight: 900;
+      }
+      .step-head .ic { width: 26px; height: 26px; color: var(--accent); }
+      .step-head h2 { font-size: 20px; font-weight: 900; margin: 0; letter-spacing: .01em; }
+      .step-head p { margin: 0; color: var(--ink-3); font-size: 12.5px; margin-left: auto; text-align: right; }
+
+      /* ---------- レース選択 ---------- */
       .race-selects { display: grid; grid-template-columns: 1.2fr 1fr .8fr; gap: 10px; }
-      .field label { display: block; font-size: 12.5px; color: var(--ink-2); font-weight: 700; margin-bottom: 4px; }
+      .field label { display: flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--ink-2); font-weight: 800; margin-bottom: 5px; }
+      .field label .ic { width: 15px; height: 15px; color: var(--accent); }
       .field select {
-        width: 100%; padding: 8px 10px; border: 1px solid var(--line-strong);
-        border-radius: 8px; background: var(--panel); color: var(--ink);
+        width: 100%; padding: 10px 12px; border: 1.5px solid var(--line-strong);
+        border-radius: 10px; background: var(--panel); color: var(--ink); font-weight: 700; font-size: 15px;
       }
       .field select:disabled { opacity: .5; }
       .race-summary {
-        margin-top: 10px; padding: 10px 14px; background: var(--bg-soft);
-        border: 1px solid var(--line); border-radius: 8px; font-size: 13.5px;
-        display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+        margin-top: 12px; padding: 14px 16px; background: var(--panel);
+        border: 1.5px solid var(--accent); border-radius: 12px; font-size: 14px;
+        display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; box-shadow: var(--shadow-sm);
       }
-      .race-summary strong { font-size: 15px; }
-      .race-summary .cond { color: var(--ink-2); }
+      .race-summary strong { font-size: 19px; font-weight: 900; }
+      .race-summary .cond { color: var(--ink-2); font-weight: 600; }
       .status-badge {
-        font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
+        display: inline-flex; align-items: center; gap: 5px;
+        font-size: 12.5px; font-weight: 800; border-radius: 999px; padding: 4px 13px;
         background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong);
       }
+      .status-badge .ic { width: 14px; height: 14px; }
       .status-badge.buy { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
       .status-badge.confirmed { background: var(--confirmed-bg); color: var(--confirmed-ink); border-color: var(--confirmed-bg); }
       .confirmed-badge {
-        display: inline-block; margin-left: 10px; vertical-align: 3px;
-        font-size: 12.5px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
-        background: var(--confirmed-bg); color: var(--confirmed-ink);
+        display: inline-flex; align-items: center; gap: 5px; margin-left: 10px; vertical-align: 4px;
+        font-size: 13px; font-weight: 900; border-radius: 999px; padding: 4px 14px;
+        background: var(--confirmed-bg); color: var(--confirmed-ink); letter-spacing: .04em;
       }
+      .confirmed-badge .ic { width: 15px; height: 15px; }
 
-      .strategy-list { display: grid; gap: 8px; }
+      /* ---------- 作戦リスト（回収率で色分け） ---------- */
+      .strategy-list { display: grid; gap: 10px; }
       .strategy-list label {
-        display: flex; gap: 12px; align-items: flex-start;
-        border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
-        cursor: pointer; background: var(--panel); min-height: 44px;
+        display: flex; gap: 14px; align-items: flex-start;
+        border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px;
+        cursor: pointer; background: var(--panel); min-height: 44px; box-shadow: var(--shadow-sm);
+        transition: border-color .15s ease, background .15s ease;
       }
-      .strategy-list label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
-      .strategy-list input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--accent); flex: none; }
-      .strategy-list .s-name { font-weight: 700; font-size: 15px; display: block; }
-      .strategy-list .s-desc { color: var(--ink-2); font-size: 12.5px; display: block; }
+      .strategy-list label.rate-high { background: var(--rate-high-tint); }
+      .strategy-list label.rate-mid { background: var(--rate-mid-tint); }
+      .strategy-list label.rate-low { background: var(--rate-low-tint); }
+      .strategy-list label:has(input:checked) { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: -1px; }
+      .strategy-list input { width: 22px; height: 22px; margin-top: 4px; accent-color: var(--accent); flex: none; }
+      .strategy-list .s-name { font-weight: 900; font-size: 17.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; line-height: 1.35; }
+      .strategy-list .s-desc { color: var(--ink-2); font-size: 12.5px; display: block; margin-top: 2px; }
       .s-tag {
         display: inline-block; font-size: 11px; font-weight: 800; border-radius: 999px;
-        padding: 1px 9px; margin-left: 8px; vertical-align: 2px;
+        padding: 2px 10px; vertical-align: 2px;
         background: var(--accent); color: var(--accent-ink);
       }
       .s-tag.soon { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
-
-      .bt-info {
-        margin-top: 12px; border: 1px solid var(--line); border-radius: 10px;
-        background: var(--bg-soft); padding: 14px 16px;
+      .rate-pill {
+        display: inline-flex; align-items: center; gap: 5px;
+        font-size: 12.5px; font-weight: 900; border-radius: 999px; padding: 3px 12px;
+        font-variant-numeric: tabular-nums; white-space: nowrap;
       }
-      .bt-info .bt-title { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--ink-2); margin: 0 0 10px; }
-      .bt-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 14px; }
-      .bt-stat .bt-label { font-size: 11.5px; color: var(--ink-3); font-weight: 700; display: block; }
-      .bt-stat .bt-value { font-size: 15px; font-weight: 800; display: block; line-height: 1.4; }
-      .bt-stat .bt-value.bt-rate { font-size: 22px; color: var(--accent); line-height: 1.2; }
+      .rate-pill .ic { width: 14px; height: 14px; }
+      .rate-pill.rate-high { background: var(--rate-high-bg); color: var(--rate-high-ink); }
+      .rate-pill.rate-mid { background: var(--rate-mid-bg); color: var(--rate-mid-ink); border: 1px solid var(--accent); }
+      @media (prefers-color-scheme: dark) { .rate-pill.rate-mid { border-color: var(--line-strong); } }
+      .rate-pill.rate-low { background: var(--rate-low-bg); color: var(--rate-low-ink); border: 1px solid var(--line-strong); }
+      .rate-pill.rate-none { background: var(--chip); color: var(--ink-3); border: 1px solid var(--line-strong); }
+      .rate-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; font-size: 12px; color: var(--ink-2); }
+      .rate-legend .lg-item { display: inline-flex; align-items: center; gap: 6px; }
+      .rate-legend .dot { width: 12px; height: 12px; border-radius: 4px; flex: none; }
+      .rate-legend .dot.rate-high { background: var(--rate-high-bg); }
+      .rate-legend .dot.rate-mid { background: var(--rate-mid-bg); border: 1px solid var(--accent); }
+      .rate-legend .dot.rate-low { background: var(--rate-low-bg); border: 1px solid var(--line-strong); }
+
+      /* ---------- バックテスト情報 ---------- */
+      .bt-info {
+        margin-top: 14px; border: 1px solid var(--line); border-radius: 14px;
+        background: var(--panel); padding: 16px 18px; box-shadow: var(--shadow-sm);
+      }
+      .bt-info .bt-title { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 900; letter-spacing: .08em; color: var(--accent-deep); margin: 0 0 12px; }
+      .bt-info .bt-title .ic { width: 18px; height: 18px; color: var(--accent); }
+      .bt-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 16px; }
+      .bt-stat .bt-label { font-size: 11.5px; color: var(--ink-3); font-weight: 800; display: block; }
+      .bt-stat .bt-value { font-size: 16px; font-weight: 800; display: block; line-height: 1.4; }
+      .bt-stat .bt-value.bt-rate { font-size: 34px; font-weight: 900; color: var(--accent); line-height: 1.1; letter-spacing: -.01em; }
       .bt-stat .bt-sub { font-size: 11.5px; color: var(--ink-2); display: block; }
-      .bt-method { margin: 10px 0 0; font-size: 12.5px; color: var(--ink-2); }
+      .bt-method { margin: 12px 0 0; font-size: 12.5px; color: var(--ink-2); }
       .bt-link {
-        display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
-        border: 1px solid var(--accent); color: var(--accent); background: var(--panel);
-        border-radius: 8px; padding: 8px 14px; font-size: 13.5px; font-weight: 700;
+        display: inline-flex; align-items: center; gap: 6px; margin-top: 14px;
+        border: 1.5px solid var(--accent); color: var(--accent); background: var(--panel);
+        border-radius: 10px; padding: 9px 16px; font-size: 14px; font-weight: 800;
         text-decoration: none; min-height: 44px;
       }
       .bt-link:hover { background: var(--accent-soft); }
-      .bt-nopage { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-2); }
-      .bt-disclaimer { margin: 10px 0 0; font-size: 11.5px; color: var(--ink-3); line-height: 1.6; }
+      .bt-nopage { margin: 4px 0 0; font-size: 14px; color: var(--ink-2); }
+      .bt-disclaimer { margin: 12px 0 0; font-size: 11.5px; color: var(--ink-3); line-height: 1.6; }
       .result-bt {
-        margin: 0 0 14px; padding: 10px 12px; background: var(--bg-soft);
-        border: 1px solid var(--line); border-radius: 8px; font-size: 12.5px; color: var(--ink-2); line-height: 1.7;
+        margin: 0 0 16px; padding: 12px 14px; background: var(--bg-soft);
+        border: 1px solid var(--line); border-radius: 10px; font-size: 12.5px; color: var(--ink-2); line-height: 1.75;
       }
-      .result-bt strong { color: var(--ink); }
+      .result-bt strong { color: var(--accent-deep); font-size: 14px; }
       .result-bt a { color: var(--accent); font-weight: 700; }
       @media (max-width: 560px) { .bt-stats { grid-template-columns: 1fr 1fr; } .bt-stat:first-child { grid-column: 1 / -1; } }
 
-      .budget-presets { display: flex; flex-wrap: wrap; gap: 8px; }
-      .preset-btn {
-        border: 1px solid var(--line-strong); background: var(--panel); color: var(--ink);
-        border-radius: 999px; padding: 8px 16px; cursor: pointer; font-weight: 700;
+      /* ---------- 予算 ---------- */
+      .budget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+      .budget-btn {
+        display: inline-flex; align-items: center; gap: 7px;
+        border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink);
+        border-radius: 999px; padding: 9px 18px; cursor: pointer; font-weight: 800; font-size: 15px;
+        font-variant-numeric: tabular-nums;
       }
-      .budget-custom { display: flex; align-items: center; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
-      .budget-custom label { font-size: 12.5px; color: var(--ink-2); font-weight: 700; }
+      .budget-btn .ic { width: 16px; height: 16px; }
+      .budget-btn.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .budget-btn.rec { border-style: dashed; }
+      .budget-btn.rec.active { border-style: solid; }
+      .budget-btn:disabled { opacity: .45; cursor: not-allowed; }
+      .budget-custom { display: flex; align-items: center; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+      .budget-custom label { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); font-weight: 800; }
+      .budget-custom label .ic { width: 16px; height: 16px; color: var(--accent); }
       .budget-custom input {
-        width: 150px; padding: 8px 10px; border: 1px solid var(--line-strong);
-        border-radius: 8px; background: var(--panel); color: var(--ink);
+        width: 160px; padding: 9px 12px; border: 1.5px solid var(--line-strong);
+        border-radius: 10px; background: var(--panel); color: var(--ink); font-weight: 800; font-size: 16px;
+        font-variant-numeric: tabular-nums;
       }
-      .budget-custom .yen { font-weight: 700; }
-      .budget-hint { margin: 8px 0 0; color: var(--ink-3); font-size: 12.5px; }
+      .budget-custom input.active { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: -1px; }
+      .budget-custom .yen { font-weight: 800; }
+      .budget-hint { margin: 10px 0 0; color: var(--ink-2); font-size: 13px; line-height: 1.7; }
+      .budget-hint strong { color: var(--accent-deep); }
+      .budget-note { margin: 6px 0 0; color: var(--ink-3); font-size: 12px; line-height: 1.7; }
 
-      #result { margin-top: 30px; }
+      /* ---------- 結果カード ---------- */
+      #result { margin-top: 34px; }
       .empty {
-        border: 1.5px dashed var(--line-strong); border-radius: 12px;
-        padding: 34px 18px; text-align: center; color: var(--ink-3); font-size: 14px;
+        border: 2px dashed var(--line-strong); border-radius: 16px;
+        padding: 38px 18px; text-align: center; color: var(--ink-3); font-size: 14.5px; background: var(--panel);
       }
-      .result-card { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); background: var(--panel); }
-      .result-head { padding: 16px 18px 12px; border-bottom: 2px solid var(--accent); }
-      .result-head .r-meta { font-size: 12.5px; color: var(--ink-2); }
-      .result-head .r-name { font-size: 20px; font-weight: 800; margin: 2px 0; }
-      .result-head .r-strategy { display: inline-block; margin-top: 6px; background: var(--accent); color: var(--accent-ink); font-size: 12.5px; font-weight: 700; border-radius: 999px; padding: 3px 12px; }
-      .result-body { padding: 16px 18px 18px; }
+      .result-card { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); background: var(--panel); }
+      .result-head { padding: 20px 20px 16px; background: var(--accent-deep); color: #fff; }
+      @media (prefers-color-scheme: dark) { .result-head { background: #173d27; color: #eef7f0; } }
+      .result-head .r-meta { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; opacity: .88; }
+      .result-head .r-meta .ic { width: 16px; height: 16px; }
+      .result-head .r-name { font-size: 28px; font-weight: 900; line-height: 1.3; margin: 4px 0 2px; letter-spacing: .01em; }
+      .result-head .r-name .confirmed-badge { background: #fff; color: var(--confirmed-bg); }
+      @media (prefers-color-scheme: dark) { .result-head .r-name .confirmed-badge { background: var(--confirmed-bg); color: #fff; } }
+      .result-head .r-strategy { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.45); font-size: 13px; font-weight: 800; border-radius: 999px; padding: 4px 14px; }
+      .result-head .r-strategy .ic { width: 15px; height: 15px; }
+      .result-body { padding: 18px 20px 20px; }
 
-      .horse-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
-      .umaban { background: var(--chip); border-radius: 5px; font-weight: 700; font-size: 12.5px; padding: 1px 8px; }
-      .horse-name { font-size: 17px; font-weight: 800; }
-      .horse-sub { color: var(--ink-2); font-size: 12.5px; }
-      .comment { color: var(--ink-2); font-size: 13.5px; margin-top: 3px; }
+      .sec-title { display: flex; align-items: center; gap: 8px; font-size: 16.5px; font-weight: 900; margin: 18px 0 8px; }
+      .sec-title .ic { width: 21px; height: 21px; color: var(--accent); }
+      .sec-title:first-child { margin-top: 0; }
+
+      .horse-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+      .umaban { background: var(--ink); color: var(--bg); border-radius: 7px; font-weight: 900; font-size: 13.5px; padding: 3px 10px; font-variant-numeric: tabular-nums; }
+      @media (prefers-color-scheme: dark) { .umaban { background: var(--chip); color: var(--ink); } }
+      .horse-name { font-size: 18px; font-weight: 900; }
+      .horse-sub { color: var(--ink-2); font-size: 13px; font-weight: 600; }
+      .comment { color: var(--ink-2); font-size: 14px; margin-top: 4px; line-height: 1.75; }
       .mark-main { flex: 1; min-width: 0; }
 
-      .axis-box { display: flex; gap: 12px; align-items: flex-start; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
-      .axis-tag { flex: none; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 12.5px; border-radius: 6px; padding: 3px 10px; margin-top: 2px; }
-      .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-      .meta-chip { border: 1px solid var(--line-strong); border-radius: 999px; padding: 3px 12px; font-size: 12.5px; background: var(--panel); color: var(--ink-2); }
-      .meta-chip b { color: var(--ink); }
-      .opp-title { font-size: 13px; font-weight: 700; color: var(--ink-2); margin: 14px 0 6px; }
+      .axis-box { display: flex; gap: 14px; align-items: flex-start; background: var(--accent-soft); border: 2px solid var(--accent); border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; }
+      .axis-box .horse-name { font-size: 27px; font-weight: 900; line-height: 1.3; }
+      .axis-box .umaban { background: var(--accent); color: var(--accent-ink); font-size: 15px; padding: 4px 12px; }
+      .axis-box .horse-sub { font-size: 14px; }
+      .axis-tag { flex: none; display: inline-flex; align-items: center; gap: 5px; background: var(--accent); color: var(--accent-ink); font-weight: 900; font-size: 13.5px; border-radius: 8px; padding: 5px 12px; margin-top: 4px; letter-spacing: .03em; }
+      .axis-tag .ic { width: 16px; height: 16px; }
+      .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+      .meta-chip { border: 1px solid var(--line-strong); border-radius: 999px; padding: 4px 14px; font-size: 13px; font-weight: 600; background: var(--panel); color: var(--ink-2); }
+      .meta-chip b { color: var(--ink); font-size: 14px; }
+      .opp-title { display: flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 900; color: var(--ink); margin: 16px 0 8px; }
+      .opp-title .ic { width: 19px; height: 19px; color: var(--accent); }
       .opp-list { display: flex; flex-wrap: wrap; gap: 8px; }
-      .opp-chip { border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; font-size: 13.5px; background: var(--panel); }
-      .opp-chip b { font-size: 14.5px; }
+      .opp-chip { border: 1.5px solid var(--line-strong); border-radius: 10px; padding: 8px 12px; font-size: 14.5px; font-weight: 600; background: var(--panel); }
+      .opp-chip b { font-size: 16px; font-weight: 900; }
 
-      .reason-box { margin-top: 14px; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--panel); }
-      .reason-box .rb-label { font-size: 11.5px; font-weight: 800; letter-spacing: .06em; color: var(--ink-2); display: block; margin-bottom: 4px; }
-      .reason-box p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+      .reason-box { margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--bg-soft); }
+      .reason-box .rb-label { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 900; letter-spacing: .07em; color: var(--accent-deep); margin-bottom: 5px; }
+      .reason-box .rb-label .ic { width: 16px; height: 16px; color: var(--accent); }
+      .reason-box p { margin: 0; font-size: 14px; color: var(--ink-2); line-height: 1.8; }
 
-      .bet-box { margin-top: 16px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
-      .bet-box h3 { margin: 0 0 8px; font-size: 14px; }
-      .bet-text-line { padding: 6px 0; border-top: 1px dashed var(--line); font-size: 14px; font-weight: 700; }
+      /* ---------- 買い目 ---------- */
+      .bet-box { margin-top: 18px; background: var(--bg-soft); border: 1.5px solid var(--line-strong); border-radius: 14px; padding: 16px 18px; }
+      .bet-box h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 17px; font-weight: 900; }
+      .bet-box h3 .ic { width: 21px; height: 21px; color: var(--accent); }
+      .bet-budget-line { font-size: 13.5px; color: var(--ink-2); margin: 0 0 8px; }
+      .bet-budget-line strong { color: var(--accent-deep); font-size: 15px; }
+      .bet-text-line { padding: 7px 0; border-top: 1px dashed var(--line-strong); font-size: 14.5px; font-weight: 700; }
       .bet-text-line:first-of-type { border-top: 0; }
-      .bet-line { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+      .bet-line { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px dashed var(--line-strong); font-size: 14.5px; }
       .bet-line .kind { font-weight: 700; flex: none; }
-      .bet-line .amt { white-space: nowrap; }
-      .bet-total { margin-top: 8px; text-align: right; font-weight: 800; font-size: 15px; }
+      .bet-line .amt { white-space: nowrap; font-weight: 700; }
+      .bet-group { margin-top: 10px; }
+      .bet-group-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 10px; background: var(--accent-soft); border-radius: 8px; font-weight: 900; font-size: 14.5px; }
+      .bet-group-head .g-sub { white-space: nowrap; font-size: 13.5px; color: var(--accent-deep); }
+      .bet-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 10px; border-top: 1px dashed var(--line-strong); font-size: 15px; }
+      .bet-row .combo { font-weight: 800; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+      .bet-row .combo .part-tag { font-size: 11px; font-weight: 800; color: var(--gold); border: 1px solid var(--gold); border-radius: 999px; padding: 1px 8px; margin-left: 8px; vertical-align: 2px; }
+      .bet-row .amt { white-space: nowrap; font-weight: 900; font-size: 16px; font-variant-numeric: tabular-nums; }
+      .bet-total { margin-top: 12px; padding-top: 10px; border-top: 2px solid var(--ink); display: flex; justify-content: space-between; align-items: baseline; font-weight: 900; font-size: 16px; }
+      .bet-total .t-amt { font-size: 22px; font-variant-numeric: tabular-nums; }
+      .bet-note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); line-height: 1.7; }
+      .bet-note.warn { color: var(--warn-ink); font-weight: 700; }
 
-      .result-box { margin-top: 16px; border: 1.5px solid var(--line-strong); border-radius: 10px; padding: 14px 16px; background: var(--panel); }
+      /* ---------- 結果 ---------- */
+      .result-box { margin-top: 18px; border: 2px solid var(--line-strong); border-radius: 14px; padding: 16px 18px; background: var(--panel); }
       .result-box-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
-      .result-box-head h3 { margin: 0; font-size: 15px; }
+      .result-box-head h3 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 18px; font-weight: 900; }
+      .result-box-head h3 .ic { width: 22px; height: 22px; color: var(--gold); }
       .result-box-head .confirmed-badge { margin-left: 0; vertical-align: 0; }
       .hit-badge {
-        font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
+        display: inline-flex; align-items: center; gap: 5px;
+        font-size: 13px; font-weight: 900; border-radius: 999px; padding: 4px 14px;
         background: var(--accent); color: var(--accent-ink);
       }
+      .hit-badge .ic { width: 15px; height: 15px; }
       .miss-badge {
-        font-size: 12px; font-weight: 800; border-radius: 999px; padding: 2px 12px;
+        font-size: 12.5px; font-weight: 800; border-radius: 999px; padding: 4px 13px;
         background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong);
       }
-      .result-sub { font-size: 12.5px; font-weight: 800; letter-spacing: .04em; color: var(--ink-2); margin: 12px 0 4px; }
-      .result-sub:first-of-type { margin-top: 4px; }
-      .finish-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+      .result-sub { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 900; letter-spacing: .05em; color: var(--accent-deep); margin: 14px 0 5px; }
+      .result-sub .ic { width: 16px; height: 16px; color: var(--accent); }
+      .result-sub:first-of-type { margin-top: 6px; }
+      .finish-row { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 11px; padding: 7px 0; border-top: 1px dashed var(--line-strong); font-size: 15px; }
       .finish-row:first-of-type { border-top: 0; }
+      .finish-row .horse-name { font-size: 16.5px; }
       .finish-pos {
-        flex: none; min-width: 40px; text-align: center;
-        background: var(--chip); border-radius: 5px; font-weight: 800; font-size: 12.5px; padding: 1px 6px;
+        flex: none; min-width: 46px; text-align: center;
+        background: var(--ink); color: var(--bg); border-radius: 7px; font-weight: 900; font-size: 13.5px; padding: 3px 7px;
       }
+      @media (prefers-color-scheme: dark) { .finish-pos { background: var(--chip); color: var(--ink); } }
+      .finish-row.axis-hit { background: var(--accent-soft); border-radius: 8px; padding-left: 8px; padding-right: 8px; }
       .finish-row.axis-hit .finish-pos { background: var(--accent); color: var(--accent-ink); }
-      .finish-row .axis-note { font-size: 12px; font-weight: 800; color: var(--accent); }
-      .payout-row { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
-      .payout-row .p-kind { font-weight: 700; flex: none; }
-      .payout-row .p-combo { color: var(--ink-2); }
-      .payout-row .p-amt { white-space: nowrap; font-weight: 700; }
+      .finish-row .axis-note { font-size: 12.5px; font-weight: 900; color: var(--accent); }
+      .payout-row { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px dashed var(--line-strong); font-size: 14.5px; }
+      .payout-row .p-kind { font-weight: 800; flex: none; }
+      .payout-row .p-combo { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+      .payout-row .p-amt { white-space: nowrap; font-weight: 800; font-variant-numeric: tabular-nums; }
       .payout-row .p-pop { color: var(--ink-3); font-size: 12.5px; font-weight: 400; }
-      .payout-row.is-hit .p-kind::after { content: " 的中"; color: var(--accent); font-size: 12px; font-weight: 800; }
-      .payout-others .payout-row { font-size: 13px; color: var(--ink-2); }
-      .settle-line { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+      .payout-row.is-hit .p-kind::after { content: " 的中"; color: var(--accent); font-size: 12.5px; font-weight: 900; }
+      .payout-others .payout-row { font-size: 13.5px; color: var(--ink-2); }
+      .settle-line { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 1px dashed var(--line-strong); font-size: 14.5px; }
       .settle-line .kind { font-weight: 700; flex: none; }
-      .settle-line .amt { white-space: nowrap; }
-      .settle-line.total { font-weight: 800; font-size: 15px; }
-      .settle-note { margin: 8px 0 0; font-size: 13px; color: var(--ink-2); }
+      .settle-line .amt { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
+      .settle-line.total { font-weight: 900; font-size: 17px; }
+      .settle-note { margin: 9px 0 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.75; }
 
-      .none-box { text-align: center; padding: 26px 12px 10px; }
-      .none-box .none-title { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
-      .none-box p { color: var(--ink-2); font-size: 13.5px; margin: 0; }
+      .none-box { text-align: center; padding: 30px 12px 12px; }
+      .none-box .ic { width: 40px; height: 40px; color: var(--ink-3); margin-bottom: 8px; }
+      .none-box .none-title { font-size: 22px; font-weight: 900; margin-bottom: 6px; }
+      .none-box p { color: var(--ink-2); font-size: 14px; margin: 0; line-height: 1.8; }
 
       .foot-note { margin-top: 14px; color: var(--ink-3); font-size: 12px; }
-      .src-note { margin-top: 22px; color: var(--ink-3); font-size: 11.5px; text-align: center; line-height: 1.7; }
+      .src-note { margin-top: 24px; color: var(--ink-3); font-size: 11.5px; text-align: center; line-height: 1.7; }
 
       @media (max-width: 560px) {
         .race-selects { grid-template-columns: 1fr 1fr; }
         .race-selects .field:first-child { grid-column: 1 / -1; }
-        h1 { font-size: 21px; }
-        .result-head .r-name { font-size: 18px; }
+        h1 { font-size: 24px; }
+        .title-mark { width: 44px; height: 44px; border-radius: 12px; }
+        .title-mark svg { width: 25px; height: 25px; }
+        .step-head h2 { font-size: 18px; }
+        .step-head p { display: none; }
+        .result-head { padding: 16px 16px 13px; }
+        .result-head .r-name { font-size: 22px; }
+        .result-body { padding: 15px 16px 17px; }
+        .axis-box { padding: 13px 14px; }
+        .axis-box .horse-name { font-size: 22px; }
+        .bt-stat .bt-value.bt-rate { font-size: 28px; }
       }
     </style>
   </head>
   <body>
     <div class="wrap">
-      <h1>作戦予想ジェネレーター <span class="version-badge">バージョン 0.1</span></h1>
+      <div class="page-head">
+        <span class="title-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
+        <h1>作戦予想ジェネレーター <span class="version-badge">バージョン 0.1</span></h1>
+      </div>
       <p class="lead">共有レースデータベースに入ったレースから、作戦エンジンが生成した予想を表示します。レースと作戦を選ぶと、軸馬・相手・買い目・短評が自動で表示されます。確定したレースはレース名の後ろに【確定】と表示し、買い目の後ろに結果と払戻しも表示します。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版のバックテスト情報で表示します。</p>
-      <div class="data-status" id="data-status" aria-live="polite">実データを読み込んでいます…</div>
+      <div class="data-status" id="data-status" aria-live="polite"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><span>実データを読み込んでいます…</span></div>
 
       <!-- STEP 1 -->
       <section class="step" aria-labelledby="step1">
         <div class="step-head">
           <span class="step-num">1</span>
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
           <h2 id="step1">レースを選ぶ</h2>
           <p>日付 → 競馬場 → レース番号（データがあるレースだけ選べます）</p>
         </div>
@@ -303,26 +442,35 @@
       <section class="step" aria-labelledby="step2">
         <div class="step-head">
           <span class="step-num">2</span>
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
           <h2 id="step2">予想システム（作戦）を選ぶ</h2>
         </div>
         <div class="strategy-list" id="strategy-list" role="radiogroup" aria-label="予想システム"></div>
+        <div class="rate-legend" aria-label="回収率の色分け凡例">
+          <span class="lg-item"><span class="dot rate-high"></span>回収率100%以上</span>
+          <span class="lg-item"><span class="dot rate-mid"></span>85%以上100%未満</span>
+          <span class="lg-item"><span class="dot rate-low"></span>85%未満</span>
+          <span class="lg-item">色はバックテスト回収率（中央版）の帯、数字は各作戦に併記</span>
+        </div>
         <div class="bt-info" id="bt-info" aria-live="polite"></div>
       </section>
 
       <!-- STEP 3 -->
       <section class="step" aria-labelledby="step3">
         <div class="step-head">
-          <span class="step-num off">3</span>
+          <span class="step-num">3</span>
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18" opacity="0"/><path d="M16 13.5h2.5"/><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6H18a2 2 0 0 1 2 2"/></svg></span>
           <h2 id="step3">予算を指定する</h2>
-          <p>実データでは使いません</p>
+          <p>推奨額がデフォルト。変えると組み合わせへ比例配分します</p>
         </div>
-        <div class="budget-presets" id="budget-presets" role="group" aria-label="予算プリセット"></div>
+        <div class="budget-options" id="budget-options" role="group" aria-label="予算の選択"></div>
         <div class="budget-custom">
-          <label for="budget-input">自由入力</label>
-          <input id="budget-input" type="number" inputmode="numeric" min="100" step="100" value="1000" disabled />
+          <label for="budget-input"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3.5 20.5 7 9 18.5H5.5V15Z"/><path d="m14.5 6 3.5 3.5"/></svg></span>自由入力</label>
+          <input id="budget-input" type="number" inputmode="numeric" min="100" step="100" placeholder="例：2000" />
           <span class="yen">円</span>
         </div>
-        <p class="budget-hint">実データモードでは、金額はエンジンが出した標準の金額をそのまま表示します。予算による再配分は行わないため、このステップは無効化しています。</p>
+        <p class="budget-hint" id="budget-hint">レースを選ぶと、そのレースの推奨額（エンジン標準の合計額）が表示されます。</p>
+        <p class="budget-note">予算を変えると、各組み合わせの金額を標準金額に比例して100円単位で再配分します。券種ごとの比率がほぼ保たれるため、合成オッズは標準とほぼ変わりません。精算（結果の払戻・収支）は標準金額ベースのまま表示します。</p>
       </section>
 
       <!-- RESULT -->
@@ -451,6 +599,31 @@
         if (cls) e.className = cls;
         if (text != null) e.textContent = text;
         return e;
+      }
+      /* ============ インラインSVGアイコン ============ */
+      var ICONS = {
+        target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>',
+        calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+        pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+        flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4.5c4-2 7 2 14 0v9c-7 2-10-2-14 0"/></svg>',
+        chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6M11 20V5M17 20v-9"/><path d="M3 20h18"/></svg>',
+        wallet: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 9.5A2.5 2.5 0 0 1 5.5 6H18a2 2 0 0 1 2 2"/><circle cx="16.8" cy="13.5" r="1.1" fill="currentColor" stroke="none"/></svg>',
+        ticket: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2.2a2.8 2.8 0 0 0 0 5.6V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.2a2.8 2.8 0 0 0 0-5.6Z"/><path d="M13.5 7v2M13.5 11v2M13.5 15v2"/></svg>',
+        trophy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M8 5.5H4.6A3.4 3.4 0 0 0 8 9M16 5.5h3.4A3.4 3.4 0 0 1 16 9"/><path d="M12 13v3.5M8.5 20h7M12 16.5 9.8 20h4.4Z"/></svg>',
+        check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.4 12.3 2.5 2.5 4.8-5.2"/></svg>',
+        star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.5 2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.3 6.9 19l1.1-5.6-4.2-4 5.7-.7Z"/></svg>',
+        info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r="1.1" fill="currentColor" stroke="none"/></svg>',
+        db: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
+        users: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M15.8 5.7a3.2 3.2 0 0 1 0 5.7M17.9 15.4c1.4.9 2.3 2.4 2.6 4.6"/></svg>',
+        receipt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-2-1.4-2 1.4-2-1.4L10 21l-2-1.4L6 21Z"/><path d="M9.2 8h5.6M9.2 12h5.6"/></svg>',
+        list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>'
+      };
+      function iconEl(name) {
+        var s = document.createElement("span");
+        s.className = "ic";
+        s.setAttribute("aria-hidden", "true");
+        s.innerHTML = ICONS[name] || "";
+        return s;
       }
       function fmtYen(n) { return Number(n).toLocaleString("ja-JP") + "円"; }
       function fmtDateJP(iso) {
@@ -625,7 +798,7 @@
           raceSummary.appendChild(badge);
         }
         if (indexHasResult() || (race && race.result)) {
-          raceSummary.appendChild(el("span", "status-badge confirmed", "【確定】"));
+          raceSummary.appendChild(confirmedBadgeEl("status-badge confirmed"));
         }
         renderBtInfo(selectedStrategy().id);
       }
@@ -670,7 +843,10 @@
         var bt = btFor(strategyId);
         btInfo.innerHTML = "";
         if (!bt) return;
-        btInfo.appendChild(el("p", "bt-title", currentRegion() === "nar" ? "バックテスト情報（地方版）" : "バックテスト情報"));
+        var btTitle = el("p", "bt-title");
+        btTitle.appendChild(iconEl("chart"));
+        btTitle.appendChild(document.createTextNode(currentRegion() === "nar" ? "バックテスト情報（地方版）" : "バックテスト情報"));
+        btInfo.appendChild(btTitle);
         if (bt.noPage) {
           btInfo.appendChild(el("p", "bt-nopage", bt.noPage));
           btInfo.appendChild(el("p", "bt-disclaimer", "※ 集大成予想1.0は複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
@@ -703,8 +879,20 @@
         btInfo.appendChild(el("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。"));
       }
 
+      function rateBand(rateStr) {
+        if (!rateStr) return "none";
+        var v = parseFloat(String(rateStr).replace("%", ""));
+        if (isNaN(v)) return "none";
+        if (v >= 100) return "high";
+        if (v >= 85) return "mid";
+        return "low";
+      }
+
       STRATEGIES.forEach(function (s, i) {
         var label = document.createElement("label");
+        var btC = BACKTEST[s.id];
+        var band = rateBand(btC && btC.rate);
+        label.classList.add("rate-" + band);
         var input = document.createElement("input");
         input.type = "radio"; input.name = "strategy"; input.value = s.id;
         if (i === 0) input.checked = true;
@@ -712,6 +900,10 @@
         var texts = document.createElement("span");
         var nm = document.createElement("span"); nm.className = "s-name";
         nm.appendChild(document.createTextNode(s.name));
+        var pill = el("span", "rate-pill rate-" + band);
+        pill.appendChild(iconEl("chart"));
+        pill.appendChild(document.createTextNode(btC && btC.rate ? "回収率 " + btC.rate : "回収率 —"));
+        nm.appendChild(pill);
         var tag = el("span", "s-tag" + (s.live ? "" : " soon"), s.live ? "実データ対応" : "準備中");
         nm.appendChild(tag);
         var ds = document.createElement("span"); ds.className = "s-desc"; ds.textContent = s.desc;
@@ -726,17 +918,112 @@
         return STRATEGIES[0];
       }
 
-      /* ============ 予算（実データモードでは無効） ============ */
+      /* ============ 予算（推奨額デフォルト＋比例配分） ============ */
       var budgetInput = document.getElementById("budget-input");
-      var budgetPresets = document.getElementById("budget-presets");
-      [500, 1000, 3000, 5000, 10000].forEach(function (amt) {
-        var b = document.createElement("button");
-        b.type = "button";
-        b.className = "preset-btn";
-        b.textContent = fmtYen(amt);
-        b.disabled = true;
-        budgetPresets.appendChild(b);
+      var budgetOptions = document.getElementById("budget-options");
+      var budgetHint = document.getElementById("budget-hint");
+      var budgetState = { mode: "recommended", preset: null, custom: null };
+
+      function recommendedTotal(d) {
+        if (!d) return null;
+        if (d.bets && d.bets.length) {
+          var sum = 0;
+          d.bets.forEach(function (b) { sum += Number(b.stake) || 0; });
+          if (sum > 0) return sum;
+        }
+        if (d.amounts && d.amounts.total) return Number(d.amounts.total);
+        return null;
+      }
+      function round100(n) { return Math.max(100, Math.round(Number(n) / 100) * 100); }
+      function effectiveBudget(d) {
+        if (budgetState.mode === "preset" && budgetState.preset) return budgetState.preset;
+        if (budgetState.mode === "custom" && budgetState.custom) return budgetState.custom;
+        return recommendedTotal(d);
+      }
+      function budgetModeLabel() {
+        if (budgetState.mode === "preset") return "プリセット";
+        if (budgetState.mode === "custom") return "自由入力";
+        return "推奨額";
+      }
+      function updateBudgetPanel(race) {
+        var d = race && race.strategies ? race.strategies.densen14 : null;
+        var rec = (d && d.status === "buy") ? recommendedTotal(d) : null;
+        budgetOptions.innerHTML = "";
+        var recBtn = document.createElement("button");
+        recBtn.type = "button";
+        recBtn.className = "budget-btn rec" + (budgetState.mode === "recommended" ? " active" : "");
+        recBtn.appendChild(iconEl("star"));
+        var recText = document.createElement("span");
+        recText.textContent = rec ? "推奨額 " + fmtYen(rec) : "推奨額";
+        recBtn.appendChild(recText);
+        recBtn.disabled = !rec;
+        recBtn.setAttribute("aria-pressed", budgetState.mode === "recommended" ? "true" : "false");
+        recBtn.addEventListener("click", function () { budgetState.mode = "recommended"; renderResult(); });
+        budgetOptions.appendChild(recBtn);
+        [500, 1000, 3000, 5000, 10000].forEach(function (amt) {
+          var b = document.createElement("button");
+          b.type = "button";
+          var on = budgetState.mode === "preset" && budgetState.preset === amt;
+          b.className = "budget-btn" + (on ? " active" : "");
+          b.textContent = fmtYen(amt);
+          b.disabled = !rec;
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+          b.addEventListener("click", function () { budgetState.mode = "preset"; budgetState.preset = amt; renderResult(); });
+          budgetOptions.appendChild(b);
+        });
+        budgetInput.disabled = !rec;
+        budgetInput.classList.toggle("active", budgetState.mode === "custom" && !!rec);
+        if (!rec) {
+          budgetHint.textContent = "買い目のあるレース（電脳宙船1.4が「買う」判定のレース）を選ぶと、そのレースの推奨額（エンジン標準の合計額）がデフォルトで選ばれ、プリセットや自由入力でも変更できます。";
+        } else if (budgetState.mode === "recommended") {
+          budgetHint.innerHTML = "";
+          budgetHint.appendChild(document.createTextNode("現在の予算："));
+          budgetHint.appendChild(el("strong", null, "推奨額 " + fmtYen(rec)));
+          budgetHint.appendChild(document.createTextNode("（このレースの標準合計額です。レースが変わると推奨額もそのレースの標準額に変わります）"));
+        } else {
+          var eff = effectiveBudget(d);
+          budgetHint.innerHTML = "";
+          budgetHint.appendChild(document.createTextNode("現在の予算："));
+          budgetHint.appendChild(el("strong", null, fmtYen(eff) + "（" + budgetModeLabel() + "）"));
+          budgetHint.appendChild(document.createTextNode("。推奨額は " + fmtYen(rec) + " です。各組み合わせへ標準金額に比例して配分します。"));
+        }
+      }
+      budgetInput.addEventListener("change", function () {
+        var v = Number(budgetInput.value);
+        if (!v || isNaN(v) || v <= 0) {
+          budgetState.mode = "recommended"; budgetState.custom = null; budgetInput.value = "";
+        } else {
+          budgetState.mode = "custom"; budgetState.custom = round100(v); budgetInput.value = budgetState.custom;
+        }
+        renderResult();
       });
+
+      /* 標準金額に比例して100円単位で再配分する（全組み合わせ最低100円、端数は金額の大きい組み合わせから調整） */
+      function allocateBets(bets, budget) {
+        var n = bets.length;
+        var minTotal = n * 100;
+        var target = Math.max(round100(budget), minTotal);
+        var totalStake = 0;
+        bets.forEach(function (b) { totalStake += Number(b.stake) || 0; });
+        var alloc = bets.map(function () { return 100; });
+        var rest = target - minTotal;
+        if (rest > 0 && totalStake > 0) {
+          var units = Math.round(rest / 100);
+          var raw = bets.map(function (b) { return (Number(b.stake) || 0) / totalStake * units; });
+          var extra = raw.map(function (r) { return Math.floor(r); });
+          var used = extra.reduce(function (a, c) { return a + c; }, 0);
+          var left = units - used;
+          var order = bets.map(function (b, i) { return i; }).sort(function (a, b) {
+            var ds = (Number(bets[b].stake) || 0) - (Number(bets[a].stake) || 0);
+            if (ds !== 0) return ds;
+            return (raw[b] - Math.floor(raw[b])) - (raw[a] - Math.floor(raw[a]));
+          });
+          var k = 0;
+          while (left > 0 && order.length) { extra[order[k % order.length]]++; left--; k++; }
+          alloc = alloc.map(function (base, i) { return base + extra[i] * 100; });
+        }
+        return { allocations: alloc, total: target, minTotal: minTotal, adjustedToMin: target > round100(budget) };
+      }
 
       /* ============ 出力レンダリング ============ */
       function horseLine(num, name, sub) {
@@ -769,10 +1056,67 @@
       ];
       function betBox(d) {
         var box = el("div", "bet-box");
-        box.appendChild(el("h3", null, "買い目（エンジン標準の金額）"));
+        var bh = el("h3", null);
+        bh.appendChild(iconEl("ticket"));
+        bh.appendChild(document.createTextNode("買い目"));
+        box.appendChild(bh);
+        if (d.bets && d.bets.length) {
+          var rec = recommendedTotal(d);
+          var budget = effectiveBudget(d) || rec;
+          var res = allocateBets(d.bets, budget);
+          var line = el("p", "bet-budget-line");
+          line.appendChild(document.createTextNode("予算 "));
+          line.appendChild(el("strong", null, fmtYen(res.total)));
+          if (budgetState.mode === "recommended") {
+            line.appendChild(document.createTextNode("（推奨額＝エンジン標準の合計額）"));
+          } else {
+            line.appendChild(document.createTextNode("（" + budgetModeLabel() + "／推奨額 " + fmtYen(rec) + "）"));
+          }
+          box.appendChild(line);
+          var groups = [], gmap = {};
+          d.bets.forEach(function (b, i) {
+            var key = b.label || betTypeLabel(b.bet_type) || b.bet_type || "買い目";
+            if (!gmap[key]) { gmap[key] = { label: key, items: [] }; groups.push(gmap[key]); }
+            gmap[key].items.push({ bet: b, amount: res.allocations[i] });
+          });
+          groups.forEach(function (g) {
+            var gwrap = el("div", "bet-group");
+            var subtotal = g.items.reduce(function (a, it) { return a + it.amount; }, 0);
+            var gh = el("div", "bet-group-head");
+            gh.appendChild(el("span", null, g.label));
+            gh.appendChild(el("span", "g-sub", "小計 " + fmtYen(subtotal)));
+            gwrap.appendChild(gh);
+            g.items.forEach(function (it) {
+              var row = el("div", "bet-row");
+              var comboText = it.bet.combination || (it.bet.nums ? it.bet.nums.join("-") : "");
+              var combo = el("span", "combo", comboText);
+              if (it.bet.part === "honsen") combo.appendChild(el("span", "part-tag", "本線"));
+              row.appendChild(combo);
+              row.appendChild(el("span", "amt", fmtYen(it.amount)));
+              gwrap.appendChild(row);
+            });
+            box.appendChild(gwrap);
+          });
+          var tot = el("div", "bet-total");
+          tot.appendChild(el("span", null, "合計"));
+          tot.appendChild(el("span", "t-amt", fmtYen(res.total)));
+          box.appendChild(tot);
+          if (res.adjustedToMin) {
+            box.appendChild(el("p", "bet-note warn", "指定した予算では全組み合わせに100円ずつ配れないため、この買い目の最低額は" + fmtYen(res.minTotal) + "です。最低額で表示しています。"));
+          }
+          if (budgetState.mode !== "recommended") {
+            box.appendChild(el("p", "bet-note", "各組み合わせの金額は標準金額に比例して100円単位で配分しています。券種ごとの比率がほぼ保たれるため、合成オッズは標準とほぼ変わりません。"));
+          } else {
+            box.appendChild(el("p", "bet-note", "推奨額（エンジン標準の金額）で表示しています。STEP 3で予算を変えると、標準金額に比例して各組み合わせへ再配分します。"));
+          }
+          return box;
+        }
+        /* 内訳データがない場合は従来どおり標準金額の表示 */
+        var sub = el("p", "bet-budget-line", "エンジン標準の金額（組み合わせごとの内訳データがないため、予算による再配分はできません）");
+        box.appendChild(sub);
         if (d.bets_text) {
-          d.bets_text.split(" / ").forEach(function (line) {
-            if (line.trim()) box.appendChild(el("div", "bet-text-line", line.trim()));
+          d.bets_text.split(" / ").forEach(function (line2) {
+            if (line2.trim()) box.appendChild(el("div", "bet-text-line", line2.trim()));
           });
         }
         var a = d.amounts || {};
@@ -785,7 +1129,12 @@
             box.appendChild(row);
           }
         });
-        if (a.total) box.appendChild(el("div", "bet-total", "合計 " + fmtYen(a.total)));
+        if (a.total) {
+          var tot2 = el("div", "bet-total");
+          tot2.appendChild(el("span", null, "合計"));
+          tot2.appendChild(el("span", "t-amt", fmtYen(a.total)));
+          box.appendChild(tot2);
+        }
         return box;
       }
       /* ============ 結果・払戻（確定レース） ============ */
@@ -827,17 +1176,23 @@
 
         var box = el("div", "result-box");
         var headRow = el("div", "result-box-head");
-        headRow.appendChild(el("h3", null, "結果"));
-        headRow.appendChild(el("span", "confirmed-badge", "【確定】"));
+        var resH3 = el("h3", null);
+        resH3.appendChild(iconEl("trophy"));
+        resH3.appendChild(document.createTextNode("結果"));
+        headRow.appendChild(resH3);
+        headRow.appendChild(confirmedBadgeEl("confirmed-badge"));
         var isHit = !!(settlement && settlement.hits && settlement.hits.length);
         if (settlement) {
-          headRow.appendChild(el("span", isHit ? "hit-badge" : "miss-badge", isHit ? "的中" : "不的中"));
+          var settleBadge = el("span", isHit ? "hit-badge" : "miss-badge");
+          if (isHit) settleBadge.appendChild(iconEl("check"));
+          settleBadge.appendChild(document.createTextNode(isHit ? "的中" : "不的中"));
+          headRow.appendChild(settleBadge);
         }
         box.appendChild(headRow);
 
         /* 着順（上位3頭） */
         if (hasFinish) {
-          box.appendChild(el("div", "result-sub", "着順"));
+          box.appendChild(subTitleEl("着順", "flag"));
           var sorted = res.finish.slice().sort(function (a, b) {
             var fa = Number(a.finish), fb = Number(b.finish);
             if (!isNaN(fa) && !isNaN(fb)) return fa - fb;
@@ -863,7 +1218,7 @@
 
         /* 払戻（買った券種を中心に） */
         if (hasPayouts) {
-          box.appendChild(el("div", "result-sub", "払戻"));
+          box.appendChild(subTitleEl("払戻", "ticket"));
           var boughtTypes = {}, boughtLabels = {};
           var amounts = (d && d.amounts) || {};
           Object.keys(amounts).forEach(function (k) {
@@ -920,7 +1275,7 @@
           if (!primary.length) { primary = others; others = []; }
           primary.forEach(function (p) { box.appendChild(payoutRow(p, isHitPayout(p))); });
           if (others.length) {
-            box.appendChild(el("div", "result-sub", "その他の払戻"));
+            box.appendChild(subTitleEl("その他の払戻", "ticket"));
             var ow = el("div", "payout-others");
             others.forEach(function (p) { ow.appendChild(payoutRow(p, isHitPayout(p))); });
             box.appendChild(ow);
@@ -929,7 +1284,7 @@
 
         /* 精算（買い目があるレースのみ） */
         if (settlement) {
-          box.appendChild(el("div", "result-sub", "この作戦の精算"));
+          box.appendChild(subTitleEl("この作戦の精算", "receipt"));
           if (settlement.hits && settlement.hits.length) {
             box.appendChild(el("p", "settle-note", "的中：" + settlement.hits.join("、")));
           } else {
@@ -969,19 +1324,26 @@
       function reasonBox(d) {
         if (!d.reason) return null;
         var box = el("div", "reason-box");
-        box.appendChild(el("span", "rb-label", "判定の理由"));
+        var rbLabel = el("span", "rb-label");
+        rbLabel.appendChild(iconEl("info"));
+        rbLabel.appendChild(document.createTextNode("判定の理由"));
+        box.appendChild(rbLabel);
         box.appendChild(el("p", null, d.reason));
         return box;
       }
       function noneBox(title, text) {
         var none = el("div", "none-box");
+        none.appendChild(iconEl("info"));
         none.appendChild(el("div", "none-title", title));
         none.appendChild(el("p", null, text));
         return none;
       }
       function axisBox(d, tagText) {
         var box = el("div", "axis-box");
-        box.appendChild(el("span", "axis-tag", tagText));
+        var axisTag = el("span", "axis-tag");
+        axisTag.appendChild(iconEl("star"));
+        axisTag.appendChild(document.createTextNode(tagText));
+        box.appendChild(axisTag);
         var main = el("div", "mark-main");
         main.appendChild(horseLine(d.axis.num, d.axis.name, axisSub(d.axis)));
         if (d.comment) {
@@ -992,22 +1354,47 @@
         return box;
       }
 
+      function oppTitleEl(text) {
+        var t = el("div", "opp-title");
+        t.appendChild(iconEl("users"));
+        t.appendChild(document.createTextNode(text));
+        return t;
+      }
+      function subTitleEl(text, icon) {
+        var t = el("div", "result-sub");
+        t.appendChild(iconEl(icon || "list"));
+        t.appendChild(document.createTextNode(text));
+        return t;
+      }
+      function confirmedBadgeEl(cls) {
+        var b = el("span", cls);
+        b.appendChild(iconEl("check"));
+        b.appendChild(document.createTextNode("【確定】"));
+        return b;
+      }
       function renderResult() {
         var strategy = selectedStrategy();
         var day = dayCache[selDate.value];
         var race = currentDayRace(day);
+        updateBudgetPanel(race);
         resultSlot.innerHTML = "";
 
         var card = el("div", "result-card");
         var head = el("div", "result-head");
         var metaText = fmtDateJP(selDate.value) + (race && raceCondText(race) ? "／" + raceCondText(race) : "");
-        head.appendChild(el("div", "r-meta", metaText));
+        var metaEl = el("div", "r-meta");
+        metaEl.appendChild(iconEl("calendar"));
+        metaEl.appendChild(document.createTextNode(metaText));
+        head.appendChild(metaEl);
         var nameEl = el("div", "r-name", selTrack.value + selRace.value + "R" + (race && race.race_name ? " " + race.race_name : ""));
         if (indexHasResult() || (race && race.result)) {
-          nameEl.appendChild(el("span", "confirmed-badge", "【確定】"));
+          nameEl.appendChild(confirmedBadgeEl("confirmed-badge"));
         }
         head.appendChild(nameEl);
-        head.appendChild(el("span", "r-strategy", strategyDisplayName(strategy)));
+        var stratEl = el("span", "r-strategy");
+        stratEl.appendChild(iconEl("target"));
+        stratEl.appendChild(document.createTextNode(strategyDisplayName(strategy)));
+        head.appendChild(stratEl);
         card.appendChild(head);
 
         var body = el("div", "result-body");
@@ -1095,14 +1482,14 @@
         if (d.axis) body.appendChild(axisBox(d, "軸馬"));
 
         if (d.partners && d.partners.length) {
-          body.appendChild(el("div", "opp-title", "相手馬（馬番順）"));
+          body.appendChild(oppTitleEl("相手馬（馬番順）"));
           body.appendChild(oppChips(d.partners));
         }
         if (d.honsen && d.honsen.pair && d.honsen.pair.length) {
-          body.appendChild(el("div", "opp-title", "本線"));
+          body.appendChild(oppTitleEl("本線"));
           body.appendChild(oppChips(d.honsen.pair));
           if (d.honsen.third) {
-            body.appendChild(el("div", "opp-title", "本線・3頭目"));
+            body.appendChild(oppTitleEl("本線・3頭目"));
             body.appendChild(oppChips([d.honsen.third]));
           }
         }
@@ -1139,6 +1526,7 @@
             });
           });
           dataStatus.innerHTML = "";
+          dataStatus.appendChild(iconEl("db"));
           dataStatus.appendChild(document.createTextNode("実データ読込済み："));
           dataStatus.appendChild(el("strong", null, dates.length + "日分・" + totalRaces + "レース"));
           dataStatus.appendChild(document.createTextNode("（うち電脳宙船1.4で「買う」判定 " + totalBuy + "レース" + (totalConfirmed ? "、結果確定 " + totalConfirmed + "レース" : "") + "）。データ生成日時："));

@@ -1,0 +1,22 @@
+{
+  "name": "予想力チェッカー",
+  "short_name": "予想力チェッカー",
+  "description": "IPATの投票履歴CSVから回収率を集計し、偶然か実力かを判定するツール",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f4",
+  "theme_color": "#14663c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

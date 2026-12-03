@@ -66,17 +66,13 @@
       button, select, input { min-height: 44px; font: inherit; }
       .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 56px; }
 
-      .proto-note {
-        border: 1px solid var(--warn-line);
-        background: var(--warn-bg);
-        color: var(--warn-ink);
-        border-radius: 8px;
-        padding: 10px 14px;
-        font-size: 13px;
-        font-weight: 700;
-        margin-bottom: 20px;
+      .note-lock {
+        margin-top: 16px; border: 1px solid var(--line-strong); border-radius: 10px;
+        background: var(--bg-soft); padding: 18px 16px; text-align: center;
       }
-      .proto-note span { font-weight: 400; }
+      .note-lock .nl-title { font-size: 15px; font-weight: 800; margin: 0 0 4px; }
+      .note-lock p { margin: 0; color: var(--ink-2); font-size: 13px; }
+      .demo-note { margin-top: 22px; color: var(--ink-3); font-size: 11.5px; text-align: center; }
 
       h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: .02em; }
       .lead { color: var(--ink-2); margin: 0 0 24px; font-size: 14px; }
@@ -246,10 +242,8 @@
   </head>
   <body>
     <div class="wrap">
-      <div class="proto-note">プロトタイプ／サンプルデータ <span>— レース・馬名・予想内容はすべて操作感確認用のデモです。実際の予想ではありません。</span></div>
-
       <h1>作戦予想ジェネレーター</h1>
-      <p class="lead">レースと予想システム（作戦）と予算を選んでボタンを押すと、その作戦の流儀で予想印・買い目・短評が出力されます。買い目の金額は、合計が予算ちょうどになるよう配分されます。</p>
+      <p class="lead">レースと予想システム（作戦）と予算を選んでボタンを押すと、その作戦の流儀で予想印・買い目・短評が出力されます。中央競馬・地方競馬の両方に対応し、地方のレースでは地方版の作戦とバックテスト情報で表示します。買い目の金額は、合計が予算ちょうどになるよう配分されます。</p>
 
       <!-- STEP 1 -->
       <section class="step" aria-labelledby="step1">
@@ -317,7 +311,7 @@
         <div id="result-slot"></div>
       </section>
 
-      <p class="foot-note">※ 本ページは操作イメージ確認用のプロトタイプです。表示される馬名・数値・短評はサンプルであり、実在のレースの予想ではありません。</p>
+      <p class="demo-note">レースデータはデモ表示です（実データ接続は準備中）</p>
     </div>
 
     <script>
@@ -388,7 +382,7 @@
           date: "2026年12月6日（日）",
           track: "阪神",
           raceNo: 11,
-          name: "チャンピオンズカップ（サンプル）",
+          name: "チャンピオンズカップ",
           cond: "ダート1800m・G1・15頭立て",
           shusei: {
             shobu: 5,
@@ -441,7 +435,7 @@
           date: "2026年12月6日（日）",
           track: "中京",
           raceNo: 10,
-          name: "知立特別（サンプル）",
+          name: "知立特別",
           cond: "芝1200m・2勝クラス・14頭立て",
           shusei: {
             shobu: 2,
@@ -499,7 +493,7 @@
           date: "2026年12月7日（月）",
           track: "大井",
           raceNo: 11,
-          name: "勝島王冠（サンプル）",
+          name: "勝島王冠",
           cond: "ダート1800m・SII・13頭立て（地方）",
           shusei: {
             shobu: 4,
@@ -544,11 +538,383 @@
             ],
             total: "合計 1,800円"
           }
+        },
+        {
+          id: "kawasaki-11",
+          date: "2026年12月7日（月）",
+          track: "川崎",
+          raceNo: 11,
+          name: "スパーキングオールスターチャレンジ",
+          cond: "ダート1600m・SIII・12頭立て（地方）",
+          shusei: {
+            shobu: 3,
+            marks: [
+              { mark: "◎", num: 6, name: "エルデューク", sub: "牡5・56kg・山崎誠士", comment: "川崎1600mの先行力はメンバー随一。前走の敗因は出遅れだけで、五分に出れば軸でいい。" },
+              { mark: "○", num: 9, name: "ヒーローコール", sub: "牡4・56kg・笹川翼", comment: "末脚の切れは上位。流れが速くなれば差し切る場面まである。" },
+              { mark: "▲", num: 3, name: "プレストアルファ", sub: "牡6・57kg・本田正重", comment: "地力はあるが気分屋。ハマったときの破壊力だけ買う。" },
+              { mark: "△", num: 11, name: "ノーヴァレンダ", sub: "牝4・54kg・今野忠成", comment: "斤量差を生かして食い込むタイプ。3着押さえに置く。" }
+            ],
+            bets: [
+              { kind: "単勝", comb: "6番", amt: "500円" },
+              { kind: "複勝", comb: "6番", amt: "500円" },
+              { kind: "ワイド", comb: "3−6、6−9、6−11", amt: "各300円" }
+            ],
+            total: "合計 1,900円"
+          },
+          m27: {
+            rows: [
+              { num: 6, name: "エルデューク", sub: "牡5・山崎誠士", score: 61.2, comment: "コース実績と騎手評価が揃って強判定ラインを突破。" },
+              { num: 9, name: "ヒーローコール", sub: "牡4・笹川翼", score: 55.4, comment: "末脚評価は高いが先行勢との兼ね合いで2位。" },
+              { num: 3, name: "プレストアルファ", sub: "牡6・本田正重", score: 50.1, comment: "気性面の不安定さで評価を下げた。" },
+              { num: 11, name: "ノーヴァレンダ", sub: "牝4・今野忠成", score: 47.8, comment: "斤量面は加点だが相手関係で届かず。" }
+            ]
+          },
+          hana: {
+            picks: [
+              { num: 6, name: "エルデューク", sub: "牡5・山崎誠士", comment: "前走の敗因がはっきりしていて、条件は好転。花の山1.2・地方版の条件に合致。" }
+            ]
+          },
+          jinsei: { picks: [] },
+          mogura: {
+            picks: [
+              { num: 9, name: "ヒーローコール", sub: "牡4・笹川翼", comment: "苦（外枠）から楽（内寄りの枠）への替わり。前走の末脚が生きる。" }
+            ]
+          },
+          chusen: {
+            axis: { num: 6, name: "エルデューク", sub: "牡5・山崎誠士", comment: "先行力を軸に固定。相手は差し馬と地力馬へ寄せる。" },
+            opponents: [
+              { num: 3, name: "プレストアルファ" },
+              { num: 9, name: "ヒーローコール" },
+              { num: 11, name: "ノーヴァレンダ" }
+            ],
+            bets: [
+              { kind: "馬連", comb: "6 − 3・9・11", amt: "各400円" },
+              { kind: "ワイド", comb: "6 − 3・9・11", amt: "各200円" }
+            ],
+            total: "合計 1,800円"
+          }
+        },
+        {
+          id: "funabashi-11",
+          date: "2026年12月8日（火）",
+          track: "船橋",
+          raceNo: 11,
+          name: "船橋記念",
+          cond: "ダート1000m・SII・11頭立て（地方）",
+          shusei: {
+            shobu: 2,
+            marks: [
+              { mark: "◎", num: 5, name: "サンダーゼウス", sub: "牡5・56kg・森泰斗", comment: "船橋1000mのダッシュ力は抜けている。スタートさえ決まれば押し切れる。" },
+              { mark: "○", num: 8, name: "コパノフィーリング", sub: "牝5・54kg・本橋孝太", comment: "短距離の安定感は高い。軸馬の相手としては堅い。" },
+              { mark: "▲", num: 2, name: "リュウノアンジュ", sub: "牝4・54kg・岡村健司", comment: "内枠からロスなく運べる。斤量差も味方する。" },
+              { mark: "△", num: 10, name: "シャインセイコー", sub: "牡6・57kg・山中悠希", comment: "ムラはあるが一発がある。押さえまで。" }
+            ],
+            bets: [
+              { kind: "単勝", comb: "5番", amt: "500円" },
+              { kind: "複勝", comb: "5番", amt: "500円" }
+            ],
+            total: "合計 1,000円"
+          },
+          m27: {
+            rows: [
+              { num: 5, name: "サンダーゼウス", sub: "牡5・森泰斗", score: 58.1, comment: "スピード評価は断トツ。強判定には一歩届かない。" },
+              { num: 8, name: "コパノフィーリング", sub: "牝5・本橋孝太", score: 53.6, comment: "安定感はあるが決め手の項目が平凡。" },
+              { num: 2, name: "リュウノアンジュ", sub: "牝4・岡村健司", score: 49.9, comment: "枠と斤量の加点が効いた。" },
+              { num: 10, name: "シャインセイコー", sub: "牡6・山中悠希", score: 45.2, comment: "近走の不安定さで評価を下げた。" }
+            ]
+          },
+          hana: { picks: [] },
+          jinsei: {
+            picks: [
+              { num: 2, name: "リュウノアンジュ", sub: "牝4・岡村健司", comment: "距離短縮と内枠が重なる「楽」への替わり。人気薄なら妙味がある。" }
+            ]
+          },
+          mogura: { picks: [] },
+          chusen: {
+            axis: { num: 5, name: "サンダーゼウス", sub: "牡5・森泰斗", comment: "ダッシュ力を軸に固定し、相手は絞って受ける。" },
+            opponents: [
+              { num: 2, name: "リュウノアンジュ" },
+              { num: 8, name: "コパノフィーリング" },
+              { num: 10, name: "シャインセイコー" }
+            ],
+            bets: [
+              { kind: "馬連", comb: "5 − 2・8・10", amt: "各300円" },
+              { kind: "ワイド", comb: "5 − 2・8・10", amt: "各200円" }
+            ],
+            total: "合計 1,500円"
+          }
+        },
+        {
+          id: "urawa-11",
+          date: "2026年12月8日（火）",
+          track: "浦和",
+          raceNo: 11,
+          name: "ゴールドカップ",
+          cond: "ダート1400m・SII・12頭立て（地方）",
+          shusei: {
+            shobu: 3,
+            marks: [
+              { mark: "◎", num: 7, name: "ツウカイリアル", sub: "牡5・56kg・吉留孝司", comment: "浦和1400mの立ち回りは職人芸。前走は展開が向かず、今回は好位から運べる。" },
+              { mark: "○", num: 4, name: "アマネセール", sub: "牝4・54kg・橋本直哉", comment: "小回りコースへの適性が高い。相手筆頭は妥当。" },
+              { mark: "▲", num: 10, name: "ビービーガウディ", sub: "牡4・56kg・半澤慶実", comment: "末脚は確か。流れひとつで突っ込んでくる。" },
+              { mark: "△", num: 1, name: "エイシンホユプ", sub: "牡6・57kg・福原杏", comment: "最内枠から粘る形なら残れる。押さえに置く。" }
+            ],
+            bets: [
+              { kind: "単勝", comb: "7番", amt: "500円" },
+              { kind: "複勝", comb: "7番", amt: "500円" },
+              { kind: "馬連", comb: "4−7、7−10", amt: "各400円" }
+            ],
+            total: "合計 1,800円"
+          },
+          m27: {
+            rows: [
+              { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", score: 59.8, comment: "コース適性と騎手評価で強判定ラインをわずかに突破。" },
+              { num: 4, name: "アマネセール", sub: "牝4・橋本直哉", score: 54.7, comment: "適性は高いが勝ち味の項目で一歩届かず。" },
+              { num: 10, name: "ビービーガウディ", sub: "牡4・半澤慶実", score: 51.0, comment: "末脚評価は上位。展開待ちの分だけ割り引いた。" },
+              { num: 1, name: "エイシンホユプ", sub: "牡6・福原杏", score: 46.9, comment: "年齢面の減点が響いた。" }
+            ]
+          },
+          hana: {
+            picks: [
+              { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", comment: "前走の敗因が展開だけに集約できる。花の山1.2・地方版の狙いどおりのタイミング。" }
+            ]
+          },
+          jinsei: { picks: [] },
+          mogura: {
+            picks: [
+              { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", comment: "苦（外を回る競馬）から楽（好位取り）への替わりが見込める。モグラ・地方版の条件に合致。" },
+              { num: 10, name: "ビービーガウディ", sub: "牡4・半澤慶実", comment: "叩き2走目の上積みが見込める。人気の盲点になっている。" }
+            ]
+          },
+          chusen: {
+            axis: { num: 7, name: "ツウカイリアル", sub: "牡5・吉留孝司", comment: "立ち回りの上手さを軸に固定。相手は適性馬へ絞る。" },
+            opponents: [
+              { num: 1, name: "エイシンホユプ" },
+              { num: 4, name: "アマネセール" },
+              { num: 10, name: "ビービーガウディ" }
+            ],
+            bets: [
+              { kind: "馬連", comb: "7 − 1・4・10", amt: "各400円" },
+              { kind: "ワイド", comb: "7 − 1・4・10", amt: "各200円" }
+            ],
+            total: "合計 1,800円"
+          }
+        },
+        {
+          id: "kasamatsu-10",
+          date: "2026年12月9日（水）",
+          track: "笠松",
+          raceNo: 10,
+          name: "笠松グランプリ",
+          cond: "ダート1400m・SPI・10頭立て（地方）",
+          shusei: {
+            shobu: 4,
+            marks: [
+              { mark: "◎", num: 8, name: "イイネイイネイイネ", sub: "牡4・56kg・渡邊竜也", comment: "笠松のエース格。前走は休み明けで余裕残しだった分、叩いた今回は勝負になる。" },
+              { mark: "○", num: 5, name: "ヒロノシュンスケ", sub: "牡5・56kg・筒井勇介", comment: "地元では崩れないタイプ。相手としては堅い。" },
+              { mark: "▲", num: 3, name: "エイシンユニコーン", sub: "牝4・54kg・深澤杏花", comment: "軽量を生かした逃げ粘りに注意。展開が向けば。" },
+              { mark: "△", num: 9, name: "サツキブーケ", sub: "牝5・54kg・大原浩司", comment: "末脚は確か。3着押さえに置いておきたい。" }
+            ],
+            bets: [
+              { kind: "単勝", comb: "8番", amt: "500円" },
+              { kind: "複勝", comb: "8番", amt: "500円" },
+              { kind: "ワイド", comb: "3−8、5−8、8−9", amt: "各300円" }
+            ],
+            total: "合計 1,900円"
+          },
+          m27: {
+            rows: [
+              { num: 8, name: "イイネイイネイイネ", sub: "牡4・渡邊竜也", score: 63.5, comment: "地元実績と騎手評価が高水準。強判定の中でも上位のスコア。" },
+              { num: 5, name: "ヒロノシュンスケ", sub: "牡5・筒井勇介", score: 56.2, comment: "安定感はあるが決め手で差がついた。" },
+              { num: 3, name: "エイシンユニコーン", sub: "牝4・深澤杏花", score: 50.6, comment: "斤量面の加点が効いた。" },
+              { num: 9, name: "サツキブーケ", sub: "牝5・大原浩司", score: 47.1, comment: "相手関係の項目で届かず。" }
+            ]
+          },
+          hana: {
+            picks: [
+              { num: 8, name: "イイネイイネイイネ", sub: "牡4・渡邊竜也", comment: "叩き2走目で条件が揃う。花の山1.2・地方版の条件に合致。" }
+            ]
+          },
+          jinsei: {
+            picks: [
+              { num: 3, name: "エイシンユニコーン", sub: "牝4・深澤杏花", comment: "斤量減と距離短縮が重なる「楽」への替わり。人気薄の盲点。" }
+            ]
+          },
+          mogura: { picks: [] },
+          chusen: {
+            axis: { num: 8, name: "イイネイイネイイネ", sub: "牡4・渡邊竜也", comment: "地元のエースを軸に固定。相手は先行勢と末脚馬へ寄せる。" },
+            opponents: [
+              { num: 3, name: "エイシンユニコーン" },
+              { num: 5, name: "ヒロノシュンスケ" },
+              { num: 9, name: "サツキブーケ" }
+            ],
+            bets: [
+              { kind: "馬連", comb: "8 − 3・5・9", amt: "各400円" },
+              { kind: "ワイド", comb: "8 − 3・5・9", amt: "各200円" }
+            ],
+            total: "合計 1,800円"
+          }
+        },
+        {
+          id: "sonoda-11",
+          date: "2026年12月9日（水）",
+          track: "園田",
+          raceNo: 11,
+          name: "園田金盃",
+          cond: "ダート1870m・重賞・12頭立て（地方）",
+          shusei: {
+            shobu: 3,
+            marks: [
+              { mark: "◎", num: 4, name: "ジンギ", sub: "牡6・57kg・田中学", comment: "園田の長距離は庭。前走は相手が強く、ここでは地力が一枚上になる。" },
+              { mark: "○", num: 7, name: "エイシンクエーサー", sub: "牡5・56kg・下原理", comment: "スタミナ勝負に強い。軸馬とのマッチレース含み。" },
+              { mark: "▲", num: 11, name: "ラッキードリーム", sub: "牡4・56kg・吉村智洋", comment: "勢いのある4歳馬。距離延長がどうかだけ。" },
+              { mark: "△", num: 2, name: "ツムラビッグバン", sub: "牡7・57kg・大山真吾", comment: "ベテランの味。流れが落ち着けば残れる。" }
+            ],
+            bets: [
+              { kind: "単勝", comb: "4番", amt: "500円" },
+              { kind: "複勝", comb: "4番", amt: "500円" },
+              { kind: "馬連", comb: "4−7、4−11", amt: "各400円" }
+            ],
+            total: "合計 1,800円"
+          },
+          m27: {
+            rows: [
+              { num: 4, name: "ジンギ", sub: "牡6・田中学", score: 60.1, comment: "コース実績と距離適性で強判定ラインを突破。" },
+              { num: 7, name: "エイシンクエーサー", sub: "牡5・下原理", score: 57.3, comment: "スタミナ評価は互角。騎手評価で僅差の2位。" },
+              { num: 11, name: "ラッキードリーム", sub: "牡4・吉村智洋", score: 52.8, comment: "成長分は買えるが距離実績で割り引いた。" },
+              { num: 2, name: "ツムラビッグバン", sub: "牡7・大山真吾", score: 45.7, comment: "年齢面の減点が響いた。" }
+            ]
+          },
+          hana: { picks: [] },
+          jinsei: { picks: [] },
+          mogura: {
+            picks: [
+              { num: 4, name: "ジンギ", sub: "牡6・田中学", comment: "相手関係が「楽」に替わる一戦。モグラ・地方版の条件に合致。" }
+            ]
+          },
+          chusen: {
+            axis: { num: 4, name: "ジンギ", sub: "牡6・田中学", comment: "地力上位を軸に固定。相手はスタミナ型へ絞る。" },
+            opponents: [
+              { num: 2, name: "ツムラビッグバン" },
+              { num: 7, name: "エイシンクエーサー" },
+              { num: 11, name: "ラッキードリーム" }
+            ],
+            bets: [
+              { kind: "馬連", comb: "4 − 2・7・11", amt: "各400円" },
+              { kind: "三連複", comb: "4 − 2・7・11 − 2・7・11", amt: "各100円" }
+            ],
+            total: "合計 1,500円"
+          }
+        },
+        {
+          id: "saga-10",
+          date: "2026年12月10日（木）",
+          track: "佐賀",
+          raceNo: 10,
+          name: "九州大賞典",
+          cond: "ダート2000m・重賞・11頭立て（地方）",
+          shusei: {
+            shobu: 2,
+            marks: [
+              { mark: "◎", num: 6, name: "テイエムサウスダン", sub: "牡6・57kg・山口勲", comment: "佐賀2000mの実績は文句なし。前走の内容からも衰えは見えず、軸でいい。" },
+              { mark: "○", num: 3, name: "シルトプレ", sub: "牡4・56kg・飛田愛斗", comment: "末脚の伸びはメンバー上位。展開が向けば差し込む。" },
+              { mark: "▲", num: 9, name: "ウインヒストリオン", sub: "牡5・56kg・竹吉徹", comment: "地力はあるが勝ち味に遅い。相手まで。" },
+              { mark: "△", num: 1, name: "パドトロワ", sub: "牡7・57kg・金山昇馬", comment: "内枠から粘る形なら。3着押さえに置く。" }
+            ],
+            bets: [
+              { kind: "単勝", comb: "6番", amt: "500円" },
+              { kind: "複勝", comb: "6番", amt: "500円" }
+            ],
+            total: "合計 1,000円"
+          },
+          m27: {
+            rows: [
+              { num: 6, name: "テイエムサウスダン", sub: "牡6・山口勲", score: 57.9, comment: "コース実績は断トツ。強判定には一歩届かない。" },
+              { num: 3, name: "シルトプレ", sub: "牡4・飛田愛斗", score: 53.2, comment: "末脚評価は高いが先行勢との兼ね合いで2位。" },
+              { num: 9, name: "ウインヒストリオン", sub: "牡5・竹吉徹", score: 49.4, comment: "勝ち味の項目で評価を下げた。" },
+              { num: 1, name: "パドトロワ", sub: "牡7・金山昇馬", score: 44.6, comment: "年齢面の減点が響いた。" }
+            ]
+          },
+          hana: {
+            picks: [
+              { num: 6, name: "テイエムサウスダン", sub: "牡6・山口勲", comment: "得意条件への回帰で条件が揃う。花の山1.2・地方版の条件に合致。" }
+            ]
+          },
+          jinsei: { picks: [] },
+          mogura: { picks: [] },
+          chusen: {
+            axis: { num: 6, name: "テイエムサウスダン", sub: "牡6・山口勲", comment: "コース実績を軸に固定し、相手は絞って受ける。" },
+            opponents: [
+              { num: 1, name: "パドトロワ" },
+              { num: 3, name: "シルトプレ" },
+              { num: 9, name: "ウインヒストリオン" }
+            ],
+            bets: [
+              { kind: "馬連", comb: "6 − 1・3・9", amt: "各300円" },
+              { kind: "ワイド", comb: "6 − 1・3・9", amt: "各200円" }
+            ],
+            total: "合計 1,500円"
+          }
+        },
+        {
+          id: "kochi-11",
+          date: "2026年12月10日（木）",
+          track: "高知",
+          raceNo: 11,
+          name: "黒船賞選考競走",
+          cond: "ダート1400m・準重賞・12頭立て（地方）",
+          shusei: {
+            shobu: 3,
+            marks: [
+              { mark: "◎", num: 10, name: "ガルボマンボ", sub: "牡5・56kg・赤岡修次", comment: "高知のエース格。前走は出遅れて参考外で、五分に出れば力は抜けている。" },
+              { mark: "○", num: 5, name: "プリフロオールイン", sub: "牡4・56kg・宮川実", comment: "安定した先行力。軸馬の相手としては堅い。" },
+              { mark: "▲", num: 7, name: "エースレイジング", sub: "牡4・56kg・岡村卓弥", comment: "末脚は確か。流れが速くなれば浮上する。" },
+              { mark: "△", num: 3, name: "ユピテルルークス", sub: "牝4・54kg・妹尾浩一朗", comment: "斤量差を生かして食い込むタイプ。押さえに置く。" }
+            ],
+            bets: [
+              { kind: "単勝", comb: "10番", amt: "500円" },
+              { kind: "複勝", comb: "10番", amt: "500円" },
+              { kind: "ワイド", comb: "3−10、5−10、7−10", amt: "各300円" }
+            ],
+            total: "合計 1,900円"
+          },
+          m27: {
+            rows: [
+              { num: 10, name: "ガルボマンボ", sub: "牡5・赤岡修次", score: 61.7, comment: "地元実績と騎手評価が揃って強判定ラインを突破。" },
+              { num: 5, name: "プリフロオールイン", sub: "牡4・宮川実", score: 55.9, comment: "安定感はあるが決め手で差がついた。" },
+              { num: 7, name: "エースレイジング", sub: "牡4・岡村卓弥", score: 51.3, comment: "末脚評価は上位。展開待ちの分だけ割り引いた。" },
+              { num: 3, name: "ユピテルルークス", sub: "牝4・妹尾浩一朗", score: 48.0, comment: "斤量面は加点だが相手関係で届かず。" }
+            ]
+          },
+          hana: { picks: [] },
+          jinsei: {
+            picks: [
+              { num: 10, name: "ガルボマンボ", sub: "牡5・赤岡修次", comment: "前走の敗因（出遅れ）が一過性で、条件は「楽」に寄る。苦楽2.0・地方版の条件に合致。" }
+            ]
+          },
+          mogura: {
+            picks: [
+              { num: 7, name: "エースレイジング", sub: "牡4・岡村卓弥", comment: "叩き2走目の上積みが見込める。モグラ・地方版の条件に合致。" }
+            ]
+          },
+          chusen: {
+            axis: { num: 10, name: "ガルボマンボ", sub: "牡5・赤岡修次", comment: "地元のエースを軸に固定。相手は先行勢と末脚馬へ寄せる。" },
+            opponents: [
+              { num: 3, name: "ユピテルルークス" },
+              { num: 5, name: "プリフロオールイン" },
+              { num: 7, name: "エースレイジング" }
+            ],
+            bets: [
+              { kind: "馬連", comb: "10 − 3・5・7", amt: "各400円" },
+              { kind: "ワイド", comb: "10 − 3・5・7", amt: "各200円" }
+            ],
+            total: "合計 1,800円"
+          }
         }
       ];
 
       var STRATEGIES = [
-        { id: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△を付け、勝負度が高いレースは買い目の組み立ても表示" },
+        { id: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△と短評を表示。買い目の詳細は有料noteで公開" },
         { id: "m27", name: "Mの法則27版1.0", desc: "スコア順に印とスコアを表示。買い目は強判定（スコア59.26以上）の馬、いなければスコア首位の馬の単勝・複勝" },
         { id: "hana", name: "花の山1.2", desc: "条件に該当した馬だけを選定馬として表示し、単勝・複勝を出す" },
         { id: "jinsei", name: "人生苦楽2.0", desc: "苦→楽の条件替わりに該当した馬だけを選定し、単勝・複勝を出す" },
@@ -561,44 +927,100 @@
       var BACKTEST = {
         shusei: {
           rate: null, period: null, count: null, method: null, url: null,
-          noPage: "作戦別ページなし（noteの集大成予想として運用）"
+          noPage: "作戦別ページなし（noteの集大成予想として運用）",
+          nar: {
+            rate: null, period: null, count: null, method: null, url: null,
+            noPage: "作戦別ページなし（noteの集大成予想として運用）"
+          }
         },
         m27: {
           rate: "77.0%", rateNote: null,
           period: "2025–2026年", periodNote: "2025年分は参考検証、2026年分は本検証",
           count: "購入 629頭",
           method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-m27.html"
+          url: "https://jra-pat.github.io/strategy-m27.html",
+          nar: {
+            rate: "59.6%", rateNote: null,
+            period: "—", periodNote: "対象は南関の9〜12Rとメインレース",
+            count: "購入 90頭",
+            method: "単勝・複勝を500円ずつ買ったシミュレーション",
+            url: "https://jra-pat.github.io/strategy-m27-nar.html"
+          }
         },
         hana: {
           rate: "106.6%", rateNote: null,
           period: "1999–2026年", periodNote: null,
           count: "購入 4,279頭",
           method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-hananoyama12.html"
+          url: "https://jra-pat.github.io/strategy-hananoyama12.html",
+          nar: {
+            rate: "79.2%", rateNote: null,
+            period: "検証中", periodNote: "完了79か月／全107か月",
+            count: "購入 693頭",
+            method: "単勝・複勝を500円ずつ買ったシミュレーション",
+            url: "https://jra-pat.github.io/strategy-hananoyama12-nar.html"
+          }
         },
         jinsei: {
           rate: "118.6%", rateNote: null,
           period: "1999–2026年", periodNote: null,
           count: "購入 1,348頭",
           method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-jinsei20.html"
+          url: "https://jra-pat.github.io/strategy-jinsei20.html",
+          nar: {
+            rate: "66.8%", rateNote: null,
+            period: "検証中", periodNote: "完了81か月／全107か月",
+            count: "購入 75頭",
+            method: "単勝・複勝を500円ずつ買ったシミュレーション",
+            url: "https://jra-pat.github.io/strategy-jinsei20-nar.html"
+          }
         },
         mogura: {
           rate: "80.9%", rateNote: null,
           period: "検証中", periodNote: "完了22か月／全60か月",
           count: "購入 540頭",
           method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-mmogura7.html"
+          url: "https://jra-pat.github.io/strategy-mmogura7.html",
+          nar: {
+            rate: "87.4%", rateNote: null,
+            period: "検証中", periodNote: "完了16か月／全107か月",
+            count: "購入 269頭",
+            method: "単勝・複勝を500円ずつ買ったシミュレーション",
+            url: "https://jra-pat.github.io/strategy-mmogura7-nar.html"
+          }
         },
         chusen: {
           rate: "74.7%", rateNote: "フル形式のバックテスト",
           period: "検証中", periodNote: "完了39か月／全322か月",
           count: "購入 3,432レース",
           method: null,
-          url: "https://jra-pat.github.io/strategy-densen14-full.html"
+          url: "https://jra-pat.github.io/strategy-densen14-full.html",
+          nar: {
+            rate: "65.9%", rateNote: "フル形式のバックテスト",
+            period: "検証中", periodNote: "完了37か月／全335か月",
+            count: "購入 1,704レース",
+            method: null,
+            url: "https://jra-pat.github.io/strategy-densen14-nar-full.html"
+          }
         }
       };
+
+      /* 地方競馬の競馬場（地方版の作戦・バックテスト情報に切り替える対象） */
+      var LOCAL_TRACKS = ["大井", "川崎", "船橋", "浦和", "笠松", "園田", "佐賀", "高知", "盛岡", "水沢", "金沢", "名古屋", "姫路", "門別", "帯広"];
+      function raceRegion(race) {
+        if (!race) return "jra";
+        return LOCAL_TRACKS.indexOf(race.track) !== -1 ? "nar" : "jra";
+      }
+      function btFor(strategyId) {
+        var bt = BACKTEST[strategyId];
+        if (!bt) return null;
+        if (raceRegion(currentRace()) === "nar" && bt.nar) return bt.nar;
+        return bt;
+      }
+      function strategyDisplayName(strategy) {
+        if (raceRegion(currentRace()) === "nar") return strategy.name + "（地方版）";
+        return strategy.name;
+      }
 
       /* ============ UI 構築 ============ */
       var selDate = document.getElementById("sel-date");
@@ -653,6 +1075,7 @@
         cond.textContent = "　" + r.date + "／" + r.cond;
         raceSummary.appendChild(strong);
         raceSummary.appendChild(cond);
+        if (window.__btReady) renderBtInfo(selectedStrategy().id);
       }
       function markStale() {
         if (generated) staleNote.classList.add("show");
@@ -672,10 +1095,10 @@
         return e;
       }
       function renderBtInfo(strategyId) {
-        var bt = BACKTEST[strategyId];
+        var bt = btFor(strategyId);
         btInfo.innerHTML = "";
         if (!bt) return;
-        btInfo.appendChild(btEl("p", "bt-title", "バックテスト情報"));
+        btInfo.appendChild(btEl("p", "bt-title", raceRegion(currentRace()) === "nar" ? "バックテスト情報（地方版）" : "バックテスト情報"));
         if (bt.noPage) {
           btInfo.appendChild(btEl("p", "bt-nopage", bt.noPage));
           btInfo.appendChild(btEl("p", "bt-disclaimer", "※ 集大成予想1.0は複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
@@ -722,6 +1145,7 @@
         strategyList.appendChild(label);
       });
       renderBtInfo(STRATEGIES[0].id);
+      window.__btReady = true;
 
       /* ============ 予算 ============ */
       var budgetInput = document.getElementById("budget-input");
@@ -1001,20 +1425,20 @@
         var head = el("div", "result-head");
         head.appendChild(el("div", "r-meta", race.date + "／" + race.cond));
         head.appendChild(el("div", "r-name", race.track + race.raceNo + "R " + race.name));
-        head.appendChild(el("span", "r-strategy", strategy.name));
+        head.appendChild(el("span", "r-strategy", strategyDisplayName(strategy)));
         card.appendChild(head);
 
         var body = el("div", "result-body");
 
         (function () {
-          var bt = BACKTEST[strategy.id];
+          var bt = btFor(strategy.id);
           if (!bt) return;
           var strip = el("div", "result-bt");
           if (bt.noPage) {
             strip.appendChild(document.createTextNode("バックテスト情報："));
             strip.appendChild(el("strong", null, bt.noPage));
           } else {
-            strip.appendChild(document.createTextNode("バックテスト：期待回収率 "));
+            strip.appendChild(document.createTextNode(raceRegion(race) === "nar" ? "バックテスト（地方版）：期待回収率 " : "バックテスト：期待回収率 "));
             strip.appendChild(el("strong", null, bt.rate));
             if (bt.rateNote) strip.appendChild(document.createTextNode("（" + bt.rateNote + "）"));
             strip.appendChild(document.createTextNode("／期間 " + bt.period + (bt.periodNote ? "（" + bt.periodNote + "）" : "") + "／" + bt.count));
@@ -1041,9 +1465,10 @@
             row.appendChild(main);
             body.appendChild(row);
           });
-          var budgetS = currentBudget();
-          var builtS = buildAssemblyBets(d.bets, budgetS);
-          body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetS.yen) + "）", builtS.bets, builtS.total, d.shobu, builtS.note, summaryShusei(d, budgetS, !builtS.total)));
+          var lock = el("div", "note-lock");
+          lock.appendChild(el("p", "nl-title", "買い目の詳細は有料noteで公開しています"));
+          lock.appendChild(el("p", null, "集大成予想1.0の買い目（組み合わせ・金額・勝負度）は有料noteの内容のため、ここでは印と短評のみ表示しています。"));
+          body.appendChild(lock);
         } else if (strategy.id === "m27") {
           var d2 = race.m27;
           d2.rows.forEach(function (m, idx) {
@@ -1067,13 +1492,13 @@
           var builtM = buildSingleBets([{ num: targetM.num, name: targetM.name }], budgetM);
           var strongM = m27Strong(d2.rows);
           body.appendChild(betBox("買い目（単勝・複勝）／予算 " + fmtYen(budgetM.yen), builtM.bets, builtM.total, 0, builtM.note, summaryM27(d2.rows, budgetM, !builtM.total)));
-          body.appendChild(el("p", "foot-note", "※ スコア59.26以上が強判定の目安です（サンプル値）。買い目はM27のバックテスト／フォワードで裏付けのある単勝・複勝で、対象は" + (strongM.length ? "強判定に達した" + targetM.name : "スコア首位の" + targetM.name) + "です。"));
+          body.appendChild(el("p", "foot-note", "※ スコア59.26以上が強判定の目安です。買い目はM27のバックテスト／フォワードで裏付けのある単勝・複勝で、対象は" + (strongM.length ? "強判定に達した" + targetM.name : "スコア首位の" + targetM.name) + "です。"));
         } else if (SINGLE_KEYS[strategy.id]) {
           var d3 = race[SINGLE_KEYS[strategy.id]];
           if (!d3.picks.length) {
             var none = el("div", "none-box");
             none.appendChild(el("div", "none-title", "該当馬なし"));
-            none.appendChild(el("p", null, strategy.name + "の条件に合致する馬は、このレースにはいませんでした。無理に買わず、見送りがこの作戦の形です。"));
+            none.appendChild(el("p", null, strategyDisplayName(strategy) + "の条件に合致する馬は、このレースにはいませんでした。無理に買わず、見送りがこの作戦の形です。"));
             body.appendChild(none);
           } else {
             d3.picks.forEach(function (m) {
@@ -1088,7 +1513,7 @@
             });
             var budget1 = currentBudget();
             var built1 = buildSingleBets(d3.picks, budget1);
-            body.appendChild(betBox("買い目（選定馬）／予算 " + fmtYen(budget1.yen), built1.bets, built1.total, 0, built1.note, summarySingle(strategy.name, d3.picks, budget1, !built1.total)));
+            body.appendChild(betBox("買い目（選定馬）／予算 " + fmtYen(budget1.yen), built1.bets, built1.total, 0, built1.note, summarySingle(strategyDisplayName(strategy), d3.picks, budget1, !built1.total)));
           }
         } else if (strategy.id === "chusen") {
           var d4 = race.chusen;
@@ -1116,7 +1541,7 @@
           body.appendChild(betBox("買い目の組み立て（予算 " + fmtYen(budgetC.yen) + "）", builtC.bets, builtC.total, 0, builtC.note, summaryChusen(d4, budgetC, !builtC.total)));
         }
 
-        body.appendChild(el("p", "foot-note", "サンプルデータによる出力イメージです。実際の予想はレース当日のデータで生成されます。"));
+        body.appendChild(el("p", "foot-note", "レースデータはデモ表示です（実データ接続は準備中）。"));
         card.appendChild(body);
         resultSlot.appendChild(card);
         generated = true;

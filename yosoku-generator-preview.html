@@ -569,8 +569,23 @@
       .live-line strong { color: var(--ink); }
       .live-line .live-rate { font-size: 19px; font-weight: 900; color: var(--accent-deep); font-variant-numeric: tabular-nums; }
 
-      /* ---------- 表示モード切り替え ---------- */
+      /* ---------- 表示モード切り替え（STEP 2の中に置く） ---------- */
       .view-toggle { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+      .paper-detail-slot { margin-top: 16px; display: grid; gap: 14px; }
+      .paper-detail-slot .inline-cascade { margin-left: 0; margin-top: 0; }
+      .paper-select-hint {
+        border: 2px dashed var(--line-strong); border-radius: 14px; padding: 16px;
+        color: var(--ink-2); font-size: 13.5px; font-weight: 700; line-height: 1.7; background: var(--panel); text-align: center;
+      }
+      .paper-detail-head { font-size: 15px; font-weight: 900; color: var(--accent-deep); display: flex; align-items: center; gap: 8px; }
+      .paper-table thead th.sys-col { cursor: pointer; }
+      .paper-table thead th.sys-col:hover, .paper-table thead tr.buy-row th.col-clickable:hover { background: var(--accent-soft); }
+      .paper-table thead th.sys-col.selected { background: var(--accent); color: var(--accent-ink); box-shadow: inset 0 0 0 2px var(--accent-deep); }
+      .paper-table thead tr.buy-row th.selected { background: var(--accent); box-shadow: inset 0 0 0 2px var(--accent-deep); }
+      .paper-table thead tr.buy-row th.col-clickable { cursor: pointer; }
+      .paper-table td.mark-cell.selected-col { background: var(--accent-soft); box-shadow: inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent); font-weight: 900; }
+      .paper-table td.mark-cell.buy-col.selected-col { background: var(--paper-buy-bg); box-shadow: inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 0 0 1px var(--accent); }
+      .paper-table tbody tr:last-child td.mark-cell.selected-col { box-shadow: inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 -2px 0 var(--accent); }
       .view-btn {
         display: inline-flex; align-items: center; gap: 7px;
         border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink-2);
@@ -609,13 +624,13 @@
       .paper-table thead tr.buy-row th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
       .paper-buy-dot { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: var(--buy-bg); color: var(--buy-ink); font-size: 10.5px; font-weight: 900; line-height: 1; }
       .paper-table th.horse-col, .paper-table td.horse-col {
-        position: sticky; left: 0; z-index: 1; text-align: left; width: 118px; min-width: 118px; max-width: 132px;
+        position: sticky; left: 0; z-index: 1; text-align: left; width: 188px; min-width: 188px; max-width: none;
         background: var(--panel); border-right: 1.5px solid var(--line-strong); padding: 4px 6px;
       }
       .paper-table thead th.horse-col { background: var(--bg-soft); z-index: 2; font-size: 11.5px; }
       .paper-table .p-horse { display: flex; align-items: center; gap: 5px; min-width: 0; }
       .paper-table .p-horse .umaban { flex: none; font-size: 11px; padding: 1px 5px; border-radius: 5px; }
-      .paper-table .p-horse-name { font-weight: 800; font-size: 12.5px; line-height: 1.3; word-break: break-all; }
+      .paper-table .p-horse-name { font-weight: 800; font-size: 12.5px; line-height: 1.3; white-space: nowrap; overflow: visible; text-overflow: clip; word-break: keep-all; }
       .paper-table td.mark-cell { width: 24px; min-width: 24px; max-width: 24px; padding: 3px 0; font-size: 16px; font-weight: 900; line-height: 1.25; color: var(--ink); }
       .paper-table td.mark-cell.buy-col { background: var(--paper-buy-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
       .paper-table tbody tr:last-child td.mark-cell.buy-col { box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line), inset 0 -1px 0 var(--paper-buy-line); }
@@ -630,7 +645,7 @@
         .paper-head { padding: 15px 16px 12px; }
         .paper-head .r-name { font-size: 21px; }
         .paper-body { padding: 12px 10px 14px; }
-        .paper-table th.horse-col, .paper-table td.horse-col { width: 102px; min-width: 102px; max-width: 112px; padding: 3px 5px; }
+        .paper-table th.horse-col, .paper-table td.horse-col { width: 168px; min-width: 168px; max-width: none; padding: 3px 5px; }
         .paper-table .p-horse-name { font-size: 11.5px; }
         .paper-table .p-horse .umaban { font-size: 10.5px; padding: 1px 4px; }
         .paper-table thead th.sys-col { width: 22px; min-width: 22px; max-width: 22px; padding: 5px 0 3px; }
@@ -752,6 +767,11 @@
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
           <h2 id="step2">予想システム（作戦）を選ぶ</h2>
         </div>
+        <div class="view-toggle" role="group" aria-label="表示モードの切り替え">
+          <button type="button" class="view-btn active" id="view-btn-normal" aria-pressed="true">作戦別表示</button>
+          <button type="button" class="view-btn" id="view-btn-paper" aria-pressed="false"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg></span>馬柱表示（競馬新聞）</button>
+        </div>
+        <div id="basic-view">
         <div class="strategy-list" id="strategy-list" role="radiogroup" aria-label="予想システム"></div>
         <div class="rate-legend" aria-label="回収率の色分け凡例">
           <span class="lg-item"><span class="s-tag buy">買い目あり</span>選んだレースで、この作戦が「買う」判定（買い目あり）</span>
@@ -759,6 +779,11 @@
           <span class="lg-item"><span class="dot rate-mid"></span>85%以上100%未満</span>
           <span class="lg-item"><span class="dot rate-low"></span>85%未満</span>
           <span class="lg-item">色はバックテスト回収率の帯。段階は件数の多さによる評価の確かさ（本評価＞暫定＞参考）で、参考は薄く表示</span>
+        </div>
+        </div>
+        <div id="paper-view" hidden>
+          <div id="paper-slot" hidden></div>
+          <div class="paper-detail-slot" id="paper-detail-slot" aria-live="polite"></div>
         </div>
       </section>
 
@@ -780,15 +805,10 @@
         <p class="budget-note">予算を変えると、各組み合わせの金額を標準金額に比例して100円単位で再配分します。券種ごとの比率がほぼ保たれるため、合成オッズは標準とほぼ変わりません。精算（結果の払戻・収支）は標準金額ベースのまま表示します。</p>
       </section>
 
-      <!-- RESULT -->
+      <!-- RESULT（作戦別表示のときだけ使う。馬柱表示の予想はSTEP 2の競馬新聞の下に出る） -->
       <section id="result" aria-live="polite">
-        <div class="view-toggle" role="group" aria-label="表示モードの切り替え">
-          <button type="button" class="view-btn active" id="view-btn-normal" aria-pressed="true">通常表示</button>
-          <button type="button" class="view-btn" id="view-btn-paper" aria-pressed="false"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg></span>競馬新聞モード</button>
-        </div>
         <div class="empty" id="empty-state">最新の出馬表を読み込んでいます…</div>
         <div id="result-slot"></div>
-        <div id="paper-slot" hidden></div>
       </section>
 
       <!-- 的中一覧（本予想期間） -->
@@ -1082,6 +1102,12 @@
       var emptyState = document.getElementById("empty-state");
       var resultSlot = document.getElementById("result-slot");
       var paperSlot = document.getElementById("paper-slot");
+      var paperDetailSlot = document.getElementById("paper-detail-slot");
+      var basicView = document.getElementById("basic-view");
+      var paperView = document.getElementById("paper-view");
+      var resultSection = document.getElementById("result");
+      var paperSelectedKey = null;
+      var finishSlot = null;
       var dataStatus = document.getElementById("data-status");
       var generatedAtEl = document.getElementById("generated-at");
       /* 回収率パネルはアコーディオン内（形式選択の直下）に置くため、要素はカスケード生成時に差し込む */
@@ -1363,9 +1389,9 @@
       function refreshTracks() {
         var entry = indexEntryForDate(selDate.value);
         var venues = entry ? entry.venues.map(function (v) { return v.venue; }) : [];
-        /* 競馬場は未選択（プレースホルダー）が初期状態。本人が選ぶまで自動では選ばない */
+        /* 競馬場は初期状態でその日の一覧の一番上を自動で選ぶ。レースは未選択のまま */
         fillSelect(selTrack, [""].concat(venues), function (v) { return v === "" ? "選んでください" : v; });
-        selTrack.value = "";
+        selTrack.value = venues.length ? venues[0] : "";
         refreshRaces();
       }
       function raceOptionLabel(r, dayRace) {
@@ -1424,12 +1450,12 @@
         if (!selTrack.value || !selRace.value) {
           /* 競馬場・レースが未選択の間は、選ぶよう案内だけを出す */
           var strongU = document.createElement("strong");
-          strongU.textContent = "競馬場とレースを選んでください";
+          strongU.textContent = "レースを選んでください";
           raceSummary.appendChild(strongU);
           raceSummary.appendChild(el("span", "cond", fmtDateJP(selDate.value)));
           if (families.length && (lastFamilyRegion !== metaRegion() || lastFamilySignature !== familyRenderSignature())) { renderFamilyList(); }
           renderBtInfo();
-          if (viewMode === "paper") renderPaper();
+          if (viewMode === "paper") { renderPaper(); renderPaperDetail(); }
           return;
         }
         var day = dayCache[selDate.value];
@@ -1462,7 +1488,7 @@
         }
         if (families.length && (lastFamilyRegion !== metaRegion() || lastFamilySignature !== familyRenderSignature())) { renderFamilyList(); }
         renderBtInfo();
-        if (viewMode === "paper") renderPaper();
+        if (viewMode === "paper") { renderPaper(); renderPaperDetail(); }
       }
       function ensureDayLoaded() {
         var iso = selDate.value;
@@ -1486,9 +1512,9 @@
         });
       }
 
-      selDate.addEventListener("change", function () { refreshTracks(); autoRender(); });
-      selTrack.addEventListener("change", function () { refreshRaces(); autoRender(); });
-      selRace.addEventListener("change", function () { refreshSummary(); autoRender(); });
+      selDate.addEventListener("change", function () { paperSelectedKey = null; refreshTracks(); autoRender(); });
+      selTrack.addEventListener("change", function () { paperSelectedKey = null; refreshRaces(); autoRender(); });
+      selRace.addEventListener("change", function () { paperSelectedKey = null; refreshSummary(); autoRender(); });
 
       /* ============ ファミリー一覧と版・形式の切り替え ============ */
       var lastFamilyRegion = null;
@@ -2705,10 +2731,15 @@
         var bp = document.getElementById("view-btn-paper");
         if (bn) { bn.classList.toggle("active", viewMode === "normal"); bn.setAttribute("aria-pressed", viewMode === "normal" ? "true" : "false"); }
         if (bp) { bp.classList.toggle("active", viewMode === "paper"); bp.setAttribute("aria-pressed", viewMode === "paper" ? "true" : "false"); }
-        if (viewMode === "paper") { renderPaper(); }
+        if (basicView) basicView.hidden = viewMode === "paper";
+        if (paperView) paperView.hidden = viewMode !== "paper";
+        if (resultSection) resultSection.style.display = viewMode === "paper" ? "none" : "";
+        if (viewMode === "paper") { renderResult(); }
         else {
           if (paperSlot) paperSlot.hidden = true;
           if (resultSlot) resultSlot.style.display = "";
+          renderFamilyList();
+          renderBtInfo();
           renderResult();
         }
       }
@@ -2870,15 +2901,14 @@
       }
       function renderPaper() {
         if (!paperSlot) return;
-        if (resultSlot) resultSlot.style.display = "none";
-        if (emptyState) emptyState.style.display = "none";
+        if (paperView) paperView.hidden = false;
         paperSlot.hidden = false;
         paperSlot.innerHTML = "";
         var day = dayCache[selDate.value];
         var race = currentDayRace(day);
         if (!selTrack.value || !selRace.value) {
           var emptyU = el("div", "paper-empty");
-          emptyU.appendChild(el("div", "pe-title", "競馬場とレースを選んでください"));
+          emptyU.appendChild(el("div", "pe-title", "レースを選んでください"));
           emptyU.appendChild(el("p", null, "レースを選ぶと、そのレースで印の付いた予想システムの印を一覧で見られます。"));
           paperSlot.appendChild(emptyU);
           return;
@@ -2916,7 +2946,7 @@
         }
         body.appendChild(paperLegendEl());
         var buyCount = cols.filter(function (c) { return c.hasBuy; }).length;
-        body.appendChild(el("p", "paper-note", "印のあるシステム " + cols.length + " 件を表示しています。そのうち買い目があるシステムは " + buyCount + " 件で、列の背景色を変えて表示しています。馬名は、印・買い目・結果に現れた馬について表示します。"));
+        body.appendChild(el("p", "paper-note", "印のあるシステム " + cols.length + " 件を表示しています。そのうち買い目があるシステムは " + buyCount + " 件で、列の背景色を変えて表示しています。列の見出しをタップすると、そのシステムの回収率などの詳細と予想が、この表の下に表示されます。馬名は省略せず全部表示します。"));
         var horses = paperHorses(race, cols);
         /* 表（広い画面） */
         var wrap = el("div", "paper-table-wrap");
@@ -2928,16 +2958,27 @@
         thHorse.setAttribute("rowspan", "2");
         tr1.appendChild(thHorse);
         cols.forEach(function (col) {
-          var th = el("th", "sys-col" + (col.hasBuy ? " buy-head" : ""));
-          th.title = col.full + (col.hasBuy ? "（買い目あり）" : "");
+          var isSel = paperSelectedKey === col.key;
+          var th = el("th", "sys-col" + (col.hasBuy ? " buy-head" : "") + (isSel ? " selected" : ""));
+          th.title = col.full + (col.hasBuy ? "（買い目あり）" : "") + "：タップで詳細と予想を表示";
+          th.setAttribute("role", "button");
+          th.setAttribute("tabindex", "0");
+          th.setAttribute("aria-pressed", isSel ? "true" : "false");
           th.appendChild(el("span", "vert", col.short));
+          (function (k) {
+            th.addEventListener("click", function () { selectPaperColumn(k); });
+            th.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); selectPaperColumn(k); } });
+          })(col.key);
           tr1.appendChild(th);
         });
         thead.appendChild(tr1);
         var tr2 = document.createElement("tr");
         tr2.className = "buy-row";
         cols.forEach(function (col) {
-          var th2 = el("th", col.hasBuy ? "buy-head" : "");
+          var isSel2 = paperSelectedKey === col.key;
+          var th2 = el("th", "col-clickable" + (col.hasBuy ? " buy-head" : "") + (isSel2 ? " selected" : ""));
+          th2.title = col.full + "：タップで詳細と予想を表示";
+          (function (k) { th2.addEventListener("click", function () { selectPaperColumn(k); }); })(col.key);
           if (col.hasBuy) {
             var dot = el("span", "paper-buy-dot", "買");
             dot.title = "買い目あり";
@@ -2958,7 +2999,7 @@
           tr.appendChild(tdH);
           cols.forEach(function (col) {
             var mark = paperMarkFor(col, h.num);
-            var td = el("td", "mark-cell" + (col.hasBuy ? " buy-col" : "") + (mark === "◎" ? " mark-axis" : ""), mark);
+            var td = el("td", "mark-cell" + (col.hasBuy ? " buy-col" : "") + (paperSelectedKey === col.key ? " selected-col" : "") + (mark === "◎" ? " mark-axis" : ""), mark);
             if (mark) td.title = col.full + "：" + mark;
             tr.appendChild(td);
           });
@@ -2972,23 +3013,112 @@
         paperSlot.appendChild(card);
       }
 
+      /* 馬柱表示で列（予想システム）を選ぶ：選択状態を作戦側へ同期し、表の下に詳細と予想を出す */
+      function selectPaperColumn(key) {
+        paperSelectedKey = key;
+        if (key === "shusei") {
+          sel.closed = false;
+          sel.familyId = "shusei";
+          sel.version = null;
+          sel.slug = null;
+          ensureSelection();
+        } else {
+          var row = rowForDayKey(key, metaRegion()) || rowBySlugRegion(key, metaRegion());
+          if (row) {
+            sel.closed = false;
+            sel.familyId = row.family_id;
+            sel.version = versionKeyOf(row);
+            sel.slug = row.slug;
+          } else {
+            /* メタ行が引けないキー（電脳宙船のフォールバック等）でも、詳細側で引けるよう選択だけ保持する */
+            sel.closed = false;
+          }
+        }
+        renderPaper();
+        renderPaperDetail();
+      }
+      function renderPaperDetail() {
+        if (!paperDetailSlot) return;
+        paperDetailSlot.innerHTML = "";
+        if (!selTrack.value || !selRace.value) {
+          paperDetailSlot.appendChild(el("div", "paper-select-hint", "レースを選ぶと、ここに選んだシステムの詳細と予想が表示されます。"));
+          return;
+        }
+        var day = dayCache[selDate.value];
+        var race = currentDayRace(day);
+        if (!race) {
+          paperDetailSlot.appendChild(el("div", "paper-select-hint", "このレースの予想が公開されると、列を選んで詳細と予想を見られます。"));
+          return;
+        }
+        var cols = paperColumns(race);
+        var stillThere = false;
+        cols.forEach(function (c) { if (c.key === paperSelectedKey) stillThere = true; });
+        if (!paperSelectedKey || !stillThere) {
+          paperDetailSlot.appendChild(el("div", "paper-select-hint", "上の表の列（予想システム）をタップすると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
+          return;
+        }
+        if (sel.closed) {
+          paperDetailSlot.appendChild(el("div", "paper-select-hint", "上の表の列（予想システム）をタップすると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
+          return;
+        }
+        var labels = paperColumnLabels(paperSelectedKey);
+        var head = el("div", "paper-detail-head");
+        head.appendChild(iconEl("target"));
+        head.appendChild(document.createTextNode(labels.full + " の詳細と予想"));
+        paperDetailSlot.appendChild(head);
+        var fam = familyById(sel.familyId);
+        if (fam && fam.shusei) {
+          var sbox = el("div", "inline-cascade");
+          sbox.appendChild(makeBtPanel());
+          paperDetailSlot.appendChild(sbox);
+        } else if (fam) {
+          var cascade = buildInlineCascade(fam, metaRegion());
+          if (cascade) paperDetailSlot.appendChild(cascade);
+          else {
+            var cbox = el("div", "inline-cascade");
+            cbox.appendChild(makeBtPanel());
+            paperDetailSlot.appendChild(cbox);
+          }
+        } else {
+          var fbox = el("div", "inline-cascade");
+          fbox.appendChild(makeBtPanel());
+          paperDetailSlot.appendChild(fbox);
+        }
+        renderBtInfo();
+        var predSlot = el("div", null);
+        predSlot.id = "paper-prediction-slot";
+        paperDetailSlot.appendChild(predSlot);
+        renderResultBody(predSlot, true);
+      }
       function renderResult() {
-        if (viewMode === "paper") { renderPaper(); return; }
-        if (paperSlot) paperSlot.hidden = true;
-        if (resultSlot) resultSlot.style.display = "";
+        if (viewMode === "paper") { renderPaper(); renderPaperDetail(); return; }
+        renderResultBody(resultSlot, false);
+      }
+      function renderResultBody(targetSlot, isPaper) {
+        if (!isPaper) {
+          if (paperSlot) paperSlot.hidden = true;
+          if (resultSlot) resultSlot.style.display = "";
+          finishSlot = resultSlot;
+        } else {
+          finishSlot = targetSlot;
+        }
         if (sel.closed) {
           /* 閉じた状態は未選択と同じ扱い：予想は出さず、予算も未選択の表示に戻す */
-          resultSlot.innerHTML = "";
-          emptyState.style.display = "";
-          emptyState.textContent = "予想システム（作戦）を選ぶと、ここに予想が表示されます。";
+          if (!isPaper) {
+            targetSlot.innerHTML = "";
+            emptyState.style.display = "";
+            emptyState.textContent = "予想システム（作戦）を選ぶと、ここに予想が表示されます。";
+          }
           updateBudgetPanel(null);
           return;
         }
         if (!selTrack.value || !selRace.value) {
           /* レースが未選択の間は予想を出さず、選ぶよう案内する */
-          resultSlot.innerHTML = "";
-          emptyState.style.display = "";
-          emptyState.textContent = "競馬場とレースを選ぶと、ここに予想が表示されます。";
+          if (!isPaper) {
+            targetSlot.innerHTML = "";
+            emptyState.style.display = "";
+            emptyState.textContent = "レースを選ぶと、ここに予想が表示されます。";
+          }
           updateBudgetPanel(null);
           return;
         }
@@ -3017,7 +3147,7 @@
           if (race.result && race.result.finish) race.result.finish.forEach(reg);
         })();
         updateBudgetPanel(race);
-        resultSlot.innerHTML = "";
+        targetSlot.innerHTML = "";
 
         var card = el("div", "result-card");
         var head = el("div", "result-head");
@@ -3308,8 +3438,8 @@
 
       function finish(card, body) {
         card.appendChild(body);
-        resultSlot.appendChild(card);
-        emptyState.style.display = "none";
+        (finishSlot || resultSlot).appendChild(card);
+        if (!finishSlot || finishSlot === resultSlot) emptyState.style.display = "none";
         trackPredictionRun();
       }
 
@@ -3432,6 +3562,8 @@
           sel.version = versionKeyOf(row);
           sel.slug = row.slug;
         }
+        paperSelectedKey = h.strategy_key || null;
+        if (viewMode === "paper") setViewMode("normal");
         renderFamilyList();
         refreshSummary();
         autoRender();
@@ -3502,7 +3634,7 @@
           fillSelect(selDate, dates, function (v) { return fmtDateJP(v); });
           if (dates.length) {
             /* 初期表示の日付は「開いた日（今日）」。今日が一覧に無いときだけ最新の日付にする。
-               競馬場・レースは未選択のまま（refreshTracks がプレースホルダーを選んだ状態にする） */
+               競馬場は refreshTracks がその日の一番上を自動で選び、レースは未選択のままにする */
             var nowD = new Date();
             var todayIso = nowD.getFullYear() + "-" + ("0" + (nowD.getMonth() + 1)).slice(-2) + "-" + ("0" + nowD.getDate()).slice(-2);
             selDate.value = dates.indexOf(todayIso) >= 0 ? todayIso : dates[dates.length - 1];

@@ -590,6 +590,10 @@
       .paper-table thead tr.roi-row th.roi-cell .vert { writing-mode: vertical-rl; text-orientation: mixed; line-height: 1.2; white-space: nowrap; display: inline-block; }
       .paper-table thead tr.roi-row th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
       .paper-table thead tr.roi-row th.selected { background: var(--accent); color: var(--accent-ink); box-shadow: inset 0 0 0 2px var(--accent-deep); }
+      /* 回収率の帯（作戦一覧と同じ：100%以上／85%以上100%未満／85%未満）で回収率行のセルを色分けする。高い帯ほど濃く目立たせる */
+      .paper-table thead tr.roi-row th.roi-cell.rate-high { background: var(--rate-high-bg); color: var(--rate-high-ink); }
+      .paper-table thead tr.roi-row th.roi-cell.rate-mid { background: var(--rate-mid-bg); color: var(--rate-mid-ink); }
+      .paper-table thead tr.roi-row th.roi-cell.rate-low { background: var(--rate-low-bg); color: var(--rate-low-ink); }
       .paper-table td.mark-cell.selected-col { background: var(--accent-soft); box-shadow: inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent); font-weight: 900; }
       .paper-table td.mark-cell.buy-col.selected-col { background: var(--paper-buy-bg); box-shadow: inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 0 0 1px var(--accent); }
       .paper-table tbody tr:last-child td.mark-cell.selected-col { box-shadow: inset 1px 0 0 var(--accent), inset -1px 0 0 var(--accent), inset 0 -2px 0 var(--accent); }
@@ -632,11 +636,15 @@
       .paper-table tbody tr:last-child td.mark-cell.buy-col { box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line), inset 0 -1px 0 var(--paper-buy-line); }
       .paper-table td.mark-cell.mark-axis { color: var(--accent-deep); }
       @media (prefers-color-scheme: dark) { .paper-table td.mark-cell.mark-axis { color: var(--accent); } }
-      /* 騎手・過去走の列（出馬表 entries の全頭分。印の有無に関係なく全行に出す） */
+      /* 騎手列は馬番・馬名列と一緒に左側へ固定する（固定は馬番・馬名・騎手まで）。
+         過去走の列は印の列より後ろ（一番右）に置くので固定しない */
       .paper-table th.jockey-col, .paper-table td.jockey-col {
+        position: sticky; left: 188px; z-index: 1;
         width: 78px; min-width: 78px; max-width: 78px; padding: 4px 5px;
         font-size: 11.5px; line-height: 1.4; text-align: center; vertical-align: middle;
+        background: var(--panel); border-right: 1.5px solid var(--line-strong);
       }
+      .paper-table thead th.jockey-col { background: var(--bg-soft); z-index: 2; }
       .paper-table td.jockey-col { font-weight: 700; }
       .paper-table .jockey-sub { display: block; font-size: 10px; font-weight: 600; color: var(--ink-3); line-height: 1.3; }
       .paper-table th.past-col, .paper-table td.past-col {
@@ -662,7 +670,7 @@
         .paper-table thead th.sys-col { width: 22px; min-width: 22px; max-width: 22px; padding: 5px 0 3px; }
         .paper-table thead th.sys-col .vert { font-size: 10.5px; max-height: 108px; }
         .paper-table td.mark-cell { width: 22px; min-width: 22px; max-width: 22px; padding: 2px 0; font-size: 15px; }
-        .paper-table th.jockey-col, .paper-table td.jockey-col { width: 66px; min-width: 66px; max-width: 66px; font-size: 10.5px; padding: 3px 4px; }
+        .paper-table th.jockey-col, .paper-table td.jockey-col { left: 168px; width: 66px; min-width: 66px; max-width: 66px; font-size: 10.5px; padding: 3px 4px; }
         .paper-table th.past-col, .paper-table td.past-col { width: 60px; min-width: 60px; max-width: 60px; font-size: 10px; padding: 3px 4px; }
         .paper-buy-dot { width: 16px; height: 16px; font-size: 10px; }
       }
@@ -3174,26 +3182,30 @@
         if (!cols.length) {
           body.appendChild(el("p", "paper-note", "このレースには、印の付いた予想システムがありません。出走馬全頭の馬柱を表示しています。"));
         }
-        /* 騎手・過去走の列（全頭分）：見出しはヘッダー行ぶんを縦にまたぎ、印の列の左に置く */
-        function infoHeadCells(tr, span) {
-          if (entryInfo.showJockey) {
-            var thJ = el("th", "jockey-col", "騎手");
-            if (span > 1) thJ.rowSpan = span;
-            tr.appendChild(thJ);
-          }
+        /* 列の並び：馬番・馬名・騎手（左に固定）→ 各システムの印 → 過去5走（一番右）。
+           騎手の見出しは馬名列の直後、過去走の見出しは印の列の後ろに置く。
+           どちらも見出しはヘッダー行ぶんを縦にまたぐ */
+        function jockeyHeadCell(tr, span) {
+          if (!entryInfo.showJockey) return;
+          var thJ = el("th", "jockey-col", "騎手");
+          if (span > 1) thJ.rowSpan = span;
+          tr.appendChild(thJ);
+        }
+        function pastHeadCells(tr, span) {
           for (var pi = 0; pi < entryInfo.pastCount; pi++) {
             var thP = el("th", "past-col", pastHeads[pi]);
             if (span > 1) thP.rowSpan = span;
             tr.appendChild(thP);
           }
         }
-        function infoBodyCells(tr, h) {
-          if (entryInfo.showJockey) {
-            var tdJ = el("td", "jockey-col");
-            tdJ.appendChild(document.createTextNode(h.jockey || ""));
-            if (h.jockeySub) tdJ.appendChild(el("span", "jockey-sub", h.jockeySub));
-            tr.appendChild(tdJ);
-          }
+        function jockeyBodyCell(tr, h) {
+          if (!entryInfo.showJockey) return;
+          var tdJ = el("td", "jockey-col");
+          tdJ.appendChild(document.createTextNode(h.jockey || ""));
+          if (h.jockeySub) tdJ.appendChild(el("span", "jockey-sub", h.jockeySub));
+          tr.appendChild(tdJ);
+        }
+        function pastBodyCells(tr, h) {
           for (var pi = 0; pi < entryInfo.pastCount; pi++) {
             var tdP = el("td", "past-col");
             var run = h.past ? h.past[pi] : null;
@@ -3206,12 +3218,13 @@
         /* 表（広い画面） */
         var wrap = el("div", "paper-table-wrap");
         var table = el("table", "paper-table");
-        table.setAttribute("aria-label", "馬柱：出走馬全頭の馬名・騎手・過去走と、印のある予想システムの印一覧（買い目ありは列の背景色が変わります）");
+        table.setAttribute("aria-label", "馬柱：出走馬全頭の馬番・馬名・騎手と、印のある予想システムの印、過去5走の一覧（買い目ありは列の背景色が変わります）");
         var thead = document.createElement("thead");
         if (!cols.length) {
           var trH0 = document.createElement("tr");
           trH0.appendChild(el("th", "horse-col", "馬番・馬名"));
-          infoHeadCells(trH0, 1);
+          jockeyHeadCell(trH0, 1);
+          pastHeadCells(trH0, 1);
           thead.appendChild(trH0);
           table.appendChild(thead);
           var tbody0 = document.createElement("tbody");
@@ -3223,7 +3236,8 @@
             ph0.appendChild(el("span", "p-horse-name", h.name || ""));
             tdH0.appendChild(ph0);
             tr0.appendChild(tdH0);
-            infoBodyCells(tr0, h);
+            jockeyBodyCell(tr0, h);
+            pastBodyCells(tr0, h);
             tbody0.appendChild(tr0);
           });
           table.appendChild(tbody0);
@@ -3237,7 +3251,7 @@
         var trSel = document.createElement("tr");
         trSel.className = "select-row";
         trSel.appendChild(el("th", "horse-col", "選択"));
-        infoHeadCells(trSel, 5);
+        jockeyHeadCell(trSel, 5);
         cols.forEach(function (col) {
           var isSelS = paperSelectedKey === col.key;
           var thS = el("th", "sys-check" + (col.hasBuy ? " buy-head" : "") + (isSelS ? " selected" : ""));
@@ -3252,6 +3266,7 @@
           thS.appendChild(cb);
           trSel.appendChild(thS);
         });
+        pastHeadCells(trSel, 5);
         thead.appendChild(trSel);
         var tr1 = document.createElement("tr");
         tr1.appendChild(el("th", "horse-col", "馬番・馬名"));
@@ -3270,7 +3285,7 @@
         cols.forEach(function (col) {
           var isSelR = paperSelectedKey === col.key;
           var roi = paperRoiFor(col);
-          var thR = el("th", "roi-cell" + (col.hasBuy ? " buy-head" : "") + (isSelR ? " selected" : ""));
+          var thR = el("th", "roi-cell rate-" + rateBandOf(roi) + (col.hasBuy ? " buy-head" : "") + (isSelR ? " selected" : ""));
           thR.title = col.full + "のバックテスト回収率：" + fmtRoi(roi);
           thR.appendChild(el("span", "vert", fmtRoi(roi)));
           trRoi.appendChild(thR);
@@ -3283,7 +3298,7 @@
         cols.forEach(function (col) {
           var isSelL = paperSelectedKey === col.key;
           var liveRoi = paperLiveRoiFor(col);
-          var thL = el("th", "roi-cell" + (col.hasBuy ? " buy-head" : "") + (isSelL ? " selected" : ""));
+          var thL = el("th", "roi-cell rate-" + rateBandOf(liveRoi) + (col.hasBuy ? " buy-head" : "") + (isSelL ? " selected" : ""));
           thL.title = col.full + "の本番予想回収率：" + fmtRoi(liveRoi);
           thL.appendChild(el("span", "vert", fmtRoi(liveRoi)));
           trLive.appendChild(thL);
@@ -3314,14 +3329,16 @@
           ph.appendChild(el("span", "p-horse-name", h.name || ""));
           tdH.appendChild(ph);
           tr.appendChild(tdH);
-          /* 騎手・過去走も印の有無に関係なく全頭分を出す。空白になるのは印の列だけ */
-          infoBodyCells(tr, h);
+          /* 騎手も印の有無に関係なく全頭分を出す。空白になるのは印の列だけ */
+          jockeyBodyCell(tr, h);
           cols.forEach(function (col) {
             var mark = paperMarkFor(col, h.num);
             var td = el("td", "mark-cell" + (col.hasBuy ? " buy-col" : "") + (paperSelectedKey === col.key ? " selected-col" : "") + (mark === "◎" ? " mark-axis" : ""), mark);
             if (mark) td.title = col.full + "：" + mark;
             tr.appendChild(td);
           });
+          /* 過去5走は印の列の後ろ（一番右）に全頭分を出す */
+          pastBodyCells(tr, h);
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);

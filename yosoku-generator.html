@@ -1342,7 +1342,7 @@
         m27: "種牡馬の台帳とMの法則で馬を診断する",
         ninki: "人気の割に実力のある馬を買う",
         wasure: "忘れられた好走を持つ、人気のない実力馬を買う",
-        timerank: "タイムのランクが高い馬を狙う",
+        timerank: "過去にタイムランクAを記録した馬のその後を追い続けます",
         rhythm: "好走と凡走を交互に繰り返す馬のリズムに乗る",
         anauma: "一度穴を開けた馬は、また開ける",
         nige: "前走で逃げ損ねた馬の巻き返しを買う",
@@ -1800,14 +1800,15 @@
         var d = race && race.strategies ? (race.strategies[skey] || null) : null;
         var rec = (d && d.status === "buy") ? recommendedTotal(d) : null;
         budgetOptions.innerHTML = "";
+        /* 予算はレース・作戦の状態にかかわらず常に選べるようにする（無効化しない）。
+           選んだ予算は budgetState に保持され、レースや作戦を切り替えても引き継がれる。 */
         var recBtn = document.createElement("button");
         recBtn.type = "button";
         recBtn.className = "budget-btn rec" + (budgetState.mode === "recommended" ? " active" : "");
         recBtn.appendChild(iconEl("star"));
         var recText = document.createElement("span");
-        recText.textContent = rec ? "推奨額 " + fmtYen(rec) : "推奨額";
+        recText.textContent = rec ? "推奨額 " + fmtYen(rec) : "推奨額 0円";
         recBtn.appendChild(recText);
-        recBtn.disabled = !rec;
         recBtn.setAttribute("aria-pressed", budgetState.mode === "recommended" ? "true" : "false");
         recBtn.addEventListener("click", function () { budgetState.mode = "recommended"; renderResult(); });
         budgetOptions.appendChild(recBtn);
@@ -1817,15 +1818,30 @@
           var on = budgetState.mode === "preset" && budgetState.preset === amt;
           b.className = "budget-btn" + (on ? " active" : "");
           b.textContent = fmtYen(amt);
-          b.disabled = !rec;
           b.setAttribute("aria-pressed", on ? "true" : "false");
           b.addEventListener("click", function () { budgetState.mode = "preset"; budgetState.preset = amt; renderResult(); });
           budgetOptions.appendChild(b);
         });
-        budgetInput.disabled = !rec;
-        budgetInput.classList.toggle("active", budgetState.mode === "custom" && !!rec);
+        budgetInput.classList.toggle("active", budgetState.mode === "custom");
         if (!rec) {
-          budgetHint.textContent = "買い目のあるレース（選択中の作戦が「買う」判定のレース）を選ぶと、そのレースの推奨額（標準の合計額）がデフォルトで選ばれ、プリセットや自由入力でも変更できます。";
+          /* 推奨額が0円の理由を、状態に合わせて予算エリアに明示する */
+          var reason;
+          if (!d) reason = "選択中の作戦の買い目がこのレースにはないため、推奨額は0円です。";
+          else if (d.status === "skip") reason = "このレースは見送りのため、推奨額は0円です。";
+          else if (d.status === "no_axis") reason = "このレースは条件に合う軸馬がいない（軸なし）ため、推奨額は0円です。";
+          else if (d.status === "out_of_scope") reason = "このレースは選択中の作戦の対象外のため、推奨額は0円です。";
+          else if (d.status === "unavailable") reason = "このレースは判定に必要な情報がそろっていないため、推奨額は0円です。";
+          else reason = "このレースは買い目がないため、推奨額は0円です。";
+          budgetHint.innerHTML = "";
+          budgetHint.appendChild(el("strong", null, reason));
+          if (budgetState.mode === "recommended") {
+            budgetHint.appendChild(document.createTextNode("予算はプリセットや自由入力でいつでも選べます。選んだ予算はレースや作戦を切り替えても保持され、買い目のあるレースで使われます。"));
+          } else {
+            var eff0 = effectiveBudget(d);
+            budgetHint.appendChild(document.createTextNode("現在の予算："));
+            budgetHint.appendChild(el("strong", null, fmtYen(eff0) + "（" + budgetModeLabel() + "）"));
+            budgetHint.appendChild(document.createTextNode("。この予算はレースや作戦を切り替えても保持され、買い目のあるレースで使われます。"));
+          }
         } else if (budgetState.mode === "recommended") {
           budgetHint.innerHTML = "";
           budgetHint.appendChild(document.createTextNode("現在の予算："));
@@ -2212,7 +2228,12 @@
       function resultBox(race, d) {
         var res = race && race.result;
         if (!res) return null;
-        var settlement = res.settlement || (d && d.settlement) || null;
+        /* 精算・的中判定は選択中の作戦自身の settlement だけで行う。
+           レース共通の res.settlement は別作戦の精算なので流用しない
+           （流用すると、見送りの作戦でも別作戦の的中が付いてしまう）。 */
+        var isSkipLike = !!(d && (d.status === "skip" || d.status === "no_axis" || d.status === "unavailable" || d.status === "out_of_scope"));
+        var settlement = (d && d.settlement) || null;
+        if (isSkipLike) settlement = null;
         var hasFinish = !!(res.finish && res.finish.length);
         var hasPayouts = !!(res.payouts && res.payouts.length);
         if (!hasFinish && !hasPayouts && !settlement) return null;
@@ -2250,7 +2271,8 @@
           });
           if (!top.length) top = sorted.slice(0, 3);
           top.slice(0, 3).forEach(function (f) {
-            var isAxis = !!(d && d.axis && Number(d.axis.num) === Number(f.num));
+            /* 見送り等の買い目なしの作戦では、軸候補が入着しても的中扱いのハイライトを付けない */
+            var isAxis = !!(!isSkipLike && d && d.axis && Number(d.axis.num) === Number(f.num));
             var row = el("div", "finish-row" + (isAxis ? " axis-hit" : ""));
             row.appendChild(el("span", "finish-pos", f.finish_text || (f.finish != null ? f.finish + "着" : "—")));
             row.appendChild(el("span", "umaban" + frameClass(f.frame), f.num + "番"));

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T02:09:30+09:00",
+ "generated_at": "2026-12-04T03:16:15+09:00",
  "data_as_of": "2026-12-03",
  "data_latest_month": "2026-11",
- "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。",
+ "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。集大成予想1.0の2行は専用集計（shusei_bt_stats）から同じ方法で分類した値。",
  "roi_bands": [
   "100%以上",
   "85〜100%",
@@ -172,14 +172,17 @@
    "display_family_name": "集大成予想",
    "variant_label": "1.0（バックテスト）",
    "form": "単複のみ",
-   "roi": null,
-   "n": null,
-   "class85": null,
-   "tier": null,
-   "label85": null,
-   "ci95": null,
-   "roi_band": null,
-   "stage": 3,
+   "roi": 89.2,
+   "n": 795,
+   "class85": "C",
+   "tier": "本評価",
+   "label85": "C",
+   "ci95": [
+    69.4,
+    112.6
+   ],
+   "roi_band": "85〜100%",
+   "stage": 2,
    "strategy_page": "https://jra-pat.github.io/strategy-shusei.html"
   },
   {
@@ -3238,14 +3241,17 @@
    "display_family_name": "集大成予想",
    "variant_label": "1.0（バックテスト）",
    "form": "単複のみ",
-   "roi": null,
-   "n": null,
-   "class85": null,
-   "tier": null,
-   "label85": null,
-   "ci95": null,
-   "roi_band": null,
-   "stage": 3,
+   "roi": 62.4,
+   "n": 92,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    33.9,
+    90.7
+   ],
+   "roi_band": "85%未満",
+   "stage": 2,
    "strategy_page": "https://jra-pat.github.io/strategy-shusei.html"
   }
  ]

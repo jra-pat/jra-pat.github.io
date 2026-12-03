@@ -1,0 +1,1128 @@
+{
+ "2026-11-30": {
+  "date": "2026-11-30",
+  "generated_at": "2026-12-03 23:32:40 UTC+09:00",
+  "engine": "電脳宙船1.4（DB専用モード: race_store/race.db）",
+  "lens": {
+   "jra": {
+    "jockeys": [
+     "川須",
+     "▲上里",
+     "吉村"
+    ],
+    "sires": [
+     "シルバーステート",
+     "ニューイヤーズデイ",
+     "コントレイル"
+    ]
+   },
+   "nar": {
+    "jockeys": [
+     "川島正太",
+     "▲西優哉",
+     "室陽一朗"
+    ],
+    "sires": [
+     "フリオーソ",
+     "ヘニーヒューズ",
+     "ラニ"
+    ]
+   }
+  },
+  "venues": [
+   {
+    "region": "jra",
+    "venue": "東京",
+    "venue_code": "05",
+    "races": [
+     {
+      "race_id": "202605050901",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "start_time": "09:50",
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 16,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 8,
+         "odds": 2.1
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 10,
+         "name": "サザンヴィターレ",
+         "pop": 7,
+         "odds": 29.6
+        },
+        "reason": "候補1頭中、1.4タイブレーク最上位。直近好走（2026-08-08）から114日。前走7着・着差1.1秒・説明なし。過去5走の好走1回（同条件1回）。条件回帰あり。前走騎手（永島まな）が継続騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050902",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "start_time": "10:20",
+      "surface": "芝",
+      "distance": 2000,
+      "field_size": 16,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 2,
+        "fav": {
+         "num": 8,
+         "odds": 4.0
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 14,
+          "name": "ドナズエクリプス",
+          "pop": 5,
+          "odds": 9.4
+         }
+        },
+        "axis": {
+         "num": 14,
+         "name": "ドナズエクリプス",
+         "pop": 5,
+         "odds": 9.4
+        },
+        "reason": "推し馬の継続（初回選定2026-11-07）。候補2頭中タイブレーク順位は1位。拡張の一般化（案9）で候補入り。直近好走（2026-11-07）から23日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。人気落ち（前走5番人気→今回）。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 1,
+          "name": "オルトゥス"
+         },
+         {
+          "num": 3,
+          "name": "ウィクフォード"
+         },
+         {
+          "num": 7,
+          "name": "ストロングボイス"
+         },
+         {
+          "num": 8,
+          "name": "テンポアニマート"
+         },
+         {
+          "num": 16,
+          "name": "ポルターガイスト"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "１４　単・複　各３０００円 / １４－１、３、７、８、１６　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 5000,
+         "umatan": 0,
+         "wide": 5000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 16000
+        },
+        "comment": "前に選んだ馬。条件が合えば買い続ける。前走は走って、人気が落ちた。落ちた分を取る。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050903",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "start_time": "10:50",
+      "surface": "ダ",
+      "distance": 1600,
+      "field_size": 16,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 2,
+        "fav": {
+         "num": 8,
+         "odds": 2.0
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 5,
+         "name": "アオイノリプー",
+         "pop": 7,
+         "odds": 16.6
+        },
+        "reason": "推し馬の継続（初回選定2026-10-03）。候補2頭中タイブレーク順位は2位。直近好走（2026-07-12）から141日。前走6着・着差2.1秒・説明なし。過去5走の好走1回（同条件0回）。前走条件は2走前の内容で充足（割り引き拡大）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050904",
+      "race_no": 4,
+      "race_name": "3歳以上障害未勝利",
+      "start_time": "11:25",
+      "surface": "障",
+      "distance": 3000,
+      "field_size": 9,
+      "strategies": {
+       "densen14": {
+        "status": "out_of_scope",
+        "verdict": "対象外",
+        "note": "障害戦"
+       }
+      }
+     },
+     {
+      "race_id": "202605050905",
+      "race_no": 5,
+      "race_name": "2歳新馬",
+      "start_time": "12:15",
+      "surface": "芝",
+      "distance": 1800,
+      "field_size": 17,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 0,
+        "fav": {
+         "num": 6,
+         "odds": 4.4
+        },
+        "konsen": {
+         "target": true
+        },
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う軸がいない。記録だけしておく。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050906",
+      "race_no": 6,
+      "race_name": "2歳新馬",
+      "start_time": "12:45",
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 11,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 0,
+        "fav": {
+         "num": 7,
+         "odds": 2.4
+        },
+        "konsen": {
+         "target": false
+        },
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う軸がいない。記録だけしておく。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050907",
+      "race_no": 7,
+      "race_name": "3歳以上1勝クラス",
+      "start_time": "13:15",
+      "surface": "ダ",
+      "distance": 1600,
+      "field_size": 16,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 9,
+        "fav": {
+         "num": 6,
+         "odds": 6.8
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 13,
+          "name": "カルネヴァーレ",
+          "pop": 13,
+          "odds": 30.9
+         }
+        },
+        "axis": {
+         "num": 13,
+         "name": "カルネヴァーレ",
+         "pop": 13,
+         "odds": 30.9
+        },
+        "reason": "推し馬の継続（初回選定2026-11-01）。候補9頭中タイブレーク順位は3位。直近好走（2026-10-10）から51日。前走6着・着差1.5秒・説明なし。過去5走の好走1回（同条件1回）。好走時の騎手（佐藤翔馬）が今回も騎乗。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 6,
+          "name": "ロスパレドネス"
+         },
+         {
+          "num": 9,
+          "name": "コッレヴェッキオ"
+         },
+         {
+          "num": 14,
+          "name": "ステラデルークス"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "１３　単・複　各３０００円 / １３－６、９、１４　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 3000,
+         "umatan": 0,
+         "wide": 3000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 12000
+        },
+        "comment": "前に選んだ馬。条件が合えば買い続ける。軸は前走6着・着差1.5秒・説明なし。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050908",
+      "race_no": 8,
+      "race_name": "3歳以上1勝クラス",
+      "start_time": "13:45",
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 16,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 8,
+        "fav": {
+         "num": 16,
+         "odds": 1.7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "ノボリフジ",
+         "pop": 6,
+         "odds": 20.3
+        },
+        "reason": "候補8頭中、1.4タイブレーク最上位。直近好走（2026-11-08）から22日。前走2着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（遠藤汰月）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050909",
+      "race_no": 9,
+      "race_name": "ベゴニア賞",
+      "start_time": "14:15",
+      "surface": "芝",
+      "distance": 1600,
+      "field_size": 13,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 9,
+        "fav": {
+         "num": 12,
+         "odds": 4.0
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 4,
+          "name": "ハンサム",
+          "pop": 10,
+          "odds": 32.7
+         }
+        },
+        "axis": {
+         "num": 4,
+         "name": "ハンサム",
+         "pop": 10,
+         "odds": 32.7
+        },
+        "reason": "推し馬の継続（初回選定2026-10-10）。候補9頭中タイブレーク順位は4位。直近好走（2026-09-26）から65日。前走11着・着差0.8秒（1.0秒以内）。過去5走の好走2回（同条件2回）。人気落ち（前走7番人気→今回）。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 2,
+          "name": "ベルウッドディープ"
+         },
+         {
+          "num": 9,
+          "name": "エクラドリオン"
+         },
+         {
+          "num": 12,
+          "name": "トルタパスカリーナ"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "４　単・複　各３０００円 / ４－２、９、１２　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 3000,
+         "umatan": 0,
+         "wide": 3000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 12000
+        },
+        "comment": "前に選んだ馬。条件が合えば買い続ける。前走は走って、人気が落ちた。落ちた分を取る。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050910",
+      "race_no": 10,
+      "race_name": "河口湖特別",
+      "start_time": "14:50",
+      "surface": "ダ",
+      "distance": 1600,
+      "field_size": 15,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 11,
+        "fav": {
+         "num": 2,
+         "odds": 3.8
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 3,
+          "name": "テイクオンミー",
+          "pop": 6,
+          "odds": 12.4
+         }
+        },
+        "axis": {
+         "num": 3,
+         "name": "テイクオンミー",
+         "pop": 6,
+         "odds": 12.4
+        },
+        "reason": "推し馬の継続（初回選定2026-11-15）。候補11頭中タイブレーク順位は1位。直近好走（2026-11-15）から15日。前走1着（5着以内）。過去5走の好走3回（同条件3回）。人気落ち（前走5番人気→今回）。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 1,
+          "name": "ショウナンパトス"
+         },
+         {
+          "num": 2,
+          "name": "サマーマッドネス"
+         },
+         {
+          "num": 5,
+          "name": "パイシャオピン"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "３　単・複　各３０００円 / ３－１、２、５　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 3000,
+         "umatan": 0,
+         "wide": 3000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 12000
+        },
+        "comment": "前に選んだ馬。条件が合えば買い続ける。前走は走って、人気が落ちた。落ちた分を取る。鞍上か血統に、今の推しの後押しがある。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050911",
+      "race_no": 11,
+      "race_name": "初冬S",
+      "start_time": "15:25",
+      "surface": "ダ",
+      "distance": 1600,
+      "field_size": 16,
+      "strategies": {
+       "densen14": {
+        "tier": "11R・重賞",
+        "candidates": 12,
+        "fav": {
+         "num": 4,
+         "odds": 3.4
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 9,
+          "name": "コスモストーム",
+          "pop": 11,
+          "odds": 24.9
+         }
+        },
+        "axis": {
+         "num": 9,
+         "name": "コスモストーム",
+         "pop": 11,
+         "odds": 24.9
+        },
+        "reason": "候補12頭中、1.4タイブレーク最上位。直近好走（2026-11-14）から16日。前走1着（5着以内）。過去5走の好走5回（同条件5回）。人気落ち（前走2番人気→今回）。好走時の騎手（横山武史）が今回も騎乗。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "ここぞ型",
+        "partners": [
+         {
+          "num": 3,
+          "name": "オンザムービー"
+         },
+         {
+          "num": 4,
+          "name": "ザーフィル"
+         },
+         {
+          "num": 5,
+          "name": "ジュワネング"
+         }
+        ],
+        "axis2": null,
+        "honsen": {
+         "pair": [
+          {
+           "num": 4,
+           "name": "ザーフィル"
+          },
+          {
+           "num": 3,
+           "name": "オンザムービー"
+          }
+         ],
+         "third": {
+          "num": 8,
+          "name": "ヘリオトロープ"
+         }
+        },
+        "bets_text": "９　単・複　各５０００円 / ９－３、４、５　三連単１頭軸マ　各１００円 / 本線 ４－３　馬連・ワイド　各３０００円 / ４－３－８　三連単　２０００円",
+        "amounts": {
+         "tan": 5000,
+         "fuku": 5000,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 1800,
+         "honsen_umaren": 3000,
+         "honsen_wide": 3000,
+         "honsen_sanrentan": 2000,
+         "total": 19800
+        },
+        "comment": "前走は走って、人気が落ちた。落ちた分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      }
+     },
+     {
+      "race_id": "202605050912",
+      "race_no": 12,
+      "race_name": "3歳以上1勝クラス",
+      "start_time": "16:00",
+      "surface": "芝",
+      "distance": 1400,
+      "field_size": 18,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 10,
+        "fav": {
+         "num": 3,
+         "odds": 4.4
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 13,
+          "name": "ホウオウギンガ",
+          "pop": 13,
+          "odds": 32.6
+         }
+        },
+        "axis": {
+         "num": 13,
+         "name": "ホウオウギンガ",
+         "pop": 13,
+         "odds": 32.6
+        },
+        "reason": "候補10頭中、1.4タイブレーク最上位。直近好走（2026-03-14）から261日。前走12着・着差1.7秒・説明なし。過去5走の好走1回（同条件1回）。前走条件は2走前の内容で充足（割り引き拡大）。条件回帰あり。苦→楽（距離短縮）。好走時の騎手（丸田恭介）が今回も騎乗。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 1,
+          "name": "ピエドゥラパン"
+         },
+         {
+          "num": 3,
+          "name": "ワディアルリヤハ"
+         },
+         {
+          "num": 8,
+          "name": "ペールノエル"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "１３　単・複　各３０００円 / １３－１、３、８　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 3000,
+         "umatan": 0,
+         "wide": 3000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 12000
+        },
+        "comment": "好走したときの条件に戻ってきた。ここが狙い。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "region": "nar",
+    "venue": "大井",
+    "venue_code": "44",
+    "races": [
+     {
+      "race_id": "202644113001",
+      "race_no": 1,
+      "race_name": "C3三",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1200,
+      "field_size": 15,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 5,
+        "fav": {
+         "num": 11,
+         "odds": 1.8
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 13,
+         "name": "ブライトゲイザー",
+         "pop": 7,
+         "odds": 24.9
+        },
+        "reason": "推し馬の継続（初回選定2026-11-16）。候補5頭中タイブレーク順位は1位。直近好走（2026-10-29）から32日。前走10着・着差1.5秒・説明なし。過去5走の好走1回（同条件0回）。好走時の騎手（中山遥人）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113002",
+      "race_no": 2,
+      "race_name": "2歳八九",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 11,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 0,
+        "fav": {
+         "num": 9,
+         "odds": 3.2
+        },
+        "konsen": {
+         "target": true
+        },
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う軸がいない。記録だけしておく。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113003",
+      "race_no": 3,
+      "race_name": "2歳八九",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1200,
+      "field_size": 13,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 0,
+        "fav": {
+         "num": 12,
+         "odds": 2.9
+        },
+        "konsen": {
+         "target": false
+        },
+        "status": "no_axis",
+        "verdict": "軸なし",
+        "axis": null,
+        "comment": "条件に合う軸がいない。記録だけしておく。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113004",
+      "race_no": 4,
+      "race_name": "C2131415(C214)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1600,
+      "field_size": 14,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 6,
+        "fav": {
+         "num": 1,
+         "odds": 3.3
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 6,
+          "name": "ピッタンヌンムル",
+          "pop": 7,
+          "odds": 13.2
+         }
+        },
+        "axis": {
+         "num": 6,
+         "name": "ピッタンヌンムル",
+         "pop": 7,
+         "odds": 13.2
+        },
+        "reason": "推し馬の継続（初回選定2026-10-08）。候補6頭中タイブレーク順位は3位。直近好走（2026-10-08）から53日。前走7着・着差2.5秒・説明なし。過去5走の好走3回（同条件3回）。前走条件は2走前の内容で充足（割り引き拡大）。好走時の騎手（張田昂）が今回も騎乗。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 1,
+          "name": "ニシノロッドマン"
+         },
+         {
+          "num": 10,
+          "name": "トップダイヤ"
+         },
+         {
+          "num": 14,
+          "name": "カリビアンダンサー"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "６　単・複　各３０００円 / ６－１、１０、１４　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 3000,
+         "umatan": 0,
+         "wide": 3000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 12000
+        },
+        "comment": "前に選んだ馬。条件が合えば買い続ける。軸は前走7着・着差2.5秒・説明なし。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113005",
+      "race_no": 5,
+      "race_name": "C2131415(C214)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 13,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 1,
+         "odds": 2.2
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 4,
+         "name": "メガコウチャハイ",
+         "pop": 8,
+         "odds": 41.8
+        },
+        "reason": "候補1頭中、1.4タイブレーク最上位。逃げ馬の割り引きで候補入り。直近好走（2026-09-01）から90日。前走10着・着差2.2秒・説明なし。過去5走の好走1回（同条件1回）。好走時の騎手（瀬川将輝）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113006",
+      "race_no": 6,
+      "race_name": "C2131415(C214)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1200,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 2,
+        "fav": {
+         "num": 3,
+         "odds": 2.8
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 8,
+         "name": "ゴールデンルチル",
+         "pop": 6,
+         "odds": 20.3
+        },
+        "reason": "推し馬の継続（初回選定2026-11-16）。候補2頭中タイブレーク順位は2位。直近好走（2026-10-26）から35日。前走7着・着差2.1秒・説明なし。過去5走の好走1回（同条件1回）。前走条件は2走前の内容で充足（割り引き拡大）。好走時の騎手（藤田凌）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113007",
+      "race_no": 7,
+      "race_name": "C1七八",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1600,
+      "field_size": 13,
+      "strategies": {
+       "densen14": {
+        "tier": "混戦",
+        "candidates": 7,
+        "fav": {
+         "num": 2,
+         "odds": 3.7
+        },
+        "konsen": {
+         "target": true,
+         "axis": {
+          "num": 10,
+          "name": "マウリノ",
+          "pop": 7,
+          "odds": 13.6
+         }
+        },
+        "axis": {
+         "num": 10,
+         "name": "マウリノ",
+         "pop": 7,
+         "odds": 13.6
+        },
+        "reason": "推し馬の継続（初回選定2026-10-07）。候補7頭中タイブレーク順位は1位。直近好走（2026-10-07）から54日。前走7着・着差3.1秒・説明なし。過去5走の好走3回（同条件2回）。前走条件は2走前の内容で充足（割り引き拡大）。条件回帰あり。苦→楽（距離短縮）。好走時の騎手（和田譲治）が今回も騎乗。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "通常型",
+        "partners": [
+         {
+          "num": 2,
+          "name": "モナミ"
+         },
+         {
+          "num": 6,
+          "name": "アンリミテッド"
+         },
+         {
+          "num": 7,
+          "name": "ヒンナ"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "１０　単・複　各３０００円 / １０－２、６、７　馬連・ワイド　各１０００円",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 3000,
+         "umatan": 0,
+         "wide": 3000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 12000
+        },
+        "comment": "前に選んだ馬。条件が合えば買い続ける。好走したときの条件に戻ってきた。ここが狙い。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113008",
+      "race_no": 8,
+      "race_name": "バミューダ・ローズ賞(C1)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1200,
+      "field_size": 13,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 8,
+         "odds": 1.2
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 10,
+         "name": "タケゾウ",
+         "pop": 6,
+         "odds": 34.1
+        },
+        "reason": "推し馬の継続（初回選定2026-10-30）。候補4頭中タイブレーク順位は3位。直近好走（2026-10-08）から53日。前走4着（5着以内）。過去5走の好走1回（同条件1回）。人気落ち（前走4番人気→今回）。苦→楽（距離短縮）。好走時の騎手（藤田凌）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113009",
+      "race_no": 9,
+      "race_name": "B3六",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1800,
+      "field_size": 10,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 2.7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 10,
+         "name": "イフウドウドウ",
+         "pop": 5,
+         "odds": 14.2
+        },
+        "reason": "推し馬の継続（初回選定2026-10-09）。候補3頭中タイブレーク順位は1位。拡張の一般化（案9）で候補入り。直近好走（2026-10-30）から31日。前走1着（5着以内）。過去5走の好走5回（同条件5回）。人気落ち（前走3番人気→今回）。好走時の騎手（藤田凌）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113010",
+      "race_no": 10,
+      "race_name": "シクラメン特別競走(C2)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1400,
+      "field_size": 14,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 8,
+         "odds": 2.6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "サントグラール",
+         "pop": 4,
+         "odds": 7.2
+        },
+        "reason": "候補1頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-10-26）から35日。前走2着（5着以内）。過去5走の好走2回（同条件2回）。人気落ち（前走5番人気→今回）。好走時の騎手（本橋孝太）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113011",
+      "race_no": 11,
+      "race_name": "カノープス賞競走(B1B2)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 1200,
+      "field_size": 9,
+      "strategies": {
+       "densen14": {
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 8,
+         "odds": 2.3
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 4,
+         "name": "ゴールドジャッジ",
+         "pop": 6,
+         "odds": 23.1
+        },
+        "reason": "推し馬の継続（初回選定2026-10-05）。候補1頭中タイブレーク順位は1位。直近好走（2026-10-05）から56日。前走9着・着差4.3秒・説明なし。過去5走の好走2回（同条件1回）。前走条件は2走前の内容で充足（割り引き拡大）。条件回帰あり。苦→楽（距離短縮）。前走騎手（矢野貴之）が継続騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。"
+       }
+      }
+     },
+     {
+      "race_id": "202644113012",
+      "race_no": 12,
+      "race_name": "シリウス賞競走(B2)",
+      "start_time": null,
+      "surface": "ダ",
+      "distance": 2000,
+      "field_size": 12,
+      "strategies": {
+       "densen14": {
+        "tier": "重賞・メイン",
+        "candidates": 6,
+        "fav": {
+         "num": 2,
+         "odds": 2.7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 8,
+         "name": "メイショウタビズキ",
+         "pop": 9,
+         "odds": 31.3
+        },
+        "reason": "候補6頭中、1.4タイブレーク最上位。直近好走（2026-10-29）から32日。前走6着・着差0.6秒（1.0秒以内）。過去5走の好走3回（同条件1回）。人気落ち（前走4番人気→今回）。好走時の騎手（藤田凌）が今回も騎乗。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "ここぞ型",
+        "partners": [
+         {
+          "num": 1,
+          "name": "サンディエゴ"
+         },
+         {
+          "num": 2,
+          "name": "ヴュルディヒ"
+         },
+         {
+          "num": 10,
+          "name": "キトン"
+         }
+        ],
+        "axis2": null,
+        "honsen": null,
+        "bets_text": "８　単・複　各５０００円 / ８－１、２、１０　三連単１頭軸マ　各１００円",
+        "amounts": {
+         "tan": 5000,
+         "fuku": 5000,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 1800,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 11800
+        },
+        "comment": "前走は走って、人気が落ちた。落ちた分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

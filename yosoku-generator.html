@@ -723,8 +723,10 @@
       var metaDataAsOf = null;      // strategies.json の data_as_of
       var families = [];            // [{id, name, rows:[...]}] ＋ 末尾に集大成
       var segBySlugRegion = {};     // "region/slug" -> segments.json のエントリ
-      /* 選択状態：ファミリー（1段目）→版（2段目）→行＝形式（3段目）のカスケード */
-      var sel = { familyId: null, version: null, slug: null };
+      /* 選択状態：ファミリー（1段目）→版（2段目）→行＝形式（3段目）のカスケード。
+         closed は「開いている作戦をもう一度タップして閉じた」状態。
+         閉じている間は familyId 等を保持したまま、未選択と同じ扱いにする */
+      var sel = { familyId: null, version: null, slug: null, closed: false };
 
       function metaRegion() { return currentRegion() === "nar" ? "local" : "central"; }
       function roiVal(r) { return (r && r.roi != null && !isNaN(Number(r.roi))) ? Number(r.roi) : null; }
@@ -911,6 +913,7 @@
         }
       }
       function selectedRow() {
+        if (sel.closed) return null;
         ensureSelection();
         var fam = familyById(sel.familyId);
         if (!fam || fam.shusei || !sel.slug) return null;
@@ -919,6 +922,7 @@
         return rows[0] || null;
       }
       function isShuseiSelected() {
+        if (sel.closed) return false;
         ensureSelection();
         var fam = familyById(sel.familyId);
         return !!(fam && fam.shusei);
@@ -1134,6 +1138,7 @@
         return v ? v.region : "jra";
       }
       function indexStatus() {
+        if (sel.closed) return null;
         var r = currentIndexRace();
         if (!r || !r.strategies) return null;
         return r.strategies[currentStrategyKey()] || null;
@@ -1330,7 +1335,7 @@
       /* ファミリーごとのコンセプト文（1段目の行に、システム名のあとへ1行で添える）。
          花の山と五種の神器は各作戦ページの冒頭の説明文からの要約。 */
       var FAMILY_CONCEPTS = {
-        densen: "宙船さんの馬選びを再現する作戦。推し騎手と推し父のレンズで軸を決める",
+        densen: "ゆめもぐらの尊敬する馬券メンター宙船さんの馬選びや馬券術、勝負勘の再現を目指すプロジェクトです。",
         hananoyama: "好走した条件に戻る馬を、直近の負け方のパターンで絞って買う",
         jinsei: "前走の苦から今回の楽へ、条件の好転を買う",
         mmogura: "Mの法則の系譜。格と前走の内容から軸を選ぶ",
@@ -1371,6 +1376,7 @@
 
       function renderFamilyList() {
         ensureSelection();
+        btInfo = null; /* 回収率パネルは開いているカスケードの中にだけ作る。閉じた再描画で残さない */
         var mregion = metaRegion();
         lastFamilyRegion = mregion;
         strategyList.innerHTML = "";
@@ -1378,8 +1384,20 @@
           var label = document.createElement("label");
           var input = document.createElement("input");
           input.type = "radio"; input.name = "strategy-family"; input.value = fam.id;
-          if (sel.familyId === fam.id) input.checked = true;
+          if (!sel.closed && sel.familyId === fam.id) input.checked = true;
+          /* 開いている作戦の行をもう一度タップしたら閉じる。
+             チェック済みラジオの再タップでは change が発火しないため、click で検知する。
+             別の作戦のタップでは click 時点ではまだその作戦が開いていないので、ここでは閉じない */
+          input.addEventListener("click", function () {
+            if (sel.closed || sel.familyId !== fam.id) return;
+            sel.closed = true;
+            renderFamilyList();
+            renderBtInfo();
+            refreshSummary();
+            renderResult();
+          });
           input.addEventListener("change", function () {
+            sel.closed = false;
             sel.familyId = fam.id;
             sel.version = null;
             sel.slug = null; /* 作戦を変えたら、版はその地域で回収率が一番良い版、形式はその版で一番良い行を初期選択 */
@@ -1411,8 +1429,9 @@
           label.appendChild(input); label.appendChild(texts);
           strategyList.appendChild(label);
           /* 選んだ作戦の行のすぐ下に、版→形式の選択肢をインラインで開く。
-             形式まで選んだ先（カスケードの末尾）に回収率パネルも続けて置く */
-          if (sel.familyId === fam.id) {
+             形式まで選んだ先（カスケードの末尾）に回収率パネルも続けて置く。
+             閉じた状態ではカスケードを開かない */
+          if (!sel.closed && sel.familyId === fam.id) {
             if (fam.shusei) {
               var sbox = el("div", "inline-cascade");
               sbox.appendChild(makeBtPanel());
@@ -1456,7 +1475,21 @@
         "muse/本命崩し": "1番人気が飛ぶ条件を狙う",
         "muse/AI式・本命崩し": "1番人気が飛ぶ条件を狙う",
         "muse/叩き二走目": "叩き2走目の上積みを狙う",
-        "muse/AI式・叩き二走目": "叩き2走目の上積みを狙う"
+        "muse/AI式・叩き二走目": "叩き2走目の上積みを狙う",
+        "muse/展開の空白": "逃げ・先行の配置に空白があるレースで、その空白を突く馬を買う",
+        "muse/AI式・展開の空白": "逃げ・先行の配置に空白があるレースで、その空白を突く馬を買う",
+        "muse/勝ち型再現": "過去に勝ったときと同じ条件と形がそろった馬を買う",
+        "muse/AI式・勝ち型再現": "過去に勝ったときと同じ条件と形がそろった馬を買う",
+        "muse/一鞍入魂": "その競馬場でその日1鞍だけの騎手の馬を買う",
+        "muse/AI式・一鞍入魂": "その競馬場でその日1鞍だけの騎手の馬を買う",
+        "muse/本命崩し（証拠と地形v2）": "1番人気が崩れる条件を、証拠と地形で判定して狙う",
+        "muse/AI式・本命崩し（証拠と地形v2）": "1番人気が崩れる条件を、証拠と地形で判定して狙う",
+        "muse/本命崩し（代替選定・人気1-3）": "本命が崩れたときに代わりに来る馬を、人気上位から選ぶ",
+        "muse/AI式・本命崩し（代替選定・人気1-3）": "本命が崩れたときに代わりに来る馬を、人気上位から選ぶ",
+        "muse/本命崩し（代替選定・オッズ比）": "本命が崩れたときに代わりに来る馬を、オッズの比率で選ぶ",
+        "muse/AI式・本命崩し（代替選定・オッズ比）": "本命が崩れたときに代わりに来る馬を、オッズの比率で選ぶ",
+        "muse/叩き二走目（対照群）": "叩き二走目と比べるための対照群",
+        "muse/AI式・叩き二走目（対照群）": "叩き二走目と比べるための対照群"
       };
       var FORM_GLOSS = {
         "基本形": "軸馬の単勝・複勝だけを買う基本の形",
@@ -2433,6 +2466,14 @@
         return false;
       }
       function renderResult() {
+        if (sel.closed) {
+          /* 閉じた状態は未選択と同じ扱い：予想は出さず、予算も未選択の表示に戻す */
+          resultSlot.innerHTML = "";
+          emptyState.style.display = "";
+          emptyState.textContent = "予想システム（作戦）を選ぶと、ここに予想が表示されます。";
+          updateBudgetPanel(null);
+          return;
+        }
         var shuseiSel = isShuseiSelected();
         var row = selectedRow();
         var dayKey = row ? dayKeyForRow(row) : null;
@@ -2877,6 +2918,7 @@
         var region = h.region === "nar" ? "local" : "central";
         var row = rowForDayKey(h.strategy_key, region);
         if (row) {
+          sel.closed = false;
           sel.familyId = row.family_id;
           sel.version = versionKeyOf(row);
           sel.slug = row.slug;

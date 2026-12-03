@@ -1,7 +1,7 @@
 {
  "2026-11-25": {
   "date": "2026-11-25",
-  "generated_at": "2026-12-03 23:49:28 UTC+09:00",
+  "generated_at": "2026-12-04 00:06:26 UTC+09:00",
   "engine": "電脳宙船1.4（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -2108,7 +2108,95 @@
          "honsen_sanrentan": 0,
          "total": 12000
         },
-        "comment": "軸は前走11着・着差4.7秒・説明なし。人気の外側にいる分を取る。"
+        "comment": "軸は前走11着・着差4.7秒・説明なし。人気の外側にいる分を取る。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "9-3",
+          "nums": [
+           9,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "9-3",
+          "nums": [
+           9,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "9-8",
+          "nums": [
+           9,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "9-8",
+          "nums": [
+           9,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "9-10",
+          "nums": [
+           9,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "9-10",
+          "nums": [
+           9,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ]
        }
       },
       "result": {
@@ -2653,7 +2741,245 @@
          "honsen_sanrentan": 0,
          "total": 11800
         },
-        "comment": "前走は走って、人気が落ちた。落ちた分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。"
+        "comment": "前走は走って、人気が落ちた。落ちた分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 5000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 5000,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-6-8",
+          "nums": [
+           3,
+           6,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-6-9",
+          "nums": [
+           3,
+           6,
+           9
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-8-6",
+          "nums": [
+           3,
+           8,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-8-9",
+          "nums": [
+           3,
+           8,
+           9
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-9-6",
+          "nums": [
+           3,
+           9,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "3-9-8",
+          "nums": [
+           3,
+           9,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-3-8",
+          "nums": [
+           6,
+           3,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-3-9",
+          "nums": [
+           6,
+           3,
+           9
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-3-6",
+          "nums": [
+           8,
+           3,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-3-9",
+          "nums": [
+           8,
+           3,
+           9
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "9-3-6",
+          "nums": [
+           9,
+           3,
+           6
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "9-3-8",
+          "nums": [
+           9,
+           3,
+           8
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-8-3",
+          "nums": [
+           6,
+           8,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "6-9-3",
+          "nums": [
+           6,
+           9,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-6-3",
+          "nums": [
+           8,
+           6,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "8-9-3",
+          "nums": [
+           8,
+           9,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "9-6-3",
+          "nums": [
+           9,
+           6,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         },
+         {
+          "bet_type": "sanrentan",
+          "label": "三連単",
+          "combination": "9-8-3",
+          "nums": [
+           9,
+           8,
+           3
+          ],
+          "stake": 100,
+          "part": "main"
+         }
+        ]
        }
       },
       "result": {

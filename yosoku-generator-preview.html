@@ -578,6 +578,12 @@
         color: var(--ink-2); font-size: 13.5px; font-weight: 700; line-height: 1.7; background: var(--panel); text-align: center;
       }
       .paper-detail-head { font-size: 15px; font-weight: 900; color: var(--accent-deep); display: flex; align-items: center; gap: 8px; }
+      /* 馬柱表示の詳細欄に出す予算設定（作戦別表示のSTEP 3と同じ budgetState を共有し、両方に同期する） */
+      .paper-budget { border: 1.5px solid var(--line-strong); border-radius: 12px; background: var(--bg-soft); padding: 13px 15px; }
+      .paper-budget-title { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 900; letter-spacing: .05em; color: var(--accent-deep); margin: 0 0 4px; }
+      .paper-budget-title .ic { width: 16px; height: 16px; color: var(--accent); }
+      .paper-budget-sub { margin: 0 0 10px; font-size: 12px; color: var(--ink-3); line-height: 1.6; }
+      .paper-budget .budget-custom { margin-top: 12px; }
       .paper-table thead th.sys-col.selected { background: var(--accent); color: var(--accent-ink); box-shadow: inset 0 0 0 2px var(--accent-deep); }
       .paper-table thead tr.buy-row th.selected { background: var(--accent); box-shadow: inset 0 0 0 2px var(--accent-deep); }
       .paper-table tfoot tr.select-row th { background: var(--bg-soft); padding: 4px 0; border-bottom: 0; border-top: 1.5px solid var(--line-strong); }
@@ -2094,6 +2100,11 @@
       var budgetOptions = document.getElementById("budget-options");
       var budgetHint = document.getElementById("budget-hint");
       var budgetState = { mode: "recommended", preset: null, custom: null };
+      /* 馬柱表示の詳細欄に出す予算設定の要素（renderPaperDetail が作る）。
+         作戦別表示のSTEP 3と budgetState を共有し、updateBudgetPanel が両方を同期する */
+      var paperBudgetOptions = null;
+      var paperBudgetInput = null;
+      var paperBudgetHint = null;
 
       function recommendedTotal(d) {
         if (!d) return null;
@@ -2116,11 +2127,21 @@
         if (budgetState.mode === "custom") return "自由入力";
         return "推奨額";
       }
+      function budgetSets() {
+        var sets = [{ options: budgetOptions, input: budgetInput, hint: budgetHint, syncValue: false }];
+        if (paperBudgetOptions && paperBudgetHint) {
+          sets.push({ options: paperBudgetOptions, input: paperBudgetInput, hint: paperBudgetHint, syncValue: true });
+        }
+        return sets;
+      }
       function updateBudgetPanel(race) {
         var skey = currentStrategyKey();
         var d = race && race.strategies ? (race.strategies[skey] || null) : null;
         var rec = (d && d.status === "buy") ? recommendedTotal(d) : null;
-        budgetOptions.innerHTML = "";
+        budgetSets().forEach(function (set) { populateBudgetSet(set, rec, d); });
+      }
+      function populateBudgetSet(set, rec, d) {
+        set.options.innerHTML = "";
         /* 予算はレース・作戦の状態にかかわらず常に選べるようにする（無効化しない）。
            選んだ予算は budgetState に保持され、レースや作戦を切り替えても引き継がれる。 */
         var recBtn = document.createElement("button");
@@ -2132,7 +2153,7 @@
         recBtn.appendChild(recText);
         recBtn.setAttribute("aria-pressed", budgetState.mode === "recommended" ? "true" : "false");
         recBtn.addEventListener("click", function () { budgetState.mode = "recommended"; renderResult(); });
-        budgetOptions.appendChild(recBtn);
+        set.options.appendChild(recBtn);
         [500, 1000, 3000, 5000, 10000].forEach(function (amt) {
           var b = document.createElement("button");
           b.type = "button";
@@ -2141,9 +2162,13 @@
           b.textContent = fmtYen(amt);
           b.setAttribute("aria-pressed", on ? "true" : "false");
           b.addEventListener("click", function () { budgetState.mode = "preset"; budgetState.preset = amt; renderResult(); });
-          budgetOptions.appendChild(b);
+          set.options.appendChild(b);
         });
-        budgetInput.classList.toggle("active", budgetState.mode === "custom");
+        if (set.input) {
+          set.input.classList.toggle("active", budgetState.mode === "custom");
+          /* 馬柱側の入力欄は再描画のたびに作り直されるため、現在の自由入力値を反映する */
+          if (set.syncValue) set.input.value = (budgetState.mode === "custom" && budgetState.custom) ? String(budgetState.custom) : "";
+        }
         if (!rec) {
           /* 推奨額が0円の理由を、状態に合わせて予算エリアに明示する */
           var reason;
@@ -2153,38 +2178,39 @@
           else if (d.status === "out_of_scope") reason = "このレースは選択中の作戦の対象外のため、推奨額は0円です。";
           else if (d.status === "unavailable") reason = "このレースは判定に必要な情報がそろっていないため、推奨額は0円です。";
           else reason = "このレースは買い目がないため、推奨額は0円です。";
-          budgetHint.innerHTML = "";
-          budgetHint.appendChild(el("strong", null, reason));
+          set.hint.innerHTML = "";
+          set.hint.appendChild(el("strong", null, reason));
           if (budgetState.mode === "recommended") {
-            budgetHint.appendChild(document.createTextNode("予算はプリセットや自由入力でいつでも選べます。選んだ予算はレースや作戦を切り替えても保持され、買い目のあるレースで使われます。"));
+            set.hint.appendChild(document.createTextNode("予算はプリセットや自由入力でいつでも選べます。選んだ予算はレースや作戦を切り替えても保持され、買い目のあるレースで使われます。"));
           } else {
             var eff0 = effectiveBudget(d);
-            budgetHint.appendChild(document.createTextNode("現在の予算："));
-            budgetHint.appendChild(el("strong", null, fmtYen(eff0) + "（" + budgetModeLabel() + "）"));
-            budgetHint.appendChild(document.createTextNode("。この予算はレースや作戦を切り替えても保持され、買い目のあるレースで使われます。"));
+            set.hint.appendChild(document.createTextNode("現在の予算："));
+            set.hint.appendChild(el("strong", null, fmtYen(eff0) + "（" + budgetModeLabel() + "）"));
+            set.hint.appendChild(document.createTextNode("。この予算はレースや作戦を切り替えても保持され、買い目のあるレースで使われます。"));
           }
         } else if (budgetState.mode === "recommended") {
-          budgetHint.innerHTML = "";
-          budgetHint.appendChild(document.createTextNode("現在の予算："));
-          budgetHint.appendChild(el("strong", null, "推奨額 " + fmtYen(rec)));
-          budgetHint.appendChild(document.createTextNode("（このレースの標準合計額です。レースが変わると推奨額もそのレースの標準額に変わります）"));
+          set.hint.innerHTML = "";
+          set.hint.appendChild(document.createTextNode("現在の予算："));
+          set.hint.appendChild(el("strong", null, "推奨額 " + fmtYen(rec)));
+          set.hint.appendChild(document.createTextNode("（このレースの標準合計額です。レースが変わると推奨額もそのレースの標準額に変わります）"));
         } else {
           var eff = effectiveBudget(d);
-          budgetHint.innerHTML = "";
-          budgetHint.appendChild(document.createTextNode("現在の予算："));
-          budgetHint.appendChild(el("strong", null, fmtYen(eff) + "（" + budgetModeLabel() + "）"));
-          budgetHint.appendChild(document.createTextNode("。推奨額は " + fmtYen(rec) + " です。各組み合わせへ標準金額に比例して配分します。"));
+          set.hint.innerHTML = "";
+          set.hint.appendChild(document.createTextNode("現在の予算："));
+          set.hint.appendChild(el("strong", null, fmtYen(eff) + "（" + budgetModeLabel() + "）"));
+          set.hint.appendChild(document.createTextNode("。推奨額は " + fmtYen(rec) + " です。各組み合わせへ標準金額に比例して配分します。"));
         }
       }
-      budgetInput.addEventListener("change", function () {
-        var v = Number(budgetInput.value);
+      function applyCustomBudget(inputEl) {
+        var v = Number(inputEl.value);
         if (!v || isNaN(v) || v <= 0) {
-          budgetState.mode = "recommended"; budgetState.custom = null; budgetInput.value = "";
+          budgetState.mode = "recommended"; budgetState.custom = null; inputEl.value = "";
         } else {
-          budgetState.mode = "custom"; budgetState.custom = round100(v); budgetInput.value = budgetState.custom;
+          budgetState.mode = "custom"; budgetState.custom = round100(v); inputEl.value = budgetState.custom;
         }
         renderResult();
-      });
+      }
+      budgetInput.addEventListener("change", function () { applyCustomBudget(budgetInput); });
 
       /* 標準金額に比例して100円単位で再配分する（全組み合わせ最低100円、端数は金額の大きい組み合わせから調整） */
       function allocateBets(bets, budget) {
@@ -2487,7 +2513,7 @@
           if (budgetState.mode !== "recommended") {
             box.appendChild(el("p", "bet-note", "各組み合わせの金額は標準金額に比例して100円単位で配分しています。券種ごとの比率がほぼ保たれるため、合成オッズは標準とほぼ変わりません。"));
           } else {
-            box.appendChild(el("p", "bet-note", "推奨額（標準の金額）で表示しています。STEP 3で予算を変えると、標準の金額に比例して各組み合わせへ再配分します。"));
+            box.appendChild(el("p", "bet-note", "推奨額（標準の金額）で表示しています。予算を変えると、標準の金額に比例して各組み合わせへ再配分します。"));
           }
           return box;
         }
@@ -3384,6 +3410,9 @@
       function renderPaperDetail() {
         if (!paperDetailSlot) return;
         paperDetailSlot.innerHTML = "";
+        paperBudgetOptions = null;
+        paperBudgetInput = null;
+        paperBudgetHint = null;
         if (!selTrack.value || !selRace.value) {
           paperDetailSlot.appendChild(el("div", "paper-select-hint", "レースを選ぶと、ここに選んだシステムの詳細と予想が表示されます。"));
           return;
@@ -3412,12 +3441,49 @@
         paperDetailSlot.appendChild(head);
         /* 馬柱表示では列そのものが版とタイプまで決まっているため、
            「版を選ぶ」「タイプを選ぶ」のチップ選択は出さない。
-           バックテスト情報のパネルと予想（結果カード）だけを表示する。
+           バックテスト情報のパネル、予算設定、予想（結果カード）を表示する。
            作戦別表示の詳細欄（buildInlineCascade）は従来どおりチップ付き。 */
         var sbox = el("div", "inline-cascade");
         sbox.appendChild(makeBtPanel());
         paperDetailSlot.appendChild(sbox);
         renderBtInfo();
+        /* 予算設定：作戦別表示のSTEP 3と同じ内容を、予想の直前にも置く。
+           推奨額・プリセット・自由入力のどれで変えても budgetState を共有し、
+           STEP 3側と同期して、下の買い目の金額へその場で反映される。
+           要素は renderResultBody 内の updateBudgetPanel が中身を描く */
+        var bBox = el("div", "paper-budget");
+        var bTitle = el("p", "paper-budget-title");
+        bTitle.appendChild(iconEl("wallet"));
+        bTitle.appendChild(document.createTextNode("予算を指定する"));
+        bBox.appendChild(bTitle);
+        bBox.appendChild(el("p", "paper-budget-sub", "推奨額がデフォルト。変えると組み合わせへ比例配分します"));
+        var bOpts = el("div", "budget-options");
+        bOpts.setAttribute("role", "group");
+        bOpts.setAttribute("aria-label", "予算の選択（馬柱表示）");
+        bBox.appendChild(bOpts);
+        var bCustom = el("div", "budget-custom");
+        var bLabel = document.createElement("label");
+        bLabel.htmlFor = "budget-input-paper";
+        bLabel.appendChild(document.createTextNode("自由入力"));
+        bCustom.appendChild(bLabel);
+        var bInput = document.createElement("input");
+        bInput.id = "budget-input-paper";
+        bInput.type = "number";
+        bInput.setAttribute("inputmode", "numeric");
+        bInput.min = "100";
+        bInput.step = "100";
+        bInput.placeholder = "例：2000";
+        bInput.addEventListener("change", function () { applyCustomBudget(bInput); });
+        bCustom.appendChild(bInput);
+        bCustom.appendChild(el("span", "yen", "円"));
+        bBox.appendChild(bCustom);
+        var bHint = el("p", "budget-hint");
+        bBox.appendChild(bHint);
+        bBox.appendChild(el("p", "budget-note", "予算を変えると、各組み合わせの金額を標準金額に比例して100円単位で再配分します。精算（結果の払戻・収支）は標準金額ベースのまま表示します。"));
+        paperBudgetOptions = bOpts;
+        paperBudgetInput = bInput;
+        paperBudgetHint = bHint;
+        paperDetailSlot.appendChild(bBox);
         var predSlot = el("div", null);
         predSlot.id = "paper-prediction-slot";
         paperDetailSlot.appendChild(predSlot);

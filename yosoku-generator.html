@@ -211,6 +211,7 @@
       .strategy-list input { width: 22px; height: 22px; margin-top: 4px; accent-color: var(--accent); flex: none; }
       .strategy-list .s-name { font-weight: 900; font-size: 17.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; line-height: 1.35; }
       .strategy-list .s-desc { color: var(--ink-2); font-size: 12.5px; display: block; margin-top: 2px; }
+      .strategy-list .s-concept { color: var(--ink-2); font-size: 13px; font-weight: 600; display: block; margin-top: 3px; line-height: 1.6; }
       .s-tag {
         display: inline-block; font-size: 11px; font-weight: 800; border-radius: 999px;
         padding: 2px 10px; vertical-align: 2px;
@@ -482,11 +483,15 @@
       .counter-line strong { color: var(--ink-2); font-weight: 800; }
       .counter-breakdown { display: block; width: 100%; font-size: 12px; }
 
-      /* ---------- 版・形式の切り替え ---------- */
-      .variant-panel { margin-top: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); padding: 14px 16px; box-shadow: var(--shadow-sm); }
-      .variant-panel[hidden] { display: none; }
-      .variant-panel .vp-title { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 900; letter-spacing: .06em; color: var(--accent-deep); margin: 0 0 10px; }
-      .variant-panel .vp-title .ic { width: 17px; height: 17px; color: var(--accent); }
+      /* ---------- 版・形式の切り替え（選択中の作戦のすぐ下に開くインライン表示） ---------- */
+      .inline-cascade {
+        margin-left: 36px; margin-top: -2px;
+        border: 1.5px solid var(--line-strong); border-radius: 12px;
+        background: var(--bg-soft); padding: 13px 15px;
+      }
+      .cascade-label { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 900; letter-spacing: .05em; color: var(--accent-deep); margin: 0 0 9px; }
+      .cascade-label .ic { width: 16px; height: 16px; color: var(--accent); }
+      .cascade-group + .cascade-group { margin-top: 14px; border-top: 1px dashed var(--line-strong); padding-top: 13px; }
       .variant-chips { display: flex; flex-wrap: wrap; gap: 8px; }
       .v-chip { display: inline-flex; align-items: center; gap: 7px; border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 7px 14px; cursor: pointer; font-weight: 800; font-size: 13.5px; min-height: 40px; }
       .v-chip .dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
@@ -500,9 +505,6 @@
       .v-chip.tier-sanko { opacity: .6; }
       .v-chip .tier-mini { font-size: 10.5px; font-weight: 900; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; line-height: 1.7; }
       .vp-note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); line-height: 1.7; }
-      /* カスケード（段階式）の段キャプションと段バッジ */
-      .stage-cap { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 900; letter-spacing: .06em; color: var(--accent-deep); margin: 0 0 10px; }
-      .stage-badge { display: inline-block; flex: none; background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 2px 10px; font-size: 11px; font-weight: 900; letter-spacing: .05em; }
       .tier-chip { display: inline-block; font-size: 11px; font-weight: 900; border-radius: 999px; padding: 2px 10px; background: var(--ink); color: var(--bg); vertical-align: 2px; white-space: nowrap; }
       .tier-chip.zantei { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
       .tier-chip.sanko { background: transparent; color: var(--ink-3); border: 1px dashed var(--line-strong); }
@@ -634,10 +636,7 @@
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
           <h2 id="step2">予想システム（作戦）を選ぶ</h2>
         </div>
-        <p class="stage-cap"><span class="stage-badge">1段目</span>作戦を選ぶ</p>
         <div class="strategy-list" id="strategy-list" role="radiogroup" aria-label="予想システム"></div>
-        <div class="variant-panel" id="version-panel" hidden></div>
-        <div class="variant-panel" id="form-panel" hidden></div>
         <div class="rate-legend" aria-label="回収率の色分け凡例">
           <span class="lg-item"><span class="dot rate-high"></span>回収率100%以上</span>
           <span class="lg-item"><span class="dot rate-mid"></span>85%以上100%未満</span>
@@ -1143,7 +1142,7 @@
         if (indexHasResult() || (race && race.result)) {
           raceSummary.appendChild(confirmedBadgeEl("status-badge confirmed"));
         }
-        if (families.length && lastFamilyRegion !== metaRegion()) { renderFamilyList(); renderCascadePanels(); }
+        if (families.length && lastFamilyRegion !== metaRegion()) { renderFamilyList(); }
         renderBtInfo();
       }
       function ensureDayLoaded() {
@@ -1173,9 +1172,52 @@
       selRace.addEventListener("change", function () { refreshSummary(); autoRender(); });
 
       /* ============ ファミリー一覧と版・形式の切り替え ============ */
-      var versionPanel = document.getElementById("version-panel");
-      var formPanel = document.getElementById("form-panel");
       var lastFamilyRegion = null;
+
+      /* ファミリーごとのコンセプト文（1段目の行に、システム名のあとへ1行で添える）。
+         花の山と角度は各作戦ページの冒頭の説明文からの要約。 */
+      var FAMILY_CONCEPTS = {
+        densen: "宙船さんの馬選びを再現する作戦。推し騎手と推し父のレンズで軸を決める",
+        hananoyama: "好走した条件に戻る馬を、直近の負け方のパターンで絞って買う",
+        jinsei: "前走の苦から今回の楽へ、条件の好転を買う",
+        mmogura: "Mの法則の系譜。格と前走の内容から軸を選ぶ",
+        m27: "種牡馬の台帳とMの法則で馬を診断する",
+        ninki: "人気の割に実力のある馬を買う",
+        wasure: "忘れられた好走を持つ、人気のない実力馬を買う",
+        timerank: "タイムのランクが高い馬を狙う",
+        rhythm: "好走と凡走を交互に繰り返す馬のリズムに乗る",
+        anauma: "一度穴を開けた馬は、また開ける",
+        nige: "前走で逃げ損ねた馬の巻き返しを買う",
+        muse: "AIが考案した3つの作戦（展開の空白・勝ち型再現・一鞍入魂）",
+        "chatgpt-hyoka": "能力の評価で馬を測る作戦",
+        "genspark-honmei": "1番人気が飛ぶ条件を狙う",
+        "claude-tataki2": "叩き2走目の上積みを狙う",
+        angle: "着順や人気では見えない評価のずれを、5つの角度（A〜E）で探す",
+        shusei: "全作戦の優先順位で印を付ける総合予想"
+      };
+      /* family_id が想定と違う場合の保険として、表示名でも引けるようにする */
+      var FAMILY_CONCEPTS_BY_NAME = {
+        "電脳宙船": FAMILY_CONCEPTS.densen,
+        "花の山": FAMILY_CONCEPTS.hananoyama,
+        "人生苦楽": FAMILY_CONCEPTS.jinsei,
+        "電脳Mモグラ": FAMILY_CONCEPTS.mmogura,
+        "Mの法則27版": FAMILY_CONCEPTS.m27,
+        "人気より実力": FAMILY_CONCEPTS.ninki,
+        "忘れられた実力馬": FAMILY_CONCEPTS.wasure,
+        "タイムランクA": FAMILY_CONCEPTS.timerank,
+        "交互のリズム": FAMILY_CONCEPTS.rhythm,
+        "穴馬はまた穴開ける": FAMILY_CONCEPTS.anauma,
+        "前走逃げ損ね": FAMILY_CONCEPTS.nige,
+        "AI式": FAMILY_CONCEPTS.muse,
+        "AI式・能力評価": FAMILY_CONCEPTS["chatgpt-hyoka"],
+        "AI式・本命崩し": FAMILY_CONCEPTS["genspark-honmei"],
+        "AI式・叩き二走目": FAMILY_CONCEPTS["claude-tataki2"],
+        "角度": FAMILY_CONCEPTS.angle,
+        "集大成予想": FAMILY_CONCEPTS.shusei
+      };
+      function familyConcept(fam) {
+        return FAMILY_CONCEPTS[fam.id] || FAMILY_CONCEPTS_BY_NAME[fam.name] || null;
+      }
 
       function renderFamilyList() {
         ensureSelection();
@@ -1193,7 +1235,6 @@
             sel.slug = null; /* 作戦を変えたら、版はその地域で回収率が一番良い版、形式はその版で一番良い行を初期選択 */
             ensureSelection();
             renderFamilyList();
-            renderCascadePanels();
             renderBtInfo();
             autoRender();
           });
@@ -1203,105 +1244,110 @@
           if (fam.shusei) {
             nm.appendChild(el("span", "s-tag", "いま使えます"));
             texts.appendChild(nm);
+            texts.appendChild(el("span", "s-concept", familyConcept(fam)));
             texts.appendChild(el("span", "s-desc", "全作戦の優先順位で◎○▲△と短評を表示し、買い目まで無料で全部表示"));
           } else {
-            /* 1段目はファミリーだけを並べる。版・形式・回収率は下の段とパネルで選ぶ */
+            /* ファミリー行には名前とコンセプトだけを並べる。版・形式は選んだ行のすぐ下に開く */
             var rows = familyRowsForRegion(fam, mregion);
             var usable = false;
             rows.forEach(function (r) { if (dayKeyForRow(r)) usable = true; });
             if (usable) nm.appendChild(el("span", "s-tag", "いま使えます"));
             texts.appendChild(nm);
+            var concept = familyConcept(fam);
+            if (concept) texts.appendChild(el("span", "s-concept", concept));
           }
           label.appendChild(input); label.appendChild(texts);
           strategyList.appendChild(label);
+          /* 選んだ作戦の行のすぐ下に、版→形式の選択肢をインラインで開く */
+          if (sel.familyId === fam.id && !fam.shusei) {
+            var cascade = buildInlineCascade(fam, mregion);
+            if (cascade) strategyList.appendChild(cascade);
+          }
         });
       }
 
-      /* カスケードのパネル見出し（段バッジ＋アイコン＋文言） */
-      function stageTitle(badge, text) {
-        var t = el("p", "vp-title");
-        t.appendChild(el("span", "stage-badge", badge));
+      /* インラインカスケード：選んだ作戦の行のすぐ下に開く、版と形式の選択肢。
+         版が1つしかない作戦では版のグループを、形式が1つしかない版では形式のグループを出さない。
+         どちらも無ければ null（何も開かない）。 */
+      function cascadeLabel(text) {
+        var t = el("p", "cascade-label");
         t.appendChild(iconEl("list"));
         t.appendChild(document.createTextNode(text));
         return t;
       }
-      /* 2段目：選んだ作戦の版だけを並べる（版が1つしかない作戦では出さない） */
-      function renderVersionPanel() {
-        ensureSelection();
-        var fam = familyById(sel.familyId);
-        versionPanel.innerHTML = "";
-        if (!fam || fam.shusei) { versionPanel.hidden = true; return; }
-        var mregion = metaRegion();
+      function buildInlineCascade(fam, mregion) {
+        var box = el("div", "inline-cascade");
+        var hasContent = false;
+
+        /* 版のグループ */
         var vers = familyVersions(fam, mregion);
-        if (vers.length <= 1) { versionPanel.hidden = true; return; }
-        versionPanel.hidden = false;
-        versionPanel.appendChild(stageTitle("2段目", fam.name + " の版を選ぶ（" + (mregion === "local" ? "地方版" : "中央版") + "）"));
-        var chips = el("div", "variant-chips");
-        vers.forEach(function (ver) {
-          var vrows = rowsOfVersion(fam, mregion, ver);
-          var best = bestRow(vrows);
-          var roi = best ? roiVal(best) : null;
-          var b = document.createElement("button");
-          b.type = "button";
-          b.className = "v-chip" + (sel.version === ver ? " active" : "") + (best && best.tier === "参考" ? " tier-sanko" : "");
-          b.setAttribute("aria-pressed", sel.version === ver ? "true" : "false");
-          b.appendChild(el("span", "dot rate-" + rateBandOf(roi)));
-          b.appendChild(document.createTextNode(ver));
-          b.appendChild(el("span", "v-roi", fmtRoi(roi)));
-          b.addEventListener("click", function () {
-            if (sel.version === ver) return;
-            sel.version = ver;
-            sel.slug = null; /* 版を変えたら、形式はその版で一番良い行を初期選択 */
-            ensureSelection();
-            renderVersionPanel();
-            renderFormPanel();
-            renderBtInfo();
-            autoRender();
+        if (vers.length > 1) {
+          hasContent = true;
+          var vGroup = el("div", "cascade-group");
+          vGroup.appendChild(cascadeLabel("版を選ぶ（" + (mregion === "local" ? "地方版" : "中央版") + "）"));
+          var vChips = el("div", "variant-chips");
+          vers.forEach(function (ver) {
+            var vrows = rowsOfVersion(fam, mregion, ver);
+            var best = bestRow(vrows);
+            var roi = best ? roiVal(best) : null;
+            var b = document.createElement("button");
+            b.type = "button";
+            b.className = "v-chip" + (sel.version === ver ? " active" : "") + (best && best.tier === "参考" ? " tier-sanko" : "");
+            b.setAttribute("aria-pressed", sel.version === ver ? "true" : "false");
+            b.appendChild(el("span", "dot rate-" + rateBandOf(roi)));
+            b.appendChild(document.createTextNode(ver));
+            b.appendChild(el("span", "v-roi", fmtRoi(roi)));
+            b.addEventListener("click", function () {
+              if (sel.version === ver) return;
+              sel.version = ver;
+              sel.slug = null; /* 版を変えたら、形式はその版で一番良い行を初期選択 */
+              ensureSelection();
+              renderFamilyList();
+              renderBtInfo();
+              autoRender();
+            });
+            vChips.appendChild(b);
           });
-          chips.appendChild(b);
-        });
-        versionPanel.appendChild(chips);
-        var rowsAll = familyRowsForRegion(fam, mregion);
-        if (rowsAll.length && rowsAll[0].region !== mregion) {
-          versionPanel.appendChild(el("p", "vp-note", "この地域には版がないため、" + (rowsAll[0].region === "local" ? "地方版" : "中央版") + "の数値を表示しています。"));
+          vGroup.appendChild(vChips);
+          var rowsAll = familyRowsForRegion(fam, mregion);
+          if (rowsAll.length && rowsAll[0].region !== mregion) {
+            vGroup.appendChild(el("p", "vp-note", "この地域には版がないため、" + (rowsAll[0].region === "local" ? "地方版" : "中央版") + "の数値を表示しています。"));
+          }
+          vGroup.appendChild(el("p", "vp-note", "最初は、この地域でバックテスト回収率が一番良い版が選ばれています。チップの数字はその版の回収率です。"));
+          box.appendChild(vGroup);
         }
-        versionPanel.appendChild(el("p", "vp-note", "最初は、この地域でバックテスト回収率が一番良い版が選ばれています。チップの数字はその版の回収率です。"));
-      }
-      /* 3段目：選んだ版にある形式だけを並べる（形式が1つしかない版では出さない） */
-      function renderFormPanel() {
-        ensureSelection();
-        var fam = familyById(sel.familyId);
-        formPanel.innerHTML = "";
-        if (!fam || fam.shusei) { formPanel.hidden = true; return; }
-        var mregion = metaRegion();
+
+        /* 形式（タイプ）のグループ：選んだ版のすぐ下に出す */
         var rows = sortVariantRows(rowsOfVersion(fam, mregion, sel.version));
-        if (rows.length <= 1) { formPanel.hidden = true; return; }
-        formPanel.hidden = false;
-        formPanel.appendChild(stageTitle("3段目", fam.name + " " + sel.version + " の形式を選ぶ"));
-        var chips = el("div", "variant-chips");
-        rows.forEach(function (r) {
-          var b = document.createElement("button");
-          b.type = "button";
-          b.className = "v-chip" + (sel.slug === r.slug ? " active" : "") + (r.tier === "参考" ? " tier-sanko" : "");
-          b.setAttribute("aria-pressed", sel.slug === r.slug ? "true" : "false");
-          b.appendChild(el("span", "dot rate-" + rateBandOf(roiVal(r))));
-          b.appendChild(document.createTextNode(r.form ? (FORM_SHORT[r.form] || r.form) : "標準"));
-          b.appendChild(el("span", "v-roi", fmtRoi(roiVal(r))));
-          if (r.tier === "暫定" || r.tier === "参考") b.appendChild(el("span", "tier-mini", r.tier));
-          b.addEventListener("click", function () {
-            sel.slug = r.slug;
-            renderFormPanel();
-            renderBtInfo();
-            autoRender();
+        if (rows.length > 1) {
+          hasContent = true;
+          var fGroup = el("div", "cascade-group");
+          fGroup.appendChild(cascadeLabel("形式を選ぶ"));
+          var fChips = el("div", "variant-chips");
+          rows.forEach(function (r) {
+            var b = document.createElement("button");
+            b.type = "button";
+            b.className = "v-chip" + (sel.slug === r.slug ? " active" : "") + (r.tier === "参考" ? " tier-sanko" : "");
+            b.setAttribute("aria-pressed", sel.slug === r.slug ? "true" : "false");
+            b.appendChild(el("span", "dot rate-" + rateBandOf(roiVal(r))));
+            b.appendChild(document.createTextNode(r.form ? (FORM_SHORT[r.form] || r.form) : "標準"));
+            b.appendChild(el("span", "v-roi", fmtRoi(roiVal(r))));
+            if (r.tier === "暫定" || r.tier === "参考") b.appendChild(el("span", "tier-mini", r.tier));
+            b.addEventListener("click", function () {
+              if (sel.slug === r.slug) return;
+              sel.slug = r.slug;
+              renderFamilyList();
+              renderBtInfo();
+              autoRender();
+            });
+            fChips.appendChild(b);
           });
-          chips.appendChild(b);
-        });
-        formPanel.appendChild(chips);
-        formPanel.appendChild(el("p", "vp-note", "チップの数字はその形式のバックテスト回収率です。"));
-      }
-      function renderCascadePanels() {
-        renderVersionPanel();
-        renderFormPanel();
+          fGroup.appendChild(fChips);
+          fGroup.appendChild(el("p", "vp-note", "チップの数字はその形式のバックテスト回収率です。"));
+          box.appendChild(fGroup);
+        }
+
+        return hasContent ? box : null;
       }
 
       /* ============ 回収率パネル（バックテスト＋実予想＋切り口別） ============ */
@@ -2596,7 +2642,6 @@
           sel.slug = row.slug;
         }
         renderFamilyList();
-        renderCascadePanels();
         refreshSummary();
         autoRender();
         var resultEl = document.getElementById("result");
@@ -2618,7 +2663,6 @@
           }
           ensureSelection();
           renderFamilyList();
-          renderCascadePanels();
           renderBtInfo();
           if (indexData) autoRender();
         }).catch(function () { /* 読めなければ内蔵の最低限の行で続ける */ });
@@ -2683,7 +2727,6 @@
       metaRows = FALLBACK_ROWS;
       buildFamilies(metaRows);
       renderFamilyList();
-      renderCascadePanels();
       renderBtInfo();
       init();
       loadMeta();

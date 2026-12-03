@@ -1010,6 +1010,31 @@
         if (p.length !== 3) return iso;
         return Number(p[1]) + "月" + Number(p[2]) + "日";
       }
+      /* ============ 公開スケジュール ============ */
+      /* 予想はレース前日の17時頃に夕方版、20時頃に確定版を公開する2段階。
+         見ているレース日と現在時刻から、次に公開される回を返す。
+         両方の公開時刻を過ぎていたら null（すでに公開済みのはずの分）。 */
+      function nextPublishSlot(iso) {
+        var p = String(iso).split("-");
+        if (p.length !== 3) return null;
+        var y = Number(p[0]), mo = Number(p[1]) - 1, d = Number(p[2]);
+        if (isNaN(y) || isNaN(mo) || isNaN(d)) return null;
+        var now = new Date();
+        var slots = [
+          { at: new Date(y, mo, d - 1, 17, 0, 0, 0), name: "夕方版" },
+          { at: new Date(y, mo, d - 1, 20, 0, 0, 0), name: "確定版" }
+        ];
+        for (var i = 0; i < slots.length; i++) {
+          if (now < slots[i].at) return slots[i];
+        }
+        return null;
+      }
+      /* 「12月5日 20時頃公開予定」の形。次の公開が無い場合は null */
+      function publishScheduleLabel(iso) {
+        var s = nextPublishSlot(iso);
+        if (!s) return null;
+        return (s.at.getMonth() + 1) + "月" + s.at.getDate() + "日 " + s.at.getHours() + "時頃公開予定";
+      }
       /* ============ 枠番色 ============ */
       function frameClass(frame) {
         var f = Number(frame);
@@ -1194,7 +1219,13 @@
         }
         var st = indexStatus();
         if (st) {
-          var badge = el("span", "status-badge" + (st === "buy" ? " buy" : ""), currentDisplayName() + "：" + (STATUS_LABEL[st] || st));
+          /* 未生成＝まだ公開されていない分は、次の公開予定（前日17時頃／20時頃）で示す */
+          var stLabel = STATUS_LABEL[st] || st;
+          if (st === "not_generated") {
+            var pubLabel = publishScheduleLabel(selDate.value);
+            if (pubLabel) stLabel = pubLabel;
+          }
+          var badge = el("span", "status-badge" + (st === "buy" ? " buy" : ""), currentDisplayName() + "：" + stLabel);
           raceSummary.appendChild(badge);
         }
         if (indexHasResult() || (race && race.result)) {
@@ -2457,7 +2488,10 @@
         if (shuseiSel) {
           var sd = race && race.strategies ? (race.strategies.shusei || null) : null;
           if (!sd) {
-            body.appendChild(noneBox("データ準備中", "集大成予想1.0のデータが届くと、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"));
+            var pubSh = publishScheduleLabel(selDate.value);
+            body.appendChild(noneBox(pubSh || "まもなく公開予定", pubSh
+              ? "集大成予想1.0の予想はまだ公開されていません。予想はレース前日の17時頃（夕方版）と20時頃（確定版）に公開されます。公開されると、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"
+              : "集大成予想1.0の予想はまだ公開されていません。公開されると、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"));
             var resSh0 = resultBox(race, null); if (resSh0) body.appendChild(resSh0);
             finish(card, body);
             return;
@@ -2520,7 +2554,10 @@
         }
 
         if (!dayKey) {
-          body.appendChild(noneBox("データが届くと表示されます", currentDisplayName() + "の予想データはまだ届いていません。データが届くと、ここに軸馬と買い目が表示されます。バックテストの回収率は上のパネルで確認できます。"));
+          var pubP = publishScheduleLabel(selDate.value);
+          body.appendChild(noneBox(pubP || "準備中", pubP
+            ? currentDisplayName() + "の予想はまだ公開されていません。予想はレース前日の17時頃（夕方版）と20時頃（確定版）に公開されます。公開されると、ここに軸馬と買い目が表示されます。バックテストの回収率は上のパネルで確認できます。"
+            : currentDisplayName() + "の予想はまだ公開されていません。バックテストの回収率は上のパネルで確認できます。"));
           var resP = resultBox(race, null); if (resP) body.appendChild(resP);
           finish(card, body);
           return;
@@ -2528,7 +2565,10 @@
 
         var idxStatus = indexStatus();
         if (idxStatus === "not_generated" || !race) {
-          body.appendChild(noneBox("まだ作れていません", "このレースはまだ出馬表がそろっていないため、予想を作れていません。出馬表がそろうと自動で表示されます。"));
+          var pubG0 = publishScheduleLabel(selDate.value);
+          body.appendChild(noneBox(pubG0 || "まもなく公開予定", pubG0
+            ? "このレースの予想はまだ公開されていません。予想はレース前日の17時頃（夕方版）と20時頃（確定版）に公開されます。公開されると、ここに軸馬と買い目が表示されます。"
+            : "このレースの予想はまだ公開されていません。公開されると、ここに軸馬と買い目が表示されます。"));
           var resG0 = resultBox(race, null); if (resG0) body.appendChild(resG0);
           finish(card, body);
           return;
@@ -2536,7 +2576,10 @@
 
         var d = race.strategies && race.strategies[dayKey];
         if (!d) {
-          body.appendChild(noneBox("まだ作れていません", "このレースはまだ出馬表がそろっていないため、予想を作れていません。出馬表がそろうと自動で表示されます。"));
+          var pubG1 = publishScheduleLabel(selDate.value);
+          body.appendChild(noneBox(pubG1 || "まもなく公開予定", pubG1
+            ? "このレースの" + currentDisplayName() + "の予想はまだ公開されていません。予想はレース前日の17時頃（夕方版）と20時頃（確定版）に公開されます。公開されると、ここに軸馬と買い目が表示されます。"
+            : "このレースの" + currentDisplayName() + "の予想はまだ公開されていません。公開されると、ここに軸馬と買い目が表示されます。"));
           var resG1 = resultBox(race, null); if (resG1) body.appendChild(resG1);
           finish(card, body);
           return;

@@ -475,6 +475,70 @@
       .counter-line strong { color: var(--ink-2); font-weight: 800; }
       .counter-breakdown { display: block; width: 100%; font-size: 12px; }
 
+      /* ---------- 版・形式の切り替え ---------- */
+      .variant-panel { margin-top: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); padding: 14px 16px; box-shadow: var(--shadow-sm); }
+      .variant-panel[hidden] { display: none; }
+      .variant-panel .vp-title { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 900; letter-spacing: .06em; color: var(--accent-deep); margin: 0 0 10px; }
+      .variant-panel .vp-title .ic { width: 17px; height: 17px; color: var(--accent); }
+      .variant-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .v-chip { display: inline-flex; align-items: center; gap: 7px; border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 7px 14px; cursor: pointer; font-weight: 800; font-size: 13.5px; min-height: 40px; }
+      .v-chip .dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+      .v-chip .dot.rate-high { background: var(--rate-high-bg); }
+      .v-chip .dot.rate-mid { background: var(--rate-mid-bg); border: 1px solid var(--accent); }
+      .v-chip .dot.rate-low { background: var(--rate-low-bg); border: 1px solid var(--line-strong); }
+      .v-chip .dot.rate-none { background: var(--chip); border: 1px solid var(--line-strong); }
+      .v-chip .v-roi { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 12.5px; }
+      .v-chip.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .v-chip.active .v-roi { color: inherit; opacity: .85; }
+      .v-chip.tier-sanko { opacity: .6; }
+      .v-chip .tier-mini { font-size: 10.5px; font-weight: 900; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; line-height: 1.7; }
+      .vp-note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); line-height: 1.7; }
+      .tier-chip { display: inline-block; font-size: 11px; font-weight: 900; border-radius: 999px; padding: 2px 10px; background: var(--ink); color: var(--bg); vertical-align: 2px; white-space: nowrap; }
+      .tier-chip.zantei { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
+      .tier-chip.sanko { background: transparent; color: var(--ink-3); border: 1px dashed var(--line-strong); }
+      @media (prefers-color-scheme: dark) { .tier-chip { background: var(--accent); color: var(--accent-ink); } .tier-chip.zantei, .tier-chip.sanko { background: var(--chip); color: var(--ink-2); } }
+      .strategy-list label.tier-sanko { opacity: .75; }
+
+      /* ---------- 切り口別回収率・実予想 ---------- */
+      .seg-block { margin-top: 14px; border-top: 1px dashed var(--line-strong); padding-top: 12px; }
+      .seg-block .seg-title { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 900; letter-spacing: .06em; color: var(--accent-deep); margin: 0 0 6px; }
+      .seg-block .seg-title .ic { width: 16px; height: 16px; color: var(--accent); }
+      .seg-row { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-top: 1px dotted var(--line); font-size: 14px; }
+      .seg-row .seg-name { flex: 1; min-width: 0; font-weight: 700; }
+      .seg-row .seg-name small { display: block; color: var(--ink-3); font-size: 11.5px; font-weight: 600; }
+      .seg-row .seg-roi { font-weight: 900; font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .seg-row .seg-roi.none { color: var(--ink-3); font-size: 13.5px; }
+      .seg-row .seg-n { color: var(--ink-3); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .live-line { margin-top: 12px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; font-size: 13px; color: var(--ink-2); line-height: 1.75; }
+      .live-line strong { color: var(--ink); }
+      .live-line .live-rate { font-size: 19px; font-weight: 900; color: var(--accent-deep); font-variant-numeric: tabular-nums; }
+
+      /* ---------- 的中一覧 ---------- */
+      .hits-list { display: grid; gap: 10px; }
+      .hit-row { display: block; width: 100%; text-align: left; border: 1.5px solid var(--line); border-radius: 14px; background: var(--panel); padding: 13px 16px; cursor: pointer; box-shadow: var(--shadow-sm); color: var(--ink); font: inherit; }
+      .hit-row:hover { border-color: var(--accent); }
+      .hit-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 12.5px; color: var(--ink-2); font-weight: 700; }
+      .hit-top .hit-strategy { color: var(--accent-deep); font-weight: 900; }
+      .hit-main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-top: 3px; }
+      .hit-axis { font-size: 16px; font-weight: 900; }
+      .hit-bets { font-size: 13px; color: var(--ink-2); font-weight: 600; }
+      .hit-payout { margin-left: auto; font-weight: 900; font-size: 19px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .hit-payout small { font-size: 12px; color: var(--ink-3); font-weight: 700; margin-right: 4px; }
+      .hit-headline { margin-top: 4px; font-size: 13.5px; font-weight: 800; color: var(--ink-2); line-height: 1.6; }
+      .hit-row.hl1 { border-color: var(--accent); }
+      .hit-row.hl1 .hit-payout { font-size: 23px; color: var(--accent-deep); }
+      .hit-row.hl2 { border: 2.5px solid var(--hit-line); background: var(--hit-bg); }
+      .hit-row.hl2 .hit-payout { font-size: 29px; color: var(--accent-deep); }
+      @media (prefers-color-scheme: dark) { .hit-row.hl2 .hit-payout, .hit-row.hl1 .hit-payout { color: var(--gold); } }
+      .hit-badge-big { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 900; border-radius: 999px; padding: 3px 12px; background: var(--gold); color: #1a1400; }
+      .hit-badge-big .ic { width: 14px; height: 14px; }
+      .kaishin-badge { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 900; border-radius: 999px; padding: 2px 10px; background: var(--accent); color: var(--accent-ink); }
+      .kaishin-badge .ic { width: 13px; height: 13px; }
+      .pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; }
+      .pager button { border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink); border-radius: 10px; padding: 8px 15px; font-weight: 800; font-size: 14px; cursor: pointer; min-height: 44px; font-variant-numeric: tabular-nums; }
+      .pager button.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .pager .pager-info { font-size: 13px; color: var(--ink-2); font-weight: 700; width: 100%; text-align: center; font-variant-numeric: tabular-nums; }
+
       @media (max-width: 560px) {
         .race-selects { grid-template-columns: 1fr 1fr; }
         .race-selects .field:first-child { grid-column: 1 / -1; }
@@ -547,11 +611,12 @@
           <h2 id="step2">予想システム（作戦）を選ぶ</h2>
         </div>
         <div class="strategy-list" id="strategy-list" role="radiogroup" aria-label="予想システム"></div>
+        <div class="variant-panel" id="variant-panel" hidden></div>
         <div class="rate-legend" aria-label="回収率の色分け凡例">
           <span class="lg-item"><span class="dot rate-high"></span>回収率100%以上</span>
           <span class="lg-item"><span class="dot rate-mid"></span>85%以上100%未満</span>
           <span class="lg-item"><span class="dot rate-low"></span>85%未満</span>
-          <span class="lg-item">色はバックテスト回収率（中央版）の帯、数字は各作戦に併記</span>
+          <span class="lg-item">色はバックテスト回収率の帯。段階は件数の多さによる評価の確かさ（本評価＞暫定＞参考）で、参考は薄く表示</span>
         </div>
         <div class="bt-info" id="bt-info" aria-live="polite"></div>
       </section>
@@ -580,6 +645,17 @@
         <div id="result-slot"></div>
       </section>
 
+      <!-- 的中一覧（本予想期間） -->
+      <section class="step" id="hits-section" aria-labelledby="hits-title" hidden>
+        <div class="step-head">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M8 5.5H4.6A3.4 3.4 0 0 0 8 9M16 5.5h3.4A3.4 3.4 0 0 1 16 9"/><path d="M12 13v3.5M8.5 20h7M12 16.5 9.8 20h4.4Z"/></svg></span>
+          <h2 id="hits-title">的中一覧</h2>
+          <p id="hits-sub">本予想期間（2026年11月26日〜）の的中だけを新しい順に。押すとそのレースと作戦が選ばれます</p>
+        </div>
+        <div class="hits-list" id="hits-list"></div>
+        <div class="pager" id="hits-pager"></div>
+      </section>
+
       <div class="data-status" id="data-status" aria-live="polite"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3.5V8h-4.5"/></svg></span><span>最新の出馬表を読み込んでいます…</span></div>
       <p class="src-note">最新の出馬表をもとに予想を作っています（出馬表がそろったレースから順に表示します）</p>
       <p class="counter-line" id="counter-line" hidden aria-live="polite"></p>
@@ -588,97 +664,167 @@
     <script>
       "use strict";
 
-      /* ============ 作戦一覧（実データ対応は電脳宙船1.4のみ） ============ */
-      var STRATEGIES = [
-        { id: "chusen", key: "densen14", name: "電脳宙船1.4", desc: "軸馬と相手馬による買い目の組み立てを表示。最新の出馬表をもとに予想を作ります", live: true },
-        { id: "shusei", key: "shusei", name: "集大成予想1.0", desc: "全作戦の優先順位で◎○▲△と短評を表示し、買い目まで無料で全部表示", live: true },
-        { id: "m27", name: "Mの法則27版1.0", desc: "スコア順に印とスコアを表示。買い目は強判定（スコア59.26以上）の馬、いなければスコア首位の馬の単勝・複勝", live: false },
-        { id: "hana", name: "花の山1.2", desc: "条件に該当した馬だけを選定馬として表示し、単勝・複勝を出す", live: false },
-        { id: "jinsei", name: "人生苦楽2.0", desc: "苦→楽の条件替わりに該当した馬だけを選定し、単勝・複勝を出す", live: false },
-        { id: "mogura", name: "電脳Mモグラ7.0", desc: "判定条件に該当した馬だけを選定し、単勝・複勝を出す", live: false }
+      /* ============ 作戦メタデータ（strategies.json / segments.json） ============ */
+      /* 公開表示には display 系の名前を使う（考案者名は出さない）。
+         strategies.json が読めなかった場合の保険として、最低限の行だけを内蔵しておく。 */
+      var FALLBACK_ROWS = [
+        { slug: "densen14-full", display_name: "電脳宙船1.4(フル)", family_id: "densen", display_family_name: "電脳宙船", variant_label: "1.4", form: "フル", region: "central", roi: 74.7, n: 3432, tier: "本評価", stage: 1, strategy_page: "https://jra-pat.github.io/strategy-densen14-full.html" },
+        { slug: "densen14-nar-full", display_name: "電脳宙船1.4・地方版(フル)", family_id: "densen", display_family_name: "電脳宙船", variant_label: "1.4", form: "フル", region: "local", roi: 65.9, n: 1704, tier: "本評価", stage: 1, strategy_page: "https://jra-pat.github.io/strategy-densen14-nar-full.html" },
+        { slug: "hananoyama12", display_name: "花の山1.2", family_id: "hananoyama", display_family_name: "花の山", variant_label: "1.2", form: "単複のみ", region: "central", roi: 106.6, n: 4279, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-hananoyama12.html" },
+        { slug: "hananoyama12-nar", display_name: "花の山1.2・地方版", family_id: "hananoyama", display_family_name: "花の山", variant_label: "1.2", form: "単複のみ", region: "local", roi: 79.2, n: 693, tier: null, stage: 2, strategy_page: "https://jra-pat.github.io/strategy-hananoyama12-nar.html" },
+        { slug: "jinsei20", display_name: "人生苦楽2.0", family_id: "jinsei", display_family_name: "人生苦楽", variant_label: "2.0", form: "単複のみ", region: "central", roi: 118.6, n: 1348, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-jinsei20.html" },
+        { slug: "jinsei20-nar", display_name: "人生苦楽2.0・地方版", family_id: "jinsei", display_family_name: "人生苦楽", variant_label: "2.0", form: "単複のみ", region: "local", roi: 66.8, n: 75, tier: null, stage: 2, strategy_page: "https://jra-pat.github.io/strategy-jinsei20-nar.html" },
+        { slug: "m27", display_name: "Mの法則27版1.0（強判定のみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "強判定のみ", form: "単複のみ", region: "central", roi: 104.6, n: 138, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27.html" },
+        { slug: "m27-nar", display_name: "Mの法則27版1.0・地方版（強判定のみ）", family_id: "m27", display_family_name: "Mの法則27版", variant_label: "強判定のみ", form: "単複のみ", region: "local", roi: 29.2, n: 12, tier: "参考", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-m27-nar.html" },
+        { slug: "mmogura7", display_name: "復刻電脳Mモグラ7.0", family_id: "mmogura", display_family_name: "電脳Mモグラ", variant_label: "7.0", form: "単複のみ", region: "central", roi: 80.9, n: 540, tier: "本評価", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-mmogura7.html" },
+        { slug: "mmogura7-nar", display_name: "復刻電脳Mモグラ7.0・地方版", family_id: "mmogura", display_family_name: "電脳Mモグラ", variant_label: "7.0", form: "単複のみ", region: "local", roi: 87.4, n: 269, tier: "暫定", stage: 2, strategy_page: "https://jra-pat.github.io/strategy-mmogura7-nar.html" }
       ];
+      var SHUSEI_PAGE = "https://jra-pat.github.io/strategy-shusei.html";
 
-      /* ============ バックテスト情報（ブログの作戦別ページ掲載値） ============ */
-      var BACKTEST = {
-        shusei: {
-          rate: null, period: null, count: null, method: null, url: null,
-          noPage: "作戦別ページなし",
-          nar: {
-            rate: null, period: null, count: null, method: null, url: null,
-            noPage: "作戦別ページなし"
-          }
-        },
-        m27: {
-          rate: "77.0%", rateNote: null,
-          period: "2025–2026年", periodNote: "2025年分は参考検証、2026年分は本検証",
-          count: "購入 629頭",
-          method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-m27.html",
-          nar: {
-            rate: "59.6%", rateNote: null,
-            period: "—", periodNote: "対象は南関の9〜12Rとメインレース",
-            count: "購入 90頭",
-            method: "単勝・複勝を500円ずつ買ったシミュレーション",
-            url: "https://jra-pat.github.io/strategy-m27-nar.html"
-          }
-        },
-        hana: {
-          rate: "106.6%", rateNote: null,
-          period: "1999–2026年", periodNote: null,
-          count: "購入 4,279頭",
-          method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-hananoyama12.html",
-          nar: {
-            rate: "79.2%", rateNote: null,
-            period: "検証中", periodNote: "完了79か月／全107か月",
-            count: "購入 693頭",
-            method: "単勝・複勝を500円ずつ買ったシミュレーション",
-            url: "https://jra-pat.github.io/strategy-hananoyama12-nar.html"
-          }
-        },
-        jinsei: {
-          rate: "118.6%", rateNote: null,
-          period: "1999–2026年", periodNote: null,
-          count: "購入 1,348頭",
-          method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-jinsei20.html",
-          nar: {
-            rate: "66.8%", rateNote: null,
-            period: "検証中", periodNote: "完了81か月／全107か月",
-            count: "購入 75頭",
-            method: "単勝・複勝を500円ずつ買ったシミュレーション",
-            url: "https://jra-pat.github.io/strategy-jinsei20-nar.html"
-          }
-        },
-        mogura: {
-          rate: "80.9%", rateNote: null,
-          period: "検証中", periodNote: "完了22か月／全60か月",
-          count: "購入 540頭",
-          method: "単勝・複勝を500円ずつ買ったシミュレーション",
-          url: "https://jra-pat.github.io/strategy-mmogura7.html",
-          nar: {
-            rate: "87.4%", rateNote: null,
-            period: "検証中", periodNote: "完了16か月／全107か月",
-            count: "購入 269頭",
-            method: "単勝・複勝を500円ずつ買ったシミュレーション",
-            url: "https://jra-pat.github.io/strategy-mmogura7-nar.html"
-          }
-        },
-        chusen: {
-          rate: "74.7%", rateNote: "フル形式のバックテスト",
-          period: "検証中", periodNote: "完了39か月／全322か月",
-          count: "購入 3,432レース",
-          method: null,
-          url: "https://jra-pat.github.io/strategy-densen14-full.html",
-          nar: {
-            rate: "65.9%", rateNote: "フル形式のバックテスト",
-            period: "検証中", periodNote: "完了37か月／全335か月",
-            count: "購入 1,704レース",
-            method: null,
-            url: "https://jra-pat.github.io/strategy-densen14-nar-full.html"
-          }
+      var metaRows = null;          // strategies.json の行（読めなければ FALLBACK_ROWS）
+      var metaDataAsOf = null;      // strategies.json の data_as_of
+      var families = [];            // [{id, name, rows:[...]}] ＋ 末尾に集大成
+      var segBySlugRegion = {};     // "region/slug" -> segments.json のエントリ
+      /* 選択状態：ファミリーと、その中の1行（版×形式） */
+      var sel = { familyId: null, slug: null };
+
+      function metaRegion() { return currentRegion() === "nar" ? "local" : "central"; }
+      function roiVal(r) { return (r && r.roi != null && !isNaN(Number(r.roi))) ? Number(r.roi) : null; }
+      function rateBandOf(roi) {
+        if (roi == null) return "none";
+        if (roi >= 100) return "high";
+        if (roi >= 85) return "mid";
+        return "low";
+      }
+      function fmtRoi(roi) {
+        if (roi == null) return "—";
+        var n = Number(roi);
+        return (Math.round(n * 10) / 10).toString().replace(/\.0$/, "") + "%";
+      }
+      function tierClass(tier) {
+        if (tier === "暫定") return "zantei";
+        if (tier === "参考") return "sanko";
+        return "";
+      }
+      function tierChipEl(tier) {
+        if (!tier) return null;
+        return el("span", "tier-chip " + tierClass(tier), tier);
+      }
+      /* slug から日別JSONの作戦キーを引く（予想データを出せるのは電脳宙船の基本形・フル・大勝負だけ） */
+      function dayKeyForRow(row) {
+        if (!row || row.family_id !== "densen") return null;
+        var slug = String(row.slug).replace(/-nar-full$/, "-full").replace(/-nar$/, "");
+        if (slug.indexOf("konsen") >= 0) return null;
+        var ver = "10", kind = "";
+        var m = slug.match(/^densen(\d\d)?(?:-(big-full|big|full))?$/);
+        if (!m) return null;
+        if (m[1]) ver = m[1];
+        if (m[2] === "full") kind = "_full";
+        else if (m[2]) kind = "_big";
+        return "densen" + ver + kind;
+      }
+      function rowBySlugRegion(slug, region) {
+        if (!metaRows) return null;
+        for (var i = 0; i < metaRows.length; i++) {
+          if (metaRows[i].slug === slug && metaRows[i].region === region) return metaRows[i];
         }
-      };
+        return null;
+      }
+      function rowForDayKey(dayKey, region) {
+        if (!metaRows) return null;
+        for (var i = 0; i < metaRows.length; i++) {
+          if (metaRows[i].region === region && dayKeyForRow(metaRows[i]) === dayKey) return metaRows[i];
+        }
+        return null;
+      }
+      function familyById(fid) {
+        for (var i = 0; i < families.length; i++) if (families[i].id === fid) return families[i];
+        return null;
+      }
+      /* ファミリー×地域の候補行（その地域に行が無ければファミリー全行にフォールバック） */
+      function familyRowsForRegion(fam, mregion) {
+        if (!fam) return [];
+        var inRegion = fam.rows.filter(function (r) { return r.region === mregion; });
+        return inRegion.length ? inRegion : fam.rows.slice();
+      }
+      function bestRow(rows) {
+        var best = null;
+        rows.forEach(function (r) {
+          if (!best) { best = r; return; }
+          var rv = roiVal(r), bv = roiVal(best);
+          if (rv != null && (bv == null || rv > bv)) { best = r; return; }
+          if (rv != null && rv === bv && (Number(r.n) || 0) > (Number(best.n) || 0)) best = r;
+        });
+        return best;
+      }
+      var FORM_ORDER = ["基本形", "単複のみ", "フル", "大勝負（単複のみ）", "大勝負（フル）", "混戦形"];
+      var FORM_SHORT = { "基本形": "基本形", "単複のみ": "単複", "フル": "フル", "大勝負（単複のみ）": "大勝負・単複", "大勝負（フル）": "大勝負・フル", "混戦形": "混戦形" };
+      function sortVariantRows(rows) {
+        return rows.map(function (r, i) { return { r: r, i: i }; }).sort(function (a, b) {
+          var va = parseFloat(a.r.variant_label), vb = parseFloat(b.r.variant_label);
+          if (!isNaN(va) && !isNaN(vb) && va !== vb) return va - vb;
+          var fa = FORM_ORDER.indexOf(a.r.form), fb = FORM_ORDER.indexOf(b.r.form);
+          if (fa !== fb) return (fa < 0 ? 99 : fa) - (fb < 0 ? 99 : fb);
+          return a.i - b.i;
+        }).map(function (x) { return x.r; });
+      }
+      function buildFamilies(rows) {
+        var map = {}, order = [];
+        rows.forEach(function (r) {
+          if (!map[r.family_id]) {
+            map[r.family_id] = { id: r.family_id, name: r.display_family_name || r.family_name || r.family_id, rows: [] };
+            order.push(r.family_id);
+          }
+          map[r.family_id].rows.push(r);
+        });
+        families = order.map(function (fid) { return map[fid]; });
+        /* 集大成予想は全ファミリーの後（リストの一番下） */
+        families.push({ id: "shusei", name: "集大成予想", rows: [], shusei: true });
+      }
+      /* 現在の選択を確定する。ファミリー未選択なら電脳宙船、行は地域の最良行を初期値にする */
+      function ensureSelection() {
+        if (!families.length) return;
+        if (!sel.familyId || !familyById(sel.familyId)) {
+          sel.familyId = familyById("densen") ? "densen" : families[0].id;
+          sel.slug = null;
+        }
+        var fam = familyById(sel.familyId);
+        if (fam.shusei) { sel.slug = null; return; }
+        var rows = familyRowsForRegion(fam, metaRegion());
+        var cur = null;
+        if (sel.slug) {
+          for (var i = 0; i < rows.length; i++) if (rows[i].slug === sel.slug) { cur = rows[i]; break; }
+        }
+        if (!cur) {
+          cur = bestRow(rows);
+          sel.slug = cur ? cur.slug : null;
+        }
+      }
+      function selectedRow() {
+        ensureSelection();
+        var fam = familyById(sel.familyId);
+        if (!fam || fam.shusei || !sel.slug) return null;
+        var rows = familyRowsForRegion(fam, metaRegion());
+        for (var i = 0; i < rows.length; i++) if (rows[i].slug === sel.slug) return rows[i];
+        return rows[0] || null;
+      }
+      function isShuseiSelected() {
+        ensureSelection();
+        var fam = familyById(sel.familyId);
+        return !!(fam && fam.shusei);
+      }
+      /* 計測・予算などで使う現在の作戦キー */
+      function currentStrategyKey() {
+        if (isShuseiSelected()) return "shusei";
+        var row = selectedRow();
+        if (!row) return "densen14";
+        return dayKeyForRow(row) || row.slug;
+      }
+      function currentDisplayName() {
+        if (isShuseiSelected()) return "集大成予想1.0";
+        var row = selectedRow();
+        return row ? row.display_name : "電脳宙船1.4";
+      }
 
       /* ============ 実データ読み込み ============ */
       /* 実データは GitHub Pages の generator-data/ に公開されている（6時間ごとの更新ジョブが push）。
@@ -830,7 +976,7 @@
       function indexStatus() {
         var r = currentIndexRace();
         if (!r || !r.strategies) return null;
-        return r.strategies.densen14 || null;
+        return r.strategies[currentStrategyKey()] || null;
       }
       /* 日別JSONから現在のレース詳細を引く */
       function currentDayRace(day) {
@@ -941,13 +1087,14 @@
         }
         var st = indexStatus();
         if (st) {
-          var badge = el("span", "status-badge" + (st === "buy" ? " buy" : ""), "電脳宙船1.4：" + (STATUS_LABEL[st] || st));
+          var badge = el("span", "status-badge" + (st === "buy" ? " buy" : ""), currentDisplayName() + "：" + (STATUS_LABEL[st] || st));
           raceSummary.appendChild(badge);
         }
         if (indexHasResult() || (race && race.result)) {
           raceSummary.appendChild(confirmedBadgeEl("status-badge confirmed"));
         }
-        renderBtInfo(selectedStrategy().id);
+        if (families.length && lastFamilyRegion !== metaRegion()) { renderFamilyList(); renderVariantPanel(); }
+        renderBtInfo();
       }
       function ensureDayLoaded() {
         var iso = selDate.value;
@@ -975,94 +1122,263 @@
       selTrack.addEventListener("change", function () { refreshRaces(); autoRender(); });
       selRace.addEventListener("change", function () { refreshSummary(); autoRender(); });
 
-      /* ============ バックテスト情報パネル ============ */
-      function btFor(strategyId) {
-        var bt = BACKTEST[strategyId];
-        if (!bt) return null;
-        if (currentRegion() === "nar" && bt.nar) return bt.nar;
-        return bt;
+      /* ============ ファミリー一覧と版・形式の切り替え ============ */
+      var variantPanel = document.getElementById("variant-panel");
+      var lastFamilyRegion = null;
+
+      function renderFamilyList() {
+        ensureSelection();
+        var mregion = metaRegion();
+        lastFamilyRegion = mregion;
+        strategyList.innerHTML = "";
+        families.forEach(function (fam) {
+          var label = document.createElement("label");
+          var input = document.createElement("input");
+          input.type = "radio"; input.name = "strategy-family"; input.value = fam.id;
+          if (sel.familyId === fam.id) input.checked = true;
+          input.addEventListener("change", function () {
+            sel.familyId = fam.id;
+            sel.slug = null; /* ファミリーを変えたら、その地域で回収率が一番良い行を初期選択 */
+            ensureSelection();
+            renderFamilyList();
+            renderVariantPanel();
+            renderBtInfo();
+            autoRender();
+          });
+          var texts = document.createElement("span");
+          var nm = document.createElement("span"); nm.className = "s-name";
+          nm.appendChild(document.createTextNode(fam.name));
+          if (fam.shusei) {
+            var pillS = el("span", "rate-pill rate-none");
+            pillS.appendChild(iconEl("chart"));
+            pillS.appendChild(document.createTextNode("回収率 —"));
+            nm.appendChild(pillS);
+            nm.appendChild(el("span", "s-tag", "いま使えます"));
+            texts.appendChild(nm);
+            texts.appendChild(el("span", "s-desc", "全作戦の優先順位で◎○▲△と短評を表示し、買い目まで無料で全部表示"));
+          } else {
+            var rows = familyRowsForRegion(fam, mregion);
+            var best = bestRow(rows);
+            var band = rateBandOf(best ? roiVal(best) : null);
+            label.classList.add("rate-" + band);
+            if (best && best.tier === "参考") label.classList.add("tier-sanko");
+            var pill = el("span", "rate-pill rate-" + band);
+            pill.appendChild(iconEl("chart"));
+            pill.appendChild(document.createTextNode(best && roiVal(best) != null ? "回収率 " + fmtRoi(roiVal(best)) : "回収率 —"));
+            nm.appendChild(pill);
+            var tc = best ? tierChipEl(best.tier) : null;
+            if (tc) nm.appendChild(tc);
+            if (best && dayKeyForRow(best)) nm.appendChild(el("span", "s-tag", "いま使えます"));
+            texts.appendChild(nm);
+            var ds = el("span", "s-desc", "");
+            if (best) {
+              ds.textContent = "最良：" + best.display_name + "（全" + rows.length + "版" + (rows.length !== fam.rows.length ? "・この地域" : "") + "）";
+            }
+            texts.appendChild(ds);
+          }
+          label.appendChild(input); label.appendChild(texts);
+          strategyList.appendChild(label);
+        });
       }
-      function strategyDisplayName(strategy) {
-        if (currentRegion() === "nar") return strategy.name + "（地方版）";
-        return strategy.name;
+
+      function renderVariantPanel() {
+        ensureSelection();
+        var fam = familyById(sel.familyId);
+        variantPanel.innerHTML = "";
+        if (!fam || fam.shusei) { variantPanel.hidden = true; return; }
+        var mregion = metaRegion();
+        var rows = sortVariantRows(familyRowsForRegion(fam, mregion));
+        if (rows.length <= 1 && rows[0] && rows[0].region === mregion) { variantPanel.hidden = true; return; }
+        variantPanel.hidden = false;
+        var title = el("p", "vp-title");
+        title.appendChild(iconEl("list"));
+        title.appendChild(document.createTextNode(fam.name + " の版・形式を選ぶ（" + (mregion === "local" ? "地方版" : "中央版") + "）"));
+        variantPanel.appendChild(title);
+        var chips = el("div", "variant-chips");
+        rows.forEach(function (r) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "v-chip" + (sel.slug === r.slug ? " active" : "") + (r.tier === "参考" ? " tier-sanko" : "");
+          b.setAttribute("aria-pressed", sel.slug === r.slug ? "true" : "false");
+          var dot = el("span", "dot rate-" + rateBandOf(roiVal(r)));
+          b.appendChild(dot);
+          var labelText = (r.variant_label ? r.variant_label : "標準") + (r.form ? "・" + (FORM_SHORT[r.form] || r.form) : "");
+          b.appendChild(document.createTextNode(labelText));
+          b.appendChild(el("span", "v-roi", fmtRoi(roiVal(r))));
+          if (r.tier === "暫定" || r.tier === "参考") b.appendChild(el("span", "tier-mini", r.tier));
+          b.addEventListener("click", function () {
+            sel.slug = r.slug;
+            renderVariantPanel();
+            renderBtInfo();
+            autoRender();
+          });
+          chips.appendChild(b);
+        });
+        variantPanel.appendChild(chips);
+        var cur = selectedRow();
+        if (cur && cur.region !== mregion) {
+          variantPanel.appendChild(el("p", "vp-note", "この地域には版がないため、" + (cur.region === "local" ? "地方版" : "中央版") + "の数値を表示しています。"));
+        }
+        variantPanel.appendChild(el("p", "vp-note", "初期選択は、この地域でバックテスト回収率が一番良い版です。チップの数字はその版の回収率。"));
       }
-      function renderBtInfo(strategyId) {
-        var bt = btFor(strategyId);
+
+      /* ============ 回収率パネル（バックテスト＋実予想＋切り口別） ============ */
+      function liveStatFor(row) {
+        if (!indexData || !indexData.live_stats || !row) return null;
+        var dk = dayKeyForRow(row);
+        if (!dk) return null;
+        var region = row.region === "local" ? "nar" : "jra";
+        for (var i = 0; i < indexData.live_stats.length; i++) {
+          var s = indexData.live_stats[i];
+          if (s.strategy_key === dk && s.region === region) return s;
+        }
+        return null;
+      }
+      function segEntryFor(row) {
+        if (!row) return null;
+        return segBySlugRegion[row.region + "/" + row.slug] || null;
+      }
+      /* レース名からクラス帯の候補キーを作る（segments のクラス表記は作戦ごとに違うため候補順に探す） */
+      function classCandidates(race) {
+        if (!race || !race.race_name) return [];
+        var name = race.race_name;
+        if (currentRegion() === "nar") {
+          var out = [];
+          var m = name.match(/^([ABC]\d)/);
+          if (m) out.push(m[1]);
+          if (/重賞/.test(name)) out.push("重賞", "OP");
+          if (/オープン/.test(name)) out.push("OP", "オープン");
+          return out;
+        }
+        if (/未勝利/.test(name)) return ["未勝利"];
+        if (/新馬/.test(name)) return ["新馬"];
+        if (/1勝クラス|500万/.test(name)) return ["1勝クラス", "1勝クラス(500万下)"];
+        if (/2勝クラス|1000万/.test(name)) return ["2勝クラス", "2勝クラス(1000万下)"];
+        if (/3勝クラス|1600万/.test(name)) return ["3勝クラス", "3勝クラス(1600万下)", "オープン以上"];
+        var gm = name.match(/G([IⅠ]+)/);
+        if (gm) {
+          var gn = gm[1].length;
+          if (gn >= 3) return ["GIII", "GⅢ", "OP・重賞", "オープン以上", "オープン"];
+          if (gn === 2) return ["GII", "GⅡ", "OP・重賞", "オープン以上", "オープン"];
+          return ["GI", "GⅠ", "OP・重賞", "オープン以上", "オープン"];
+        }
+        if (/オープン|OP|重賞/.test(name)) return ["オープン", "OP・重賞", "オープン以上", "OP"];
+        return [];
+      }
+      function segRowEl(label, sub, seg) {
+        var row = el("div", "seg-row");
+        var nm = el("span", "seg-name", label);
+        if (sub) nm.appendChild(el("small", null, sub));
+        row.appendChild(nm);
+        if (seg && seg.roi != null) {
+          row.appendChild(el("span", "seg-roi", fmtRoi(seg.roi)));
+          row.appendChild(el("span", "seg-n", (seg.n != null ? Number(seg.n).toLocaleString("ja-JP") : "—") + "件"));
+        } else {
+          row.appendChild(el("span", "seg-roi none", "集計なし"));
+          row.appendChild(el("span", "seg-n", ""));
+        }
+        return row;
+      }
+      function renderBtInfo() {
+        ensureSelection();
         btInfo.innerHTML = "";
-        if (!bt) return;
-        var btTitle = el("p", "bt-title");
-        btTitle.appendChild(iconEl("chart"));
-        btTitle.appendChild(document.createTextNode(currentRegion() === "nar" ? "バックテスト情報（地方版）" : "バックテスト情報"));
-        btInfo.appendChild(btTitle);
-        if (bt.noPage) {
-          btInfo.appendChild(el("p", "bt-nopage", bt.noPage));
-          btInfo.appendChild(el("p", "bt-disclaimer", "※ 集大成予想1.0は複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
+        var title = el("p", "bt-title");
+        title.appendChild(iconEl("chart"));
+        if (isShuseiSelected()) {
+          title.appendChild(document.createTextNode("集大成予想1.0について"));
+          btInfo.appendChild(title);
+          btInfo.appendChild(el("p", "bt-nopage", "複数の作戦を優先順位で組み合わせた予想のため、単独作戦としての期待回収率は掲載していません。"));
+          var linkS = el("a", "bt-link", "作戦ページ（集大成予想）↗");
+          linkS.href = SHUSEI_PAGE; linkS.target = "_blank"; linkS.rel = "noopener noreferrer";
+          btInfo.appendChild(linkS);
           return;
         }
+        var row = selectedRow();
+        if (!row) { btInfo.appendChild(title); return; }
+        title.appendChild(document.createTextNode("バックテスト情報（" + (row.region === "local" ? "地方版" : "中央版") + "）"));
+        btInfo.appendChild(title);
+
         var stats = el("div", "bt-stats");
         var s1 = el("div", "bt-stat");
-        s1.appendChild(el("span", "bt-label", "期待回収率（バックテスト）"));
-        s1.appendChild(el("span", "bt-value bt-rate", bt.rate));
-        if (bt.rateNote) s1.appendChild(el("span", "bt-sub", bt.rateNote));
+        s1.appendChild(el("span", "bt-label", "バックテスト回収率（全体）"));
+        s1.appendChild(el("span", "bt-value bt-rate", fmtRoi(roiVal(row))));
+        var sub1 = [];
+        if (row.display_name) sub1.push(row.display_name);
+        if (row.tier) sub1.push("段階：" + row.tier);
+        if (row.label85 && row.class85) sub1.push("85%分類：" + row.label85);
+        if (sub1.length) s1.appendChild(el("span", "bt-sub", sub1.join("／")));
         stats.appendChild(s1);
+        var live = liveStatFor(row);
         var s2 = el("div", "bt-stat");
-        s2.appendChild(el("span", "bt-label", "バックテスト期間"));
-        s2.appendChild(el("span", "bt-value", bt.period));
-        if (bt.periodNote) s2.appendChild(el("span", "bt-sub", bt.periodNote));
+        s2.appendChild(el("span", "bt-label", "実予想の回収率（2026年11月26日〜）"));
+        if (live && live.recovery_rate != null) {
+          s2.appendChild(el("span", "bt-value bt-rate", fmtRoi(live.recovery_rate)));
+          s2.appendChild(el("span", "bt-sub", "購入" + live.races + "レース・的中" + (live.hits != null ? live.hits : "—") + "件"));
+        } else {
+          s2.appendChild(el("span", "bt-value", "—"));
+          s2.appendChild(el("span", "bt-sub", dayKeyForRow(row) ? "この版の購入はまだありません" : "実予想の集計対象外"));
+        }
         stats.appendChild(s2);
         var s3 = el("div", "bt-stat");
-        s3.appendChild(el("span", "bt-label", "検証件数"));
-        s3.appendChild(el("span", "bt-value", bt.count));
+        s3.appendChild(el("span", "bt-label", "バックテスト選定件数"));
+        s3.appendChild(el("span", "bt-value", row.n != null ? Number(row.n).toLocaleString("ja-JP") + "件" : "—"));
+        if (metaDataAsOf) s3.appendChild(el("span", "bt-sub", "集計時点：" + fmtDateJP(metaDataAsOf)));
         stats.appendChild(s3);
         btInfo.appendChild(stats);
-        if (bt.method) btInfo.appendChild(el("p", "bt-method", bt.method));
-        if (bt.url) {
+
+        if (live) {
+          var ll = el("div", "live-line");
+          ll.appendChild(document.createTextNode("実予想期間（2026年11月26日〜）：購入 "));
+          ll.appendChild(el("strong", null, fmtYen(live.stake || 0)));
+          ll.appendChild(document.createTextNode("／払戻 "));
+          ll.appendChild(el("strong", null, fmtYen(live.payout || 0)));
+          ll.appendChild(document.createTextNode("／回収率 "));
+          var lr = el("span", "live-rate", fmtRoi(live.recovery_rate));
+          ll.appendChild(lr);
+          btInfo.appendChild(ll);
+        }
+
+        /* 切り口別（全体／コース＆距離／競馬場／クラス） */
+        var seg = segEntryFor(row);
+        var segBlock = el("div", "seg-block");
+        var segTitle = el("p", "seg-title");
+        segTitle.appendChild(iconEl("list"));
+        segTitle.appendChild(document.createTextNode("切り口別のバックテスト回収率"));
+        segBlock.appendChild(segTitle);
+        if (seg) {
+          var day = dayCache[selDate.value];
+          var race = currentDayRace(day);
+          segBlock.appendChild(segRowEl("全体", null, seg.overall));
+          var venueSeg = (seg.segments && seg.segments.venue) ? seg.segments.venue[selTrack.value] : null;
+          segBlock.appendChild(segRowEl("競馬場", selTrack.value, venueSeg));
+          var courseSeg = null, courseLabel = "コース＆距離";
+          if (race && race.surface && race.distance) {
+            var surfLabel = race.surface === "ダ" ? "ダート" : race.surface;
+            var ckey = selTrack.value + "|" + surfLabel + "|" + race.distance;
+            courseSeg = (seg.segments && seg.segments.course) ? seg.segments.course[ckey] : null;
+            courseLabel = "コース＆距離（" + selTrack.value + " " + surfLabel + race.distance + "m）";
+          }
+          segBlock.appendChild(segRowEl(courseLabel, null, courseSeg));
+          var classSeg = null, classLabel = "クラス";
+          if (race) {
+            var cands = classCandidates(race);
+            var cmap = (seg.segments && seg.segments["class"]) || {};
+            for (var ci = 0; ci < cands.length; ci++) {
+              if (cmap[cands[ci]]) { classSeg = cmap[cands[ci]]; classLabel = "クラス（" + cands[ci] + "）"; break; }
+            }
+          }
+          segBlock.appendChild(segRowEl(classLabel, race ? (race.race_name || "") : null, classSeg));
+        } else {
+          segBlock.appendChild(el("p", "bt-method", "切り口別の集計は準備中です（全体の回収率は上記のとおり）。"));
+        }
+        btInfo.appendChild(segBlock);
+
+        if (row.strategy_page) {
           var link = el("a", "bt-link", "作戦ページ（バックテスト詳細）↗");
-          link.href = bt.url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
+          link.href = row.strategy_page; link.target = "_blank"; link.rel = "noopener noreferrer";
           btInfo.appendChild(link);
         }
-        btInfo.appendChild(el("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。"));
-      }
-
-      function rateBand(rateStr) {
-        if (!rateStr) return "none";
-        var v = parseFloat(String(rateStr).replace("%", ""));
-        if (isNaN(v)) return "none";
-        if (v >= 100) return "high";
-        if (v >= 85) return "mid";
-        return "low";
-      }
-
-      STRATEGIES.forEach(function (s, i) {
-        var label = document.createElement("label");
-        var btC = BACKTEST[s.id];
-        var band = rateBand(btC && btC.rate);
-        label.classList.add("rate-" + band);
-        var input = document.createElement("input");
-        input.type = "radio"; input.name = "strategy"; input.value = s.id;
-        if (i === 0) input.checked = true;
-        input.addEventListener("change", function () { renderBtInfo(s.id); autoRender(); });
-        var texts = document.createElement("span");
-        var nm = document.createElement("span"); nm.className = "s-name";
-        nm.appendChild(document.createTextNode(s.name));
-        var pill = el("span", "rate-pill rate-" + band);
-        pill.appendChild(iconEl("chart"));
-        pill.appendChild(document.createTextNode(btC && btC.rate ? "回収率 " + btC.rate : "回収率 —"));
-        nm.appendChild(pill);
-        var tag = el("span", "s-tag" + (s.live ? "" : " soon"), s.live ? "いま使えます" : "準備中");
-        nm.appendChild(tag);
-        var ds = document.createElement("span"); ds.className = "s-desc"; ds.textContent = s.desc;
-        texts.appendChild(nm); texts.appendChild(ds);
-        label.appendChild(input); label.appendChild(texts);
-        strategyList.appendChild(label);
-      });
-
-      function selectedStrategy() {
-        var checked = document.querySelector('input[name="strategy"]:checked');
-        for (var i = 0; i < STRATEGIES.length; i++) if (checked && STRATEGIES[i].id === checked.value) return STRATEGIES[i];
-        return STRATEGIES[0];
+        btInfo.appendChild(el("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。実予想の回収率は2026年11月26日以降の実際の予想の集計です。"));
       }
 
       /* ============ 予算（推奨額デフォルト＋比例配分） ============ */
@@ -1093,8 +1409,8 @@
         return "推奨額";
       }
       function updateBudgetPanel(race) {
-        var skey = (function () { var s = selectedStrategy(); return s.key || s.id; })();
-        var d = race && race.strategies ? (race.strategies[skey] || race.strategies.densen14) : null;
+        var skey = currentStrategyKey();
+        var d = race && race.strategies ? (race.strategies[skey] || null) : null;
         var rec = (d && d.status === "buy") ? recommendedTotal(d) : null;
         budgetOptions.innerHTML = "";
         var recBtn = document.createElement("button");
@@ -1122,7 +1438,7 @@
         budgetInput.disabled = !rec;
         budgetInput.classList.toggle("active", budgetState.mode === "custom" && !!rec);
         if (!rec) {
-          budgetHint.textContent = "買い目のあるレース（電脳宙船1.4が「買う」判定のレース）を選ぶと、そのレースの推奨額（標準の合計額）がデフォルトで選ばれ、プリセットや自由入力でも変更できます。";
+          budgetHint.textContent = "買い目のあるレース（選択中の作戦が「買う」判定のレース）を選ぶと、そのレースの推奨額（標準の合計額）がデフォルトで選ばれ、プリセットや自由入力でも変更できます。";
         } else if (budgetState.mode === "recommended") {
           budgetHint.innerHTML = "";
           budgetHint.appendChild(document.createTextNode("現在の予算："));
@@ -1572,7 +1888,9 @@
         return false;
       }
       function renderResult() {
-        var strategy = selectedStrategy();
+        var shuseiSel = isShuseiSelected();
+        var row = selectedRow();
+        var dayKey = row ? dayKeyForRow(row) : null;
         var day = dayCache[selDate.value];
         var race = currentDayRace(day);
         /* 枠番色づけ用に、馬番→枠番の対応表を作る */
@@ -1580,7 +1898,7 @@
         (function () {
           function reg(h) { if (h && h.num != null && h.frame != null) frameByNum[String(h.num)] = h.frame; }
           if (!race) return;
-          var dd = race.strategies && race.strategies.densen14;
+          var dd = race.strategies && race.strategies[dayKey || "densen14"];
           if (dd) {
             reg(dd.axis); reg(dd.axis2);
             (dd.partners || []).forEach(reg);
@@ -1611,37 +1929,46 @@
         head.appendChild(nameEl);
         var stratEl = el("span", "r-strategy");
         stratEl.appendChild(iconEl("target"));
-        stratEl.appendChild(document.createTextNode(strategyDisplayName(strategy)));
+        stratEl.appendChild(document.createTextNode(currentDisplayName()));
         head.appendChild(stratEl);
         card.appendChild(head);
 
         var body = el("div", "result-body");
 
         (function () {
-          var bt = btFor(strategy.id);
-          if (!bt) return;
           var strip = el("div", "result-bt");
-          if (bt.noPage) {
-            strip.appendChild(document.createTextNode("バックテスト情報："));
-            strip.appendChild(el("strong", null, bt.noPage));
-          } else {
-            strip.appendChild(document.createTextNode(currentRegion() === "nar" ? "バックテスト（地方版）：期待回収率 " : "バックテスト：期待回収率 "));
-            strip.appendChild(el("strong", null, bt.rate));
-            if (bt.rateNote) strip.appendChild(document.createTextNode("（" + bt.rateNote + "）"));
-            strip.appendChild(document.createTextNode("／期間 " + bt.period + (bt.periodNote ? "（" + bt.periodNote + "）" : "") + "／" + bt.count));
-            if (bt.method) strip.appendChild(document.createTextNode("／" + bt.method));
+          if (shuseiSel) {
+            strip.appendChild(document.createTextNode("集大成予想1.0は複数の作戦を優先順位で組み合わせた予想です。"));
+            strip.appendChild(document.createTextNode("　"));
+            var aS = el("a", null, "作戦ページ（集大成予想）↗");
+            aS.href = SHUSEI_PAGE; aS.target = "_blank"; aS.rel = "noopener noreferrer";
+            strip.appendChild(aS);
+            body.appendChild(strip);
+            return;
+          }
+          if (!row) return;
+          strip.appendChild(document.createTextNode("バックテスト回収率 "));
+          strip.appendChild(el("strong", null, fmtRoi(roiVal(row))));
+          strip.appendChild(document.createTextNode("（選定" + (row.n != null ? Number(row.n).toLocaleString("ja-JP") : "—") + "件" + (row.tier ? "・段階：" + row.tier : "") + "）"));
+          var live = liveStatFor(row);
+          if (live && live.recovery_rate != null) {
+            strip.appendChild(document.createTextNode("／実予想（2026年11月26日〜）回収率 "));
+            strip.appendChild(el("strong", null, fmtRoi(live.recovery_rate)));
+            strip.appendChild(document.createTextNode("（購入" + live.races + "レース）"));
+          }
+          if (row.strategy_page) {
             strip.appendChild(document.createTextNode("　"));
             var a = el("a", null, "作戦ページ（バックテスト詳細）↗");
-            a.href = bt.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+            a.href = row.strategy_page; a.target = "_blank"; a.rel = "noopener noreferrer";
             strip.appendChild(a);
-            strip.appendChild(document.createElement("br"));
-            strip.appendChild(document.createTextNode("※ バックテストの実績値であり、将来の回収率を保証するものではありません。"));
           }
+          strip.appendChild(document.createElement("br"));
+          strip.appendChild(document.createTextNode("※ バックテストの実績値であり、将来の回収率を保証するものではありません。切り口別の回収率はSTEP 2のパネルにあります。"));
           body.appendChild(strip);
         })();
 
         /* 集大成予想1.0：印・短評から買い目まで全部表示する（無料公開） */
-        if (strategy.id === "shusei") {
+        if (shuseiSel) {
           var sd = race && race.strategies ? (race.strategies.shusei || null) : null;
           if (!sd) {
             body.appendChild(noneBox("データ準備中", "集大成予想1.0のデータが届くと、印と短評、勝負度と総括、買い目（組み合わせ・金額・合計）まで、ここに全部表示されます。"));
@@ -1706,8 +2033,9 @@
           return;
         }
 
-        if (!strategy.live) {
-          body.appendChild(noneBox("準備中", strategyDisplayName(strategy) + "は準備中です。いま予想を表示できるのは電脳宙船1.4と集大成予想1.0です。"));
+        if (!dayKey) {
+          body.appendChild(noneBox("データが届くと表示されます", currentDisplayName() + "の予想データはまだ届いていません。データが届くと、ここに軸馬と買い目が表示されます。バックテストの回収率は上のパネルで確認できます。"));
+          var resP = resultBox(race, null); if (resP) body.appendChild(resP);
           finish(card, body);
           return;
         }
@@ -1720,7 +2048,7 @@
           return;
         }
 
-        var d = race.strategies && race.strategies.densen14;
+        var d = race.strategies && race.strategies[dayKey];
         if (!d) {
           body.appendChild(noneBox("まだ作れていません", "このレースはまだ出馬表がそろっていないため、予想を作れていません。出馬表がそろうと自動で表示されます。"));
           var resG1 = resultBox(race, null); if (resG1) body.appendChild(resG1);
@@ -1735,7 +2063,7 @@
           return;
         }
         if (d.status === "out_of_scope") {
-          body.appendChild(noneBox("対象外", "このレースは電脳宙船1.4の対象外です" + (d.note ? "（" + d.note + "）" : "") + "。"));
+          body.appendChild(noneBox("対象外", "このレースは" + currentDisplayName() + "の対象外です" + (d.note ? "（" + d.note + "）" : "") + "。"));
           var resO = resultBox(race, d); if (resO) body.appendChild(resO);
           finish(card, body);
           return;
@@ -1802,8 +2130,7 @@
       }
       function trackPredictionRun() {
         try {
-          var strat = selectedStrategy();
-          var strategyKey = strat.key || strat.id;
+          var strategyKey = currentStrategyKey();
           if (!strategyKey) return;
           var combo = [selDate.value || "", selTrack.value || "", selRace.value || "", strategyKey].join("|");
           if (combo === lastRunCombo) return;
@@ -1830,9 +2157,17 @@
         var visitP = fetchGoatCount(visitPath).catch(function () { return null; });
         var runP = fetchGoatCount("yosoku/run").catch(function () { return null; });
         /* 作戦ごとの内訳（件数が取れた作戦だけ小さく添える。調べる用は GoatCounter 側の集計が正） */
-        var perStrategy = STRATEGIES.map(function (s) {
-          var key = s.key || s.id;
-          return fetchGoatCount("yosoku/run/" + key).then(function (n) {
+        var counterTargets = [{ key: "shusei", name: "集大成予想1.0" }];
+        (function () {
+          var seen = {};
+          (metaRows || []).forEach(function (r) {
+            var dk = dayKeyForRow(r);
+            if (dk && !seen[dk]) { seen[dk] = true; counterTargets.push({ key: dk, name: r.display_name }); }
+          });
+          if (!counterTargets.length || counterTargets.length === 1) counterTargets.push({ key: "densen14", name: "電脳宙船1.4" });
+        })();
+        var perStrategy = counterTargets.map(function (s) {
+          return fetchGoatCount("yosoku/run/" + s.key).then(function (n) {
             return n > 0 ? { name: s.name, count: n } : null;
           }).catch(function () { return null; });
         });
@@ -1868,6 +2203,158 @@
         trackPredictionRun();
       }
 
+      /* ============ 的中一覧（本予想期間・ページ送り・クリックでショートカット） ============ */
+      var HITS_PER_PAGE = 10;
+      var hitsPage = 0;
+      var hitsSorted = null;
+      var hitsListEl = document.getElementById("hits-list");
+      var hitsPagerEl = document.getElementById("hits-pager");
+      var hitsSectionEl = document.getElementById("hits-section");
+
+      function sortedHits() {
+        if (hitsSorted) return hitsSorted;
+        var hits = (indexData && indexData.hits) ? indexData.hits.slice() : [];
+        hits.sort(function (a, b) {
+          if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+          return String(b.race_id || "").localeCompare(String(a.race_id || ""));
+        });
+        hitsSorted = hits;
+        return hits;
+      }
+      function hitRowEl(h) {
+        var hl = Number(h.highlight) || 0;
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "hit-row" + (hl >= 2 ? " hl2" : hl === 1 ? " hl1" : "");
+        var top = el("div", "hit-top");
+        top.appendChild(el("span", null, fmtShortDate(h.date) + " " + h.venue + h.race_no + "R" + (h.race_name ? " " + h.race_name : "")));
+        top.appendChild(el("span", "hit-strategy", h.strategy_name || ""));
+        if (hl >= 2) {
+          var big = el("span", "hit-badge-big");
+          big.appendChild(iconEl("trophy"));
+          big.appendChild(document.createTextNode("大当たり"));
+          top.appendChild(big);
+        } else if (hl === 1) {
+          var star = el("span", "kaishin-badge");
+          star.appendChild(iconEl("star"));
+          star.appendChild(document.createTextNode("高配当"));
+          top.appendChild(star);
+        }
+        if (h.tags && h.tags.indexOf("kaishin") >= 0) {
+          var kb = el("span", "kaishin-badge");
+          kb.appendChild(iconEl("check"));
+          kb.appendChild(document.createTextNode("会心の的中"));
+          top.appendChild(kb);
+        }
+        btn.appendChild(top);
+        var main = el("div", "hit-main");
+        if (h.axis) {
+          main.appendChild(el("span", "hit-axis", "軸 " + h.axis.num + "番 " + (h.axis.name || "") + (h.axis.pop != null ? "（" + h.axis.pop + "番人気）" : "")));
+        }
+        if (h.hit_bets && h.hit_bets.length) {
+          var betsText = h.hit_bets.map(function (b) {
+            return (b.label || b.bet_type || "") + " " + (b.combination || "") + "：" + fmtYen(b.payout || 0);
+          }).join("・");
+          main.appendChild(el("span", "hit-bets", betsText));
+        }
+        var pay = el("span", "hit-payout");
+        pay.appendChild(el("small", null, "払戻"));
+        pay.appendChild(document.createTextNode(fmtYen(h.payout || 0)));
+        main.appendChild(pay);
+        btn.appendChild(main);
+        if (h.headline && hl >= 1) btn.appendChild(el("div", "hit-headline", h.headline));
+        btn.addEventListener("click", function () { applyHit(h); });
+        return btn;
+      }
+      function renderHits() {
+        var hits = sortedHits();
+        if (!hits.length) { hitsSectionEl.hidden = true; return; }
+        hitsSectionEl.hidden = false;
+        var pages = Math.ceil(hits.length / HITS_PER_PAGE);
+        if (hitsPage >= pages) hitsPage = pages - 1;
+        if (hitsPage < 0) hitsPage = 0;
+        hitsListEl.innerHTML = "";
+        var start = hitsPage * HITS_PER_PAGE;
+        hits.slice(start, start + HITS_PER_PAGE).forEach(function (h) { hitsListEl.appendChild(hitRowEl(h)); });
+        hitsPagerEl.innerHTML = "";
+        var info = el("span", "pager-info", "全" + hits.length + "件中 " + (start + 1) + "〜" + Math.min(start + HITS_PER_PAGE, hits.length) + "件目（" + (hitsPage + 1) + " / " + pages + "ページ）");
+        hitsPagerEl.appendChild(info);
+        var prev = document.createElement("button");
+        prev.type = "button"; prev.textContent = "← 前へ";
+        prev.disabled = hitsPage <= 0;
+        prev.addEventListener("click", function () { hitsPage--; renderHits(); });
+        hitsPagerEl.appendChild(prev);
+        for (var p = 0; p < pages; p++) {
+          (function (pageNo) {
+            var b = document.createElement("button");
+            b.type = "button"; b.textContent = String(pageNo + 1);
+            if (pageNo === hitsPage) b.className = "active";
+            b.setAttribute("aria-label", (pageNo + 1) + "ページ目");
+            b.addEventListener("click", function () { hitsPage = pageNo; renderHits(); });
+            hitsPagerEl.appendChild(b);
+          })(p);
+        }
+        var next = document.createElement("button");
+        next.type = "button"; next.textContent = "次へ →";
+        next.disabled = hitsPage >= pages - 1;
+        next.addEventListener("click", function () { hitsPage++; renderHits(); });
+        hitsPagerEl.appendChild(next);
+      }
+      /* 的中行クリック：その日付・競馬場・レース・作戦を選んで予想を表示する */
+      function applyHit(h) {
+        if (!indexData) return;
+        var dateOk = false;
+        for (var i = 0; i < selDate.options.length; i++) if (selDate.options[i].value === h.date) dateOk = true;
+        if (!dateOk) return;
+        selDate.value = h.date;
+        refreshTracks();
+        var trackOk = false;
+        for (var j = 0; j < selTrack.options.length; j++) if (selTrack.options[j].value === h.venue) trackOk = true;
+        if (trackOk) { selTrack.value = h.venue; refreshRaces(); }
+        var raceOk = false;
+        for (var k = 0; k < selRace.options.length; k++) if (selRace.options[k].value === String(h.race_no)) raceOk = true;
+        if (raceOk) selRace.value = String(h.race_no);
+        var region = h.region === "nar" ? "local" : "central";
+        var row = rowForDayKey(h.strategy_key, region);
+        if (row) {
+          sel.familyId = row.family_id;
+          sel.slug = row.slug;
+        }
+        renderFamilyList();
+        renderVariantPanel();
+        refreshSummary();
+        autoRender();
+        var resultEl = document.getElementById("result");
+        if (resultEl && resultEl.scrollIntoView) resultEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      /* ============ 作戦メタデータの読み込み（索引と並行） ============ */
+      function loadMeta() {
+        fetchJSON(DATA_BASE + "strategies.json").then(function (json) {
+          if (!json || !json.strategies || !json.strategies.length) return;
+          var keepFamily = sel.familyId, keepSlug = sel.slug;
+          metaRows = json.strategies;
+          metaDataAsOf = json.data_as_of || null;
+          buildFamilies(metaRows);
+          if (keepFamily && familyById(keepFamily)) {
+            sel.familyId = keepFamily;
+            sel.slug = keepSlug;
+          }
+          ensureSelection();
+          renderFamilyList();
+          renderVariantPanel();
+          renderBtInfo();
+          if (indexData) autoRender();
+        }).catch(function () { /* 読めなければ内蔵の最低限の行で続ける */ });
+        fetchJSON(DATA_BASE + "segments.json").then(function (json) {
+          if (!json || !json.strategies) return;
+          json.strategies.forEach(function (e) {
+            if (e && e.slug && e.region) segBySlugRegion[e.region + "/" + e.slug] = e;
+          });
+          renderBtInfo();
+        }).catch(function () { /* 切り口別が無い場合は全体のみ表示 */ });
+      }
+
       /* ============ 初期化：索引を読み、最新の日付を初期選択にする ============ */
       var initAttempts = 0;
       function init() {
@@ -1899,7 +2386,8 @@
 
           emptyState.textContent = "予想を読み込んでいます…";
           refreshTracks();
-          renderBtInfo(selectedStrategy().id);
+          renderBtInfo();
+          renderHits();
           autoRender();
         }).catch(function () {
           /* 一時的な読み込み失敗で選択欄が無効のまま固まらないよう、数回は自動で再試行する */
@@ -1913,11 +2401,16 @@
           dataStatus.classList.add("err");
           dataStatus.textContent = "出馬表データを読み込めませんでした。データがそろうと、ここに自動で表示されます。";
           emptyState.textContent = "まだ出馬表データが読み込めていません。しばらくしてからページを再読み込みしてください。";
-          renderBtInfo(selectedStrategy().id);
+          renderBtInfo();
         });
       }
-      renderBtInfo(STRATEGIES[0].id);
+      metaRows = FALLBACK_ROWS;
+      buildFamilies(metaRows);
+      renderFamilyList();
+      renderVariantPanel();
+      renderBtInfo();
       init();
+      loadMeta();
       loadCounterDisplay();
     </script>
   </body>

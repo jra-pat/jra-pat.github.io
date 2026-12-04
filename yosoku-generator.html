@@ -2210,6 +2210,83 @@
         }
         return use[0];
       }
+      /* 合計の回収率を件数で重み付けして正確に計算できる作戦かどうか。
+         電脳宙船のフル形式・大勝負型と集大成予想を除く作戦は、1件あたり
+         単勝500円・複勝500円（合計1,000円）で金額がそろっているため合算できる。
+         フル・大勝負と集大成予想は1件あたりの金額が一定でないため件数では合算できず、
+         データに購入金額・払戻金額が入っている場合だけ金額から合算する（btAmountRoi） */
+      function btFixedStakeRow(row) {
+        if (!row) return false;
+        if (isShuseiRow(row)) return false;
+        var form = row.form || "";
+        if (form === "フル" || form.indexOf("大勝負") >= 0) return false;
+        return true;
+      }
+      /* 購入金額＝件数×1,000円、払戻金額＝購入金額×回収率として、合計回収率＝払戻合計÷購入合計を出す。
+         率か件数が欠けた区分が1つでもあれば正確に出せないので null を返す */
+      function btWeightedRoi(parts) {
+        var stake = 0, payout = 0;
+        for (var i = 0; i < parts.length; i++) {
+          var p = parts[i];
+          if (!p || p.roi == null || p.n == null) return null;
+          var n = Number(p.n), roi = Number(p.roi);
+          if (isNaN(n) || isNaN(roi) || n <= 0) return null;
+          var s = n * 1000;
+          stake += s;
+          payout += s * roi / 100;
+        }
+        if (stake <= 0) return null;
+        return payout / stake * 100;
+      }
+      /* バックテストの購入金額・払戻金額の読み取り。
+         フル・大勝負・集大成予想は作戦ページ側の集計（購入金額・払戻金額）が
+         strategies.json／segments.json に入る想定で、項目名の表記ゆれを吸収して読む。
+         金額が入っていない作戦・切り口は null になり、従来の扱い（併記）に落ちる */
+      var BT_STAKE_KEYS = ["stake", "purchase_amount", "bet_amount", "total_stake", "investment", "cost"];
+      var BT_PAYOUT_KEYS = ["payout", "return_amount", "total_payout", "payback", "refund"];
+      function btAmountOf(obj, keys) {
+        if (!obj) return null;
+        var holders = [obj, obj.amounts, obj.total].filter(function (h) { return h && typeof h === "object"; });
+        for (var j = 0; j < holders.length; j++) {
+          for (var i = 0; i < keys.length; i++) {
+            var v = holders[j][keys[i]];
+            if (v != null && v !== "" && !isNaN(Number(v))) return Number(v);
+          }
+        }
+        return null;
+      }
+      function btStakeOf(obj) { return btAmountOf(obj, BT_STAKE_KEYS); }
+      function btPayoutOf(obj) { return btAmountOf(obj, BT_PAYOUT_KEYS); }
+      /* 購入金額・払戻金額から合計回収率＝払戻合計÷購入合計を出す。
+         どちらかの地域で金額が欠けていれば正確に出せないので null を返す */
+      function btAmountRoi(parts) {
+        var stake = 0, payout = 0;
+        for (var i = 0; i < parts.length; i++) {
+          var p = parts[i];
+          if (!p || p.stake == null || p.payout == null) return null;
+          if (isNaN(p.stake) || isNaN(p.payout) || p.stake <= 0) return null;
+          stake += p.stake;
+          payout += p.payout;
+        }
+        if (stake <= 0) return null;
+        return payout / stake * 100;
+      }
+      /* 切り口別など、{roi, n, 金額…} の区分同士の合計回収率。
+         金額がそろっていれば金額から、単複固定の作戦なら件数の重み付けで出す。どちらも無理なら null */
+      function btCombinedSegRoi(a, b, fixedStake) {
+        var amt = btAmountRoi([
+          { stake: btStakeOf(a), payout: btPayoutOf(a) },
+          { stake: btStakeOf(b), payout: btPayoutOf(b) }
+        ]);
+        if (amt != null) return amt;
+        if (fixedStake) {
+          return btWeightedRoi([
+            { roi: a ? a.roi : null, n: a ? a.n : null },
+            { roi: b ? b.roi : null, n: b ? b.n : null }
+          ]);
+        }
+        return null;
+      }
       /* 実予想の集計は購入額・払戻額がそろっているため、中央と地方を正確に合算できる */
       function combineLiveStats(a, b) {
         if (!a) return b || null;
@@ -2275,6 +2352,26 @@
         var rowC = btRowForRegion(row, "central");
         var rowL = btRowForRegion(row, "local");
         var isTotal = mode === "total" && !!(rowC && rowL);
+        /* 合計の回収率を数字で出せるのは2通り：
+           ①データに購入金額・払戻金額が入っている作戦（フル・大勝負・集大成予想はこちら。作戦ページの集計が入る）
+           ②1件あたり単複各500円でそろっている作戦（件数で重み付け）
+           どちらでも出せない作戦は従来どおり中央・地方の併記にする */
+        var fixedTotal = isTotal && btFixedStakeRow(rowC) && btFixedStakeRow(rowL);
+        var totalByAmount = false;
+        var totalRoi = null;
+        if (isTotal) {
+          var amtRoi = btAmountRoi([
+            { stake: btStakeOf(rowC), payout: btPayoutOf(rowC) },
+            { stake: btStakeOf(rowL), payout: btPayoutOf(rowL) }
+          ]);
+          if (amtRoi != null) { totalRoi = amtRoi; totalByAmount = true; }
+          else if (fixedTotal) {
+            totalRoi = btWeightedRoi([
+              { roi: roiVal(rowC), n: rowC.n },
+              { roi: roiVal(rowL), n: rowL.n }
+            ]);
+          }
+        }
         var totalSingle = (mode === "total" && !isTotal) ? (rowC || rowL) : null;
         var dispRow = isTotal ? null : (mode === "central" ? rowC : mode === "local" ? rowL : totalSingle);
 
@@ -2294,9 +2391,15 @@
         var stats = el("div", "bt-stats");
         var s1 = el("div", "bt-stat");
         s1.appendChild(el("span", "bt-label", "バックテスト回収率（全体）"));
-        if (isTotal) {
-          /* バックテストは回収率と件数しか公開されておらず、購入額の内訳がないため
-             合計の回収率は正確に算出できない。無理に作らず、中央・地方を併記する */
+        if (isTotal && totalRoi != null) {
+          /* 合計の回収率を数字で出す。内訳（中央・地方それぞれの率）は下に小さく添える */
+          s1.appendChild(el("span", "bt-value bt-rate", fmtRoi(totalRoi)));
+          s1.appendChild(el("span", "bt-sub", "中央 " + fmtRoi(roiVal(rowC)) + "／地方 " + fmtRoi(roiVal(rowL)) + (totalByAmount
+            ? "（購入金額・払戻金額から合算）"
+            : "（1件あたり単勝500円・複勝500円で合算）")));
+        } else if (isTotal) {
+          /* 金額も件数の重み付けも使えない作戦は、合計を出さず中央・地方を併記する。
+             フル・大勝負・集大成予想は購入金額・払戻金額がデータに入るまでの間こちら */
           var pairBox = el("span", "bt-value bt-pair");
           [["中央", rowC], ["地方", rowL]].forEach(function (pr) {
             var line = el("span", "bt-pair-line");
@@ -2305,7 +2408,9 @@
             pairBox.appendChild(line);
           });
           s1.appendChild(pairBox);
-          s1.appendChild(el("span", "bt-sub", "購入額の内訳がデータにないため、合計の回収率は出していません"));
+          s1.appendChild(el("span", "bt-sub", fixedTotal
+            ? "中央・地方のどちらかのデータがそろっていないため、合計の回収率は出していません"
+            : "購入金額と払戻金額がデータにないため、合計の回収率は出していません"));
         } else {
           s1.appendChild(el("span", "bt-value bt-rate", fmtRoi(roiVal(dispRow))));
           var sub1 = [];
@@ -2390,7 +2495,8 @@
             var oSub = [];
             if (oC) oSub.push("中央 " + fmtRoi(oC.roi));
             if (oL) oSub.push("地方 " + fmtRoi(oL.roi));
-            segBlock.appendChild(segRowEl("全体", oSub.length ? oSub.join("／") : null, { roi: null, n: oN }));
+            /* 切り口別の合計も全体と同じ考え方：金額があれば金額から、単複固定なら件数で重み付け */
+            segBlock.appendChild(segRowEl("全体", oSub.length ? oSub.join("／") : null, { roi: btCombinedSegRoi(oC, oL, fixedTotal), n: oN }));
             /* 競馬場・コースは選択中のレースの場に固有の切り口なので、その地域の集計がそのまま合計になる */
             var segV = venueRegion === "local" ? segL : segC;
             if (segV) appendVenueCourseRows(segV);
@@ -2404,7 +2510,7 @@
               var hitC = classSegOf(segC, candsT);
               var hitL = classSegOf(segL, candsT);
               if (hitC && hitL && hitC.key === hitL.key) {
-                classSeg = { roi: null, n: ((hitC.seg.n || 0) + (hitL.seg.n || 0)) || null };
+                classSeg = { roi: btCombinedSegRoi(hitC.seg, hitL.seg, fixedTotal), n: ((hitC.seg.n || 0) + (hitL.seg.n || 0)) || null };
                 classLabel = "クラス（" + hitC.key + "）";
               } else if (hitC || hitL) {
                 var hitOne = hitC || hitL;

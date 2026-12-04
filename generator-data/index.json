@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 20:57:06 UTC+09:00",
+ "generated_at": "2026-12-04 22:41:58 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -5873,11 +5873,11 @@
    "strategy_key": "m27",
    "region": "nar",
    "strategy_name": "m27",
-   "races": 45,
-   "stake": 45000,
+   "races": 46,
+   "stake": 46000,
    "payout": 15500,
    "hits": 13,
-   "recovery_rate": 34.4
+   "recovery_rate": 33.7
   },
   {
    "strategy_key": "m27_gate",
@@ -5913,11 +5913,11 @@
    "strategy_key": "shusei",
    "region": "nar",
    "strategy_name": "shusei",
-   "races": 29,
-   "stake": 474400,
+   "races": 30,
+   "stake": 488400,
    "payout": 152600,
    "hits": 11,
-   "recovery_rate": 32.2
+   "recovery_rate": 31.2
   }
  ],
  "ranking": {
@@ -5972,11 +5972,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 30,
-      "stake": 30000,
+      "races": 31,
+      "stake": 31000,
       "payout": 11550,
       "hits": 10,
-      "recovery_rate": 38.5
+      "recovery_rate": 37.3
      },
      {
       "strategy_key": "densen10",
@@ -5996,11 +5996,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 29,
-      "stake": 474400,
+      "races": 30,
+      "stake": 488400,
       "payout": 152600,
       "hits": 11,
-      "recovery_rate": 32.2
+      "recovery_rate": 31.2
      },
      {
       "strategy_key": "densen14",
@@ -6089,11 +6089,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 93,
-      "stake": 93000,
+      "races": 94,
+      "stake": 94000,
       "payout": 42900,
       "hits": 25,
-      "recovery_rate": 46.1
+      "recovery_rate": 45.6
      },
      {
       "strategy_key": "m27_gate",
@@ -6137,11 +6137,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 29,
-      "stake": 474400,
+      "races": 30,
+      "stake": 488400,
       "payout": 152600,
       "hits": 11,
-      "recovery_rate": 32.2
+      "recovery_rate": 31.2
      },
      {
       "strategy_key": "densen13_full",
@@ -6229,11 +6229,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 93,
-      "stake": 93000,
+      "races": 94,
+      "stake": 94000,
       "payout": 42900,
       "hits": 25,
-      "recovery_rate": 46.1
+      "recovery_rate": 45.6
      },
      {
       "strategy_key": "m27_gate",
@@ -6277,11 +6277,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 29,
-      "stake": 474400,
+      "races": 30,
+      "stake": 488400,
       "payout": 152600,
       "hits": 11,
-      "recovery_rate": 32.2
+      "recovery_rate": 31.2
      },
      {
       "strategy_key": "densen13_full",
@@ -9815,7 +9815,7 @@
     "no_axis": 2,
     "out_of_scope": 0,
     "unavailable": 3,
-    "with_result": 11,
+    "with_result": 12,
     "settled": 1
    },
    "venues": [
@@ -10145,7 +10145,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "unavailable"
-       }
+       },
+       "result": true
       }
      ]
     }
@@ -10190,11 +10191,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10217,11 +10218,11 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10244,11 +10245,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }
@@ -10271,11 +10272,11 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "no_axis"
        }
@@ -10298,11 +10299,11 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "no_axis"
        }
@@ -10325,11 +10326,11 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "no_axis"
        }
@@ -10352,11 +10353,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10379,11 +10380,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10406,11 +10407,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10433,11 +10434,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "no_axis",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10460,11 +10461,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10494,11 +10495,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10521,11 +10522,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }
@@ -10548,11 +10549,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }
@@ -10575,11 +10576,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10602,11 +10603,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10629,11 +10630,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10656,11 +10657,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }
@@ -10683,11 +10684,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10710,11 +10711,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10737,11 +10738,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10764,11 +10765,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "buy",
-        "jinsei20": "no_axis",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "buy",
+        "jinsei20": "no_axis",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }
@@ -10791,11 +10792,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }
@@ -10825,11 +10826,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10852,11 +10853,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10879,11 +10880,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -10906,11 +10907,11 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "no_axis"
        }
@@ -10933,11 +10934,11 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "no_axis"
        }
@@ -10960,11 +10961,11 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "no_axis"
        }
@@ -10987,11 +10988,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -11014,11 +11015,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "out_of_scope",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -11041,11 +11042,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -11068,11 +11069,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "hananoyama12": "skip",
-        "jinsei20": "no_axis",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
         "shusei": "unavailable",
         "densen14_full": "skip"
        }
@@ -11095,11 +11096,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "skip",
-        "jinsei20": "no_axis",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }
@@ -11122,11 +11123,11 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "hananoyama12": "no_axis",
-        "jinsei20": "out_of_scope",
         "m27": "unavailable",
         "m27_gate": "unavailable",
         "m27_strong": "unavailable",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
         "shusei": "unavailable",
         "densen14_full": "buy"
        }

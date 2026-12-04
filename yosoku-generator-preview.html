@@ -294,6 +294,17 @@
       .bt-link:hover { background: var(--accent-soft); }
       .bt-nopage { margin: 4px 0 0; font-size: 14px; color: var(--ink-2); }
       .bt-disclaimer { margin: 12px 0 0; font-size: 11.5px; color: var(--ink-3); line-height: 1.6; }
+      /* バックテスト情報の地域切り替え（中央／地方／合計） */
+      .bt-region-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+      .bt-region-tab {
+        border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink-2);
+        border-radius: 999px; padding: 7px 20px; cursor: pointer; font-weight: 900; font-size: 14px; min-height: 40px;
+      }
+      .bt-region-tab.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      /* 合計表示で中央・地方の回収率を併記する行 */
+      .bt-pair-line { display: flex; align-items: baseline; gap: 8px; line-height: 1.4; }
+      .bt-pair-region { font-size: 12px; font-weight: 900; color: var(--ink-3); flex: none; }
+      .bt-pair-roi { font-size: 24px; font-weight: 900; color: var(--accent); font-variant-numeric: tabular-nums; }
       .result-bt {
         margin: 0 0 16px; padding: 12px 14px; background: var(--bg-soft);
         border: 1px solid var(--line); border-radius: 10px; font-size: 12.5px; color: var(--ink-2); line-height: 1.75;
@@ -964,6 +975,11 @@
          開いている作戦をもう一度タップしたときも closed になる。
          閉じている間は familyId 等を保持したまま、未選択と同じ扱いにする */
       var sel = { familyId: null, version: null, slug: null, closed: true };
+      /* バックテスト情報の地域切り替え（中央／地方／合計）。
+         デフォルトは選択中のレースの競馬場の地域に合わせ、競馬場の地域が変わるたびにデフォルトへ戻す。
+         同じ地域の間は、利用者が切り替えた選択をそのまま保持する */
+      var btRegionMode = null;      // "central" | "local" | "total"
+      var btRegionVenueKey = null;  // デフォルトを最後に合わせた競馬場の地域
 
       function metaRegion() { return currentRegion() === "nar" ? "local" : "central"; }
       function roiVal(r) { return (r && r.roi != null && !isNaN(Number(r.roi))) ? Number(r.roi) : null; }
@@ -2075,14 +2091,71 @@
         var nm = el("span", "seg-name", label);
         if (sub) nm.appendChild(el("small", null, sub));
         row.appendChild(nm);
-        if (seg && seg.roi != null) {
-          row.appendChild(el("span", "seg-roi", fmtRoi(seg.roi)));
+        if (seg && (seg.roi != null || seg.n != null)) {
+          row.appendChild(el("span", "seg-roi" + (seg.roi == null ? " none" : ""), seg.roi != null ? fmtRoi(seg.roi) : "—"));
           row.appendChild(el("span", "seg-n", (seg.n != null ? Number(seg.n).toLocaleString("ja-JP") : "—") + "件"));
         } else {
           row.appendChild(el("span", "seg-roi none", "集計なし"));
           row.appendChild(el("span", "seg-n", ""));
         }
         return row;
+      }
+      /* ============ バックテスト情報の地域切り替え（中央／地方／合計） ============ */
+      /* 選択中の行（版・タイプはそのまま）について、指定した地域の対応行を引く。
+         地域が違う行は slug が変わる（地方版は -nar が付く等）ため、ファミリー・版・タイプで対応付ける */
+      function btRowForRegion(baseRow, targetRegion) {
+        if (!baseRow) return null;
+        if (baseRow.region === targetRegion) return baseRow;
+        if (!metaRows) return null;
+        var fam = familyById(baseRow.family_id);
+        if (!fam && isShuseiRow(baseRow)) fam = familyById("shusei");
+        var pool = fam ? fam.rows : metaRows;
+        var ver = versionKeyOf(baseRow);
+        var cands = [];
+        pool.forEach(function (r) {
+          if (r.region === targetRegion && versionKeyOf(r) === ver) cands.push(r);
+        });
+        if (!cands.length) return null;
+        var sameForm = cands.filter(function (r) { return (r.form || "") === (baseRow.form || ""); });
+        var use = sameForm.length ? sameForm : cands;
+        function normSlug(s) { return String(s || "").replace(/-nar-full$/, "-full").replace(/-nar$/, ""); }
+        for (var i = 0; i < use.length; i++) {
+          if (normSlug(use[i].slug) === normSlug(baseRow.slug)) return use[i];
+        }
+        return use[0];
+      }
+      /* 実予想の集計は購入額・払戻額がそろっているため、中央と地方を正確に合算できる */
+      function combineLiveStats(a, b) {
+        if (!a) return b || null;
+        if (!b) return a;
+        var stake = (Number(a.stake) || 0) + (Number(b.stake) || 0);
+        var payout = (Number(a.payout) || 0) + (Number(b.payout) || 0);
+        return {
+          races: (Number(a.races) || 0) + (Number(b.races) || 0),
+          hits: (a.hits != null && b.hits != null) ? (Number(a.hits) + Number(b.hits)) : null,
+          stake: stake,
+          payout: payout,
+          recovery_rate: stake > 0 ? Math.round(payout / stake * 1000) / 10 : null
+        };
+      }
+      function btRegionTabsEl(mode) {
+        var tabs = el("div", "bt-region-tabs");
+        tabs.setAttribute("role", "group");
+        tabs.setAttribute("aria-label", "バックテスト情報の地域（中央・地方・合計）");
+        [["central", "中央"], ["local", "地方"], ["total", "合計"]].forEach(function (pair) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "bt-region-tab" + (mode === pair[0] ? " active" : "");
+          b.setAttribute("aria-pressed", mode === pair[0] ? "true" : "false");
+          b.textContent = pair[1];
+          b.addEventListener("click", function () {
+            if (btRegionMode === pair[0]) return;
+            btRegionMode = pair[0];
+            renderBtInfo();
+          });
+          tabs.appendChild(b);
+        });
+        return tabs;
       }
       function renderBtInfo() {
         ensureSelection();
@@ -2103,20 +2176,61 @@
           }
           return;
         }
-        title.appendChild(document.createTextNode("バックテスト情報（" + (row.region === "local" ? "地方版" : "中央版") + "）"));
+        /* 地域のデフォルトは選択中のレースの競馬場に合わせる。
+           競馬場の地域（中央／地方）が変わったらデフォルトへ戻し、
+           同じ地域の間は利用者が切り替えた選択を保持する */
+        var venueRegion = metaRegion();
+        if (btRegionVenueKey !== venueRegion) {
+          btRegionMode = venueRegion;
+          btRegionVenueKey = venueRegion;
+        }
+        if (!btRegionMode) btRegionMode = venueRegion;
+        var mode = btRegionMode;
+        var rowC = btRowForRegion(row, "central");
+        var rowL = btRowForRegion(row, "local");
+        var isTotal = mode === "total" && !!(rowC && rowL);
+        var totalSingle = (mode === "total" && !isTotal) ? (rowC || rowL) : null;
+        var dispRow = isTotal ? null : (mode === "central" ? rowC : mode === "local" ? rowL : totalSingle);
+
+        title.appendChild(document.createTextNode(
+          mode === "total" ? "バックテスト情報（中央＋地方）"
+            : mode === "local" ? "バックテスト情報（地方版）"
+            : "バックテスト情報（中央版）"));
         btInfo.appendChild(title);
+        btInfo.appendChild(btRegionTabsEl(mode));
+
+        if (!dispRow && !isTotal) {
+          btInfo.appendChild(el("p", "bt-nopage", "この作戦には" + (mode === "local" ? "地方版" : "中央版") + "のバックテスト情報はありません。"));
+          btInfo.appendChild(el("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。実予想の回収率は2026年11月26日以降の実際の予想の集計です。"));
+          return;
+        }
 
         var stats = el("div", "bt-stats");
         var s1 = el("div", "bt-stat");
         s1.appendChild(el("span", "bt-label", "バックテスト回収率（全体）"));
-        s1.appendChild(el("span", "bt-value bt-rate", fmtRoi(roiVal(row))));
-        var sub1 = [];
-        if (row.display_name) sub1.push(displayNameForRow(row));
-        if (row.tier) sub1.push("段階：" + row.tier);
-        if (row.label85 && row.class85) sub1.push("85%分類：" + row.label85);
-        if (sub1.length) s1.appendChild(el("span", "bt-sub", sub1.join("／")));
+        if (isTotal) {
+          /* バックテストは回収率と件数しか公開されておらず、購入額の内訳がないため
+             合計の回収率は正確に算出できない。無理に作らず、中央・地方を併記する */
+          var pairBox = el("span", "bt-value bt-pair");
+          [["中央", rowC], ["地方", rowL]].forEach(function (pr) {
+            var line = el("span", "bt-pair-line");
+            line.appendChild(el("span", "bt-pair-region", pr[0]));
+            line.appendChild(el("span", "bt-pair-roi", fmtRoi(roiVal(pr[1]))));
+            pairBox.appendChild(line);
+          });
+          s1.appendChild(pairBox);
+          s1.appendChild(el("span", "bt-sub", "購入額の内訳がデータにないため、合計の回収率は出していません"));
+        } else {
+          s1.appendChild(el("span", "bt-value bt-rate", fmtRoi(roiVal(dispRow))));
+          var sub1 = [];
+          if (dispRow.display_name) sub1.push(displayNameForRow(dispRow));
+          if (dispRow.tier) sub1.push("段階：" + dispRow.tier);
+          if (dispRow.label85 && dispRow.class85) sub1.push("85%分類：" + dispRow.label85);
+          if (sub1.length) s1.appendChild(el("span", "bt-sub", sub1.join("／")));
+          if (totalSingle) s1.appendChild(el("span", "bt-sub", (totalSingle.region === "local" ? "地方版" : "中央版") + "だけにデータがあるため、合計もその数値です"));
+        }
         stats.appendChild(s1);
-        var live = liveStatFor(row);
+        var live = isTotal ? combineLiveStats(liveStatFor(rowC), liveStatFor(rowL)) : liveStatFor(dispRow);
         var s2 = el("div", "bt-stat");
         s2.appendChild(el("span", "bt-label", "実予想の回収率（2026年11月26日〜）"));
         if (live && live.recovery_rate != null) {
@@ -2124,12 +2238,19 @@
           s2.appendChild(el("span", "bt-sub", "購入" + live.races + "レース・的中" + (live.hits != null ? live.hits : "—") + "件"));
         } else {
           s2.appendChild(el("span", "bt-value", "—"));
-          s2.appendChild(el("span", "bt-sub", dayKeyForRow(row) ? "この版の購入はまだありません" : "実予想の集計対象外"));
+          s2.appendChild(el("span", "bt-sub", dayKeyForRow(dispRow || row) ? "この版の購入はまだありません" : "実予想の集計対象外"));
         }
         stats.appendChild(s2);
         var s3 = el("div", "bt-stat");
         s3.appendChild(el("span", "bt-label", "バックテスト選定件数"));
-        s3.appendChild(el("span", "bt-value", row.n != null ? Number(row.n).toLocaleString("ja-JP") + "件" : "—"));
+        if (isTotal) {
+          var nC = rowC.n != null ? Number(rowC.n) : null;
+          var nL = rowL.n != null ? Number(rowL.n) : null;
+          s3.appendChild(el("span", "bt-value", (nC != null || nL != null) ? ((nC || 0) + (nL || 0)).toLocaleString("ja-JP") + "件" : "—"));
+          s3.appendChild(el("span", "bt-sub", "中央 " + (nC != null ? nC.toLocaleString("ja-JP") : "—") + "件／地方 " + (nL != null ? nL.toLocaleString("ja-JP") : "—") + "件"));
+        } else {
+          s3.appendChild(el("span", "bt-value", dispRow.n != null ? Number(dispRow.n).toLocaleString("ja-JP") + "件" : "—"));
+        }
         if (metaDataAsOf) s3.appendChild(el("span", "bt-sub", "集計時点：" + fmtDateJP(metaDataAsOf)));
         stats.appendChild(s3);
         btInfo.appendChild(stats);
@@ -2147,16 +2268,14 @@
         }
 
         /* 切り口別（全体／コース＆距離／競馬場／クラス） */
-        var seg = segEntryFor(row);
+        var day = dayCache[selDate.value];
+        var race = currentDayRace(day);
         var segBlock = el("div", "seg-block");
         var segTitle = el("p", "seg-title");
         segTitle.appendChild(iconEl("list"));
         segTitle.appendChild(document.createTextNode("切り口別のバックテスト回収率"));
         segBlock.appendChild(segTitle);
-        if (seg) {
-          var day = dayCache[selDate.value];
-          var race = currentDayRace(day);
-          segBlock.appendChild(segRowEl("全体", null, seg.overall));
+        function appendVenueCourseRows(seg) {
           var venueSeg = (seg.segments && seg.segments.venue) ? seg.segments.venue[selTrack.value] : null;
           segBlock.appendChild(segRowEl("競馬場", selTrack.value, venueSeg));
           var courseSeg = null, courseLabel = "コース＆距離";
@@ -2167,24 +2286,82 @@
             courseLabel = "コース＆距離（" + selTrack.value + " " + surfLabel + race.distance + "m）";
           }
           segBlock.appendChild(segRowEl(courseLabel, null, courseSeg));
-          var classSeg = null, classLabel = "クラス";
-          if (race) {
-            var cands = classCandidates(race);
-            var cmap = (seg.segments && seg.segments["class"]) || {};
-            for (var ci = 0; ci < cands.length; ci++) {
-              if (cmap[cands[ci]]) { classSeg = cmap[cands[ci]]; classLabel = "クラス（" + cands[ci] + "）"; break; }
-            }
+        }
+        function classSegOf(seg, cands) {
+          var cmap = (seg && seg.segments && seg.segments["class"]) || {};
+          for (var i = 0; i < cands.length; i++) {
+            if (cmap[cands[i]]) return { seg: cmap[cands[i]], key: cands[i] };
           }
-          segBlock.appendChild(segRowEl(classLabel, race ? (race.race_name || "") : null, classSeg));
+          return null;
+        }
+        if (isTotal) {
+          var segC = segEntryFor(rowC);
+          var segL = segEntryFor(rowL);
+          if (segC || segL) {
+            var oC = segC ? segC.overall : null;
+            var oL = segL ? segL.overall : null;
+            var oN = (oC && oC.n != null) || (oL && oL.n != null) ? ((oC && oC.n) || 0) + ((oL && oL.n) || 0) : null;
+            var oSub = [];
+            if (oC) oSub.push("中央 " + fmtRoi(oC.roi));
+            if (oL) oSub.push("地方 " + fmtRoi(oL.roi));
+            segBlock.appendChild(segRowEl("全体", oSub.length ? oSub.join("／") : null, { roi: null, n: oN }));
+            /* 競馬場・コースは選択中のレースの場に固有の切り口なので、その地域の集計がそのまま合計になる */
+            var segV = venueRegion === "local" ? segL : segC;
+            if (segV) appendVenueCourseRows(segV);
+            else {
+              segBlock.appendChild(segRowEl("競馬場", selTrack.value, null));
+              segBlock.appendChild(segRowEl("コース＆距離", null, null));
+            }
+            var classSeg = null, classLabel = "クラス";
+            if (race) {
+              var candsT = classCandidates(race);
+              var hitC = classSegOf(segC, candsT);
+              var hitL = classSegOf(segL, candsT);
+              if (hitC && hitL && hitC.key === hitL.key) {
+                classSeg = { roi: null, n: ((hitC.seg.n || 0) + (hitL.seg.n || 0)) || null };
+                classLabel = "クラス（" + hitC.key + "）";
+              } else if (hitC || hitL) {
+                var hitOne = hitC || hitL;
+                classSeg = hitOne.seg;
+                classLabel = "クラス（" + hitOne.key + "）";
+              }
+            }
+            segBlock.appendChild(segRowEl(classLabel, race ? (race.race_name || "") : null, classSeg));
+          } else {
+            segBlock.appendChild(el("p", "bt-method", "切り口別の集計は準備中です（全体の回収率は上記のとおり）。"));
+          }
         } else {
-          segBlock.appendChild(el("p", "bt-method", "切り口別の集計は準備中です（全体の回収率は上記のとおり）。"));
+          var seg = segEntryFor(dispRow);
+          if (seg) {
+            segBlock.appendChild(segRowEl("全体", null, seg.overall));
+            appendVenueCourseRows(seg);
+            var classSegS = null, classLabelS = "クラス";
+            if (race) {
+              var hitS = classSegOf(seg, classCandidates(race));
+              if (hitS) { classSegS = hitS.seg; classLabelS = "クラス（" + hitS.key + "）"; }
+            }
+            segBlock.appendChild(segRowEl(classLabelS, race ? (race.race_name || "") : null, classSegS));
+          } else {
+            segBlock.appendChild(el("p", "bt-method", "切り口別の集計は準備中です（全体の回収率は上記のとおり）。"));
+          }
         }
         btInfo.appendChild(segBlock);
 
-        if (row.strategy_page) {
-          var link = el("a", "bt-link", "作戦ページ（バックテスト詳細）↗");
-          link.href = row.strategy_page; link.target = "_blank"; link.rel = "noopener noreferrer";
-          btInfo.appendChild(link);
+        if (isTotal) {
+          var seenPages = {};
+          [[rowC, "中央版"], [rowL, "地方版"]].forEach(function (pr) {
+            var r = pr[0];
+            if (!r || !r.strategy_page || seenPages[r.strategy_page]) return;
+            seenPages[r.strategy_page] = true;
+            var multi = rowC && rowL && rowC.strategy_page && rowL.strategy_page && rowC.strategy_page !== rowL.strategy_page;
+            var link = el("a", "bt-link", multi ? "作戦ページ（" + pr[1] + "）↗" : "作戦ページ（バックテスト詳細）↗");
+            link.href = r.strategy_page; link.target = "_blank"; link.rel = "noopener noreferrer";
+            btInfo.appendChild(link);
+          });
+        } else if (dispRow.strategy_page) {
+          var link2 = el("a", "bt-link", "作戦ページ（バックテスト詳細）↗");
+          link2.href = dispRow.strategy_page; link2.target = "_blank"; link2.rel = "noopener noreferrer";
+          btInfo.appendChild(link2);
         }
         btInfo.appendChild(el("p", "bt-disclaimer", "※ 数値はバックテストの実績値であり、将来の回収率を保証するものではありません。実予想の回収率は2026年11月26日以降の実際の予想の集計です。"));
       }

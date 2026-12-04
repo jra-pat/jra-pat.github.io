@@ -1196,6 +1196,43 @@
         });
         return best;
       }
+      /* 初期選択用：現在のレースで「買い目あり」（status=buy）の行が1つでもあれば、
+         その中からバックテスト回収率が一番高い行を返し、無ければ全体から一番高い行を返す。
+         「買い目ありだけ表示」スイッチの状態には依存しない */
+      function bestRowPreferBuy(rows) {
+        if (!rows || !rows.length) return null;
+        var buyRows = [];
+        rows.forEach(function (r) {
+          var isBuy = false;
+          try { isBuy = hasBuyForRow(r); } catch (e) { isBuy = false; }
+          if (isBuy) buyRows.push(r);
+        });
+        return bestRow(buyRows.length ? buyRows : rows);
+      }
+      /* 版の初期選択用：候補は「その版のいずれかの行が買い目あり」の版。
+         版の回収率は従来どおり、その版の行の中で一番高い回収率（版チップに出る数字）で比べる。
+         買い目ありの版が1つも無ければ、全ての版を候補にして従来どおり比べる */
+      function bestVersionPreferBuy(fam, mregion) {
+        if (!fam) return null;
+        var vers = familyVersions(fam, mregion);
+        if (!vers.length) return null;
+        var buyVers = [];
+        vers.forEach(function (ver) {
+          var hasBuy = false;
+          try { hasBuy = hasBuyForRows(rowsOfVersion(fam, mregion, ver)); } catch (e) { hasBuy = false; }
+          if (hasBuy) buyVers.push(ver);
+        });
+        var pool = buyVers.length ? buyVers : vers;
+        var chosen = null, chosenBest = null;
+        pool.forEach(function (ver) {
+          var b = bestRow(rowsOfVersion(fam, mregion, ver));
+          if (!chosen) { chosen = ver; chosenBest = b; return; }
+          var rv = b ? roiVal(b) : null, bv = chosenBest ? roiVal(chosenBest) : null;
+          if (rv != null && (bv == null || rv > bv)) { chosen = ver; chosenBest = b; return; }
+          if (rv != null && rv === bv && b && chosenBest && (Number(b.n) || 0) > (Number(chosenBest.n) || 0)) { chosen = ver; chosenBest = b; }
+        });
+        return chosen;
+      }
       var FORM_ORDER = ["基本形", "単複のみ", "フル", "大勝負（単複のみ）", "大勝負（フル）", "混戦形"];
       var FORM_SHORT = { "基本形": "基本形", "単複のみ": "単複", "フル": "フル", "大勝負（単複のみ）": "大勝負・単複", "大勝負（フル）": "大勝負・フル", "混戦形": "混戦形" };
       function sortVariantRows(rows) {
@@ -1325,8 +1362,10 @@
         return name;
       }
       /* 現在の選択を確定する（カスケード：作戦→版→形式）。
-         版の初期値は「選択中レースの地域でバックテスト回収率が一番良い版」、
-         形式の初期値はその版の中で一番良い行にする */
+         版・形式の初期値はいずれも、現在のレースで「買い目あり」の候補があれば
+         その中からバックテスト回収率が一番高いものを選び、無ければ全体で一番高いものを選ぶ。
+         ここで初期値を決めるのは版・形式が未選択（null）か候補外のときだけ。
+         利用者が手動で選んだ版・形式は、レースが変わってもここでは変えない */
       function ensureSelection() {
         if (!families.length) return;
         if (!sel.familyId || !familyById(sel.familyId)) {
@@ -1338,8 +1377,7 @@
         var mregion = metaRegion();
         var vers = familyVersions(fam, mregion);
         if (!sel.version || vers.indexOf(sel.version) < 0) {
-          var bestAll = bestRow(familyRowsForRegion(fam, mregion));
-          sel.version = bestAll ? versionKeyOf(bestAll) : (vers.length ? vers[0] : null);
+          sel.version = bestVersionPreferBuy(fam, mregion) || (vers.length ? vers[0] : null);
           sel.slug = null;
         }
         var vrows = rowsOfVersion(fam, mregion, sel.version);
@@ -1348,7 +1386,7 @@
           for (var i = 0; i < vrows.length; i++) if (vrows[i].slug === sel.slug) { cur = vrows[i]; break; }
         }
         if (!cur) {
-          cur = bestRow(vrows);
+          cur = bestRowPreferBuy(vrows);
           sel.slug = cur ? cur.slug : null;
         }
       }
@@ -1991,7 +2029,7 @@
             sel.closed = false;
             sel.familyId = fam.id;
             sel.version = null;
-            sel.slug = null; /* 作戦を変えたら、版はその地域で回収率が一番良い版、形式はその版で一番良い行を初期選択 */
+            sel.slug = null; /* 作戦を変えたら、版・形式は ensureSelection が買い目あり優先で初期選択する */
             ensureSelection();
             renderFamilyList();
             renderBtInfo();
@@ -2167,7 +2205,7 @@
             b.addEventListener("click", function () {
               if (sel.version === ver) return;
               sel.version = ver;
-              sel.slug = null; /* 版を変えたら、形式はその版で一番良い行を初期選択 */
+              sel.slug = null; /* 版を変えたら、形式は ensureSelection が買い目あり優先で初期選択する */
               ensureSelection();
               renderFamilyList();
               renderBtInfo();
@@ -2181,7 +2219,7 @@
           if (rowsAll.length && rowsAll[0].region !== mregion) {
             vGroup.appendChild(el("p", "vp-note", "この地域には版がないため、" + (rowsAll[0].region === "local" ? "地方版" : "中央版") + "の数値を表示しています。"));
           }
-          vGroup.appendChild(el("p", "vp-note", "最初は、この地域でバックテスト回収率が一番良い版が選ばれています。チップの数字はその版の回収率です。"));
+          vGroup.appendChild(el("p", "vp-note", "最初は、このレースで買い目がある版の中から、バックテスト回収率が一番良い版が選ばれています（買い目がある版が無いときは、全体で一番良い版）。チップの数字はその版の回収率です。"));
           box.appendChild(vGroup);
         }
 
@@ -2219,7 +2257,7 @@
             fChips.appendChild(b);
           });
           fGroup.appendChild(fChips);
-          fGroup.appendChild(el("p", "vp-note", "チップの数字はそのタイプのバックテスト回収率です。"));
+          fGroup.appendChild(el("p", "vp-note", "最初は、このレースで買い目があるタイプの中から、バックテスト回収率が一番良いタイプが選ばれています（買い目があるタイプが無いときは、全体で一番良いタイプ）。チップの数字はそのタイプのバックテスト回収率です。"));
           box.appendChild(fGroup);
         }
 

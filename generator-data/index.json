@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 20:06:27 UTC+09:00",
+ "generated_at": "2026-12-04 20:42:08 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -28,7 +28,9 @@
   "from": "2026-11-27",
   "to": "2026-12-11"
  },
- "future_dates_with_cards": [],
+ "future_dates_with_cards": [
+  "2026-12-05"
+ ],
  "live_from": "2026-11-26",
  "hits": [
   {
@@ -5791,11 +5793,11 @@
    "strategy_key": "densen15",
    "region": "nar",
    "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
-   "races": 44,
-   "stake": 44000,
+   "races": 45,
+   "stake": 45000,
    "payout": 27950,
    "hits": 7,
-   "recovery_rate": 63.5
+   "recovery_rate": 62.1
   },
   {
    "strategy_key": "densen15_full",
@@ -5871,11 +5873,11 @@
    "strategy_key": "m27",
    "region": "nar",
    "strategy_name": "m27",
-   "races": 43,
-   "stake": 43000,
+   "races": 45,
+   "stake": 45000,
    "payout": 15500,
    "hits": 13,
-   "recovery_rate": 36.0
+   "recovery_rate": 34.4
   },
   {
    "strategy_key": "m27_gate",
@@ -5911,116 +5913,19 @@
    "strategy_key": "shusei",
    "region": "nar",
    "strategy_name": "shusei",
-   "races": 27,
-   "stake": 423600,
+   "races": 29,
+   "stake": 474400,
    "payout": 152600,
    "hits": 11,
-   "recovery_rate": 36.0
+   "recovery_rate": 32.2
   }
  ],
  "ranking": {
-  "base_date": "2026-12-04",
+  "base_date": "2026-12-05",
   "periods": {
    "today": {
-    "date": "2026-12-04",
-    "stats": [
-     {
-      "strategy_key": "densen12",
-      "races": 6,
-      "stake": 6000,
-      "payout": 19150,
-      "hits": 2,
-      "recovery_rate": 319.2
-     },
-     {
-      "strategy_key": "densen13",
-      "races": 6,
-      "stake": 6000,
-      "payout": 19150,
-      "hits": 2,
-      "recovery_rate": 319.2
-     },
-     {
-      "strategy_key": "densen15",
-      "races": 6,
-      "stake": 6000,
-      "payout": 17100,
-      "hits": 1,
-      "recovery_rate": 285.0
-     },
-     {
-      "strategy_key": "shusei",
-      "races": 9,
-      "stake": 126000,
-      "payout": 13400,
-      "hits": 2,
-      "recovery_rate": 10.6
-     },
-     {
-      "strategy_key": "m27",
-      "races": 9,
-      "stake": 9000,
-      "payout": 550,
-      "hits": 1,
-      "recovery_rate": 6.1
-     },
-     {
-      "strategy_key": "densen10",
-      "races": 1,
-      "stake": 1000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "densen11",
-      "races": 1,
-      "stake": 1000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "densen12_full",
-      "races": 1,
-      "stake": 12000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "densen13_full",
-      "races": 1,
-      "stake": 12000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "densen14",
-      "races": 1,
-      "stake": 12000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "densen15_full",
-      "races": 1,
-      "stake": 12000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "jinsei20",
-      "races": 1,
-      "stake": 1000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     }
-    ]
+    "date": "2026-12-05",
+    "stats": []
    },
    "month": {
     "month": "2026-12",
@@ -6043,11 +5948,11 @@
      },
      {
       "strategy_key": "densen15",
-      "races": 23,
-      "stake": 23000,
+      "races": 24,
+      "stake": 24000,
       "payout": 22100,
       "hits": 5,
-      "recovery_rate": 96.1
+      "recovery_rate": 92.1
      },
      {
       "strategy_key": "densen13_full",
@@ -6067,19 +5972,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 28,
-      "stake": 28000,
+      "races": 30,
+      "stake": 30000,
       "payout": 11550,
       "hits": 10,
-      "recovery_rate": 41.2
-     },
-     {
-      "strategy_key": "shusei",
-      "races": 27,
-      "stake": 423600,
-      "payout": 152600,
-      "hits": 11,
-      "recovery_rate": 36.0
+      "recovery_rate": 38.5
      },
      {
       "strategy_key": "densen10",
@@ -6096,6 +5993,14 @@
       "payout": 5750,
       "hits": 4,
       "recovery_rate": 33.8
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 29,
+      "stake": 474400,
+      "payout": 152600,
+      "hits": 11,
+      "recovery_rate": 32.2
      },
      {
       "strategy_key": "densen14",
@@ -6184,11 +6089,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 91,
-      "stake": 91000,
+      "races": 93,
+      "stake": 93000,
       "payout": 42900,
       "hits": 25,
-      "recovery_rate": 47.1
+      "recovery_rate": 46.1
      },
      {
       "strategy_key": "m27_gate",
@@ -6216,19 +6121,11 @@
      },
      {
       "strategy_key": "densen15",
-      "races": 89,
-      "stake": 89000,
+      "races": 90,
+      "stake": 90000,
       "payout": 36950,
       "hits": 12,
-      "recovery_rate": 41.5
-     },
-     {
-      "strategy_key": "shusei",
-      "races": 27,
-      "stake": 423600,
-      "payout": 152600,
-      "hits": 11,
-      "recovery_rate": 36.0
+      "recovery_rate": 41.1
      },
      {
       "strategy_key": "m27_strong",
@@ -6237,6 +6134,14 @@
       "payout": 2050,
       "hits": 2,
       "recovery_rate": 34.2
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 29,
+      "stake": 474400,
+      "payout": 152600,
+      "hits": 11,
+      "recovery_rate": 32.2
      },
      {
       "strategy_key": "densen13_full",
@@ -6324,11 +6229,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 91,
-      "stake": 91000,
+      "races": 93,
+      "stake": 93000,
       "payout": 42900,
       "hits": 25,
-      "recovery_rate": 47.1
+      "recovery_rate": 46.1
      },
      {
       "strategy_key": "m27_gate",
@@ -6356,19 +6261,11 @@
      },
      {
       "strategy_key": "densen15",
-      "races": 89,
-      "stake": 89000,
+      "races": 90,
+      "stake": 90000,
       "payout": 36950,
       "hits": 12,
-      "recovery_rate": 41.5
-     },
-     {
-      "strategy_key": "shusei",
-      "races": 27,
-      "stake": 423600,
-      "payout": 152600,
-      "hits": 11,
-      "recovery_rate": 36.0
+      "recovery_rate": 41.1
      },
      {
       "strategy_key": "m27_strong",
@@ -6377,6 +6274,14 @@
       "payout": 2050,
       "hits": 2,
       "recovery_rate": 34.2
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 29,
+      "stake": 474400,
+      "payout": 152600,
+      "hits": 11,
+      "recovery_rate": 32.2
      },
      {
       "strategy_key": "densen13_full",
@@ -9910,7 +9815,7 @@
     "no_axis": 2,
     "out_of_scope": 0,
     "unavailable": 3,
-    "with_result": 9,
+    "with_result": 11,
     "settled": 1
    },
    "venues": [
@@ -10186,7 +10091,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 11,
@@ -10212,7 +10118,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "no_axis"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 12,
@@ -10238,6 +10145,990 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "unavailable"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "file": "2026-12-05.json",
+   "counts": {
+    "races": 35,
+    "generated": 35,
+    "not_generated": 0,
+    "buy": 8,
+    "skip": 21,
+    "no_axis": 6,
+    "out_of_scope": 0,
+    "unavailable": 0,
+    "with_result": 0,
+    "settled": 0
+   },
+   "venues": [
+    {
+     "venue": "中山",
+     "region": "jra",
+     "venue_code": "06",
+     "races": [
+      {
+       "race_no": 1,
+       "race_id": "202606050101",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 2,
+       "race_id": "202606050102",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen12_big": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen13_big": "no_axis",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 3,
+       "race_id": "202606050103",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
+       }
+      },
+      {
+       "race_no": 4,
+       "race_id": "202606050104",
+       "strategies": {
+        "densen14": "no_axis",
+        "densen14_big": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen12_big": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen13_big": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "no_axis"
+       }
+      },
+      {
+       "race_no": 5,
+       "race_id": "202606050105",
+       "strategies": {
+        "densen14": "no_axis",
+        "densen14_big": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen12_big": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen13_big": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "no_axis"
+       }
+      },
+      {
+       "race_no": 6,
+       "race_id": "202606050106",
+       "strategies": {
+        "densen14": "no_axis",
+        "densen14_big": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen12_big": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen13_big": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "no_axis"
+       }
+      },
+      {
+       "race_no": 7,
+       "race_id": "202606050107",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 9,
+       "race_id": "202606050109",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 10,
+       "race_id": "202606050110",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 11,
+       "race_id": "202606050111",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 12,
+       "race_id": "202606050112",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      }
+     ]
+    },
+    {
+     "venue": "中京",
+     "region": "jra",
+     "venue_code": "07",
+     "races": [
+      {
+       "race_no": 1,
+       "race_id": "202607040101",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 2,
+       "race_id": "202607040102",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
+       }
+      },
+      {
+       "race_no": 3,
+       "race_id": "202607040103",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
+       }
+      },
+      {
+       "race_no": 4,
+       "race_id": "202607040104",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 5,
+       "race_id": "202607040105",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 6,
+       "race_id": "202607040106",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 7,
+       "race_id": "202607040107",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
+       }
+      },
+      {
+       "race_no": 8,
+       "race_id": "202607040108",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 9,
+       "race_id": "202607040109",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 10,
+       "race_id": "202607040110",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 11,
+       "race_id": "202607040111",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "buy",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
+       }
+      },
+      {
+       "race_no": 12,
+       "race_id": "202607040112",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
+       }
+      }
+     ]
+    },
+    {
+     "venue": "阪神",
+     "region": "jra",
+     "venue_code": "09",
+     "races": [
+      {
+       "race_no": 1,
+       "race_id": "202609050101",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 2,
+       "race_id": "202609050102",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 3,
+       "race_id": "202609050103",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 4,
+       "race_id": "202609050104",
+       "strategies": {
+        "densen14": "no_axis",
+        "densen14_big": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen12_big": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen13_big": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "no_axis"
+       }
+      },
+      {
+       "race_no": 5,
+       "race_id": "202609050105",
+       "strategies": {
+        "densen14": "no_axis",
+        "densen14_big": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen12_big": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen13_big": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "no_axis"
+       }
+      },
+      {
+       "race_no": 6,
+       "race_id": "202609050106",
+       "strategies": {
+        "densen14": "no_axis",
+        "densen14_big": "no_axis",
+        "densen10": "no_axis",
+        "densen10_full": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "no_axis",
+        "densen12_full": "no_axis",
+        "densen12_big": "no_axis",
+        "densen13": "no_axis",
+        "densen13_full": "no_axis",
+        "densen13_big": "no_axis",
+        "densen15": "no_axis",
+        "densen15_full": "no_axis",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "no_axis"
+       }
+      },
+      {
+       "race_no": 7,
+       "race_id": "202609050107",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 8,
+       "race_id": "202609050108",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "out_of_scope",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 9,
+       "race_id": "202609050109",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 10,
+       "race_id": "202609050110",
+       "strategies": {
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "skip",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "skip"
+       }
+      },
+      {
+       "race_no": 11,
+       "race_id": "202609050111",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "skip",
+        "jinsei20": "no_axis",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
+       }
+      },
+      {
+       "race_no": 12,
+       "race_id": "202609050112",
+       "strategies": {
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen10_full": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
+        "hananoyama12": "no_axis",
+        "jinsei20": "out_of_scope",
+        "m27": "unavailable",
+        "m27_gate": "unavailable",
+        "m27_strong": "unavailable",
+        "shusei": "unavailable",
+        "densen14_full": "buy"
        }
       }
      ]

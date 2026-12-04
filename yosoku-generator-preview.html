@@ -688,6 +688,7 @@
       .paper-table .past-line { display: block; white-space: nowrap; overflow: hidden; line-height: 1.4; }
       .paper-table .past-line.past-fin { font-weight: 900; font-size: 12px; color: var(--ink); }
       .paper-table .past-line.past-sub { color: var(--ink-2); }
+      .paper-note + .paper-note { margin-top: 4px; }
       .paper-note + .paper-table-wrap { margin-top: 10px; }
       .paper-empty { border: 2px dashed var(--line-strong); border-radius: 16px; padding: 34px 18px; text-align: center; color: var(--ink-3); font-size: 14.5px; background: var(--panel); line-height: 1.8; }
       .paper-empty .pe-title { font-size: 20px; font-weight: 900; color: var(--ink); margin-bottom: 6px; }
@@ -978,7 +979,7 @@
       </section>
 
       <div class="data-status" id="data-status" aria-live="polite"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3.5V8h-4.5"/></svg></span><span>最新の出馬表を読み込んでいます…</span></div>
-      <p class="src-note">最新の出馬表をもとに予想を作っています（出馬表がそろったレースから順に表示します）</p>
+      <p class="src-note">予想は公開時点の出馬表をもとに作られています。その後の騎手変更・出走取消は予想に反映されません（出馬表がそろったレースから順に表示します）</p>
       <p class="counter-line" id="counter-line" hidden aria-live="polite"></p>
     </div>
 
@@ -1404,17 +1405,45 @@
         }
         return out;
       }
-      /* 予想カード用の「予想日時」行。レコードの predicted_at を優先し、
-         無ければ日別データの generated_at で代用する。どちらも無ければ表示しない（null） */
-      function predictedAtEl(record, day) {
+      /* 予想の作成・公開時点のラベル（○月○日 ○時○分）。レコードの predicted_at を優先し、
+         無ければ日別データの generated_at で代用する。データ全体の最終更新時刻は使わない */
+      function predictedLabel(record, day) {
         var raw = (record && record.predicted_at) || (day && day.generated_at) || null;
         if (!raw) return null;
-        var label = fmtPredictedAt(raw);
+        return fmtPredictedAt(raw);
+      }
+      /* 予想カード用の「予想日時」行。どちらも無ければ表示しない（null） */
+      function predictedAtEl(record, day) {
+        var label = predictedLabel(record, day);
         if (!label) return null;
         var p = el("p", "predicted-at");
         p.appendChild(iconEl("clock"));
         p.appendChild(document.createTextNode("予想日時：" + label));
         return p;
+      }
+      /* 予想カード末尾の注記文。予想は公開時点の出馬表がもとで、その後の騎手変更・
+         出走取消は反映されないことを明記する。時刻は予想の作成・公開時点を使う */
+      function predictionBasisNote(record, day) {
+        var label = predictedLabel(record, day);
+        return "予想は" + (label ? "公開時点（" + label + "）" : "公開時点") + "の出馬表をもとに作られています。その後の騎手変更・出走取消は予想に反映されません";
+      }
+      /* 馬柱用の注記文。出馬表は予想時点のもので、その後の変更は反映されないことを明記する。
+         時刻はそのレースの各予想の predicted_at のうち最も新しいものを使い、
+         無ければ日別データの generated_at で代用する */
+      function paperBasisNote(race, day) {
+        var bestRaw = null, bestTime = null;
+        if (race && race.strategies) {
+          Object.keys(race.strategies).forEach(function (k) {
+            var d = race.strategies[k];
+            var raw = d && d.predicted_at;
+            if (!raw) return;
+            var t = new Date(raw).getTime();
+            if (isNaN(t)) { if (!bestRaw) bestRaw = raw; return; }
+            if (bestTime == null || t > bestTime) { bestTime = t; bestRaw = raw; }
+          });
+        }
+        var label = bestRaw ? fmtPredictedAt(bestRaw) : predictedLabel(null, day);
+        return "出馬表は" + (label ? "予想時点（" + label + "）" : "予想時点") + "のものです。その後の騎手変更・出走取消は反映されません";
       }
       function fmtShortDate(iso) {
         var p = String(iso).split("-");
@@ -3553,6 +3582,8 @@
         if (!cols.length) {
           body.appendChild(el("p", "paper-note", "このレースには、印の付いた予想システムがありません。出走馬全頭の馬柱を表示しています。"));
         }
+        /* 馬柱の出馬表も予想時点のものであることを、表の直前に明記する */
+        body.appendChild(el("p", "paper-note paper-basis-note", paperBasisNote(race, day)));
         /* 列の並び：馬番・馬名・騎手（左に固定）→ 各システムの印 → 過去5走（一番右）。
            騎手の見出しは馬名列の直後、過去走の見出しは印の列の後ろに置く。
            どちらも見出しはヘッダー行ぶんを縦にまたぐ */
@@ -4000,9 +4031,7 @@
           }
           var resSh = resultBox(race, sd); if (resSh) body.appendChild(resSh);
           var rbSh = reasonBox(sd); if (rbSh) body.appendChild(rbSh);
-          if (day && day.generated_at) {
-            body.appendChild(el("p", "foot-note", "この日の予想は" + fmtUpdated(day.generated_at) + "更新の出馬表をもとに作られています"));
-          }
+          body.appendChild(el("p", "foot-note", predictionBasisNote(sd, day)));
           finish(card, body);
           return;
         }
@@ -4102,9 +4131,7 @@
         body.appendChild(betBox(d));
         var resB = resultBox(race, d); if (resB) body.appendChild(resB);
         var rb2 = reasonBox(d); if (rb2) body.appendChild(rb2);
-        if (day && day.generated_at) {
-          body.appendChild(el("p", "foot-note", "この日の予想は" + fmtUpdated(day.generated_at) + "更新の出馬表をもとに作られています"));
-        }
+        body.appendChild(el("p", "foot-note", predictionBasisNote(d, day)));
         finish(card, body);
       }
       /* ============ カウンター（GoatCounter／ブログと同じサイトで計測） ============ */

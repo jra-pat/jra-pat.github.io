@@ -747,32 +747,64 @@
         border-radius: 999px; padding: 9px 20px; cursor: pointer; font-weight: 900; font-size: 14.5px;
       }
       .ranking-tab.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-      .ranking-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-      .ranking-table th {
-        font-size: 12px; font-weight: 900; letter-spacing: .05em; color: var(--ink-3);
-        text-align: right; padding: 8px 10px; border-bottom: 2px solid var(--line-strong); white-space: nowrap;
+      /* 一覧表：スマホでもカード化せず、列のそろった表のまま表示する。
+         列幅を固定配分し、数値は右寄せ・等幅数字でそろえて一目で比べられるようにする */
+      .ranking-meta { margin: 0 0 8px; font-size: 12.5px; font-weight: 800; color: var(--ink-3); letter-spacing: .03em; }
+      .ranking-meta strong { color: var(--accent-deep); font-size: 13.5px; }
+      .ranking-table-wrap {
+        border: 1.5px solid var(--line-strong); border-radius: 14px;
+        overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch;
+        background: var(--panel);
       }
+      .ranking-table { width: 100%; border-collapse: collapse; font-size: 14.5px; table-layout: fixed; }
+      .ranking-table col.c-rank { width: 7%; }
+      .ranking-table col.c-name { width: 25%; }
+      .ranking-table col.c-num { width: 11%; }
+      .ranking-table col.c-amt { width: 16%; }
+      .ranking-table col.c-roi { width: 14%; }
+      .ranking-table th {
+        font-size: 11.5px; font-weight: 900; letter-spacing: .04em; color: var(--ink-2);
+        background: var(--bg-soft);
+        text-align: right; padding: 9px 10px; border-bottom: 2.5px solid var(--accent);
+        line-height: 1.4; vertical-align: bottom;
+      }
+      .ranking-table th + th, .ranking-table td + td { border-left: 1px solid var(--line); }
       .ranking-table th.rk-name, .ranking-table td.rk-name { text-align: left; }
       .ranking-table th.rk-rank, .ranking-table td.rk-rank { text-align: center; }
       .ranking-table td { padding: 10px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; vertical-align: middle; }
+      .ranking-table tbody tr:nth-child(even) { background: var(--bg-soft); }
       .ranking-table tbody tr:last-child td { border-bottom: 0; }
-      .ranking-table td.rk-rank { font-weight: 900; font-size: 16px; color: var(--ink-2); width: 52px; }
-      .ranking-table tr.top-rank td.rk-rank { color: var(--accent-deep); font-size: 19px; }
-      .ranking-table td.rk-name { font-weight: 900; font-size: 15px; }
+      .ranking-table td.rk-rank { font-weight: 900; font-size: 16px; color: var(--ink-2); white-space: nowrap; }
+      .ranking-table tr.top-rank { background: var(--rate-high-tint); }
+      .ranking-table tr.top-rank td.rk-rank { color: var(--accent-deep); font-size: 20px; }
+      .ranking-table tr.rank-2 td.rk-rank, .ranking-table tr.rank-3 td.rk-rank { color: var(--accent-deep); font-size: 18px; }
+      .ranking-table td.rk-name { font-weight: 900; font-size: 14.5px; line-height: 1.4; overflow-wrap: break-word; }
+      .ranking-table td.rk-num { font-weight: 700; white-space: nowrap; }
       .ranking-table td.rk-amt { font-weight: 700; white-space: nowrap; }
       .ranking-table td.rk-roi { white-space: nowrap; }
+      .ranking-table .rate-pill { padding: 3px 10px; font-size: 13.5px; }
       .ranking-empty { margin: 6px 0 2px; padding: 18px 14px; border: 2px dashed var(--line-strong); border-radius: 12px; text-align: center; color: var(--ink-3); font-size: 14px; font-weight: 700; line-height: 1.7; }
-      @media (max-width: 560px) {
-        .ranking-section { margin-top: 44px; padding: 22px 14px 18px; }
-        .ranking-table, .ranking-table tbody, .ranking-table tr, .ranking-table td { display: block; width: 100%; }
-        .ranking-table thead { display: none; }
-        .ranking-table tbody tr { border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; margin-bottom: 10px; }
-        .ranking-table tbody tr:last-child { margin-bottom: 0; }
-        .ranking-table td { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 0; text-align: right; }
-        .ranking-table td::before { content: attr(data-label); font-size: 12px; font-weight: 800; color: var(--ink-3); letter-spacing: .04em; }
-        .ranking-table td.rk-rank { width: 100%; justify-content: flex-start; gap: 8px; }
-        .ranking-table td.rk-rank::before { content: "順位"; }
-        .ranking-table td.rk-name { font-size: 16px; }
+      .ranking-scroll-hint { display: none; }
+      @media (max-width: 640px) {
+        .ranking-section { margin-top: 44px; padding: 22px 12px 18px; }
+        .ranking-title { font-size: 25px; }
+        .ranking-desc { font-size: 13px; }
+        .ranking-tabs { gap: 6px; margin: 14px 0 12px; }
+        .ranking-tab { padding: 8px 16px; font-size: 13.5px; }
+        .ranking-meta { font-size: 11.5px; margin-bottom: 6px; }
+        .ranking-scroll-hint { display: inline; }
+        /* カード化はしない。表の形と列のそろえを保ち、読みやすい列幅を確保したうえで
+           収まらない分だけ表の枠内を横スクロールできるようにする（ページ自体は横に動かない） */
+        .ranking-table { font-size: 12.5px; min-width: 520px; }
+        .ranking-table th { font-size: 11px; letter-spacing: 0; padding: 8px 7px; line-height: 1.35; white-space: nowrap; }
+        .ranking-table th.rk-name { white-space: normal; }
+        .ranking-table td { padding: 9px 7px; }
+        .ranking-table td.rk-rank { font-size: 14px; }
+        .ranking-table tr.top-rank td.rk-rank { font-size: 17px; }
+        .ranking-table tr.rank-2 td.rk-rank, .ranking-table tr.rank-3 td.rk-rank { font-size: 16px; }
+        .ranking-table td.rk-name { font-size: 13px; line-height: 1.4; }
+        .ranking-table td.rk-amt { font-size: 12px; }
+        .ranking-table .rate-pill { padding: 2px 8px; font-size: 12px; }
       }
 
       @media (max-width: 560px) {
@@ -911,10 +943,10 @@
           <p class="ranking-desc">予想システムごとの戦績を、回収率の高い順に並べています。</p>
         </div>
         <div class="ranking-tabs" role="group" aria-label="ランキングの期間">
-          <button type="button" class="ranking-tab active" data-period="today" aria-pressed="true">本日</button>
+          <button type="button" class="ranking-tab" data-period="today" aria-pressed="false">本日</button>
           <button type="button" class="ranking-tab" data-period="month" aria-pressed="false">今月</button>
           <button type="button" class="ranking-tab" data-period="year" aria-pressed="false">今年</button>
-          <button type="button" class="ranking-tab" data-period="total" aria-pressed="false">通算</button>
+          <button type="button" class="ranking-tab active" data-period="total" aria-pressed="true">通算</button>
         </div>
         <div id="ranking-body" aria-live="polite">
           <p class="ranking-empty">ランキングを読み込んでいます…</p>
@@ -2518,10 +2550,12 @@
         if (sub) line.appendChild(el("span", "horse-sub", sub));
         return line;
       }
+      /* オッズは予想を作った時点のものだと分かるよう、必ず「予想時点のオッズ」と明記して出す。
+         確定後の画面でも同じ表記のままにする（消さない）。人気（番人気）はオッズではないのでそのまま出す */
       function axisSub(axis) {
         var parts = [];
         if (axis.pop != null) parts.push(axis.pop + "番人気");
-        if (axis.odds != null) parts.push("単勝" + axis.odds + "倍");
+        if (axis.odds != null) parts.push("単勝" + axis.odds + "倍（予想時点のオッズ）");
         return parts.join("・");
       }
       function oppChips(list) {
@@ -3076,7 +3110,7 @@
           var main = el("div", "mark-main");
           var sub = [];
           if (m.pop != null) sub.push(m.pop + "番人気");
-          if (m.odds != null) sub.push("単勝" + m.odds + "倍");
+          if (m.odds != null) sub.push("単勝" + m.odds + "倍（予想時点のオッズ）");
           if (m.score != null) sub.push("スコア" + m.score);
           main.appendChild(horseLine(m.num, m.name || "", sub.join("・"), m.frame));
           var cmt = m.comment || m.short || m.note;
@@ -4157,6 +4191,63 @@
         hitsSorted = hits;
         return hits;
       }
+      /* 的中一覧の作戦名（公開表示名）。データ側の strategy_name が内部キー
+         （shusei / m27 / m27_gate / hananoyama12 など）のまま届く行があるため、
+         strategy_key から表示名を引き直す。strategy_name が最初から表示名の行
+         （電脳宙船など）は従来どおりその名前を使う */
+      function hitStrategyName(h) {
+        var rawName = h.strategy_name || "";
+        var key = h.strategy_key || h.key || (/^[a-zA-Z0-9_\-]+$/.test(rawName) ? rawName : null);
+        if (key === "shusei") return "集大成予想1.0";
+        var region = h.region === "nar" ? "local" : "central";
+        var other = region === "local" ? "central" : "local";
+        var nameIsKey = !rawName || rawName === key || /^[a-zA-Z0-9_\-]+$/.test(rawName);
+        if (key && nameIsKey) {
+          var row = rowForDayKey(key, region) || rowForDayKey(key, other);
+          if (row) return displayNameForRow(row);
+          var labels = paperColumnLabels(key);
+          if (labels && labels.full && labels.full !== key) return labels.full;
+          var KNOWN = {
+            m27: ["Mの法則27版1.0（全体）", "Mの法則27版1.0・地方版（全体）"],
+            m27_gate: ["Mの法則27版1.0（ゲート超えのみ）", "Mの法則27版1.0・地方版（ゲート超えのみ）"],
+            m27_strong: ["Mの法則27版1.0（強判定のみ）", "Mの法則27版1.0・地方版（強判定のみ）"],
+            hananoyama12: ["花の山1.2", "花の山1.2・地方版"],
+            jinsei20: ["人生苦楽2.0", "人生苦楽2.0・地方版"]
+          };
+          if (KNOWN[key]) return KNOWN[key][region === "local" ? 1 : 0];
+          return rawName || String(key);
+        }
+        return cleanExternalStrategyName(rawName);
+      }
+      /* 的中した単勝の実際のオッズ：的中した単勝の払戻÷掛金で出す
+         （例：掛金500円・払戻57,550円なら 115.1倍＝100円あたり11,510円）。
+         単勝の的中買い目や金額が無い場合は null（計算できない） */
+      function actualTanOdds(h) {
+        var bets = h.hit_bets || [];
+        for (var i = 0; i < bets.length; i++) {
+          var b = bets[i];
+          if ((b.bet_type === "単勝" || b.label === "単勝") && Number(b.stake) > 0 && Number(b.payout) > 0) {
+            return Number(b.payout) / Number(b.stake);
+          }
+        }
+        return null;
+      }
+      function fmtOddsValue(x) { return (Math.round(Number(x) * 10) / 10).toFixed(1); }
+      /* 的中情報の見出し文を、確定後の正しい数字に直して表示する。
+         データ側の見出しに出ている「単勝○倍」は予想時点のオッズなので、払戻から計算した
+         実際のオッズに置き換える。計算できない場合は、その見出し文自体を出さない。
+         人気は予想時点の人気だと分かるよう「予想時点」を付ける */
+      function hitHeadlineText(h) {
+        var text = h.headline || "";
+        if (!text) return "";
+        if (/単勝[0-9][0-9,\.]*倍/.test(text)) {
+          var actual = actualTanOdds(h);
+          if (actual == null) return "";
+          text = text.replace(/単勝[0-9][0-9,\.]*倍/, "単勝" + fmtOddsValue(actual) + "倍");
+        }
+        text = text.replace(/([0-9]+番人気)/g, "予想時点$1");
+        return text;
+      }
       function hitRowEl(h) {
         var hl = Number(h.highlight) || 0;
         var btn = document.createElement("button");
@@ -4164,7 +4255,7 @@
         btn.className = "hit-row" + (hl >= 2 ? " hl2" : hl === 1 ? " hl1" : "");
         var top = el("div", "hit-top");
         top.appendChild(el("span", null, fmtShortDate(h.date) + " " + h.venue + h.race_no + "R" + (h.race_name ? " " + h.race_name : "")));
-        top.appendChild(el("span", "hit-strategy", cleanExternalStrategyName(h.strategy_name || "")));
+        top.appendChild(el("span", "hit-strategy", hitStrategyName(h)));
         if (hl >= 2) {
           var big = el("span", "hit-badge-big");
           big.appendChild(iconEl("trophy"));
@@ -4185,7 +4276,7 @@
         btn.appendChild(top);
         var main = el("div", "hit-main");
         if (h.axis) {
-          main.appendChild(el("span", "hit-axis", "軸 " + h.axis.num + "番 " + (h.axis.name || "") + (h.axis.pop != null ? "（" + h.axis.pop + "番人気）" : "")));
+          main.appendChild(el("span", "hit-axis", "軸 " + h.axis.num + "番 " + (h.axis.name || "") + (h.axis.pop != null ? "（予想時点・" + h.axis.pop + "番人気）" : "")));
         }
         if (h.hit_bets && h.hit_bets.length) {
           var betsText = h.hit_bets.map(function (b) {
@@ -4198,7 +4289,8 @@
         pay.appendChild(document.createTextNode(fmtYen(h.payout || 0)));
         main.appendChild(pay);
         btn.appendChild(main);
-        if (h.headline && hl >= 1) btn.appendChild(el("div", "hit-headline", h.headline));
+        var headlineText = hitHeadlineText(h);
+        if (headlineText && hl >= 1) btn.appendChild(el("div", "hit-headline", headlineText));
         btn.addEventListener("click", function () { applyHit(h); });
         return btn;
       }
@@ -4243,12 +4335,12 @@
         { key: "year", label: "今年", aliases: ["year", "this_year", "yearly"] },
         { key: "total", label: "通算", aliases: ["total", "all", "overall"] }
       ];
-      var rankingPeriod = "today";
+      var rankingPeriod = "total";
       var rankingBodyEl = document.getElementById("ranking-body");
 
       function rankingPeriodDef(key) {
         for (var i = 0; i < RANKING_PERIODS.length; i++) if (RANKING_PERIODS[i].key === key) return RANKING_PERIODS[i];
-        return RANKING_PERIODS[0];
+        return RANKING_PERIODS[RANKING_PERIODS.length - 1];
       }
       /* ranking の stats 配列を取り出す。periods の置き方や stats の形の揺れに備える */
       function rankingStatsFor(periodKey) {
@@ -4356,35 +4448,49 @@
           if (b.roi !== a.roi) return b.roi - a.roi;
           return a.i - b.i;
         });
+        var meta = el("p", "ranking-meta");
+        meta.appendChild(document.createTextNode("期間："));
+        meta.appendChild(el("strong", null, def.label));
+        meta.appendChild(document.createTextNode("　全" + rows.length + "システム ・ 回収率の高い順"));
+        meta.appendChild(el("span", "ranking-scroll-hint", " ・ 表は横スクロールで全列が見られます"));
+        rankingBodyEl.appendChild(meta);
+        var wrap = el("div", "ranking-table-wrap");
         var table = el("table", "ranking-table");
+        table.setAttribute("aria-label", def.label + "の回収率ランキング");
+        var colgroup = el("colgroup");
+        ["c-rank", "c-name", "c-num", "c-num", "c-amt", "c-amt", "c-roi"].forEach(function (cc) {
+          colgroup.appendChild(el("col", cc));
+        });
+        table.appendChild(colgroup);
         var thead = el("thead");
         var trh = el("tr");
-        [["rk-rank", "順位"], ["rk-name", "予想システム"], ["", "購入レース数"], ["", "的中件数"], ["", "購入金額"], ["", "払戻金額"], ["rk-roi", "回収率"]].forEach(function (c) {
-          trh.appendChild(el("th", c[0] || null, c[1]));
+        [["rk-rank", "順位"], ["rk-name", "予想システム"], ["rk-num", "購入レース数"], ["rk-num", "的中件数"], ["rk-amt", "購入金額"], ["rk-amt", "払戻金額"], ["rk-roi", "回収率"]].forEach(function (c) {
+          var th = el("th", c[0] || null, c[1]);
+          th.setAttribute("scope", "col");
+          trh.appendChild(th);
         });
         thead.appendChild(trh);
         table.appendChild(thead);
         var tbody = el("tbody");
         rows.forEach(function (r, idx) {
-          var tr = el("tr", idx === 0 ? "top-rank" : null);
-          function cell(cls, label, text) {
-            var td = el("td", cls || null, text);
-            td.setAttribute("data-label", label);
-            return td;
+          var tr = el("tr", idx === 0 ? "top-rank" : (idx === 1 ? "rank-2" : (idx === 2 ? "rank-3" : null)));
+          function cell(cls, text) {
+            return el("td", cls || null, text);
           }
-          tr.appendChild(cell("rk-rank", "順位", (idx + 1) + "位"));
-          tr.appendChild(cell("rk-name", "予想システム", rankingNameFor(r.s)));
-          tr.appendChild(cell(null, "購入レース数", r.races != null ? r.races.toLocaleString("ja-JP") : "—"));
-          tr.appendChild(cell(null, "的中件数", r.hits != null ? r.hits.toLocaleString("ja-JP") : "—"));
-          tr.appendChild(cell("rk-amt", "購入金額", r.stake != null ? fmtYen(r.stake) : "—"));
-          tr.appendChild(cell("rk-amt", "払戻金額", r.payout != null ? fmtYen(r.payout) : "—"));
-          var tdRoi = cell("rk-roi", "回収率", null);
+          tr.appendChild(cell("rk-rank", (idx + 1) + "位"));
+          tr.appendChild(cell("rk-name", rankingNameFor(r.s)));
+          tr.appendChild(cell("rk-num", r.races != null ? r.races.toLocaleString("ja-JP") : "—"));
+          tr.appendChild(cell("rk-num", r.hits != null ? r.hits.toLocaleString("ja-JP") : "—"));
+          tr.appendChild(cell("rk-amt", r.stake != null ? fmtYen(r.stake) : "—"));
+          tr.appendChild(cell("rk-amt", r.payout != null ? fmtYen(r.payout) : "—"));
+          var tdRoi = cell("rk-roi", null);
           tdRoi.appendChild(el("span", "rate-pill rate-" + rateBandOf(r.roi), fmtRoi(r.roi)));
           tr.appendChild(tdRoi);
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
-        rankingBodyEl.appendChild(table);
+        wrap.appendChild(table);
+        rankingBodyEl.appendChild(wrap);
       }
       (function () {
         var tabs = document.querySelectorAll(".ranking-tab");
@@ -4413,12 +4519,32 @@
         for (var k = 0; k < selRace.options.length; k++) if (selRace.options[k].value === String(h.race_no)) raceOk = true;
         if (raceOk) selRace.value = String(h.race_no);
         var region = h.region === "nar" ? "local" : "central";
-        var row = rowForDayKey(h.strategy_key, region);
-        if (row) {
+        var otherRegion = region === "local" ? "central" : "local";
+        var key = h.strategy_key || null;
+        if (key === "shusei") {
+          /* 集大成予想は日別キーから行を引く変換（dayKeyForRow）の対象外で、従来は行が引けず
+             選択が変わらなかった。馬柱表示の列選択と同じく、ファミリーを直接選んで開く */
           sel.closed = false;
-          sel.familyId = row.family_id;
-          sel.version = versionKeyOf(row);
-          sel.slug = row.slug;
+          sel.familyId = "shusei";
+          sel.version = null;
+          sel.slug = null;
+          ensureSelection();
+        } else if (key) {
+          var row = rowForDayKey(key, region) || rowForDayKey(key, otherRegion);
+          /* slug 一致は版を取り違える恐れがあるため、Mの法則27版では使わない */
+          if (!row && key.indexOf("m27") !== 0) row = rowBySlugRegion(key, region) || rowBySlugRegion(key, otherRegion);
+          if (row) {
+            sel.closed = false;
+            sel.familyId = isShuseiRow(row) ? "shusei" : row.family_id;
+            sel.version = versionKeyOf(row);
+            sel.slug = row.slug;
+          } else if (key.indexOf("m27") === 0) {
+            /* Mの法則27版は版（第2段階の選択）までキーで決まるので、行が引けない場合もキーから直接選ぶ */
+            sel.closed = false;
+            sel.familyId = "m27";
+            sel.version = key === "m27_gate" ? "ゲート超えのみ" : (key === "m27_strong" ? "強判定のみ" : "全体");
+            sel.slug = region === "local" ? "m27-nar" : "m27";
+          }
         }
         paperSelectedKey = h.strategy_key || null;
         if (viewMode === "paper") setViewMode("normal");
@@ -4446,7 +4572,7 @@
           ensureSelection();
           renderFamilyList();
           renderBtInfo();
-          if (indexData) { renderRanking(); autoRender(); }
+          if (indexData) { renderHits(); renderRanking(); autoRender(); }
         }).catch(function () { /* 読めなければ内蔵の最低限の行で続ける */ });
         fetchJSON(DATA_BASE + "segments.json").then(function (json) {
           if (!json || !json.strategies) return;

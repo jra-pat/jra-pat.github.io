@@ -534,6 +534,8 @@
       .regimag-card .regimag-text b { color: var(--ink); }
       .regimag-card .regimag-stats { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; }
       .regimag-card .regimag-stats b { color: var(--accent); }
+      .regimag-card .regimag-stats[hidden] { display: none; }
+      .regimag-card .regimag-breakdown { margin-top: 0; font-size: 12px; color: var(--ink-3); }
       .regimag-card .regimag-arrow { flex: none; font-weight: 900; color: var(--accent); }
       .regimag-card:hover { border-color: var(--line-strong); background: var(--bg-soft); }
       .src-note { margin-top: 24px; color: var(--ink-3); font-size: 11.5px; text-align: center; line-height: 1.7; }
@@ -647,6 +649,11 @@
       /* 紙の競馬新聞のような表：行＝馬、列＝予想システム1つにつき1列。
          システム列は印1文字分まで細くし、スマホでも表の形のまま多くの列が並ぶようにする */
       .paper-table { border-collapse: separate; border-spacing: 0; width: max-content; min-width: 100%; background: var(--panel); font-size: 12px; }
+      /* 列幅の定義は colgroup のここ1か所だけに置く（見出し・回収率・買い目・馬・選択の全行で同じ列にそろえるため） */
+      .paper-table col.col-horse { width: 188px; }
+      .paper-table col.col-jockey { width: 78px; }
+      .paper-table col.col-sys { width: 24px; }
+      .paper-table col.col-past { width: 68px; }
       .paper-table th, .paper-table td { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
       .paper-table tr > *:last-child { border-right: 0; }
       .paper-table tbody tr:last-child > * { border-bottom: 0; }
@@ -655,6 +662,8 @@
       .paper-table thead th.sys-col .vert { writing-mode: vertical-rl; text-orientation: mixed; font-size: 11px; letter-spacing: 0; line-height: 1.2; max-height: 118px; white-space: nowrap; display: inline-block; overflow: hidden; }
       .paper-table thead th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
       .paper-table thead tr.buy-row th { background: var(--bg-soft); padding: 2px 0 4px; height: 24px; }
+      .paper-table thead tr.buy-row th.sys-buy { width: 24px; min-width: 24px; max-width: 24px; }
+      .paper-table tfoot tr.select-row th.sys-check { width: 24px; min-width: 24px; max-width: 24px; }
       .paper-table thead tr.buy-row th.buy-head { background: var(--paper-buy-head-bg); box-shadow: inset 1px 0 0 var(--paper-buy-line), inset -1px 0 0 var(--paper-buy-line); }
       .paper-buy-dot { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: var(--buy-bg); color: var(--buy-ink); font-size: 10.5px; font-weight: 900; line-height: 1; }
       .paper-table th.horse-col, .paper-table td.horse-col {
@@ -698,6 +707,12 @@
       @media (max-width: 640px) {
         .paper-body { padding: 12px 10px 14px; }
         .paper-table thead tr.roi-row th.roi-cell { width: 22px; min-width: 22px; max-width: 22px; }
+        .paper-table col.col-horse { width: 168px; }
+        .paper-table col.col-jockey { width: 66px; }
+        .paper-table col.col-sys { width: 22px; }
+        .paper-table col.col-past { width: 60px; }
+        .paper-table thead tr.buy-row th.sys-buy { width: 22px; min-width: 22px; max-width: 22px; }
+        .paper-table tfoot tr.select-row th.sys-check { width: 22px; min-width: 22px; max-width: 22px; }
         .paper-check { width: 17px; height: 17px; }
         .paper-table th.horse-col, .paper-table td.horse-col { width: 168px; min-width: 168px; max-width: none; padding: 3px 5px; }
         .paper-table .p-horse-name { font-size: 11.5px; }
@@ -947,7 +962,7 @@
       <!-- レジまぐ案内 -->
       <a class="regimag-card" href="https://regimag.jp/s/book_contents_preview/?book=44469" target="_blank" rel="noopener">
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-        <span class="regimag-text">毎日の買い目はレジまぐ<b>『電脳もぐら作戦室』</b>でも公開しています<span class="regimag-stats">通算成績（2026年11月25日〜12月3日）：購入27件・的中10件・回収率<b>324%</b></span></span>
+        <span class="regimag-text">厳選レースの予想はレジまぐ<b>『電脳もぐら作戦室』</b>で公開しています<span class="regimag-stats" id="regimag-stats-total">通算成績（2026年11月25日〜12月3日）：購入27件・的中10件・回収率<b>324%</b></span><span class="regimag-stats regimag-breakdown" id="regimag-stats-jra" hidden></span><span class="regimag-stats regimag-breakdown" id="regimag-stats-nar" hidden></span></span>
         <span class="regimag-arrow" aria-hidden="true">→</span>
       </a>
 
@@ -3623,6 +3638,11 @@
         table.setAttribute("aria-label", "馬柱：出走馬全頭の馬番・馬名・騎手と、印のある予想システムの印、過去5走の一覧（買い目ありは列の背景色が変わります）");
         var thead = document.createElement("thead");
         if (!cols.length) {
+          var colgroup0 = document.createElement("colgroup");
+          colgroup0.appendChild(el("col", "col-horse"));
+          if (entryInfo.showJockey) colgroup0.appendChild(el("col", "col-jockey"));
+          for (var cg0 = 0; cg0 < entryInfo.pastCount; cg0++) colgroup0.appendChild(el("col", "col-past"));
+          table.appendChild(colgroup0);
           var trH0 = document.createElement("tr");
           trH0.appendChild(el("th", "horse-col", "馬番・馬名"));
           jockeyHeadCell(trH0, 1);
@@ -3650,8 +3670,20 @@
           wrap.scrollLeft = paperScrollLeft;
           return;
         }
+        /* 列の定義は colgroup の1か所だけに置く（馬番・馬名／騎手／システム列×N／過去走）。
+           見出し行・回収率の行・買い目の行・馬の行・選択行はすべてこの並びどおりにセルを置き、
+           同じシステムの列が全ての行でそろうようにする */
+        var colgroup = document.createElement("colgroup");
+        colgroup.appendChild(el("col", "col-horse"));
+        if (entryInfo.showJockey) colgroup.appendChild(el("col", "col-jockey"));
+        cols.forEach(function () { colgroup.appendChild(el("col", "col-sys")); });
+        for (var cgi = 0; cgi < entryInfo.pastCount; cgi++) colgroup.appendChild(el("col", "col-past"));
+        table.appendChild(colgroup);
         var tr1 = document.createElement("tr");
         tr1.appendChild(el("th", "horse-col", "馬番・馬名"));
+        /* 騎手と過去走の見出しは、見出し4行分（作戦名・バックテスト回収率・本番予想回収率・買い目）を
+           縦にまたいで、馬の行・選択行と同じ列位置に置く（欠けると後ろの列が全部ずれる） */
+        jockeyHeadCell(tr1, 4);
         cols.forEach(function (col) {
           var isSel = paperSelectedKey === col.key;
           var th = el("th", "sys-col" + (col.hasBuy ? " buy-head" : "") + (isSel ? " selected" : ""));
@@ -3659,6 +3691,7 @@
           th.appendChild(el("span", "vert", col.short));
           tr1.appendChild(th);
         });
+        pastHeadCells(tr1, 4);
         thead.appendChild(tr1);
         /* 作戦名の行の直下に、バックテスト回収率の行 */
         var trRoi = document.createElement("tr");
@@ -3691,7 +3724,7 @@
         tr2.appendChild(el("th", "horse-col", "買い目"));
         cols.forEach(function (col) {
           var isSel2 = paperSelectedKey === col.key;
-          var th2 = el("th", (col.hasBuy ? "buy-head" : "") + (isSel2 ? " selected" : ""));
+          var th2 = el("th", "sys-buy" + (col.hasBuy ? " buy-head" : "") + (isSel2 ? " selected" : ""));
           if (col.hasBuy) {
             var dot = el("span", "paper-buy-dot", "買");
             dot.title = "買い目あり";
@@ -4170,6 +4203,41 @@
           if (isNaN(n)) throw new Error("bad count");
           return n;
         });
+      }
+      /* レジまぐ案内カードの通算成績は generator-data/regimag_stats.json から読み、
+         定期更新で数字が差し替わるようにする。読み込みに失敗したり形式が想定と違ったりした
+         ときは、HTMLに書いてある従来の表示（購入27件・的中10件・回収率324%）のままにする。
+         中央・地方の内訳は、データにその項目があるときだけ行を出す */
+      function regimagRateText(v) {
+        var n = Number(v);
+        if (isNaN(n)) return null;
+        return (n % 1 === 0 ? String(n) : n.toFixed(1)) + "%";
+      }
+      function regimagSectionOk(s) {
+        return !!s && !isNaN(Number(s.bets)) && !isNaN(Number(s.hits)) && regimagRateText(s.recovery_rate) != null;
+      }
+      function fillRegimagLine(elm, label, s) {
+        if (!elm) return;
+        elm.innerHTML = "";
+        elm.appendChild(document.createTextNode(label + "：購入" + Number(s.bets) + "件・的中" + Number(s.hits) + "件・回収率"));
+        elm.appendChild(el("b", null, regimagRateText(s.recovery_rate)));
+        elm.hidden = false;
+      }
+      function loadRegimagStats() {
+        var totalEl = document.getElementById("regimag-stats-total");
+        if (!totalEl) return;
+        fetchJSON(DATA_BASE + "regimag_stats.json").then(function (json) {
+          if (!json || !regimagSectionOk(json.total)) return;
+          var period = "";
+          var m = String(json.updated_through || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+          if (m) {
+            var endLabel = (m[1] === "2026" ? "" : m[1] + "年") + Number(m[2]) + "月" + Number(m[3]) + "日";
+            period = "（2026年11月25日〜" + endLabel + "）";
+          }
+          fillRegimagLine(totalEl, "通算成績" + period, json.total);
+          if (regimagSectionOk(json.jra)) fillRegimagLine(document.getElementById("regimag-stats-jra"), "中央", json.jra);
+          if (regimagSectionOk(json.nar)) fillRegimagLine(document.getElementById("regimag-stats-nar"), "地方", json.nar);
+        }).catch(function () { /* 読めなければ従来表示のまま */ });
       }
       function loadCounterDisplay() {
         var line = document.getElementById("counter-line");
@@ -4725,6 +4793,7 @@
       init();
       loadMeta();
       loadCounterDisplay();
+      loadRegimagStats();
     </script>
   </body>
 </html>

@@ -982,6 +982,10 @@
         </div>
         </div>
         <div id="paper-view" hidden>
+          <div class="buy-filter">
+            <button type="button" class="buy-filter-btn" id="buy-only-btn-paper" role="switch" aria-checked="false"><span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>買い目ありだけ表示</button>
+            <p class="buy-filter-hint">オンにすると、このレースで買い目がある予想システムの列だけを馬柱に出します。作戦別表示の切り替えと連動します。</p>
+          </div>
           <div id="paper-slot" hidden></div>
           <div class="paper-detail-slot" id="paper-detail-slot" aria-live="polite"></div>
         </div>
@@ -2038,16 +2042,25 @@
         }
       }
 
-      /* 「買い目ありだけ表示」の切り替え（このセッション内だけの表示状態。保存はしない） */
+      /* 「買い目ありだけ表示」の切り替え（このセッション内だけの表示状態。保存はしない）
+         作戦別表示と馬柱表示で同じ状態（buyOnly）を共有し、どちらのボタンで切り替えても
+         両方のボタンの見た目と、両方の表示へ同時に反映する */
       var buyOnly = false;
       var buyOnlyBtn = document.getElementById("buy-only-btn");
-      if (buyOnlyBtn) {
-        buyOnlyBtn.addEventListener("click", function () {
-          buyOnly = !buyOnly;
-          buyOnlyBtn.setAttribute("aria-checked", buyOnly ? "true" : "false");
-          renderFamilyList();
-        });
+      var buyOnlyBtnPaper = document.getElementById("buy-only-btn-paper");
+      function syncBuyOnlyButtons() {
+        var v = buyOnly ? "true" : "false";
+        if (buyOnlyBtn) buyOnlyBtn.setAttribute("aria-checked", v);
+        if (buyOnlyBtnPaper) buyOnlyBtnPaper.setAttribute("aria-checked", v);
       }
+      function toggleBuyOnly() {
+        buyOnly = !buyOnly;
+        syncBuyOnlyButtons();
+        renderFamilyList();
+        if (typeof viewMode !== "undefined" && viewMode === "paper") { renderPaper(); renderPaperDetail(); }
+      }
+      if (buyOnlyBtn) buyOnlyBtn.addEventListener("click", toggleBuyOnly);
+      if (buyOnlyBtnPaper) buyOnlyBtnPaper.addEventListener("click", toggleBuyOnly);
 
       /* インラインカスケード：選んだ作戦の行のすぐ下に開く、版と形式の選択肢。
          版が1つしかない作戦では版のグループを、形式が1つしかない版では形式のグループを出さない。
@@ -3501,7 +3514,11 @@
           return { key: k, data: d, full: labels.full, short: labels.short, hasBuy: hasBuy, status: d.status || statusForKey(k) };
         }).filter(function (col) {
           /* 印が1つも付いていないシステムは列に出さない */
-          return paperHasAnyMark(col);
+          if (!paperHasAnyMark(col)) return false;
+          /* 「買い目ありだけ表示」がオンのときは、そのレースで買い目がある列だけを出す
+             （作戦別表示と共有する buyOnly を見る） */
+          if (buyOnly && !col.hasBuy) return false;
+          return true;
         });
       }
       /* そのシステムがその馬に付けた印。
@@ -3773,7 +3790,9 @@
         var entryInfo = paperEntryInfo(horses);
         var pastHeads = ["前走", "2走前", "3走前", "4走前", "5走前"];
         if (!cols.length) {
-          body.appendChild(el("p", "paper-note", "このレースには、印の付いた予想システムがありません。出走馬全頭の馬柱を表示しています。"));
+          body.appendChild(el("p", "paper-note", buyOnly
+            ? "買い目ありだけ表示がオンのため、このレースで買い目のある予想システムの列はありません。切り替えをオフにすると、印のある予想システムの列が表示されます。出走馬全頭の馬柱を表示しています。"
+            : "このレースには、印の付いた予想システムがありません。出走馬全頭の馬柱を表示しています。"));
         }
         /* 馬柱の出馬表も予想時点のものであることを、表の直前に明記する */
         body.appendChild(el("p", "paper-note paper-basis-note", paperBasisNote(race, day)));
@@ -4011,7 +4030,9 @@
         var stillThere = false;
         cols.forEach(function (c) { if (c.key === paperSelectedKey) stillThere = true; });
         if (!paperSelectedKey || !stillThere) {
-          paperDetailSlot.appendChild(el("div", "paper-select-hint", "表の一番下の選択行で、見たいシステムにチェックを入れると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
+          paperDetailSlot.appendChild(el("div", "paper-select-hint", (buyOnly && paperSelectedKey)
+            ? "買い目ありだけ表示がオンのため、選んでいたシステムの列は表示されていません。切り替えをオフにするか、表示されている列から選び直してください。"
+            : "表の一番下の選択行で、見たいシステムにチェックを入れると、ここにそのシステムの回収率などの詳細と予想が表示されます。"));
           return;
         }
         if (sel.closed) {

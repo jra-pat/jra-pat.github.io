@@ -304,15 +304,6 @@
         .buy-filter-btn .switch-track, .buy-filter-btn .switch-knob { transition: none; }
       }
       .buy-filter-hint { margin: 0; font-size: 12.5px; color: var(--ink-3); font-weight: 600; line-height: 1.6; }
-      /* 回収率順に並べ替えるチェック（買い目ありだけ表示スイッチの隣に置く） */
-      .sort-roi-check {
-        display: inline-flex; align-items: center; gap: 8px;
-        border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink-2);
-        border-radius: 999px; padding: 8px 16px; cursor: pointer; font-weight: 900; font-size: 14px;
-        min-height: 44px;
-      }
-      .sort-roi-check input { width: 18px; height: 18px; min-height: 0; margin: 0; accent-color: var(--accent); flex: none; cursor: pointer; }
-      .sort-roi-check:has(input:checked) { border-color: var(--accent); color: var(--accent-deep); }
       .buy-filter-empty {
         border: 2px dashed var(--line-strong); border-radius: 12px; padding: 20px 14px;
         text-align: center; color: var(--ink-3); font-size: 14px; font-weight: 700; line-height: 1.7; background: var(--panel);
@@ -979,7 +970,6 @@
         <div id="basic-view">
         <div class="buy-filter">
           <button type="button" class="buy-filter-btn" id="buy-only-btn" role="switch" aria-checked="true"><span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>買い目ありだけ表示</button>
-          <label class="sort-roi-check"><input type="checkbox" id="sort-roi-check" />回収率の高い順に並べる</label>
           <p class="buy-filter-hint">迷ったら、買い目ありの予想システムと下の回収率ランキング上位から見るのがおすすめです。</p>
         </div>
         <div class="strategy-list" id="strategy-list" role="radiogroup" aria-label="予想システム"></div>
@@ -2016,24 +2006,22 @@
         lastFamilySignature = familyRenderSignature();
         strategyList.innerHTML = "";
         var shownCount = 0;
-        /* 「回収率の高い順に並べる」がオンのときは、表示順だけを回収率順にする。
+        /* 予想システム一覧は、常時（チェックなしで）回収率の高い順に並べる。
            各ファミリーの回収率は、現在の地域について、そのファミリーの行の中で
            一番高いバックテスト回収率（版チップや初期選択と同じ bestRow の基準）。
            回収率データが無いファミリーは末尾に置き、同率のときは目玉商品順を保つ。
-           選択状態（sel のキー）は一切変えず、並べ替えた配列の上だけを描く */
-        var displayFamilies = families;
-        if (sortByRoi) {
-          displayFamilies = families.map(function (fam, idx) {
-            var b = bestRow(familyRowsForRegion(fam, mregion));
-            return { fam: fam, idx: idx, roi: b ? roiVal(b) : null };
-          }).sort(function (a, b) {
-            if (a.roi == null && b.roi == null) return a.idx - b.idx;
-            if (a.roi == null) return 1;
-            if (b.roi == null) return -1;
-            if (a.roi !== b.roi) return b.roi - a.roi;
-            return a.idx - b.idx;
-          }).map(function (x) { return x.fam; });
-        }
+           選択状態（sel のキー）は一切変えず、並べ替えた配列の上だけを描く。
+           レースや地域が変わって一覧が描き直されるときは、その地域の回収率で並べ直される */
+        var displayFamilies = families.map(function (fam, idx) {
+          var b = bestRow(familyRowsForRegion(fam, mregion));
+          return { fam: fam, idx: idx, roi: b ? roiVal(b) : null };
+        }).sort(function (a, b) {
+          if (a.roi == null && b.roi == null) return a.idx - b.idx;
+          if (a.roi == null) return 1;
+          if (b.roi == null) return -1;
+          if (a.roi !== b.roi) return b.roi - a.roi;
+          return a.idx - b.idx;
+        }).map(function (x) { return x.fam; });
         displayFamilies.forEach(function (fam) {
           /* 「買い目ありだけ表示」がオンのときは、選んだレースで買い目のある作戦だけを出す */
           if (buyOnly && !hasBuyForFamily(fam)) return;
@@ -2129,16 +2117,6 @@
       if (buyOnlyBtn) buyOnlyBtn.addEventListener("click", toggleBuyOnly);
       if (buyOnlyBtnPaper) buyOnlyBtnPaper.addEventListener("click", toggleBuyOnly);
       syncBuyOnlyButtons();
-
-      /* 「回収率の高い順に並べる」チェック（このセッション内だけの表示状態。保存はしない）。
-         並び替えそのものは renderFamilyList が sortByRoi を見て行うので、
-         レースや地域が変わって一覧が描き直されるときも、その地域の回収率で並べ直される */
-      var sortByRoi = false;
-      var sortRoiCheck = document.getElementById("sort-roi-check");
-      if (sortRoiCheck) sortRoiCheck.addEventListener("change", function () {
-        sortByRoi = !!sortRoiCheck.checked;
-        renderFamilyList();
-      });
 
       /* インラインカスケード：選んだ作戦の行のすぐ下に開く、版と形式の選択肢。
          版が1つしかない作戦では版のグループを、形式が1つしかない版では形式のグループを出さない。
@@ -3579,7 +3557,7 @@
       }
       function paperColumns(race) {
         if (!race || !race.strategies) return [];
-        return Object.keys(race.strategies).filter(function (k) {
+        var cols = Object.keys(race.strategies).filter(function (k) {
           var d = race.strategies[k];
           return d && typeof d === "object";
         }).sort(function (a, b) {
@@ -3598,6 +3576,19 @@
           if (buyOnly && !col.hasBuy) return false;
           return true;
         });
+        /* 馬柱のシステム列は、左から回収率の高い順に並べる（常時）。
+           各列の回収率は、その列の作戦レコードの当該地域におけるバックテスト回収率（全体値）。
+           回収率の無い列は右側へ寄せ、同率・無しのときは従来の列順（paperKeyOrder）を保つ。
+           選択中の列（paperSelectedKey）はキーで保持しているので、並べ替えで選択は壊れない */
+        return cols.map(function (col, idx) {
+          return { col: col, idx: idx, roi: paperRoiFor(col) };
+        }).sort(function (a, b) {
+          if (a.roi == null && b.roi == null) return a.idx - b.idx;
+          if (a.roi == null) return 1;
+          if (b.roi == null) return -1;
+          if (a.roi !== b.roi) return b.roi - a.roi;
+          return a.idx - b.idx;
+        }).map(function (x) { return x.col; });
       }
       /* そのシステムがその馬に付けた印。
          軸＝◎、本線＝○、相手・本線3頭目＝△、集大成は元の印をそのまま、

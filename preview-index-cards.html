@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>見本：記事一覧カードの新しい見た目 | 明日は明日の馬が勝つ</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* ===== 見本ページ専用スタイル（本番の style.css は変更していません） ===== */
+.sample-note {
+  border: 2px dashed #b3261e; background: #fdf3f2; color: #7a1a14;
+  border-radius: 10px; padding: 12px 16px; margin: 16px 0; font-size: .92rem; line-height: 1.7;
+}
+.sample-note strong { font-size: 1rem; }
+.sample-spec {
+  border: 1px solid var(--line); border-radius: 10px; background: #fff;
+  padding: 14px 18px; margin: 22px 0; font-size: .92rem; line-height: 1.8;
+}
+.sample-spec h3 { margin: 0 0 6px; font-size: 1rem; }
+.sample-spec ul { margin: 0; padding-left: 1.2em; }
+
+/* ===== 新しい記事カード（もぐら式 夢馬券カードの雰囲気） ===== */
+ul.posts2 { list-style: none; margin: 0; padding: 0; }
+li.acard {
+  border: 1px solid #e3ddc8; border-radius: 14px;
+  background: linear-gradient(180deg, #fffdf4, #ffffff 55%);
+  box-shadow: 0 2px 10px rgba(90,75,20,.08);
+  padding: 18px; margin: 0 0 16px;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+li.acard:hover { box-shadow: 0 6px 18px rgba(90,75,20,.14); transform: translateY(-1px); }
+.acard-in { display: flex; gap: 16px; align-items: flex-start; }
+.acard img.thumb2 {
+  width: 118px; height: 118px; object-fit: cover; flex-shrink: 0;
+  border-radius: 12px; border: 1px solid #e3ddc8;
+  box-shadow: 0 2px 6px rgba(90,75,20,.12);
+}
+.acard-body { min-width: 0; flex: 1; }
+.acard-badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.chip-date {
+  display: inline-block; background: #14663c; color: #fff;
+  font-size: 12.5px; font-weight: 700; border-radius: 999px;
+  padding: 3px 11px; letter-spacing: .06em;
+}
+.chip-race {
+  display: inline-block; background: #fff; color: #14663c;
+  border: 1.5px solid #14663c;
+  font-size: 12.5px; font-weight: 700; border-radius: 999px;
+  padding: 2px 11px; letter-spacing: .04em;
+}
+.acard-title { margin: 0; font-size: 1.45rem; font-weight: 900; line-height: 1.4; letter-spacing: .01em; }
+.acard-title a { color: var(--ink); text-decoration: none; }
+.acard-title a:hover { color: #14663c; }
+.acard-title .accent { color: #14663c; }
+.acard-title .race { color: #14663c; }
+.acard .preview2 { margin: 8px 0 0; color: var(--muted); font-size: .92rem; line-height: 1.7; }
+.acard .read { display: inline-block; margin-top: 10px; color: #14663c; font-weight: 700; font-size: .92rem; text-decoration: none; }
+.acard .read:hover { text-decoration: underline; }
+
+@media (max-width: 560px) {
+  li.acard { padding: 14px; }
+  .acard-in { gap: 12px; }
+  .acard img.thumb2 { width: 88px; height: 88px; border-radius: 10px; }
+  .acard-title { font-size: 1.18rem; line-height: 1.45; }
+  .acard .preview2 { font-size: .88rem; }
+}
+</style>
+</head>
+<body>
+<header class="site">
+<h1><a href="index.html">明日は明日の馬が勝つ</a></h1>
+<p>馬券公開ブログ（ゆめもぐら）</p>
+<nav class="tabs"><a href="index.html" class="current">予想記事</a><a href="notable.html">注目馬記事</a><a href="list.html">注目馬一覧</a><a href="pog.html">POG</a><a href="records.html">馬券成績</a><a href="kaishu.html">回収率向上作戦</a><a href="software.html">自作ソフトウェア</a></nav>
+</header>
+<main>
+<div class="sample-note"><strong>これは見本ページです。</strong>トップページの記事一覧を「もぐら式 夢馬券」カードのような目を引く見た目に変えたらどうなるかを示すためのもので、本番のトップページにはまだ適用していません。記事のリンクは実際の記事へつながっています。</div>
+
+<div class="card">
+<h2>予想記事</h2>
+<ul class="posts2">
+
+<li class="acard"><div class="acard-in">
+<img class="thumb2" src="https://jra-pat.github.io/images/2026-12-05-chukyo11r-win.jpg" alt="">
+<div class="acard-body">
+<p class="acard-badges"><span class="chip-date">2026年12月5日</span><span class="chip-race">中京11R 飛騨S</span><span class="chip-race">高知10R</span></p>
+<p class="acard-title"><a href="posts/2026-12-05-1462.html">馬券ブログ<span class="accent">1462</span>日目：<span class="race">飛騨S</span>◎ネーヴェフレスカ×田口貫太</a></p>
+<p class="preview2">12月4日（大井）の馬券・エア馬券・フォワードテスト結果と、12月5日の馬券・フォワードテストを公開。勝負レースは中京11R飛騨Sと高知10Rです。</p>
+<a class="read" href="posts/2026-12-05-1462.html">この記事を読む ›</a>
+</div></div></li>
+
+<li class="acard"><div class="acard-in">
+<img class="thumb2" src="https://jra-pat.github.io/images/2026-12-04-ooi10r.jpg" alt="">
+<div class="acard-body">
+<p class="acard-badges"><span class="chip-date">2026年12月4日</span><span class="chip-race">大井10R しながわ魅力発掘賞競走</span></p>
+<p class="acard-title"><a href="posts/2026-12-04-1461.html">馬券ブログ<span class="accent">1461</span>日目：<span class="race">しながわ魅力発掘賞競走</span>◎ドピエッタ×小野俊斗</a></p>
+<p class="preview2">12月3日（大井）の馬券・エア馬券・フォワードテスト結果と、12月4日（大井）の馬券・フォワードテストを公開。地方の勝負レースは大井10Rしながわ魅力発掘賞競走です。</p>
+<a class="read" href="posts/2026-12-04-1461.html">この記事を読む ›</a>
+</div></div></li>
+
+<li class="acard"><div class="acard-in">
+<img class="thumb2" src="https://jra-pat.github.io/images/2026-12-03-ooi11r.jpg" alt="">
+<div class="acard-body">
+<p class="acard-badges"><span class="chip-date">2026年12月3日</span><span class="chip-race">大井11R ジェムストーン賞</span></p>
+<p class="acard-title"><a href="posts/2026-12-03-1460.html">馬券ブログ<span class="accent">1460</span>日目：<span class="race">ジェムストーン賞</span>◎サザングルーヴ×矢野貴之</a></p>
+<p class="preview2">12月2日（大井）の馬券・エア馬券・フォワードテスト結果と、12月3日（大井）の馬券・フォワードテストを公開。地方の勝負レースは大井11Rジェムストーン賞です。</p>
+<a class="read" href="posts/2026-12-03-1460.html">この記事を読む ›</a>
+</div></div></li>
+
+<li class="acard"><div class="acard-in">
+<img class="thumb2" src="https://jra-pat.github.io/images/2026-12-02-ooi11r.jpg" alt="">
+<div class="acard-body">
+<p class="acard-badges"><span class="chip-date">2026年12月2日</span><span class="chip-race">大井11R 勝島王冠</span></p>
+<p class="acard-title"><a href="posts/2026-12-02-1459.html">馬券ブログ<span class="accent">1459</span>日目：<span class="race">勝島王冠</span>◎ハデスキーパー×達城龍次</a></p>
+<p class="preview2">12月1日（大井）の馬券・エア馬券・フォワードテスト結果と、12月2日（大井）の馬券・フォワードテストを公開。地方の勝負レースは大井11R勝島王冠です。</p>
+<a class="read" href="posts/2026-12-02-1459.html">この記事を読む ›</a>
+</div></div></li>
+
+<li class="acard"><div class="acard-in">
+<img class="thumb2" src="https://jra-pat.github.io/images/2026-12-01-ooi11r.jpg" alt="">
+<div class="acard-body">
+<p class="acard-badges"><span class="chip-date">2026年12月1日</span><span class="chip-race">大井11R ノースウインド賞</span></p>
+<p class="acard-title"><a href="posts/2026-12-01-1458.html">馬券ブログ<span class="accent">1458</span>日目：<span class="race">ノースウインド賞</span>◎アレスグート×本田正重</a></p>
+<p class="preview2">11月30日（東京・大井）の馬券・エア馬券・フォワードテスト結果と、12月1日（大井）の馬券・フォワードテストを公開。地方の勝負レースは大井11Rノースウインド賞です。</p>
+<a class="read" href="posts/2026-12-01-1458.html">この記事を読む ›</a>
+</div></div></li>
+
+<li class="acard"><div class="acard-in">
+<img class="thumb2" src="https://jra-pat.github.io/images/2026-11-30-ooi11r.jpg" alt="">
+<div class="acard-body">
+<p class="acard-badges"><span class="chip-date">2026年11月30日</span><span class="chip-race">大井11R カノープス賞</span></p>
+<p class="acard-title"><a href="posts/2026-11-30-1457.html">馬券ブログ<span class="accent">1457</span>日目：<span class="race">カノープス賞</span>◎ゴールドジャッジ×矢野貴之</a></p>
+<p class="preview2">11月29日（東京・京都・高知・佐賀）の馬券・エア馬券・フォワードテスト結果と、11月30日（東京・大井）のエア馬券・フォワードテストを公開。地方の勝負レースは大井11Rカノープス賞です。</p>
+<a class="read" href="posts/2026-11-30-1457.html">この記事を読む ›</a>
+</div></div></li>
+
+</ul>
+</div>
+
+<div class="sample-spec">
+<h3>見本のデザインの要点</h3>
+<ul>
+<li>カード全体を「もぐら式 夢馬券」カードと同じ、温かみのある枠・角丸・影つきの箱にしました。</li>
+<li>サムネイルは現行の72pxから118px（スマホでは88px）に大きくし、角丸と影を付けました。</li>
+<li>タイトルは太く大きくし、「○○日目」の数字とレース名を夢馬券カードと同じ緑（#14663c）で目立たせました。</li>
+<li>日付は緑の塗りつぶしバッジ、勝負レースは緑の枠線バッジにしました（Versionバッジの雰囲気）。</li>
+<li>本番へ適用する場合は、共通CSS（style.css）の記事一覧の指定を差し替える形が基本です。今のカードの骨組みのままCSSだけで寄せる案と、骨組みごと変える案の2通りがあります。</li>
+</ul>
+</div>
+
+<p><a href="index.html">← 本番のトップページへ戻る</a></p>
+</main>
+<footer class="site">明日は明日の馬が勝つ／馬券公開ブログ</footer>
+</body>
+</html>

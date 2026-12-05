@@ -116,3 +116,7 @@ article h3.sec {
 @media (min-width: 800px) {
   main { max-width: min(1150px, 95vw); }
 }
+
+/* ■明日の馬券: レース行・馬の行の強調（2026-12-05 本人指示） */
+.bet-race { font-size: 1.12rem; font-weight: 700; }
+.bet-horse { font-size: 1.3rem; font-weight: 800; color: var(--accent); }

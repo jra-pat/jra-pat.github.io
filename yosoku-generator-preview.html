@@ -4428,6 +4428,13 @@
           lastRunCombo = combo;
           goatCountEvent("yosoku/run");
           goatCountEvent("yosoku/run/" + strategyKey);
+          /* 作戦別（表示名）でも集計できるよう、画面に出ている名前でもイベントを1件送る */
+          var displayName = String(currentDisplayName() || "")
+            .replace(/\//g, "／")
+            .replace(/[?#]/g, "")
+            .replace(/\s+/g, " ")
+            .replace(/^\s+|\s+$/g, "");
+          if (displayName) goatCountEvent("yosoku-run/" + displayName);
         } catch (e) { /* 計測の失敗で予想表示を止めない */ }
       }
       function fetchGoatCount(path) {

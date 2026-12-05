@@ -1802,7 +1802,7 @@
         if (r.result) label += "【確定】";
         return label;
       }
-      function refreshRaces() {
+      function refreshRaces(preferredRaceNo) {
         var v = currentIndexVenue();
         selRace.innerHTML = "";
         if (v && v.races && v.races.length) {
@@ -1812,9 +1812,18 @@
             o.textContent = raceOptionLabel(r, null);
             selRace.appendChild(o);
           });
-          /* 初期選択：全部確定している競馬場ではメインレース、
-             それ以外は一覧の一番上のレースを選んだ状態にする */
-          selRace.value = initialRaceNo(v);
+          /* 競馬場の変更時（preferredRaceNo が渡されたとき）は、変更先に
+             同じレース番号があればそれを維持する。無い場合や、日付変更など
+             preferredRaceNo が無い場合は従来どおり初期選択
+             （全部確定している競馬場ではメインレース、それ以外は一覧の一番上）にする */
+          var keepNo = preferredRaceNo != null && preferredRaceNo !== "" ? String(preferredRaceNo) : null;
+          var hasKeep = false;
+          if (keepNo != null) {
+            for (var ki = 0; ki < v.races.length; ki++) {
+              if (String(v.races[ki].race_no) === keepNo) { hasKeep = true; break; }
+            }
+          }
+          selRace.value = hasKeep ? keepNo : initialRaceNo(v);
         } else {
           var ph = document.createElement("option");
           ph.value = ""; ph.textContent = "選んでください";
@@ -1917,7 +1926,7 @@
       }
 
       selDate.addEventListener("change", function () { paperSelectedKey = null; refreshTracks(); autoRender(); });
-      selTrack.addEventListener("change", function () { paperSelectedKey = null; refreshRaces(); autoRender(); });
+      selTrack.addEventListener("change", function () { paperSelectedKey = null; refreshRaces(selRace.value); autoRender(); });
       selRace.addEventListener("change", function () { paperSelectedKey = null; refreshSummary(); autoRender(); });
 
       /* ============ ファミリー一覧と版・形式の切り替え ============ */

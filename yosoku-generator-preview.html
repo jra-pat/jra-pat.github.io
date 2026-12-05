@@ -3104,6 +3104,186 @@
         }
         return null;
       }
+      /* 部分集合のまとめ:  partition 全体が完全なパターンに一致しない場合でも、
+         中に完全なパターンの部分集合があれば、その中で一番大きいものを返す。
+         返り値は { pattern, gen }（gen はまとめられる組み合わせの配列）。
+         金額が均一な partition の中だけで呼ぶこと（金額の違う組み合わせは混ぜない） */
+      function findSubsetPattern(items, info) {
+        var n = items.length;
+        if (n < 3 || n > 2000) return null;
+        var keyOf = info.ordered
+          ? function (c) { return c.join("-"); }
+          : function (c) { return c.slice().sort(function (a, b) { return a - b; }).join("-"); };
+        var set = {}, union = [];
+        for (var i = 0; i < n; i++) {
+          var c = items[i].nums;
+          if (!c || c.length !== info.arity) return null;
+          if (uniqSorted(c).length !== c.length) return null;
+          var k = keyOf(c);
+          if (set[k]) return null; /* 重複した組み合わせがある場合はまとめない */
+          set[k] = true;
+          c.forEach(function (x) { if (union.indexOf(x) < 0) union.push(x); });
+        }
+        if (union.length > 12) return null;
+        union.sort(function (a, b) { return a - b; });
+        function has(c) { return !!set[keyOf(c)]; }
+        function isSubset(gen) { for (var t = 0; t < gen.length; t++) if (!has(gen[t])) return false; return true; }
+        var best = null;
+        function consider(pattern, gen) {
+          if (gen.length >= 3 && isSubset(gen) && (!best || gen.length > best.gen.length)) {
+            best = { pattern: pattern, gen: gen };
+          }
+        }
+        /* pairOk(x,y) が成り立つペアだけで組み立てられる最大の相手集合を貪欲に探す */
+        function shrinkPartners(elems, pairOk) {
+          var E = elems.slice();
+          function badPairs() {
+            var bad = [];
+            for (var i = 0; i < E.length; i++) for (var j = i + 1; j < E.length; j++) {
+              if (!pairOk(E[i], E[j])) bad.push([E[i], E[j]]);
+            }
+            return bad;
+          }
+          var bad = badPairs(), guard = 0;
+          while (bad.length && guard++ < 30) {
+            var cnt = {};
+            bad.forEach(function (pr) { cnt[pr[0]] = (cnt[pr[0]] || 0) + 1; cnt[pr[1]] = (cnt[pr[1]] || 0) + 1; });
+            var worst = E[0], wc = -1;
+            E.forEach(function (x) { if ((cnt[x] || 0) > wc) { wc = cnt[x] || 0; worst = x; } });
+            E = E.filter(function (x) { return x !== worst; });
+            bad = badPairs();
+          }
+          return bad.length ? null : E;
+        }
+        function restOf(axes) { return union.filter(function (x) { return axes.indexOf(x) < 0; }); }
+        if (info.ordered && info.arity === 3) {
+          /* 1頭軸マルチの部分集合 */
+          union.forEach(function (a) {
+            var E = shrinkPartners(restOf([a]), function (x, y) {
+              return permsOf([a, x, y], 3).every(has);
+            });
+            if (E && E.length >= 2) {
+              var gen = [];
+              combosOf(E, 2).forEach(function (pair) { permsOf([a].concat(pair), 3).forEach(function (p) { gen.push(p); }); });
+              consider({ kind: "multi", axis: [a], partners: E }, gen);
+            }
+          });
+          /* 2頭軸マルチの部分集合 */
+          combosOf(union, 2).forEach(function (ax) {
+            var P = restOf(ax).filter(function (x) { return permsOf(ax.concat([x]), 3).every(has); });
+            if (P.length >= 1) {
+              var gen = [];
+              P.forEach(function (x) { permsOf(ax.concat([x]), 3).forEach(function (p) { gen.push(p); }); });
+              consider({ kind: "multi", axis: ax, partners: P }, gen);
+            }
+          });
+          /* 軸を1つの着順に固定した流しの部分集合（フォーメーション表記で出す） */
+          [0, 1, 2].forEach(function (p) {
+            var others = [0, 1, 2].filter(function (q) { return q !== p; });
+            union.forEach(function (a) {
+              function comboAt(x, y) { var c = []; c[p] = a; c[others[0]] = x; c[others[1]] = y; return c; }
+              var elems = [];
+              items.forEach(function (it) {
+                if (it.nums[p] === a) {
+                  [it.nums[others[0]], it.nums[others[1]]].forEach(function (v) { if (elems.indexOf(v) < 0) elems.push(v); });
+                }
+              });
+              var E = shrinkPartners(elems, function (x, y) { return has(comboAt(x, y)) && has(comboAt(y, x)); });
+              if (E && E.length >= 3) {
+                var gen = [];
+                E.forEach(function (x) { E.forEach(function (y) { if (x !== y) gen.push(comboAt(x, y)); }); });
+                var pos = [[], [], []];
+                pos[p] = [a]; pos[others[0]] = E; pos[others[1]] = E;
+                consider({ kind: "formation", pos: pos }, gen);
+              }
+            });
+          });
+          /* フォーメーションの部分集合（着順ごとの集合を貪欲に絞る） */
+          (function () {
+            var pos = [0, 1, 2].map(function (pi) { return uniqSorted(items.map(function (it) { return it.nums[pi]; })); });
+            function genOf(ps) {
+              var g = [];
+              ps[0].forEach(function (a) { ps[1].forEach(function (b) { if (b === a) return; ps[2].forEach(function (c) { if (c !== a && c !== b) g.push([a, b, c]); }); }); });
+              return g;
+            }
+            for (var iter = 0; iter < 40; iter++) {
+              var g = genOf(pos);
+              if (g.length > 3000) return;
+              var missing = g.filter(function (c) { return !has(c); });
+              if (!missing.length) {
+                consider({ kind: "formation", pos: pos.map(function (s) { return s.slice(); }) }, g);
+                return;
+              }
+              var cnt = {};
+              missing.forEach(function (c) { for (var pi = 0; pi < 3; pi++) { var kk = pi + ":" + c[pi]; cnt[kk] = (cnt[kk] || 0) + 1; } });
+              var worstK = null, wc = -1;
+              Object.keys(cnt).forEach(function (kk) { if (cnt[kk] > wc) { wc = cnt[kk]; worstK = kk; } });
+              var wp = Number(worstK.split(":")[0]), wv = Number(worstK.split(":")[1]);
+              pos[wp] = pos[wp].filter(function (x) { return x !== wv; });
+              if (pos.some(function (s) { return !s.length; })) return;
+            }
+          })();
+          return best;
+        }
+        if (info.ordered && info.arity === 2) {
+          /* 馬単マルチ（軸⇔相手の両方向）の部分集合 */
+          union.forEach(function (a) {
+            var P = restOf([a]).filter(function (x) { return has([a, x]) && has([x, a]); });
+            if (P.length >= 2) {
+              var gen = [];
+              P.forEach(function (x) { gen.push([a, x]); gen.push([x, a]); });
+              consider({ kind: "multi", axis: [a], partners: P }, gen);
+            }
+          });
+          /* 片方向の流しの部分集合（フォーメーション表記で出す） */
+          union.forEach(function (a) {
+            var P1 = uniqSorted(items.filter(function (it) { return it.nums[0] === a; }).map(function (it) { return it.nums[1]; }));
+            if (P1.length >= 3) consider({ kind: "formation", pos: [[a], P1] }, P1.map(function (x) { return [a, x]; }));
+            var P2 = uniqSorted(items.filter(function (it) { return it.nums[1] === a; }).map(function (it) { return it.nums[0]; }));
+            if (P2.length >= 3) consider({ kind: "formation", pos: [P2, [a]] }, P2.map(function (x) { return [x, a]; }));
+          });
+          return best;
+        }
+        if (!info.ordered && info.arity === 3) {
+          /* 三連複・軸1頭流しの部分集合 */
+          union.forEach(function (a) {
+            var E = shrinkPartners(restOf([a]), function (x, y) { return has([a, x, y]); });
+            if (E && E.length >= 3) {
+              consider({ kind: "nagashi", axis: [a], partners: E }, combosOf(E, 2).map(function (pair) { return [a].concat(pair); }));
+            }
+          });
+          /* 三連複・軸2頭流しの部分集合 */
+          combosOf(union, 2).forEach(function (ax) {
+            var P = restOf(ax).filter(function (x) { return has(ax.concat([x])); });
+            if (P.length >= 3) consider({ kind: "nagashi", axis: ax, partners: P }, P.map(function (x) { return ax.concat([x]); }));
+          });
+          /* 三連複ボックスの部分集合 */
+          (function () {
+            var S = union.slice();
+            for (var iter = 0; iter < 20; iter++) {
+              var g = combosOf(S, 3);
+              var missing = g.filter(function (c) { return !has(c); });
+              if (!missing.length) { consider({ kind: "box", nums: S.slice() }, g); return; }
+              if (S.length <= 3) return;
+              var cnt = {};
+              missing.forEach(function (c) { c.forEach(function (v) { cnt[v] = (cnt[v] || 0) + 1; }); });
+              var worst = S[0], wc = -1;
+              S.forEach(function (x) { if ((cnt[x] || 0) > wc) { wc = cnt[x] || 0; worst = x; } });
+              S = S.filter(function (x) { return x !== worst; });
+            }
+          })();
+          return best;
+        }
+        if (!info.ordered && info.arity === 2) {
+          /* 馬連・ワイド・枠連の軸流しの部分集合 */
+          union.forEach(function (a) {
+            var P = restOf([a]).filter(function (x) { return has([a, x]); });
+            if (P.length >= 3) consider({ kind: "nagashi", axis: [a], partners: P }, P.map(function (x) { return [a, x]; }));
+          });
+          return best;
+        }
+        return best;
+      }
       function betSummaryRowEl(pattern, count, perAmt, mode) {
         var row = el("div", "bet-row summary");
         var combo = el("span", "combo");
@@ -3153,18 +3333,44 @@
           pmap[key].items.push(it);
         });
         partitions.forEach(function (part) {
-          var pattern = null;
+          var pattern = null, parsed = null, parseOk = false;
           if (t && part.items.length >= 3) {
-            var parsed = part.items.map(function (it) { return { nums: parseComboNums(it.bet) }; });
-            var ok = true;
-            parsed.forEach(function (p) { if (!p.nums) ok = false; });
-            if (ok) pattern = detectBetPattern(parsed, t.info);
+            parsed = part.items.map(function (it) { return { nums: parseComboNums(it.bet) }; });
+            parseOk = true;
+            parsed.forEach(function (p) { if (!p.nums) parseOk = false; });
+            if (parseOk) pattern = detectBetPattern(parsed, t.info);
           }
           if (pattern) {
             gwrap.appendChild(betSummaryRowEl(pattern, part.items.length, part.amount, t.type === "wakuren" ? "frame" : "horse"));
-          } else {
-            part.items.forEach(function (it) { gwrap.appendChild(betSingleRowEl(it)); });
+            return;
           }
+          if (t && parseOk && part.items.length >= 3) {
+            /* 全体はパターンに一致しないが、完全なパターンの部分集合だけでもまとめる。
+               まとめなかった分は従来どおり個別行で出す（金額・通り数は一切変えない） */
+            var keyOf = t.info.ordered
+              ? function (c) { return c.join("-"); }
+              : function (c) { return c.slice().sort(function (a, b) { return a - b; }).join("-"); };
+            var rest = part.items.map(function (it, i) { return { it: it, nums: parsed[i].nums }; });
+            var segs = [];
+            while (rest.length >= 3) {
+              var found = findSubsetPattern(rest, t.info);
+              if (!found) break;
+              var usedKeys = {};
+              found.gen.forEach(function (c) { usedKeys[keyOf(c)] = true; });
+              var before = rest.length;
+              rest = rest.filter(function (r) { return !usedKeys[keyOf(r.nums)]; });
+              if (rest.length === before) break; /* 切り出せていない場合は無限ループ防止 */
+              segs.push(found);
+            }
+            if (segs.length) {
+              segs.forEach(function (seg) {
+                gwrap.appendChild(betSummaryRowEl(seg.pattern, seg.gen.length, part.amount, t.type === "wakuren" ? "frame" : "horse"));
+              });
+              rest.forEach(function (r) { gwrap.appendChild(betSingleRowEl(r.it)); });
+              return;
+            }
+          }
+          part.items.forEach(function (it) { gwrap.appendChild(betSingleRowEl(it)); });
         });
       }
       function betBox(d) {

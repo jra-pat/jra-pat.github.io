@@ -2911,6 +2911,9 @@
         var target = Math.max(round100(budget), minTotal);
         var totalStake = 0;
         bets.forEach(function (b) { totalStake += Number(b.stake) || 0; });
+        if (totalStake > 0 && round100(budget) === totalStake) {
+          return { allocations: bets.map(function (b) { return Number(b.stake) || 0; }), total: totalStake, minTotal: minTotal, adjustedToMin: false };
+        }
         var alloc = bets.map(function () { return 100; });
         var rest = target - minTotal;
         if (rest > 0 && totalStake > 0) {
@@ -2933,8 +2936,9 @@
 
       /* ============ 出力レンダリング ============ */
       function horseLine(num, name, sub, frame) {
+        var f = (frame == null) ? frameByNum[String(num)] : frame;
         var line = el("div", "horse-line");
-        line.appendChild(el("span", "umaban" + frameClass(frame), num + "番"));
+        line.appendChild(el("span", "umaban" + frameClass(f), num + "番"));
         line.appendChild(el("span", "horse-name", name));
         if (sub) line.appendChild(el("span", "horse-sub", sub));
         return line;
@@ -2951,7 +2955,8 @@
         var wrap = el("div", "opp-list");
         list.slice().sort(function (a, b) { return a.num - b.num; }).forEach(function (o) {
           var chip = el("span", "opp-chip" + (o.comment ? " has-comment" : ""));
-          chip.appendChild(el("b", "opp-num" + frameClass(o.frame), String(o.num)));
+          var of = (o.frame == null) ? frameByNum[String(o.num)] : o.frame;
+          chip.appendChild(el("b", "opp-num" + frameClass(of), String(o.num)));
           var main = el("span", "opp-main");
           main.appendChild(document.createTextNode(o.name));
           if (o.comment) main.appendChild(el("span", "opp-comment", o.comment));

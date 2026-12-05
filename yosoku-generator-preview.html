@@ -1752,14 +1752,15 @@
           sel.appendChild(o);
         });
       }
-      function refreshTracks() {
+      function refreshTracks(isInitial) {
         var entry = indexEntryForDate(selDate.value);
         var venues = entry ? entry.venues.map(function (v) { return v.venue; }) : [];
         /* 競馬場は初期状態でその日の一覧の一番上を自動で選ぶ。
-           レースの初期選択は refreshRaces が決める（一番上／全確定ならメインレース） */
+           レースの初期選択は refreshRaces が決める。画面の初期表示（isInitial）のときだけ
+           確定していない最初のレースを選び、それ以外は従来どおり（一番上／全確定ならメインレース） */
         fillSelect(selTrack, [""].concat(venues), function (v) { return v === "" ? "選んでください" : v; });
         selTrack.value = venues.length ? venues[0] : "";
-        refreshRaces();
+        refreshRaces(undefined, isInitial);
       }
       /* その競馬場のレースが全部確定しているか（索引の result が全レースに付いているか） */
       function venueAllConfirmed(v) {
@@ -1785,6 +1786,20 @@
         }
         return last;
       }
+      /* 確定していないレースのうち、レース番号が一番小さいものの番号。
+         一覧の並び順には依存せず番号の最小値で判定する。無ければ null */
+      function firstUnconfirmedRaceNo(v) {
+        if (!v || !v.races || !v.races.length) return null;
+        var best = null;
+        for (var i = 0; i < v.races.length; i++) {
+          var r = v.races[i];
+          if (!r || r.result) continue;
+          var n = Number(r.race_no);
+          if (isNaN(n)) continue;
+          if (best === null || n < best) best = n;
+        }
+        return best === null ? null : String(best);
+      }
       /* 初期選択するレース：全部確定している競馬場ではメインレース、
          確定していないレースがある場合は一覧の一番上のレース */
       function initialRaceNo(v) {
@@ -1802,7 +1817,7 @@
         if (r.result) label += "【確定】";
         return label;
       }
-      function refreshRaces(preferredRaceNo) {
+      function refreshRaces(preferredRaceNo, isInitial) {
         var v = currentIndexVenue();
         selRace.innerHTML = "";
         if (v && v.races && v.races.length) {
@@ -1813,9 +1828,10 @@
             selRace.appendChild(o);
           });
           /* 競馬場の変更時（preferredRaceNo が渡されたとき）は、変更先に
-             同じレース番号があればそれを維持する。無い場合や、日付変更など
-             preferredRaceNo が無い場合は従来どおり初期選択
-             （全部確定している競馬場ではメインレース、それ以外は一覧の一番上）にする */
+             同じレース番号があればそれを維持する。無い場合は従来どおり初期選択
+             （全部確定している競馬場ではメインレース、それ以外は一覧の一番上）にする。
+             ただし画面の初期表示（isInitial）のときだけは、確定していない最初のレース
+             （番号が一番小さい未確定レース）を選ぶ。全レース確定済みならメインレースにする */
           var keepNo = preferredRaceNo != null && preferredRaceNo !== "" ? String(preferredRaceNo) : null;
           var hasKeep = false;
           if (keepNo != null) {
@@ -1823,7 +1839,14 @@
               if (String(v.races[ki].race_no) === keepNo) { hasKeep = true; break; }
             }
           }
-          selRace.value = hasKeep ? keepNo : initialRaceNo(v);
+          if (hasKeep) {
+            selRace.value = keepNo;
+          } else if (isInitial) {
+            var firstUnconfirmed = firstUnconfirmedRaceNo(v);
+            selRace.value = firstUnconfirmed != null ? firstUnconfirmed : initialRaceNo(v);
+          } else {
+            selRace.value = initialRaceNo(v);
+          }
         } else {
           var ph = document.createElement("option");
           ph.value = ""; ph.textContent = "選んでください";
@@ -5000,7 +5023,8 @@
           if (dates.length) {
             /* 初期表示の日付は「開いた日（今日）」。今日が一覧に無いときだけ最新の日付にする。
                競馬場は refreshTracks がその日の一番上を自動で選び、レースは refreshRaces が
-               一番上のレース（その競馬場が全部確定している場合はメインレース）を自動で選ぶ。
+               確定していない最初のレース（番号が一番小さい未確定レース）を自動で選ぶ。
+               その競馬場が全部確定している場合はメインレースを選ぶ。
                作戦は全部閉じたままにし、自動では開かない */
             var nowD = new Date();
             var todayIso = nowD.getFullYear() + "-" + ("0" + (nowD.getMonth() + 1)).slice(-2) + "-" + ("0" + nowD.getDate()).slice(-2);
@@ -5028,7 +5052,7 @@
           if (generatedAtEl) generatedAtEl.textContent = "最終更新：" + fmtUpdated(json.generated_at);
 
           emptyState.textContent = "予想を読み込んでいます…";
-          refreshTracks();
+          refreshTracks(true);
           renderBtInfo();
           renderHits();
           renderRanking();

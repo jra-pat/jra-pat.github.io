@@ -1,7 +1,7 @@
 {
  "2026-12-05": {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 13:58:14 UTC+09:00",
+  "generated_at": "2026-12-05 14:05:54 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "jra": {
@@ -67456,7 +67456,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-04T20:42:08+09:00"
+        "predicted_at": "2026-12-04T20:42:08+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
        },
        "densen10_full": {
         "tier": "対象外",
@@ -67542,7 +67554,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-04T20:42:08+09:00"
+        "predicted_at": "2026-12-04T20:42:08+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
        },
        "densen11_full": {
         "tier": "対象外",
@@ -67628,7 +67652,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-04T20:42:08+09:00"
+        "predicted_at": "2026-12-04T20:42:08+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
        },
        "densen12_full": {
         "tier": "対象外",
@@ -67743,7 +67779,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-04T20:42:08+09:00"
+        "predicted_at": "2026-12-04T20:42:08+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
        },
        "densen13_full": {
         "tier": "対象外",
@@ -67858,7 +67906,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-04T20:42:08+09:00"
+        "predicted_at": "2026-12-04T20:42:08+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 3,
+         "notes": ""
+        }
        },
        "densen15_full": {
         "tier": "対象外",
@@ -67935,7 +67995,37 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1850,
+         "net": 850,
+         "recovery_rate": 185.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "3",
+           "stake": 500,
+           "payout": 1150,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "3",
+           "stake": 500,
+           "payout": 700,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "buy",
@@ -67987,7 +68077,37 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1850,
+         "net": 850,
+         "recovery_rate": 185.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "3",
+           "stake": 500,
+           "payout": 1150,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "3",
+           "stake": 500,
+           "payout": 700,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "m27_strong": {
         "status": "skip",
@@ -68224,7 +68344,60 @@
          }
         ],
         "bets_text": "3 単・複 各3,000円 / 3－1、2、6、7 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-04T20:42:08+09:00"
+        "predicted_at": "2026-12-04T20:42:08+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 21000,
+         "net": 7000,
+         "recovery_rate": 150.0,
+         "hits": [
+          "単勝",
+          "複勝",
+          "ワイド",
+          "馬連"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "3",
+           "stake": 3000,
+           "payout": 6900,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "3",
+           "stake": 3000,
+           "payout": 4200,
+           "part": "main"
+          },
+          {
+           "bet_type": "ワイド",
+           "combination": "3-1",
+           "stake": 1000,
+           "payout": 1600,
+           "part": "main"
+          },
+          {
+           "bet_type": "馬連",
+           "combination": "3-2",
+           "stake": 1000,
+           "payout": 6300,
+           "part": "main"
+          },
+          {
+           "bet_type": "ワイド",
+           "combination": "3-2",
+           "stake": 1000,
+           "payout": 2000,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "densen14_full": {
         "tier": "対象外",
@@ -68251,6 +68424,170 @@
         "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-04T20:42:08+09:00"
        }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 3,
+         "name": "ウォータージェード",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 3
+        },
+        {
+         "num": 2,
+         "name": "ミハテヌユメ",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 2
+        },
+        {
+         "num": 1,
+         "name": "ゴールドショーマン",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 1
+        },
+        {
+         "num": 7,
+         "name": "ヒメハッカ",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 7
+        },
+        {
+         "num": 6,
+         "name": "タケル",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 6
+        },
+        {
+         "num": 5,
+         "name": "アンミツ",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 5
+        },
+        {
+         "num": 4,
+         "name": "アオイイト",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 4
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 230,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 210,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 140,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "2-3",
+         "nums": [
+          2,
+          3
+         ],
+         "payout": 630,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "3-2",
+         "nums": [
+          3,
+          2
+         ],
+         "payout": 920,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-2",
+         "nums": [
+          1,
+          2
+         ],
+         "payout": 290,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-3",
+         "nums": [
+          1,
+          3
+         ],
+         "payout": 160,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-3",
+         "nums": [
+          2,
+          3
+         ],
+         "payout": 200,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "1-2-3",
+         "nums": [
+          1,
+          2,
+          3
+         ],
+         "payout": 540,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "3-2-1",
+         "nums": [
+          3,
+          2,
+          1
+         ],
+         "payout": 2250,
+         "popularity": null
+        }
+       ]
       },
       "entries": [
        {

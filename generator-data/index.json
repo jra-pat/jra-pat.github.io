@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 12:05:37 UTC+09:00",
+ "generated_at": "2026-12-05 12:30:41 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -41,7 +41,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "10:10",
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4(単複のみ)",
+   "strategy_name": "電脳宙船1.4（通常型）",
    "form": "通常型",
    "axis": {
     "num": 6,
@@ -95,7 +95,7 @@
    "race_name": "2歳未勝利",
    "start_time": "11:00",
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4(単複のみ)",
+   "strategy_name": "電脳宙船1.4（通常型）",
    "form": "通常型",
    "axis": {
     "num": 10,
@@ -156,7 +156,7 @@
    "race_name": "2歳未勝利",
    "start_time": "11:00",
    "strategy_key": "densen15_full",
-   "strategy_name": "電脳宙船1.5(フル)",
+   "strategy_name": "電脳宙船1.5（通常型）",
    "form": "通常型",
    "axis": {
     "num": 10,
@@ -217,7 +217,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "10:10",
    "strategy_key": "densen15_full",
-   "strategy_name": "電脳宙船1.5(フル)",
+   "strategy_name": "電脳宙船1.5（通常型）",
    "form": "通常型",
    "axis": {
     "num": 6,
@@ -259,12 +259,95 @@
    "venue": "中京",
    "venue_code": "07",
    "region": "jra",
+   "race_no": 1,
+   "race_id": "202607040101",
+   "race_name": "2歳未勝利",
+   "start_time": "09:40",
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 11,
+    "name": "ライヴバーボン",
+    "frame": null,
+    "pop": 1,
+    "odds": 1.8,
+    "finish": 3
+   },
+   "stake": 14000,
+   "payout": 14100,
+   "net": 100,
+   "recovery_rate": 100.7,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 3000,
+     "payout": 3300
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "11-12",
+     "stake": 1000,
+     "payout": 10800
+    }
+   ],
+   "headline": "払戻14,100円！複勝・ワイド的中"
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "阪神",
+   "venue_code": "09",
+   "region": "jra",
+   "race_no": 1,
+   "race_id": "202609050101",
+   "race_name": "2歳未勝利",
+   "start_time": "09:50",
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 10,
+    "name": "グラスアステール",
+    "frame": null,
+    "pop": 1,
+    "odds": 1.4,
+    "finish": 2
+   },
+   "stake": 14000,
+   "payout": 9300,
+   "net": 1300,
+   "recovery_rate": 41.2,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 3000,
+     "payout": 3300
+    }
+   ],
+   "headline": "払戻9,300円！複勝的中"
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "中京",
+   "venue_code": "07",
+   "region": "jra",
    "race_no": 3,
    "race_id": "202607040103",
    "race_name": "3歳以上1勝クラス",
    "start_time": "10:40",
    "strategy_key": "densen10_full",
-   "strategy_name": "電脳宙船1.0(フル)",
+   "strategy_name": "電脳宙船1.0（単複＋三連単マルチ型）",
    "form": "単複＋三連単マルチ型",
    "axis": {
     "num": 12,
@@ -303,7 +386,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "10:40",
    "strategy_key": "densen11_full",
-   "strategy_name": "電脳宙船1.1(フル)",
+   "strategy_name": "電脳宙船1.1（通常型）",
    "form": "通常型",
    "axis": {
     "num": 12,
@@ -342,7 +425,7 @@
    "race_name": "2歳未勝利",
    "start_time": "09:50",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -388,7 +471,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "10:10",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -427,7 +510,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "10:40",
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 12,
@@ -466,7 +549,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "10:40",
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 12,
@@ -505,7 +588,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:50",
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -544,7 +627,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:50",
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -583,7 +666,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:50",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -622,7 +705,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:00",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -661,7 +744,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:00",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -700,7 +783,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:00",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -739,7 +822,7 @@
    "race_name": "2歳未勝利",
    "start_time": "11:00",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 10,
@@ -778,7 +861,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:20",
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -817,7 +900,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:20",
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -856,7 +939,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:20",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -895,7 +978,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:20",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -934,7 +1017,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:20",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -964,6 +1047,117 @@
    "headline": "6番人気レーヴドヒロインが2着に好走、払戻700円"
   },
   {
+   "date": "2026-12-05",
+   "venue": "中京",
+   "venue_code": "07",
+   "region": "jra",
+   "race_no": 1,
+   "race_id": "202607040101",
+   "race_name": "2歳未勝利",
+   "start_time": "09:40",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 11,
+    "name": "ライヴバーボン",
+    "frame": null,
+    "pop": 1,
+    "odds": 1.8,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "11",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "阪神",
+   "venue_code": "09",
+   "region": "jra",
+   "race_no": 1,
+   "race_id": "202609050101",
+   "race_name": "2歳未勝利",
+   "start_time": "09:50",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 10,
+    "name": "グラスアステール",
+    "frame": null,
+    "pop": 1,
+    "odds": 1.4,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "阪神",
+   "venue_code": "09",
+   "region": "jra",
+   "race_no": 1,
+   "race_id": "202609050101",
+   "race_name": "2歳未勝利",
+   "start_time": "09:50",
+   "strategy_key": "m27_gate",
+   "strategy_name": "m27_gate",
+   "form": "基本形",
+   "axis": {
+    "num": 10,
+    "name": "グラスアステール",
+    "frame": null,
+    "pop": 1,
+    "odds": 1.4,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 550,
+   "net": -450,
+   "recovery_rate": 55.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻550円！複勝的中"
+  },
+  {
    "date": "2026-12-04",
    "venue": "大井",
    "venue_code": "44",
@@ -973,7 +1167,7 @@
    "race_name": "しながわデー開催賞",
    "start_time": "14:30",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 9,
@@ -1020,7 +1214,7 @@
    "race_name": "しながわデー開催賞",
    "start_time": "14:30",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 9,
@@ -1067,7 +1261,7 @@
    "race_name": "しながわデー開催賞",
    "start_time": "14:30",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 9,
@@ -1188,7 +1382,7 @@
    "race_name": "はくたか特別競走",
    "start_time": "17:45",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -1227,7 +1421,7 @@
    "race_name": "はくたか特別競走",
    "start_time": "17:45",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -1303,7 +1497,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 8,
@@ -1350,7 +1544,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 8,
@@ -1457,7 +1651,7 @@
    "race_name": "ジェムストーン賞競走重賞",
    "start_time": null,
    "strategy_key": "densen12_full",
-   "strategy_name": "電脳宙船1.2・地方版(フル)",
+   "strategy_name": "電脳宙船1.2（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 4,
@@ -1504,7 +1698,7 @@
    "race_name": "ジェムストーン賞競走重賞",
    "start_time": null,
    "strategy_key": "densen13_full",
-   "strategy_name": "電脳宙船1.3・地方版(フル)",
+   "strategy_name": "電脳宙船1.3（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 4,
@@ -1590,7 +1784,7 @@
    "race_name": "3歳一二",
    "start_time": null,
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.4（通常型）",
    "form": "通常型",
    "axis": {
     "num": 13,
@@ -1800,7 +1994,7 @@
    "race_name": "3歳一二",
    "start_time": null,
    "strategy_key": "densen15_full",
-   "strategy_name": "電脳宙船1.5・地方版(フル)",
+   "strategy_name": "電脳宙船1.5（通常型）",
    "form": "通常型",
    "axis": {
     "num": 13,
@@ -1918,7 +2112,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0・地方版",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -1957,7 +2151,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -1996,7 +2190,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -2035,7 +2229,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -2074,7 +2268,7 @@
    "race_name": "ジェムストーン賞競走重賞",
    "start_time": null,
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -2113,7 +2307,7 @@
    "race_name": "ジェムストーン賞競走重賞",
    "start_time": null,
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -2152,7 +2346,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0・地方版",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -2191,7 +2385,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -2230,7 +2424,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -2269,7 +2463,7 @@
    "race_name": "3歳一二",
    "start_time": null,
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 13,
@@ -2306,7 +2500,7 @@
    "race_name": "C2六七八(C2七)",
    "start_time": null,
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 9,
@@ -2530,7 +2724,7 @@
    "race_name": "C1五六",
    "start_time": null,
    "strategy_key": "densen11_full",
-   "strategy_name": "電脳宙船1.1・地方版(フル)",
+   "strategy_name": "電脳宙船1.1（通常型）",
    "form": "通常型",
    "axis": {
     "num": 12,
@@ -2584,7 +2778,7 @@
    "race_name": "C1五六",
    "start_time": null,
    "strategy_key": "densen13_full",
-   "strategy_name": "電脳宙船1.3・地方版(フル)",
+   "strategy_name": "電脳宙船1.3（通常型）",
    "form": "通常型",
    "axis": {
     "num": 12,
@@ -2691,7 +2885,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen11_full",
-   "strategy_name": "電脳宙船1.1・地方版(フル)",
+   "strategy_name": "電脳宙船1.1（単厚め流し型）",
    "form": "単厚め流し型",
    "axis": {
     "num": 2,
@@ -2731,7 +2925,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.4（通常型）",
    "form": "通常型",
    "axis": {
     "num": 2,
@@ -2770,7 +2964,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen12_full",
-   "strategy_name": "電脳宙船1.2・地方版(フル)",
+   "strategy_name": "電脳宙船1.2（通常型）",
    "form": "通常型",
    "axis": {
     "num": 2,
@@ -2809,7 +3003,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen13_full",
-   "strategy_name": "電脳宙船1.3・地方版(フル)",
+   "strategy_name": "電脳宙船1.3（通常型）",
    "form": "通常型",
    "axis": {
     "num": 2,
@@ -2848,7 +3042,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen15_full",
-   "strategy_name": "電脳宙船1.5・地方版(フル)",
+   "strategy_name": "電脳宙船1.5（通常型）",
    "form": "通常型",
    "axis": {
     "num": 2,
@@ -2931,7 +3125,7 @@
    "race_name": "C1五六",
    "start_time": null,
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0・地方版",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 12,
@@ -2970,7 +3164,7 @@
    "race_name": "C1五六",
    "start_time": null,
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 12,
@@ -3009,7 +3203,7 @@
    "race_name": "C1五六",
    "start_time": null,
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 12,
@@ -3048,7 +3242,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0・地方版",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -3087,7 +3281,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -3126,7 +3320,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -3165,7 +3359,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -3204,7 +3398,7 @@
    "race_name": "小雪賞(C1)",
    "start_time": null,
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -3310,7 +3504,7 @@
    "race_name": "C3一二",
    "start_time": null,
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.4（通常型）",
    "form": "通常型",
    "axis": {
     "num": 8,
@@ -3482,7 +3676,7 @@
    "race_name": "カノープス賞競走(B1B2)",
    "start_time": null,
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -3528,7 +3722,7 @@
    "race_name": "カノープス賞競走(B1B2)",
    "start_time": null,
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -3574,7 +3768,7 @@
    "race_name": "カノープス賞競走(B1B2)",
    "start_time": null,
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -3710,7 +3904,7 @@
    "race_name": "バミューダ・ローズ賞(C1)",
    "start_time": null,
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0・地方版",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -3749,7 +3943,7 @@
    "race_name": "バミューダ・ローズ賞(C1)",
    "start_time": null,
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -3975,7 +4169,7 @@
    "race_name": "2歳未勝利",
    "start_time": "09:55",
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -4022,7 +4216,7 @@
    "race_name": "2歳未勝利",
    "start_time": "09:55",
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -4069,7 +4263,7 @@
    "race_name": "2歳未勝利",
    "start_time": "09:55",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -4116,7 +4310,7 @@
    "race_name": "2歳未勝利",
    "start_time": "09:55",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -4163,7 +4357,7 @@
    "race_name": "ジャパンC",
    "start_time": "15:40",
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4(単複のみ)",
+   "strategy_name": "電脳宙船1.4（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 10,
@@ -4202,7 +4396,7 @@
    "race_name": "ジャパンC",
    "start_time": "15:40",
    "strategy_key": "densen12_full",
-   "strategy_name": "電脳宙船1.2(フル)",
+   "strategy_name": "電脳宙船1.2（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 5,
@@ -4241,7 +4435,7 @@
    "race_name": "ジャパンC",
    "start_time": "15:40",
    "strategy_key": "densen13_full",
-   "strategy_name": "電脳宙船1.3(フル)",
+   "strategy_name": "電脳宙船1.3（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 3,
@@ -4280,7 +4474,7 @@
    "race_name": "京阪杯",
    "start_time": "16:15",
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4(単複のみ)",
+   "strategy_name": "電脳宙船1.4（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 2,
@@ -4319,7 +4513,7 @@
    "race_name": "京阪杯",
    "start_time": "16:15",
    "strategy_key": "densen12_full",
-   "strategy_name": "電脳宙船1.2(フル)",
+   "strategy_name": "電脳宙船1.2（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 2,
@@ -4358,7 +4552,7 @@
    "race_name": "京阪杯",
    "start_time": "16:15",
    "strategy_key": "densen13_full",
-   "strategy_name": "電脳宙船1.3(フル)",
+   "strategy_name": "電脳宙船1.3（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 15,
@@ -4397,7 +4591,7 @@
    "race_name": "京阪杯",
    "start_time": "16:15",
    "strategy_key": "densen15_full",
-   "strategy_name": "電脳宙船1.5(フル)",
+   "strategy_name": "電脳宙船1.5（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 2,
@@ -4436,7 +4630,7 @@
    "race_name": "ジャパンC",
    "start_time": "15:40",
    "strategy_key": "densen15_full",
-   "strategy_name": "電脳宙船1.5(フル)",
+   "strategy_name": "電脳宙船1.5（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 10,
@@ -4473,7 +4667,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "12:45",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 12,
@@ -4512,7 +4706,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "12:45",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 12,
@@ -4629,7 +4823,7 @@
    "race_name": "花園S",
    "start_time": "14:40",
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -4668,7 +4862,7 @@
    "race_name": "花園S",
    "start_time": "14:40",
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -4707,7 +4901,7 @@
    "race_name": "花園S",
    "start_time": "14:40",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -4746,7 +4940,7 @@
    "race_name": "花園S",
    "start_time": "14:40",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -4822,7 +5016,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "13:00",
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 13,
@@ -4861,7 +5055,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "13:00",
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 13,
@@ -4900,7 +5094,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "13:00",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 13,
@@ -4939,7 +5133,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "13:00",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 13,
@@ -4978,7 +5172,7 @@
    "race_name": "3歳以上1勝クラス",
    "start_time": "12:45",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 2,
@@ -5130,7 +5324,7 @@
    "race_name": "白菊賞",
    "start_time": "14:05",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -5358,7 +5552,7 @@
    "race_name": "京都2歳S",
    "start_time": "15:40",
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4(単複のみ)",
+   "strategy_name": "電脳宙船1.4（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 6,
@@ -5411,7 +5605,7 @@
    "race_name": "京都2歳S",
    "start_time": "15:40",
    "strategy_key": "densen15_full",
-   "strategy_name": "電脳宙船1.5(フル)",
+   "strategy_name": "電脳宙船1.5（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 6,
@@ -5464,7 +5658,7 @@
    "race_name": "3歳以上2勝クラス",
    "start_time": "13:55",
    "strategy_key": "densen10_full",
-   "strategy_name": "電脳宙船1.0(フル)",
+   "strategy_name": "電脳宙船1.0（単複＋三連単マルチ型）",
    "form": "単複＋三連単マルチ型",
    "axis": {
     "num": 3,
@@ -5504,7 +5698,7 @@
    "race_name": "3歳以上2勝クラス",
    "start_time": "13:55",
    "strategy_key": "densen11_full",
-   "strategy_name": "電脳宙船1.1(フル)",
+   "strategy_name": "電脳宙船1.1（通常型）",
    "form": "通常型",
    "axis": {
     "num": 3,
@@ -5544,7 +5738,7 @@
    "race_name": "3歳以上2勝クラス",
    "start_time": "13:55",
    "strategy_key": "densen12_full",
-   "strategy_name": "電脳宙船1.2(フル)",
+   "strategy_name": "電脳宙船1.2（通常型）",
    "form": "通常型",
    "axis": {
     "num": 3,
@@ -5630,7 +5824,7 @@
    "race_name": "2歳未勝利",
    "start_time": "11:05",
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 4,
@@ -5761,7 +5955,7 @@
    "race_name": "京都2歳S",
    "start_time": "15:40",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -5805,7 +5999,7 @@
    "race_name": "3歳以上2勝クラス",
    "start_time": "13:55",
    "strategy_key": "densen10",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -5844,7 +6038,7 @@
    "race_name": "3歳以上2勝クラス",
    "start_time": "13:55",
    "strategy_key": "densen11",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -5883,7 +6077,7 @@
    "race_name": "3歳以上2勝クラス",
    "start_time": "13:55",
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 3,
@@ -5961,7 +6155,7 @@
    "race_name": "2歳未勝利",
    "start_time": "10:20",
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 6,
@@ -6111,7 +6305,7 @@
    "race_name": "信州産はちみつ賞特別(B1B2)",
    "start_time": null,
    "strategy_key": "densen12_full",
-   "strategy_name": "電脳宙船1.2・地方版(フル)",
+   "strategy_name": "電脳宙船1.2（通常型）",
    "form": "通常型",
    "axis": {
     "num": 7,
@@ -6172,7 +6366,7 @@
    "race_name": "信州産はちみつ賞特別(B1B2)",
    "start_time": null,
    "strategy_key": "densen13_full",
-   "strategy_name": "電脳宙船1.3・地方版(フル)",
+   "strategy_name": "電脳宙船1.3（通常型）",
    "form": "通常型",
    "axis": {
     "num": 7,
@@ -6233,7 +6427,7 @@
    "race_name": "信州産はちみつ賞特別(B1B2)",
    "start_time": null,
    "strategy_key": "densen12",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "form": "基本形",
    "axis": {
     "num": 7,
@@ -6272,7 +6466,7 @@
    "race_name": "信州産はちみつ賞特別(B1B2)",
    "start_time": null,
    "strategy_key": "densen13",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "form": "基本形",
    "axis": {
     "num": 7,
@@ -6350,7 +6544,7 @@
    "race_name": "サザンクロス賞(2歳)",
    "start_time": null,
    "strategy_key": "densen15",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "form": "基本形",
    "axis": {
     "num": 8,
@@ -6461,7 +6655,7 @@
    "race_name": "サザンスタースプリント重賞",
    "start_time": null,
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.4（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 2,
@@ -6501,7 +6695,7 @@
    "race_name": "群馬県畜産協会長賞特別(B2B3)",
    "start_time": null,
    "strategy_key": "densen14",
-   "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.4（ここぞ型）",
    "form": "ここぞ型",
    "axis": {
     "num": 10,
@@ -6542,17 +6736,17 @@
   {
    "strategy_key": "densen10",
    "region": "jra",
-   "strategy_name": "電脳宙船1.0(単複のみ)",
-   "races": 43,
-   "stake": 43000,
+   "strategy_name": "電脳宙船1.0（基本形）",
+   "races": 44,
+   "stake": 44000,
    "payout": 26100,
    "hits": 7,
-   "recovery_rate": 60.7
+   "recovery_rate": 59.3
   },
   {
    "strategy_key": "densen10",
    "region": "nar",
-   "strategy_name": "電脳宙船1.0・地方版",
+   "strategy_name": "電脳宙船1.0（基本形）",
    "races": 30,
    "stake": 30000,
    "payout": 7400,
@@ -6562,7 +6756,7 @@
   {
    "strategy_key": "densen10_full",
    "region": "jra",
-   "strategy_name": "電脳宙船1.0(フル)",
+   "strategy_name": "電脳宙船1.0（単複＋三連単マルチ型）",
    "races": 24,
    "stake": 354800,
    "payout": 24000,
@@ -6572,17 +6766,17 @@
   {
    "strategy_key": "densen11",
    "region": "jra",
-   "strategy_name": "電脳宙船1.1(単複のみ)",
-   "races": 43,
-   "stake": 43000,
+   "strategy_name": "電脳宙船1.1（基本形）",
+   "races": 44,
+   "stake": 44000,
    "payout": 26100,
    "hits": 7,
-   "recovery_rate": 60.7
+   "recovery_rate": 59.3
   },
   {
    "strategy_key": "densen11",
    "region": "nar",
-   "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.1（基本形）",
    "races": 30,
    "stake": 30000,
    "payout": 7400,
@@ -6592,7 +6786,7 @@
   {
    "strategy_key": "densen11_full",
    "region": "jra",
-   "strategy_name": "電脳宙船1.1(フル)",
+   "strategy_name": "電脳宙船1.1（2頭型）",
    "races": 24,
    "stake": 362800,
    "payout": 24000,
@@ -6602,7 +6796,7 @@
   {
    "strategy_key": "densen11_full",
    "region": "nar",
-   "strategy_name": "電脳宙船1.1・地方版(フル)",
+   "strategy_name": "電脳宙船1.1（単厚め流し型）",
    "races": 17,
    "stake": 242000,
    "payout": 64900,
@@ -6612,17 +6806,17 @@
   {
    "strategy_key": "densen12",
    "region": "jra",
-   "strategy_name": "電脳宙船1.2(単複のみ)",
-   "races": 50,
-   "stake": 50000,
+   "strategy_name": "電脳宙船1.2（基本形）",
+   "races": 51,
+   "stake": 51000,
    "payout": 28850,
    "hits": 7,
-   "recovery_rate": 57.7
+   "recovery_rate": 56.6
   },
   {
    "strategy_key": "densen12",
    "region": "nar",
-   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.2（基本形）",
    "races": 41,
    "stake": 41000,
    "payout": 93000,
@@ -6632,7 +6826,7 @@
   {
    "strategy_key": "densen12_full",
    "region": "jra",
-   "strategy_name": "電脳宙船1.2(フル)",
+   "strategy_name": "電脳宙船1.2（2頭型）",
    "races": 26,
    "stake": 442800,
    "payout": 38100,
@@ -6642,7 +6836,7 @@
   {
    "strategy_key": "densen12_full",
    "region": "nar",
-   "strategy_name": "電脳宙船1.2・地方版(フル)",
+   "strategy_name": "電脳宙船1.2（通常型）",
    "races": 19,
    "stake": 292000,
    "payout": 132470,
@@ -6652,17 +6846,17 @@
   {
    "strategy_key": "densen13",
    "region": "jra",
-   "strategy_name": "電脳宙船1.3(単複のみ)",
-   "races": 50,
-   "stake": 50000,
+   "strategy_name": "電脳宙船1.3（基本形）",
+   "races": 51,
+   "stake": 51000,
    "payout": 31050,
    "hits": 6,
-   "recovery_rate": 62.1
+   "recovery_rate": 60.9
   },
   {
    "strategy_key": "densen13",
    "region": "nar",
-   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.3（基本形）",
    "races": 42,
    "stake": 42000,
    "payout": 93900,
@@ -6672,7 +6866,7 @@
   {
    "strategy_key": "densen13_full",
    "region": "jra",
-   "strategy_name": "電脳宙船1.3(フル)",
+   "strategy_name": "電脳宙船1.3（2頭型）",
    "races": 26,
    "stake": 445400,
    "payout": 22200,
@@ -6682,7 +6876,7 @@
   {
    "strategy_key": "densen13_full",
    "region": "nar",
-   "strategy_name": "電脳宙船1.3・地方版(フル)",
+   "strategy_name": "電脳宙船1.3（通常型）",
    "races": 19,
    "stake": 235200,
    "payout": 174300,
@@ -6692,7 +6886,7 @@
   {
    "strategy_key": "densen14",
    "region": "jra",
-   "strategy_name": "電脳宙船1.4(単複のみ)",
+   "strategy_name": "電脳宙船1.4（通常型）",
    "races": 26,
    "stake": 436200,
    "payout": 139030,
@@ -6702,7 +6896,7 @@
   {
    "strategy_key": "densen14",
    "region": "nar",
-   "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.4（通常型）",
    "races": 22,
    "stake": 296200,
    "payout": 124860,
@@ -6712,17 +6906,17 @@
   {
    "strategy_key": "densen15",
    "region": "jra",
-   "strategy_name": "電脳宙船1.5(単複のみ)",
-   "races": 55,
-   "stake": 55000,
+   "strategy_name": "電脳宙船1.5（基本形）",
+   "races": 56,
+   "stake": 56000,
    "payout": 17200,
    "hits": 11,
-   "recovery_rate": 31.3
+   "recovery_rate": 30.7
   },
   {
    "strategy_key": "densen15",
    "region": "nar",
-   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "strategy_name": "電脳宙船1.5（基本形）",
    "races": 45,
    "stake": 45000,
    "payout": 27950,
@@ -6732,7 +6926,7 @@
   {
    "strategy_key": "densen15_full",
    "region": "jra",
-   "strategy_name": "電脳宙船1.5(フル)",
+   "strategy_name": "電脳宙船1.5（通常型）",
    "races": 26,
    "stake": 436200,
    "payout": 120330,
@@ -6742,7 +6936,7 @@
   {
    "strategy_key": "densen15_full",
    "region": "nar",
-   "strategy_name": "電脳宙船1.5・地方版(フル)",
+   "strategy_name": "電脳宙船1.5（通常型）",
    "races": 19,
    "stake": 253400,
    "payout": 14000,
@@ -6793,11 +6987,11 @@
    "strategy_key": "m27",
    "region": "jra",
    "strategy_name": "m27",
-   "races": 48,
-   "stake": 48000,
-   "payout": 27400,
-   "hits": 12,
-   "recovery_rate": 57.1
+   "races": 62,
+   "stake": 62000,
+   "payout": 29500,
+   "hits": 14,
+   "recovery_rate": 47.6
   },
   {
    "strategy_key": "m27",
@@ -6813,11 +7007,11 @@
    "strategy_key": "m27_gate",
    "region": "jra",
    "strategy_name": "m27_gate",
-   "races": 31,
-   "stake": 31000,
-   "payout": 15150,
-   "hits": 7,
-   "recovery_rate": 48.9
+   "races": 41,
+   "stake": 41000,
+   "payout": 15700,
+   "hits": 8,
+   "recovery_rate": 38.3
   },
   {
    "strategy_key": "m27_gate",
@@ -6838,6 +7032,16 @@
    "payout": 2050,
    "hits": 2,
    "recovery_rate": 34.2
+  },
+  {
+   "strategy_key": "shusei",
+   "region": "jra",
+   "strategy_name": "shusei",
+   "races": 14,
+   "stake": 196000,
+   "payout": 37400,
+   "hits": 2,
+   "recovery_rate": 19.1
   },
   {
    "strategy_key": "shusei",
@@ -6874,27 +7078,27 @@
      },
      {
       "strategy_key": "densen15",
-      "races": 10,
-      "stake": 10000,
+      "races": 11,
+      "stake": 11000,
       "payout": 8200,
       "hits": 6,
-      "recovery_rate": 82.0
+      "recovery_rate": 74.5
      },
      {
       "strategy_key": "densen10",
-      "races": 6,
-      "stake": 6000,
+      "races": 7,
+      "stake": 7000,
       "payout": 3350,
       "hits": 3,
-      "recovery_rate": 55.8
+      "recovery_rate": 47.9
      },
      {
       "strategy_key": "densen11",
-      "races": 6,
-      "stake": 6000,
+      "races": 7,
+      "stake": 7000,
       "payout": 3350,
       "hits": 3,
-      "recovery_rate": 55.8
+      "recovery_rate": 47.9
      },
      {
       "strategy_key": "densen10_full",
@@ -6913,20 +7117,44 @@
       "recovery_rate": 33.8
      },
      {
+      "strategy_key": "shusei",
+      "races": 14,
+      "stake": 196000,
+      "payout": 37400,
+      "hits": 2,
+      "recovery_rate": 19.1
+     },
+     {
       "strategy_key": "densen12",
-      "races": 9,
-      "stake": 9000,
+      "races": 10,
+      "stake": 10000,
       "payout": 1700,
       "hits": 2,
-      "recovery_rate": 18.9
+      "recovery_rate": 17.0
      },
      {
       "strategy_key": "densen13",
-      "races": 9,
-      "stake": 9000,
+      "races": 10,
+      "stake": 10000,
       "payout": 1700,
       "hits": 2,
-      "recovery_rate": 18.9
+      "recovery_rate": 17.0
+     },
+     {
+      "strategy_key": "m27",
+      "races": 14,
+      "stake": 14000,
+      "payout": 2100,
+      "hits": 2,
+      "recovery_rate": 15.0
+     },
+     {
+      "strategy_key": "m27_gate",
+      "races": 10,
+      "stake": 10000,
+      "payout": 550,
+      "hits": 1,
+      "recovery_rate": 5.5
      },
      {
       "strategy_key": "densen12_full",
@@ -6951,27 +7179,27 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 32,
-      "stake": 32000,
+      "races": 33,
+      "stake": 33000,
       "payout": 88000,
       "hits": 9,
-      "recovery_rate": 275.0
+      "recovery_rate": 266.7
      },
      {
       "strategy_key": "densen12",
-      "races": 32,
-      "stake": 32000,
+      "races": 33,
+      "stake": 33000,
       "payout": 87100,
       "hits": 8,
-      "recovery_rate": 272.2
+      "recovery_rate": 263.9
      },
      {
       "strategy_key": "densen15",
-      "races": 34,
-      "stake": 34000,
+      "races": 35,
+      "stake": 35000,
       "payout": 30300,
       "hits": 11,
-      "recovery_rate": 89.1
+      "recovery_rate": 86.6
      },
      {
       "strategy_key": "densen14",
@@ -6990,22 +7218,6 @@
       "recovery_rate": 41.0
      },
      {
-      "strategy_key": "densen10",
-      "races": 23,
-      "stake": 23000,
-      "payout": 9100,
-      "hits": 7,
-      "recovery_rate": 39.6
-     },
-     {
-      "strategy_key": "densen11",
-      "races": 23,
-      "stake": 23000,
-      "payout": 9100,
-      "hits": 7,
-      "recovery_rate": 39.6
-     },
-     {
       "strategy_key": "densen13_full",
       "races": 16,
       "stake": 199600,
@@ -7014,12 +7226,20 @@
       "recovery_rate": 38.0
      },
      {
-      "strategy_key": "m27",
-      "races": 31,
-      "stake": 31000,
-      "payout": 11550,
-      "hits": 10,
-      "recovery_rate": 37.3
+      "strategy_key": "densen10",
+      "races": 24,
+      "stake": 24000,
+      "payout": 9100,
+      "hits": 7,
+      "recovery_rate": 37.9
+     },
+     {
+      "strategy_key": "densen11",
+      "races": 24,
+      "stake": 24000,
+      "payout": 9100,
+      "hits": 7,
+      "recovery_rate": 37.9
      },
      {
       "strategy_key": "densen10_full",
@@ -7030,12 +7250,20 @@
       "recovery_rate": 33.8
      },
      {
+      "strategy_key": "m27",
+      "races": 45,
+      "stake": 45000,
+      "payout": 13650,
+      "hits": 12,
+      "recovery_rate": 30.3
+     },
+     {
       "strategy_key": "shusei",
-      "races": 30,
-      "stake": 488400,
-      "payout": 152600,
-      "hits": 11,
-      "recovery_rate": 31.2
+      "races": 44,
+      "stake": 684400,
+      "payout": 190000,
+      "hits": 13,
+      "recovery_rate": 27.8
      },
      {
       "strategy_key": "densen15_full",
@@ -7054,6 +7282,14 @@
       "recovery_rate": 15.1
      },
      {
+      "strategy_key": "m27_gate",
+      "races": 11,
+      "stake": 11000,
+      "payout": 550,
+      "hits": 1,
+      "recovery_rate": 5.0
+     },
+     {
       "strategy_key": "hananoyama12",
       "races": 1,
       "stake": 1000,
@@ -7068,14 +7304,6 @@
       "payout": 0,
       "hits": 0,
       "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "m27_gate",
-      "races": 1,
-      "stake": 1000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
      }
     ]
    },
@@ -7084,19 +7312,19 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 92,
-      "stake": 92000,
+      "races": 93,
+      "stake": 93000,
       "payout": 124950,
       "hits": 15,
-      "recovery_rate": 135.8
+      "recovery_rate": 134.4
      },
      {
       "strategy_key": "densen12",
-      "races": 91,
-      "stake": 91000,
+      "races": 92,
+      "stake": 92000,
       "payout": 121850,
       "hits": 15,
-      "recovery_rate": 133.9
+      "recovery_rate": 132.4
      },
      {
       "strategy_key": "hananoyama12",
@@ -7116,43 +7344,43 @@
      },
      {
       "strategy_key": "densen10",
-      "races": 73,
-      "stake": 73000,
+      "races": 74,
+      "stake": 74000,
       "payout": 33500,
       "hits": 12,
-      "recovery_rate": 45.9
+      "recovery_rate": 45.3
      },
      {
       "strategy_key": "densen11",
-      "races": 73,
-      "stake": 73000,
+      "races": 74,
+      "stake": 74000,
       "payout": 33500,
       "hits": 12,
-      "recovery_rate": 45.9
-     },
-     {
-      "strategy_key": "m27",
-      "races": 94,
-      "stake": 94000,
-      "payout": 42900,
-      "hits": 25,
-      "recovery_rate": 45.6
+      "recovery_rate": 45.3
      },
      {
       "strategy_key": "densen15",
-      "races": 100,
-      "stake": 100000,
+      "races": 101,
+      "stake": 101000,
       "payout": 45150,
       "hits": 18,
-      "recovery_rate": 45.1
+      "recovery_rate": 44.7
+     },
+     {
+      "strategy_key": "m27",
+      "races": 108,
+      "stake": 108000,
+      "payout": 45000,
+      "hits": 27,
+      "recovery_rate": 41.7
      },
      {
       "strategy_key": "m27_gate",
-      "races": 35,
-      "stake": 35000,
-      "payout": 15800,
-      "hits": 8,
-      "recovery_rate": 45.1
+      "races": 45,
+      "stake": 45000,
+      "payout": 16350,
+      "hits": 9,
+      "recovery_rate": 36.3
      },
      {
       "strategy_key": "densen14",
@@ -7171,20 +7399,20 @@
       "recovery_rate": 34.2
      },
      {
-      "strategy_key": "shusei",
-      "races": 30,
-      "stake": 488400,
-      "payout": 152600,
-      "hits": 11,
-      "recovery_rate": 31.2
-     },
-     {
       "strategy_key": "densen13_full",
       "races": 45,
       "stake": 680600,
       "payout": 196500,
       "hits": 6,
       "recovery_rate": 28.9
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 44,
+      "stake": 684400,
+      "payout": 190000,
+      "hits": 13,
+      "recovery_rate": 27.8
      },
      {
       "strategy_key": "densen12_full",
@@ -7224,19 +7452,19 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 92,
-      "stake": 92000,
+      "races": 93,
+      "stake": 93000,
       "payout": 124950,
       "hits": 15,
-      "recovery_rate": 135.8
+      "recovery_rate": 134.4
      },
      {
       "strategy_key": "densen12",
-      "races": 91,
-      "stake": 91000,
+      "races": 92,
+      "stake": 92000,
       "payout": 121850,
       "hits": 15,
-      "recovery_rate": 133.9
+      "recovery_rate": 132.4
      },
      {
       "strategy_key": "hananoyama12",
@@ -7256,43 +7484,43 @@
      },
      {
       "strategy_key": "densen10",
-      "races": 73,
-      "stake": 73000,
+      "races": 74,
+      "stake": 74000,
       "payout": 33500,
       "hits": 12,
-      "recovery_rate": 45.9
+      "recovery_rate": 45.3
      },
      {
       "strategy_key": "densen11",
-      "races": 73,
-      "stake": 73000,
+      "races": 74,
+      "stake": 74000,
       "payout": 33500,
       "hits": 12,
-      "recovery_rate": 45.9
-     },
-     {
-      "strategy_key": "m27",
-      "races": 94,
-      "stake": 94000,
-      "payout": 42900,
-      "hits": 25,
-      "recovery_rate": 45.6
+      "recovery_rate": 45.3
      },
      {
       "strategy_key": "densen15",
-      "races": 100,
-      "stake": 100000,
+      "races": 101,
+      "stake": 101000,
       "payout": 45150,
       "hits": 18,
-      "recovery_rate": 45.1
+      "recovery_rate": 44.7
+     },
+     {
+      "strategy_key": "m27",
+      "races": 108,
+      "stake": 108000,
+      "payout": 45000,
+      "hits": 27,
+      "recovery_rate": 41.7
      },
      {
       "strategy_key": "m27_gate",
-      "races": 35,
-      "stake": 35000,
-      "payout": 15800,
-      "hits": 8,
-      "recovery_rate": 45.1
+      "races": 45,
+      "stake": 45000,
+      "payout": 16350,
+      "hits": 9,
+      "recovery_rate": 36.3
      },
      {
       "strategy_key": "densen14",
@@ -7311,20 +7539,20 @@
       "recovery_rate": 34.2
      },
      {
-      "strategy_key": "shusei",
-      "races": 30,
-      "stake": 488400,
-      "payout": 152600,
-      "hits": 11,
-      "recovery_rate": 31.2
-     },
-     {
       "strategy_key": "densen13_full",
       "races": 45,
       "stake": 680600,
       "payout": 196500,
       "hits": 6,
       "recovery_rate": 28.9
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 44,
+      "stake": 684400,
+      "payout": 190000,
+      "hits": 13,
+      "recovery_rate": 27.8
      },
      {
       "strategy_key": "densen12_full",
@@ -10842,7 +11070,7 @@
     "no_axis": 6,
     "out_of_scope": 0,
     "unavailable": 0,
-    "with_result": 12,
+    "with_result": 14,
     "settled": 3
    },
    "venues": [
@@ -10869,12 +11097,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -10897,12 +11125,12 @@
         "densen13_big": "no_axis",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -10925,12 +11153,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -10953,12 +11181,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -10981,12 +11209,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        }
       },
@@ -11008,12 +11236,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        }
       },
@@ -11035,12 +11263,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11062,12 +11290,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11089,12 +11317,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11116,12 +11344,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "no_axis",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11143,12 +11371,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       }
@@ -11177,12 +11405,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -11205,12 +11433,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -11233,12 +11461,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        },
        "result": true
@@ -11261,12 +11489,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -11289,14 +11517,15 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 6,
@@ -11316,12 +11545,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11343,12 +11572,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        }
       },
@@ -11370,12 +11599,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11397,12 +11626,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11424,12 +11653,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11451,12 +11680,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "buy",
         "hananoyama12": "buy",
         "jinsei20": "no_axis",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        }
       },
@@ -11478,12 +11707,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        }
       }
@@ -11512,12 +11741,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -11540,12 +11769,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -11568,12 +11797,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        },
        "result": true
@@ -11596,12 +11825,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        },
        "result": true
@@ -11624,14 +11853,15 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "no_axis"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 6,
@@ -11651,12 +11881,12 @@
         "densen13_big": "no_axis",
         "densen15": "no_axis",
         "densen15_full": "no_axis",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "no_axis"
        }
       },
@@ -11678,12 +11908,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11705,12 +11935,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "out_of_scope",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11732,12 +11962,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "skip",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11759,12 +11989,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "skip",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "no_axis",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "skip"
        }
       },
@@ -11786,12 +12016,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "skip",
         "jinsei20": "no_axis",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        }
       },
@@ -11813,12 +12043,12 @@
         "densen13_big": "skip",
         "densen15": "buy",
         "densen15_full": "buy",
-        "m27": "unavailable",
-        "m27_gate": "unavailable",
-        "m27_strong": "unavailable",
+        "m27": "buy",
+        "m27_gate": "buy",
+        "m27_strong": "skip",
         "hananoyama12": "no_axis",
         "jinsei20": "out_of_scope",
-        "shusei": "unavailable",
+        "shusei": "buy",
         "densen14_full": "buy"
        }
       }

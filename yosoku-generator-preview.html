@@ -70,6 +70,10 @@
         --paper-buy-bg: #fff0b3;
         --paper-buy-head-bg: #ffe27a;
         --paper-buy-line: #d9a400;
+        --no-buy-bg: #fdecec;
+        --no-buy-line: #b4232a;
+        --no-buy-ink: #7f1d1d;
+        --no-buy-sub: #6b3a3a;
       }
       @media (prefers-color-scheme: dark) {
         :root {
@@ -119,6 +123,10 @@
           --paper-buy-bg: #4a3d0d;
           --paper-buy-head-bg: #5f4d10;
           --paper-buy-line: #e3b94e;
+          --no-buy-bg: #3d1a1d;
+          --no-buy-line: #f26d75;
+          --no-buy-ink: #ffe1e3;
+          --no-buy-sub: #e8b4b8;
         }
       }
       * { box-sizing: border-box; }
@@ -309,6 +317,19 @@
         border: 2px dashed var(--line-strong); border-radius: 12px; padding: 20px 14px;
         text-align: center; color: var(--ink-3); font-size: 14px; font-weight: 700; line-height: 1.7; background: var(--panel);
       }
+      /* 買い目のある予想システムが1つもないレースの目立つ通知（作戦別・馬柱で共通） */
+      .no-buy-notice {
+        border: 2.5px solid var(--no-buy-line); border-radius: 12px; padding: 16px 16px 14px;
+        text-align: center; background: var(--no-buy-bg); color: var(--no-buy-ink);
+        box-shadow: var(--shadow-sm);
+      }
+      .no-buy-notice .no-buy-main {
+        display: block; font-size: 19px; font-weight: 900; line-height: 1.5; letter-spacing: .01em;
+      }
+      .no-buy-notice .no-buy-sub {
+        display: block; margin-top: 8px; font-size: 12.5px; font-weight: 600; line-height: 1.65; color: var(--no-buy-sub);
+      }
+      .paper-body .no-buy-notice { margin-bottom: 10px; }
 
       /* ---------- 回収率ランキングの注記 ---------- */
       .ranking-note { margin: 10px 0 0; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; font-weight: 600; }
@@ -1457,6 +1478,15 @@
         if (text != null) e.textContent = text;
         return e;
       }
+      /* 買い目ありだけ表示がオンで買い目のある予想システムが無いときの目立つ通知。
+         主文言は作戦別表示・馬柱表示で共通。補足は小さい行として添える */
+      function noBuyNotice(subText) {
+        var box = el("div", "no-buy-notice");
+        box.setAttribute("role", "status");
+        box.appendChild(el("span", "no-buy-main", "このレースは買い目のある予想システムがありません"));
+        if (subText) box.appendChild(el("span", "no-buy-sub", subText));
+        return box;
+      }
       /* ============ インラインSVGアイコン ============ */
       var ICONS = {
         target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>',
@@ -2137,7 +2167,7 @@
           }
         });
         if (buyOnly && shownCount === 0) {
-          strategyList.appendChild(el("p", "buy-filter-empty", "このレースで買い目のある予想システムはありません。切り替えをオフにすると、すべての予想システムが表示されます。"));
+          strategyList.appendChild(noBuyNotice("切り替えをオフにすると、すべての予想システムが表示されます。"));
         }
       }
 
@@ -3903,9 +3933,11 @@
         var entryInfo = paperEntryInfo(horses);
         var pastHeads = ["前走", "2走前", "3走前", "4走前", "5走前"];
         if (!cols.length) {
-          body.appendChild(el("p", "paper-note", buyOnly
-            ? "買い目ありだけ表示がオンのため、このレースで買い目のある予想システムの列はありません。切り替えをオフにすると、印のある予想システムの列が表示されます。出走馬全頭の馬柱を表示しています。"
-            : "このレースには、印の付いた予想システムがありません。出走馬全頭の馬柱を表示しています。"));
+          if (buyOnly) {
+            body.appendChild(noBuyNotice("切り替えをオフにすると、印のある予想システムの列が表示されます。出走馬全頭の馬柱を表示しています。"));
+          } else {
+            body.appendChild(el("p", "paper-note", "このレースには、印の付いた予想システムがありません。出走馬全頭の馬柱を表示しています。"));
+          }
         }
         /* 馬柱の出馬表も予想時点のものであることを、表の直前に明記する */
         body.appendChild(el("p", "paper-note paper-basis-note", paperBasisNote(race, day)));

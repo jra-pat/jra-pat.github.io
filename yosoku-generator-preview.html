@@ -1691,6 +1691,16 @@
         for (var i = 0; i < rows.length; i++) if (hasBuyForRow(rows[i])) return true;
         return false;
       }
+      /* 「予想の答えが出ている」ステータス: buy（買う）・skip（購入見送り）・no_axis（軸なし）を
+         「答えが出ている」とする。out_of_scope（対象外）・not_generated（未生成）・
+         unavailable（データなし）・ステータスなし（null）は「答えが出ていない」とする */
+      function isAnsweredStatus(status) { return status === "buy" || status === "skip" || status === "no_axis"; }
+      function hasAnsweredForRow(row) { return isAnsweredStatus(statusForRow(row)); }
+      function hasAnsweredForRows(rows) {
+        if (!rows) return false;
+        for (var i = 0; i < rows.length; i++) if (hasAnsweredForRow(rows[i])) return true;
+        return false;
+      }
       function hasBuyForFamily(fam) {
         if (!fam) return false;
         if (fam.shusei && statusForKey("shusei") === "buy") return true;
@@ -2094,15 +2104,15 @@
           if (famHasBuy) label.classList.add("has-buy");
           if (fam.shusei) {
             if (famHasBuy) nm.appendChild(el("span", "s-tag buy", "買い目あり"));
-            nm.appendChild(el("span", "s-tag", "いま使えます"));
+            if (isAnsweredStatus(statusForKey("shusei"))) nm.appendChild(el("span", "s-tag", "いま使えます"));
+            else nm.appendChild(el("span", "s-tag preparing", "準備中"));
             texts.appendChild(nm);
             texts.appendChild(el("span", "s-concept", familyConcept(fam)));
             texts.appendChild(el("span", "s-desc", "全予想システムの優先順位で◎○▲△と短評を表示し、買い目まで無料で全部表示"));
           } else {
             /* ファミリー行には名前とコンセプトだけを並べる。版・形式は選んだ行のすぐ下に開く */
             var rows = familyRowsForRegion(fam, mregion);
-            var usable = false;
-            rows.forEach(function (r) { if (dayKeyForRow(r)) usable = true; });
+            var usable = hasAnsweredForRows(rows);
             if (famHasBuy) nm.appendChild(el("span", "s-tag buy", "買い目あり"));
             if (usable) nm.appendChild(el("span", "s-tag", "いま使えます"));
             else nm.appendChild(el("span", "s-tag preparing", "準備中"));
@@ -2249,8 +2259,7 @@
             vline.appendChild(el("span", "dot rate-" + rateBandOf(roi)));
             vline.appendChild(document.createTextNode(isTanpukuOnlyRows(vrows) ? stripTanpukuAnnotation(ver) : ver));
             vline.appendChild(el("span", "v-roi", fmtRoi(roi)));
-            var vUsable = false;
-            vrows.forEach(function (r) { if (dayKeyForRow(r)) vUsable = true; });
+            var vUsable = hasAnsweredForRows(vrows);
             if (hasBuyForRows(vrows)) vline.appendChild(el("span", "buy-mini", "買い目あり"));
             else if (!vUsable) vline.appendChild(el("span", "prep-mini", "準備中"));
             b.appendChild(vline);
@@ -2296,7 +2305,7 @@
             fline.appendChild(el("span", "v-roi", fmtRoi(roiVal(r))));
             if (r.tier === "暫定" || r.tier === "参考") fline.appendChild(el("span", "tier-mini", r.tier));
             if (hasBuyForRow(r)) fline.appendChild(el("span", "buy-mini", "買い目あり"));
-            else if (!dayKeyForRow(r)) fline.appendChild(el("span", "prep-mini", "準備中"));
+            else if (!hasAnsweredForRow(r)) fline.appendChild(el("span", "prep-mini", "準備中"));
             b.appendChild(fline);
             if (fgloss) b.appendChild(el("span", "v-desc", fgloss));
             b.addEventListener("click", function () {

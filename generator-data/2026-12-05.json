@@ -1,7 +1,7 @@
 {
  "2026-12-05": {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05 19:05:50 UTC+09:00",
+  "generated_at": "2026-12-05 19:37:22 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "jra": {
@@ -6610,14 +6610,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 9,
+         "notes": ""
         }
        },
        "m27_gate": {
@@ -6875,14 +6875,14 @@
         "settlement": {
          "form": "通常型",
          "stake": 14000,
-         "refund": 14000,
-         "payout": 14000,
-         "net": 14000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -14000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 9,
+         "notes": ""
         }
        },
        "densen14_full": {
@@ -6939,6 +6939,48 @@
          "finish": 5,
          "finish_text": "5",
          "frame": 2
+        },
+        {
+         "num": 8,
+         "name": "リキマル",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 7
+        },
+        {
+         "num": 10,
+         "name": "ブロンクス",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 8
+        },
+        {
+         "num": 5,
+         "name": "モッキンバード",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 5
+        },
+        {
+         "num": 3,
+         "name": "ビタークレス",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 3
+        },
+        {
+         "num": 11,
+         "name": "ロックフォール",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 8
+        },
+        {
+         "num": 6,
+         "name": "エコロゴッド",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 6
         }
        ],
        "payouts": [
@@ -36240,14 +36282,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen10_full": {
@@ -37071,14 +37113,14 @@
         "settlement": {
          "form": "単複＋三連単マルチ型",
          "stake": 12000,
-         "refund": 12000,
-         "payout": 12000,
-         "net": 12000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -12000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen11": {
@@ -37152,14 +37194,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen11_full": {
@@ -37316,14 +37358,14 @@
         "settlement": {
          "form": "通常型",
          "stake": 12000,
-         "refund": 12000,
-         "payout": 12000,
-         "net": 12000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -12000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen12": {
@@ -37397,14 +37439,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen12_full": {
@@ -37561,14 +37603,14 @@
         "settlement": {
          "form": "通常型",
          "stake": 12000,
-         "refund": 12000,
-         "payout": 12000,
-         "net": 12000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -12000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen12_big": {
@@ -37677,14 +37719,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen13_full": {
@@ -37841,14 +37883,14 @@
         "settlement": {
          "form": "通常型",
          "stake": 12000,
-         "refund": 12000,
-         "payout": 12000,
-         "net": 12000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -12000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen13_big": {
@@ -37957,14 +37999,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "densen15_full": {
@@ -38121,14 +38163,14 @@
         "settlement": {
          "form": "通常型",
          "stake": 12000,
-         "refund": 12000,
-         "payout": 12000,
-         "net": 12000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -12000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 12,
+         "notes": ""
         }
        },
        "m27": {
@@ -38185,14 +38227,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 6,
+         "notes": ""
         }
        },
        "m27_gate": {
@@ -38450,14 +38492,14 @@
         "settlement": {
          "form": "通常型",
          "stake": 14000,
-         "refund": 14000,
-         "payout": 14000,
-         "net": 14000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -14000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 6,
+         "notes": ""
         }
        },
        "densen14_full": {
@@ -38614,14 +38656,14 @@
         "settlement": {
          "form": "通常型",
          "stake": 12000,
-         "refund": 12000,
-         "payout": 12000,
-         "net": 12000,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -12000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "軸馬が取消・除外等のため買い目全体を返還"
+         "axis_finish": 12,
+         "notes": ""
         }
        }
       },
@@ -38661,6 +38703,69 @@
          "finish": 5,
          "finish_text": "5",
          "frame": 2
+        },
+        {
+         "num": 1,
+         "name": "ジーティートゥルー",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 1
+        },
+        {
+         "num": 4,
+         "name": "ラッキーバック",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 3
+        },
+        {
+         "num": 8,
+         "name": "タマモヒロイン",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 5
+        },
+        {
+         "num": 3,
+         "name": "メイショウテリオス",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 3
+        },
+        {
+         "num": 12,
+         "name": "ディーエストッキー",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 7
+        },
+        {
+         "num": 13,
+         "name": "ペイシャクロス",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 8
+        },
+        {
+         "num": 14,
+         "name": "ゼンノフォトン",
+         "finish": 12,
+         "finish_text": "12",
+         "frame": 8
+        },
+        {
+         "num": 10,
+         "name": "シャインミラカナ",
+         "finish": 13,
+         "finish_text": "13",
+         "frame": 6
+        },
+        {
+         "num": 7,
+         "name": "ディヴァインスカイ",
+         "finish": 14,
+         "finish_text": "14",
+         "frame": 5
         }
        ],
        "payouts": [
@@ -38787,14 +38892,14 @@
        "settlement": {
         "form": "通常型",
         "stake": 12000,
-        "refund": 12000,
-        "payout": 12000,
-        "net": 12000,
-        "recovery_rate": null,
+        "refund": 0,
+        "payout": 0,
+        "net": -12000,
+        "recovery_rate": 0.0,
         "hits": [],
         "hit_bets": [],
-        "axis_finish": null,
-        "notes": "軸馬が取消・除外等のため買い目全体を返還"
+        "axis_finish": 12,
+        "notes": ""
        }
       },
       "entries": [
@@ -39641,14 +39746,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 7,
+         "notes": ""
         }
        },
        "densen10_full": {
@@ -39739,14 +39844,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 7,
+         "notes": ""
         }
        },
        "densen11_full": {
@@ -39837,14 +39942,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 13,
+         "notes": ""
         }
        },
        "densen12_full": {
@@ -39964,14 +40069,14 @@
         "settlement": {
          "form": "基本形",
          "stake": 1000,
-         "refund": 1000,
-         "payout": 1000,
-         "net": 0,
-         "recovery_rate": null,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
          "hits": [],
          "hit_bets": [],
-         "axis_finish": null,
-         "notes": "返還（結果表に馬番なし）"
+         "axis_finish": 7,
+         "notes": ""
         }
        },
        "densen13_full": {
@@ -40549,10 +40654,10 @@
         "settlement": {
          "form": "通常型",
          "stake": 14000,
-         "refund": 8000,
-         "payout": 19100,
-         "net": 13100,
-         "recovery_rate": 185.0,
+         "refund": 0,
+         "payout": 11100,
+         "net": -2900,
+         "recovery_rate": 79.3,
          "hits": [
           "単勝",
           "複勝"
@@ -40574,7 +40679,7 @@
           }
          ],
          "axis_finish": 1,
-         "notes": "相手3番が返還のためその組み合わせは返還／相手6番が返還のためその組み合わせは返還／相手7番が返還のためその組み合わせは返還／相手10番が返還のためその組み合わせは返還"
+         "notes": ""
         }
        },
        "densen14_full": {
@@ -40639,6 +40744,97 @@
          "finish": 5,
          "finish_text": "5",
          "frame": 2
+        },
+        {
+         "num": 7,
+         "name": "ユメシルベ",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 4
+        },
+        {
+         "num": 18,
+         "name": "タイセイアビオン",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 8
+        },
+        {
+         "num": 9,
+         "name": "トリニタリオ",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 5
+        },
+        {
+         "num": 12,
+         "name": "ヤマニンリンキング",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 6
+        },
+        {
+         "num": 6,
+         "name": "ウインマニフィーク",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 3
+        },
+        {
+         "num": 11,
+         "name": "ウインファヴォリ",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 6
+        },
+        {
+         "num": 8,
+         "name": "アドミラルシップ",
+         "finish": 12,
+         "finish_text": "12",
+         "frame": 4
+        },
+        {
+         "num": 3,
+         "name": "リアルセンター",
+         "finish": 13,
+         "finish_text": "13",
+         "frame": 2
+        },
+        {
+         "num": 10,
+         "name": "ワールドブレイヴ",
+         "finish": 14,
+         "finish_text": "14",
+         "frame": 5
+        },
+        {
+         "num": 14,
+         "name": "ワンダースアン",
+         "finish": 15,
+         "finish_text": "15",
+         "frame": 7
+        },
+        {
+         "num": 1,
+         "name": "グランツローゼ",
+         "finish": 16,
+         "finish_text": "16",
+         "frame": 1
+        },
+        {
+         "num": 5,
+         "name": "ハーディジェナー",
+         "finish": 17,
+         "finish_text": "17",
+         "frame": 3
+        },
+        {
+         "num": 16,
+         "name": "マイネルグレート",
+         "finish": 18,
+         "finish_text": "18",
+         "frame": 8
         }
        ],
        "payouts": [
@@ -62215,10 +62411,10 @@
         "settlement": {
          "form": "通常型",
          "stake": 14000,
-         "refund": 6000,
-         "payout": 9300,
-         "net": 1300,
-         "recovery_rate": 41.2,
+         "refund": 0,
+         "payout": 3300,
+         "net": -10700,
+         "recovery_rate": 23.6,
          "hits": [
           "複勝"
          ],
@@ -62232,7 +62428,7 @@
           }
          ],
          "axis_finish": 2,
-         "notes": "相手2番が返還のためその組み合わせは返還／相手6番が返還のためその組み合わせは返還／相手7番が返還のためその組み合わせは返還"
+         "notes": ""
         }
        },
        "densen14_full": {
@@ -62297,6 +62493,48 @@
          "finish": 5,
          "finish_text": "5",
          "frame": 8
+        },
+        {
+         "num": 2,
+         "name": "グランヴァレイ",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 2
+        },
+        {
+         "num": 7,
+         "name": "サンライズモロヘイ",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 6
+        },
+        {
+         "num": 9,
+         "name": "パンジャケリー",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 7
+        },
+        {
+         "num": 3,
+         "name": "ラストモーメント",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 3
+        },
+        {
+         "num": 1,
+         "name": "ウォータービルド",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 1
+        },
+        {
+         "num": 6,
+         "name": "キタノメロディ",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 6
         }
        ],
        "payouts": [

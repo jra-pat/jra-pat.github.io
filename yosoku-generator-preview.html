@@ -317,37 +317,37 @@
 
       /* ---------- バックテスト情報 ---------- */
       .bt-info {
-        margin-top: 14px; border: 1px solid var(--line); border-radius: 14px;
-        background: var(--panel); padding: 16px 18px; box-shadow: var(--shadow-sm);
+        margin-top: 10px; border: 1px solid var(--line); border-radius: 12px;
+        background: var(--panel); padding: 11px 13px; box-shadow: var(--shadow-sm);
       }
-      .bt-info .bt-title { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 900; letter-spacing: .08em; color: var(--accent-deep); margin: 0 0 12px; }
-      .bt-info .bt-title .ic { width: 18px; height: 18px; color: var(--accent); }
-      .bt-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 16px; }
-      .bt-stat .bt-label { font-size: 11.5px; color: var(--ink-3); font-weight: 800; display: block; }
-      .bt-stat .bt-value { font-size: 16px; font-weight: 800; display: block; line-height: 1.4; }
-      .bt-stat .bt-value.bt-rate { font-size: 34px; font-weight: 900; color: var(--accent); line-height: 1.1; letter-spacing: -.01em; }
-      .bt-stat .bt-sub { font-size: 11.5px; color: var(--ink-2); display: block; }
-      .bt-method { margin: 12px 0 0; font-size: 12.5px; color: var(--ink-2); }
+      .bt-info .bt-title { display: flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 900; letter-spacing: .08em; color: var(--accent-deep); margin: 0 0 8px; }
+      .bt-info .bt-title .ic { width: 15px; height: 15px; color: var(--accent); }
+      .bt-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 12px; }
+      .bt-stat .bt-label { font-size: 10.5px; color: var(--ink-3); font-weight: 800; display: block; }
+      .bt-stat .bt-value { font-size: 14px; font-weight: 800; display: block; line-height: 1.3; }
+      .bt-stat .bt-value.bt-rate { font-size: 30px; font-weight: 900; color: var(--accent); line-height: 1.1; letter-spacing: -.01em; }
+      .bt-stat .bt-sub { font-size: 10.5px; color: var(--ink-2); display: block; line-height: 1.45; }
+      .bt-method { margin: 8px 0 0; font-size: 11.5px; color: var(--ink-2); line-height: 1.55; }
       .bt-link {
-        display: inline-flex; align-items: center; gap: 6px; margin-top: 14px;
+        display: inline-flex; align-items: center; gap: 5px; margin-top: 9px;
         border: 1.5px solid var(--accent); color: var(--accent); background: var(--panel);
-        border-radius: 10px; padding: 9px 16px; font-size: 14px; font-weight: 800;
-        text-decoration: none; min-height: 44px;
+        border-radius: 9px; padding: 6px 12px; font-size: 12.5px; font-weight: 800;
+        text-decoration: none; min-height: 36px;
       }
       .bt-link:hover { background: var(--accent-soft); }
-      .bt-nopage { margin: 4px 0 0; font-size: 14px; color: var(--ink-2); }
-      .bt-disclaimer { margin: 12px 0 0; font-size: 11.5px; color: var(--ink-3); line-height: 1.6; }
+      .bt-nopage { margin: 2px 0 0; font-size: 12.5px; color: var(--ink-2); }
+      .bt-disclaimer { margin: 8px 0 0; font-size: 10.5px; color: var(--ink-3); line-height: 1.5; }
       /* バックテスト情報の地域切り替え（中央／地方／合計） */
-      .bt-region-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+      .bt-region-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 9px; }
       .bt-region-tab {
         border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink-2);
-        border-radius: 999px; padding: 7px 20px; cursor: pointer; font-weight: 900; font-size: 14px; min-height: 40px;
+        border-radius: 999px; padding: 5px 14px; cursor: pointer; font-weight: 900; font-size: 12.5px; min-height: 34px;
       }
       .bt-region-tab.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
       /* 合計表示で中央・地方の回収率を併記する行 */
-      .bt-pair-line { display: flex; align-items: baseline; gap: 8px; line-height: 1.4; }
-      .bt-pair-region { font-size: 12px; font-weight: 900; color: var(--ink-3); flex: none; }
-      .bt-pair-roi { font-size: 24px; font-weight: 900; color: var(--accent); font-variant-numeric: tabular-nums; }
+      .bt-pair-line { display: flex; align-items: baseline; gap: 7px; line-height: 1.3; }
+      .bt-pair-region { font-size: 11px; font-weight: 900; color: var(--ink-3); flex: none; }
+      .bt-pair-roi { font-size: 21px; font-weight: 900; color: var(--accent); font-variant-numeric: tabular-nums; }
       .result-bt {
         margin: 0 0 16px; padding: 12px 14px; background: var(--bg-soft);
         border: 1px solid var(--line); border-radius: 10px; font-size: 12.5px; color: var(--ink-2); line-height: 1.75;
@@ -596,32 +596,34 @@
       .inline-cascade {
         margin-left: 36px; margin-top: -2px;
         border: 1.5px solid var(--line-strong); border-radius: 12px;
-        background: var(--bg-soft); padding: 13px 15px;
+        background: var(--bg-soft); padding: 9px 11px;
       }
-      .cascade-label { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 900; letter-spacing: .05em; color: var(--accent-deep); margin: 0 0 9px; }
-      .cascade-label .ic { width: 16px; height: 16px; color: var(--accent); }
-      .cascade-group + .cascade-group { margin-top: 14px; border-top: 1px dashed var(--line-strong); padding-top: 13px; }
+      @media (max-width: 560px) { .inline-cascade { margin-left: 14px; } }
+      .cascade-label { display: flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 900; letter-spacing: .05em; color: var(--accent-deep); margin: 0 0 6px; }
+      .cascade-label .ic { width: 14px; height: 14px; color: var(--accent); }
+      .cascade-group + .cascade-group { margin-top: 9px; border-top: 1px dashed var(--line-strong); padding-top: 8px; }
       /* 回収率パネルはカスケード内（形式選択の直下）に置く。単独で開くときは上の余白を詰める */
       .inline-cascade > .bt-info:first-child { margin-top: 0; }
-      .variant-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-      .v-chip { display: inline-flex; align-items: center; gap: 7px; border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 7px 14px; cursor: pointer; font-weight: 800; font-size: 13.5px; min-height: 40px; }
-      .v-chip .dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+      .variant-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+      .v-chip { display: inline-flex; align-items: center; gap: 5px; border: 1.5px solid var(--line-strong); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 5px 10px; cursor: pointer; font-weight: 800; font-size: 12.5px; min-height: 36px; line-height: 1.35; }
+      .v-chip .dot { width: 8px; height: 8px; border-radius: 3px; flex: none; }
       .v-chip .dot.rate-high { background: var(--rate-high-bg); }
       .v-chip .dot.rate-mid { background: var(--rate-mid-bg); border: 1px solid var(--accent); }
       .v-chip .dot.rate-low { background: var(--rate-low-bg); border: 1px solid var(--line-strong); }
       .v-chip .dot.rate-none { background: var(--chip); border: 1px solid var(--line-strong); }
-      .v-chip .v-roi { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 12.5px; }
+      .v-chip .v-roi { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 11.5px; }
       .v-chip.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
       .v-chip.active .v-roi { color: inherit; opacity: .85; }
       .v-chip.tier-sanko { opacity: .6; }
-      .v-chip .v-line { display: inline-flex; align-items: center; gap: 7px; }
-      .v-chip.has-desc { flex-direction: column; align-items: flex-start; gap: 2px; border-radius: 16px; padding-top: 8px; padding-bottom: 9px; }
-      .v-chip .v-desc { font-size: 11px; font-weight: 600; color: var(--ink-2); line-height: 1.5; text-align: left; }
+      .v-chip .v-line { display: inline-flex; align-items: center; gap: 5px; }
+      .v-chip.has-desc { flex-direction: column; align-items: flex-start; gap: 1px; border-radius: 12px; padding-top: 6px; padding-bottom: 6px; }
+      .v-chip .v-desc { font-size: 10.5px; font-weight: 600; color: var(--ink-2); line-height: 1.35; text-align: left; }
       .v-chip.active .v-desc { color: inherit; opacity: .85; }
-      .v-chip .tier-mini { font-size: 10.5px; font-weight: 900; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; line-height: 1.7; }
-      .v-chip .prep-mini { font-size: 10.5px; font-weight: 900; border-radius: 999px; padding: 0 7px; line-height: 1.7; background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); white-space: nowrap; }
+      .v-chip .tier-mini { font-size: 10px; font-weight: 900; border: 1px solid currentColor; border-radius: 999px; padding: 0 6px; line-height: 1.55; }
+      .v-chip .prep-mini { font-size: 10px; font-weight: 900; border-radius: 999px; padding: 0 6px; line-height: 1.55; background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); white-space: nowrap; }
       .v-chip.active .prep-mini { background: rgba(255,255,255,.22); color: inherit; border-color: currentColor; }
-      .vp-note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); line-height: 1.7; }
+      .vp-note { margin: 6px 0 0; font-size: 11px; color: var(--ink-3); line-height: 1.5; }
+      .v-chip .buy-mini { font-size: 10px; padding: 0 6px; line-height: 1.55; }
       .tier-chip { display: inline-block; font-size: 11px; font-weight: 900; border-radius: 999px; padding: 2px 10px; background: var(--ink); color: var(--bg); vertical-align: 2px; white-space: nowrap; }
       .tier-chip.zantei { background: var(--chip); color: var(--ink-2); border: 1px solid var(--line-strong); }
       .tier-chip.sanko { background: transparent; color: var(--ink-3); border: 1px dashed var(--line-strong); }
@@ -629,18 +631,18 @@
       .strategy-list label.tier-sanko { opacity: .75; }
 
       /* ---------- 切り口別回収率・実予想 ---------- */
-      .seg-block { margin-top: 14px; border-top: 1px dashed var(--line-strong); padding-top: 12px; }
-      .seg-block .seg-title { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 900; letter-spacing: .06em; color: var(--accent-deep); margin: 0 0 6px; }
-      .seg-block .seg-title .ic { width: 16px; height: 16px; color: var(--accent); }
-      .seg-row { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-top: 1px dotted var(--line); font-size: 14px; }
+      .seg-block { margin-top: 10px; border-top: 1px dashed var(--line-strong); padding-top: 8px; }
+      .seg-block .seg-title { display: flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 900; letter-spacing: .06em; color: var(--accent-deep); margin: 0 0 4px; }
+      .seg-block .seg-title .ic { width: 14px; height: 14px; color: var(--accent); }
+      .seg-row { display: flex; align-items: baseline; gap: 8px; padding: 4px 0; border-top: 1px dotted var(--line); font-size: 13px; }
       .seg-row .seg-name { flex: 1; min-width: 0; font-weight: 700; }
-      .seg-row .seg-name small { display: block; color: var(--ink-3); font-size: 11.5px; font-weight: 600; }
-      .seg-row .seg-roi { font-weight: 900; font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; }
-      .seg-row .seg-roi.none { color: var(--ink-3); font-size: 13.5px; }
-      .seg-row .seg-n { color: var(--ink-3); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
-      .live-line { margin-top: 12px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; font-size: 13px; color: var(--ink-2); line-height: 1.75; }
+      .seg-row .seg-name small { display: block; color: var(--ink-3); font-size: 10.5px; font-weight: 600; }
+      .seg-row .seg-roi { font-weight: 900; font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .seg-row .seg-roi.none { color: var(--ink-3); font-size: 12.5px; }
+      .seg-row .seg-n { color: var(--ink-3); font-size: 11px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .live-line { margin-top: 8px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 8px 11px; font-size: 12px; color: var(--ink-2); line-height: 1.55; }
       .live-line strong { color: var(--ink); }
-      .live-line .live-rate { font-size: 19px; font-weight: 900; color: var(--accent-deep); font-variant-numeric: tabular-nums; }
+      .live-line .live-rate { font-size: 17px; font-weight: 900; color: var(--accent-deep); font-variant-numeric: tabular-nums; }
 
       /* ---------- 表示モード切り替え（STEP 2の中に置く） ---------- */
       .view-toggle { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }

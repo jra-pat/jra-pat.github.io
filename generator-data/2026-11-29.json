@@ -1,7 +1,7 @@
 {
  "2026-11-29": {
   "date": "2026-11-29",
-  "generated_at": "2026-12-06 16:35:38 UTC+09:00",
+  "generated_at": "2026-12-06 17:06:33 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "jra": {
@@ -50707,7 +50707,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "buy",
@@ -50760,7 +50772,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 5,
+         "notes": ""
+        }
        },
        "m27_strong": {
         "status": "skip",
@@ -50820,102 +50844,325 @@
         "comment": "条件に合う軸がいない。記録だけしておく。"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 8,
+         "name": "【ロードマイラヴァー】",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 5
+        },
+        {
+         "num": 4,
+         "name": "【ドゥーンオール】",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 3
+        },
+        {
+         "num": 2,
+         "name": "【ミッキーリチャード】",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 2
+        },
+        {
+         "num": 1,
+         "name": "【ゼヴィウス】",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 1
+        },
+        {
+         "num": 10,
+         "name": "【リリークラウド】",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 6
+        },
+        {
+         "num": 6,
+         "name": "【フレアクラウン】",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 4
+        },
+        {
+         "num": 9,
+         "name": "【ゴールドバトラー】",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 6
+        },
+        {
+         "num": 14,
+         "name": "【ジーティーチャーリ】",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 8
+        },
+        {
+         "num": 3,
+         "name": "【ウィスパーノート】",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 3
+        },
+        {
+         "num": 12,
+         "name": "【コパノプリンストン】",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 7
+        },
+        {
+         "num": 5,
+         "name": "【ゾーン】",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 4
+        },
+        {
+         "num": 11,
+         "name": "【アワードストーリー】",
+         "finish": 12,
+         "finish_text": "12",
+         "frame": 7
+        },
+        {
+         "num": 7,
+         "name": "【ジュンスターダム】",
+         "finish": 13,
+         "finish_text": "13",
+         "frame": 5
+        },
+        {
+         "num": 13,
+         "name": "【メネヴァード】",
+         "finish": 14,
+         "finish_text": "14",
+         "frame": 8
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 510,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 460,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 970,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 230,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "4-8",
+         "nums": [
+          4,
+          8
+         ],
+         "payout": 5190,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "8-4",
+         "nums": [
+          8,
+          4
+         ],
+         "payout": 9100,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-4",
+         "nums": [
+          2,
+          4
+         ],
+         "payout": 2190,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-8",
+         "nums": [
+          2,
+          8
+         ],
+         "payout": 630,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-8",
+         "nums": [
+          4,
+          8
+         ],
+         "payout": 1280,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-4-8",
+         "nums": [
+          2,
+          4,
+          8
+         ],
+         "payout": 11020,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "8-4-2",
+         "nums": [
+          8,
+          4,
+          2
+         ],
+         "payout": 58890,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
-        "name": "ゼヴィウス",
+        "name": "【ゼヴィウス】",
         "jockey": "川田",
         "past_runs": []
        },
        {
         "num": 2,
         "frame": 2,
-        "name": "ミッキーリチャード",
+        "name": "【ミッキーリチャード】",
         "jockey": "浜中",
         "past_runs": []
        },
        {
         "num": 3,
         "frame": 3,
-        "name": "ウィスパーノート",
+        "name": "【ウィスパーノート】",
         "jockey": "斎藤",
         "past_runs": []
        },
        {
         "num": 4,
         "frame": 3,
-        "name": "ドゥーンオール",
+        "name": "【ドゥーンオール】",
         "jockey": "田山",
         "past_runs": []
        },
        {
         "num": 5,
         "frame": 4,
-        "name": "ゾーン",
+        "name": "【ゾーン】",
         "jockey": "富田",
         "past_runs": []
        },
        {
         "num": 6,
         "frame": 4,
-        "name": "フレアクラウン",
+        "name": "【フレアクラウン】",
         "jockey": "永島",
         "past_runs": []
        },
        {
         "num": 7,
         "frame": 5,
-        "name": "ジュンスターダム",
+        "name": "【ジュンスターダム】",
         "jockey": "吉村",
         "past_runs": []
        },
        {
         "num": 8,
         "frame": 5,
-        "name": "ロードマイラヴァー",
+        "name": "【ロードマイラヴァー】",
         "jockey": "西村淳",
         "past_runs": []
        },
        {
         "num": 9,
         "frame": 6,
-        "name": "ゴールドバトラー",
+        "name": "【ゴールドバトラー】",
         "jockey": "今村",
         "past_runs": []
        },
        {
         "num": 10,
         "frame": 6,
-        "name": "リリークラウド",
+        "name": "【リリークラウド】",
         "jockey": "北村友",
         "past_runs": []
        },
        {
         "num": 11,
         "frame": 7,
-        "name": "アワードストーリー",
+        "name": "【アワードストーリー】",
         "jockey": "角田和",
         "past_runs": []
        },
        {
         "num": 12,
         "frame": 7,
-        "name": "コパノプリンストン",
+        "name": "【コパノプリンストン】",
         "jockey": "柴田裕",
         "past_runs": []
        },
        {
         "num": 13,
         "frame": 8,
-        "name": "メネヴァード",
+        "name": "【メネヴァード】",
         "jockey": "田口",
         "past_runs": []
        },
        {
         "num": 14,
         "frame": 8,
-        "name": "ジーティーチャーリ",
+        "name": "【ジーティーチャーリ】",
         "jockey": "鮫島駿",
         "past_runs": []
        }

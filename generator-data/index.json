@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 18:10:38 UTC+09:00",
+ "generated_at": "2026-12-06 18:35:37 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -11315,11 +11315,11 @@
    "strategy_key": "densen10",
    "region": "jra",
    "strategy_name": "電脳宙船1.0(単複のみ)",
-   "races": 72,
-   "stake": 72000,
+   "races": 74,
+   "stake": 74000,
    "payout": 52050,
    "hits": 15,
-   "recovery_rate": 72.3
+   "recovery_rate": 70.3
   },
   {
    "strategy_key": "densen10",
@@ -11345,11 +11345,11 @@
    "strategy_key": "densen11",
    "region": "jra",
    "strategy_name": "電脳宙船1.1(単複のみ)",
-   "races": 72,
-   "stake": 72000,
+   "races": 74,
+   "stake": 74000,
    "payout": 49700,
    "hits": 14,
-   "recovery_rate": 69.0
+   "recovery_rate": 67.2
   },
   {
    "strategy_key": "densen11",
@@ -11385,11 +11385,11 @@
    "strategy_key": "densen12",
    "region": "jra",
    "strategy_name": "電脳宙船1.2(単複のみ)",
-   "races": 81,
-   "stake": 81000,
+   "races": 83,
+   "stake": 83000,
    "payout": 48350,
    "hits": 14,
-   "recovery_rate": 59.7
+   "recovery_rate": 58.3
   },
   {
    "strategy_key": "densen12",
@@ -11425,11 +11425,11 @@
    "strategy_key": "densen13",
    "region": "jra",
    "strategy_name": "電脳宙船1.3(単複のみ)",
-   "races": 81,
-   "stake": 81000,
+   "races": 83,
+   "stake": 83000,
    "payout": 52900,
    "hits": 11,
-   "recovery_rate": 65.3
+   "recovery_rate": 63.7
   },
   {
    "strategy_key": "densen13",
@@ -11485,11 +11485,11 @@
    "strategy_key": "densen15",
    "region": "jra",
    "strategy_name": "電脳宙船1.5(単複のみ)",
-   "races": 88,
-   "stake": 88000,
+   "races": 90,
+   "stake": 90000,
    "payout": 42300,
    "hits": 23,
-   "recovery_rate": 48.1
+   "recovery_rate": 47.0
   },
   {
    "strategy_key": "densen15",
@@ -11565,11 +11565,11 @@
    "strategy_key": "m27",
    "region": "jra",
    "strategy_name": "m27",
-   "races": 111,
-   "stake": 111000,
+   "races": 113,
+   "stake": 113000,
    "payout": 62650,
    "hits": 26,
-   "recovery_rate": 56.4
+   "recovery_rate": 55.4
   },
   {
    "strategy_key": "m27",
@@ -11625,11 +11625,11 @@
    "strategy_key": "shusei",
    "region": "jra",
    "strategy_name": "shusei",
-   "races": 56,
-   "stake": 806800,
+   "races": 58,
+   "stake": 834800,
    "payout": 251400,
    "hits": 10,
-   "recovery_rate": 31.2
+   "recovery_rate": 30.1
   },
   {
    "strategy_key": "shusei",
@@ -11658,11 +11658,11 @@
      },
      {
       "strategy_key": "densen15",
-      "races": 14,
-      "stake": 14000,
+      "races": 16,
+      "stake": 16000,
       "payout": 10350,
       "hits": 5,
-      "recovery_rate": 73.9
+      "recovery_rate": 64.7
      },
      {
       "strategy_key": "densen13_full",
@@ -11674,11 +11674,11 @@
      },
      {
       "strategy_key": "densen12",
-      "races": 12,
-      "stake": 12000,
+      "races": 14,
+      "stake": 14000,
       "payout": 6000,
       "hits": 2,
-      "recovery_rate": 50.0
+      "recovery_rate": 42.9
      },
      {
       "strategy_key": "densen14",
@@ -11698,35 +11698,27 @@
      },
      {
       "strategy_key": "densen13",
-      "races": 12,
-      "stake": 12000,
+      "races": 14,
+      "stake": 14000,
       "payout": 3500,
       "hits": 2,
-      "recovery_rate": 29.2
+      "recovery_rate": 25.0
      },
      {
       "strategy_key": "densen10",
-      "races": 10,
-      "stake": 10000,
+      "races": 12,
+      "stake": 12000,
       "payout": 2800,
       "hits": 2,
-      "recovery_rate": 28.0
+      "recovery_rate": 23.3
      },
      {
       "strategy_key": "densen11",
-      "races": 10,
-      "stake": 10000,
+      "races": 12,
+      "stake": 12000,
       "payout": 2800,
       "hits": 2,
-      "recovery_rate": 28.0
-     },
-     {
-      "strategy_key": "shusei",
-      "races": 21,
-      "stake": 294000,
-      "payout": 69500,
-      "hits": 3,
-      "recovery_rate": 23.6
+      "recovery_rate": 23.3
      },
      {
       "strategy_key": "m27_gate",
@@ -11737,12 +11729,20 @@
       "recovery_rate": 23.0
      },
      {
+      "strategy_key": "shusei",
+      "races": 23,
+      "stake": 322000,
+      "payout": 69500,
+      "hits": 3,
+      "recovery_rate": 21.6
+     },
+     {
       "strategy_key": "m27",
-      "races": 21,
-      "stake": 21000,
+      "races": 23,
+      "stake": 23000,
       "payout": 4450,
       "hits": 4,
-      "recovery_rate": 21.2
+      "recovery_rate": 19.3
      },
      {
       "strategy_key": "densen10_full",
@@ -11783,27 +11783,27 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 63,
-      "stake": 63000,
+      "races": 65,
+      "stake": 65000,
       "payout": 109850,
       "hits": 14,
-      "recovery_rate": 174.4
+      "recovery_rate": 169.0
      },
      {
       "strategy_key": "densen12",
-      "races": 63,
-      "stake": 63000,
+      "races": 65,
+      "stake": 65000,
       "payout": 106600,
       "hits": 15,
-      "recovery_rate": 169.2
+      "recovery_rate": 164.0
      },
      {
       "strategy_key": "densen15",
-      "races": 67,
-      "stake": 67000,
+      "races": 69,
+      "stake": 69000,
       "payout": 55400,
       "hits": 23,
-      "recovery_rate": 82.7
+      "recovery_rate": 80.3
      },
      {
       "strategy_key": "m27_strong",
@@ -11815,19 +11815,11 @@
      },
      {
       "strategy_key": "densen10",
-      "races": 52,
-      "stake": 52000,
+      "races": 54,
+      "stake": 54000,
       "payout": 35050,
       "hits": 15,
-      "recovery_rate": 67.4
-     },
-     {
-      "strategy_key": "densen11",
-      "races": 52,
-      "stake": 52000,
-      "payout": 32700,
-      "hits": 14,
-      "recovery_rate": 62.9
+      "recovery_rate": 64.9
      },
      {
       "strategy_key": "densen10_full",
@@ -11846,6 +11838,14 @@
       "recovery_rate": 62.2
      },
      {
+      "strategy_key": "densen11",
+      "races": 54,
+      "stake": 54000,
+      "payout": 32700,
+      "hits": 14,
+      "recovery_rate": 60.6
+     },
+     {
       "strategy_key": "densen14",
       "races": 24,
       "stake": 349800,
@@ -11854,20 +11854,20 @@
       "recovery_rate": 52.7
      },
      {
-      "strategy_key": "m27",
-      "races": 87,
-      "stake": 87000,
-      "payout": 41450,
-      "hits": 22,
-      "recovery_rate": 47.6
-     },
-     {
       "strategy_key": "densen13_full",
       "races": 25,
       "stake": 356000,
       "payout": 167200,
       "hits": 5,
       "recovery_rate": 47.0
+     },
+     {
+      "strategy_key": "m27",
+      "races": 89,
+      "stake": 89000,
+      "payout": 41450,
+      "hits": 22,
+      "recovery_rate": 46.6
      },
      {
       "strategy_key": "densen11_full",
@@ -11887,11 +11887,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 86,
-      "stake": 1295200,
+      "races": 88,
+      "stake": 1323200,
       "payout": 404000,
       "hits": 21,
-      "recovery_rate": 31.2
+      "recovery_rate": 30.5
      },
      {
       "strategy_key": "densen12_full",
@@ -11924,19 +11924,19 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 135,
-      "stake": 135000,
+      "races": 137,
+      "stake": 137000,
       "payout": 156250,
       "hits": 22,
-      "recovery_rate": 115.7
+      "recovery_rate": 114.1
      },
      {
       "strategy_key": "densen12",
-      "races": 134,
-      "stake": 134000,
+      "races": 136,
+      "stake": 136000,
       "payout": 151700,
       "hits": 25,
-      "recovery_rate": 113.2
+      "recovery_rate": 111.5
      },
      {
       "strategy_key": "jinsei20",
@@ -11964,27 +11964,27 @@
      },
      {
       "strategy_key": "densen10",
-      "races": 112,
-      "stake": 112000,
+      "races": 114,
+      "stake": 114000,
       "payout": 71450,
       "hits": 23,
-      "recovery_rate": 63.8
+      "recovery_rate": 62.7
      },
      {
       "strategy_key": "densen11",
-      "races": 112,
-      "stake": 112000,
+      "races": 114,
+      "stake": 114000,
       "payout": 69100,
       "hits": 22,
-      "recovery_rate": 61.7
+      "recovery_rate": 60.6
      },
      {
       "strategy_key": "densen15",
-      "races": 145,
-      "stake": 145000,
+      "races": 147,
+      "stake": 147000,
       "payout": 87900,
       "hits": 34,
-      "recovery_rate": 60.6
+      "recovery_rate": 59.8
      },
      {
       "strategy_key": "m27_gate",
@@ -11996,11 +11996,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 161,
-      "stake": 161000,
+      "races": 163,
+      "stake": 163000,
       "payout": 78800,
       "hits": 40,
-      "recovery_rate": 48.9
+      "recovery_rate": 48.3
      },
      {
       "strategy_key": "densen13_full",
@@ -12035,20 +12035,20 @@
       "recovery_rate": 32.3
      },
      {
-      "strategy_key": "shusei",
-      "races": 86,
-      "stake": 1295200,
-      "payout": 404000,
-      "hits": 21,
-      "recovery_rate": 31.2
-     },
-     {
       "strategy_key": "densen11_full",
       "races": 53,
       "stake": 808600,
       "payout": 247300,
       "hits": 8,
       "recovery_rate": 30.6
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 88,
+      "stake": 1323200,
+      "payout": 404000,
+      "hits": 21,
+      "recovery_rate": 30.5
      },
      {
       "strategy_key": "densen10_full",
@@ -12064,19 +12064,19 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 135,
-      "stake": 135000,
+      "races": 137,
+      "stake": 137000,
       "payout": 156250,
       "hits": 22,
-      "recovery_rate": 115.7
+      "recovery_rate": 114.1
      },
      {
       "strategy_key": "densen12",
-      "races": 134,
-      "stake": 134000,
+      "races": 136,
+      "stake": 136000,
       "payout": 151700,
       "hits": 25,
-      "recovery_rate": 113.2
+      "recovery_rate": 111.5
      },
      {
       "strategy_key": "jinsei20",
@@ -12104,27 +12104,27 @@
      },
      {
       "strategy_key": "densen10",
-      "races": 112,
-      "stake": 112000,
+      "races": 114,
+      "stake": 114000,
       "payout": 71450,
       "hits": 23,
-      "recovery_rate": 63.8
+      "recovery_rate": 62.7
      },
      {
       "strategy_key": "densen11",
-      "races": 112,
-      "stake": 112000,
+      "races": 114,
+      "stake": 114000,
       "payout": 69100,
       "hits": 22,
-      "recovery_rate": 61.7
+      "recovery_rate": 60.6
      },
      {
       "strategy_key": "densen15",
-      "races": 145,
-      "stake": 145000,
+      "races": 147,
+      "stake": 147000,
       "payout": 87900,
       "hits": 34,
-      "recovery_rate": 60.6
+      "recovery_rate": 59.8
      },
      {
       "strategy_key": "m27_gate",
@@ -12136,11 +12136,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 161,
-      "stake": 161000,
+      "races": 163,
+      "stake": 163000,
       "payout": 78800,
       "hits": 40,
-      "recovery_rate": 48.9
+      "recovery_rate": 48.3
      },
      {
       "strategy_key": "densen13_full",
@@ -12175,20 +12175,20 @@
       "recovery_rate": 32.3
      },
      {
-      "strategy_key": "shusei",
-      "races": 86,
-      "stake": 1295200,
-      "payout": 404000,
-      "hits": 21,
-      "recovery_rate": 31.2
-     },
-     {
       "strategy_key": "densen11_full",
       "races": 53,
       "stake": 808600,
       "payout": 247300,
       "hits": 8,
       "recovery_rate": 30.6
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 88,
+      "stake": 1323200,
+      "payout": 404000,
+      "hits": 21,
+      "recovery_rate": 30.5
      },
      {
       "strategy_key": "densen10_full",
@@ -17435,7 +17435,7 @@
     "no_axis": 7,
     "out_of_scope": 1,
     "unavailable": 0,
-    "with_result": 21,
+    "with_result": 23,
     "settled": 3
    },
    "venues": [
@@ -17946,7 +17946,8 @@
         "jinsei20": "out_of_scope",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 7,
@@ -18311,7 +18312,8 @@
         "jinsei20": "out_of_scope",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 8,

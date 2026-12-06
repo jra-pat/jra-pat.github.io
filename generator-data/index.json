@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 16:35:38 UTC+09:00",
+ "generated_at": "2026-12-06 17:06:33 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -10902,11 +10902,11 @@
    "strategy_key": "m27",
    "region": "jra",
    "strategy_name": "m27",
-   "races": 101,
-   "stake": 101000,
+   "races": 102,
+   "stake": 102000,
    "payout": 59900,
    "hits": 24,
-   "recovery_rate": 59.3
+   "recovery_rate": 58.7
   },
   {
    "strategy_key": "m27",
@@ -10922,11 +10922,11 @@
    "strategy_key": "m27_gate",
    "region": "jra",
    "strategy_name": "m27_gate",
-   "races": 69,
-   "stake": 69000,
+   "races": 70,
+   "stake": 70000,
    "payout": 43300,
    "hits": 16,
-   "recovery_rate": 62.8
+   "recovery_rate": 61.9
   },
   {
    "strategy_key": "m27_gate",
@@ -11269,19 +11269,19 @@
      },
      {
       "strategy_key": "m27_gate",
-      "races": 74,
-      "stake": 74000,
+      "races": 75,
+      "stake": 75000,
       "payout": 43950,
       "hits": 17,
-      "recovery_rate": 59.4
+      "recovery_rate": 58.6
      },
      {
       "strategy_key": "m27",
-      "races": 151,
-      "stake": 151000,
+      "races": 152,
+      "stake": 152000,
       "payout": 76050,
       "hits": 38,
-      "recovery_rate": 50.4
+      "recovery_rate": 50.0
      },
      {
       "strategy_key": "densen13_full",
@@ -11409,19 +11409,19 @@
      },
      {
       "strategy_key": "m27_gate",
-      "races": 74,
-      "stake": 74000,
+      "races": 75,
+      "stake": 75000,
       "payout": 43950,
       "hits": 17,
-      "recovery_rate": 59.4
+      "recovery_rate": 58.6
      },
      {
       "strategy_key": "m27",
-      "races": 151,
-      "stake": 151000,
+      "races": 152,
+      "stake": 152000,
       "payout": 76050,
       "hits": 38,
-      "recovery_rate": 50.4
+      "recovery_rate": 50.0
      },
      {
       "strategy_key": "densen13_full",
@@ -12898,7 +12898,7 @@
     "no_axis": 5,
     "out_of_scope": 1,
     "unavailable": 0,
-    "with_result": 23,
+    "with_result": 24,
     "settled": 6
    },
    "venues": [
@@ -13415,7 +13415,8 @@
         "jinsei20": "out_of_scope",
         "shusei": "out_of_scope",
         "densen14_full": "no_axis"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 7,

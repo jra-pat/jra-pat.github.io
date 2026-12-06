@@ -1,7 +1,7 @@
 {
  "2026-12-06": {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06 08:04:46 UTC+09:00",
+  "generated_at": "2026-12-06 10:35:40 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "jra": {
@@ -335,7 +335,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-05T20:00:02+09:00"
+        "predicted_at": "2026-12-05T20:00:02+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 12,
+         "notes": ""
+        }
        },
        "densen15_full": {
         "tier": "対象外",
@@ -413,7 +425,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 10,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "skip",
@@ -674,7 +698,19 @@
          }
         ],
         "bets_text": "14 単・複 各3,000円 / 14－5、12、15、16 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-05T20:00:02+09:00"
+        "predicted_at": "2026-12-05T20:00:02+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 0,
+         "net": -14000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 10,
+         "notes": ""
+        }
        },
        "densen14_full": {
         "tier": "対象外",
@@ -702,12 +738,249 @@
         "predicted_at": "2026-12-05T20:00:02+09:00"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 12,
+         "name": "ブルドッグドン",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 6
+        },
+        {
+         "num": 16,
+         "name": "モリノヤマセミ",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 8
+        },
+        {
+         "num": 7,
+         "name": "メテオテソーロ",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 4
+        },
+        {
+         "num": 11,
+         "name": "ポッドエステラ",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 6
+        },
+        {
+         "num": 1,
+         "name": "モーモーワン",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 1
+        },
+        {
+         "num": 8,
+         "name": "ベアアミーチ",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 4
+        },
+        {
+         "num": 5,
+         "name": "クロスペンダント",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 3
+        },
+        {
+         "num": 15,
+         "name": "パルセノスミハ",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 8
+        },
+        {
+         "num": 4,
+         "name": "ゴータマ",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 2
+        },
+        {
+         "num": 14,
+         "name": "キャンディメモリー",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 7
+        },
+        {
+         "num": 6,
+         "name": "エマーソンズ",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 3
+        },
+        {
+         "num": 3,
+         "name": "アーバーバイティ",
+         "finish": 12,
+         "finish_text": "12",
+         "frame": 2
+        },
+        {
+         "num": 9,
+         "name": "サツキマンボ",
+         "finish": 13,
+         "finish_text": "13",
+         "frame": 5
+        },
+        {
+         "num": 2,
+         "name": "リオンパリス",
+         "finish": 14,
+         "finish_text": "14",
+         "frame": 1
+        },
+        {
+         "num": 13,
+         "name": "ルロックルノユメ",
+         "finish": 15,
+         "finish_text": "15",
+         "frame": 7
+        },
+        {
+         "num": 10,
+         "name": "ギムナシオン",
+         "finish": 16,
+         "finish_text": "16",
+         "frame": 5
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "12",
+         "nums": [
+          12
+         ],
+         "payout": 2090,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "12",
+         "nums": [
+          12
+         ],
+         "payout": 500,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "16",
+         "nums": [
+          16
+         ],
+         "payout": 490,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 1550,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "12-16",
+         "nums": [
+          12,
+          16
+         ],
+         "payout": 10990,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "12-16",
+         "nums": [
+          12,
+          16
+         ],
+         "payout": 27480,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "12-16",
+         "nums": [
+          12,
+          16
+         ],
+         "payout": 2670,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-12",
+         "nums": [
+          7,
+          12
+         ],
+         "payout": 11160,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-16",
+         "nums": [
+          7,
+          16
+         ],
+         "payout": 11700,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "7-12-16",
+         "nums": [
+          7,
+          12,
+          16
+         ],
+         "payout": 180670,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "12-16-7",
+         "nums": [
+          12,
+          16,
+          7
+         ],
+         "payout": 1147820,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
         "name": "モーモーワン",
-        "jockey": "長浜",
+        "jockey": "☆長浜鴻緒",
         "past_runs": [
          {
           "date": "2026-11-07",
@@ -751,7 +1024,7 @@
         "num": 2,
         "frame": 1,
         "name": "リオンパリス",
-        "jockey": "黛",
+        "jockey": "黛弘人",
         "past_runs": [
          {
           "date": "2026-10-18",
@@ -786,7 +1059,7 @@
         "num": 3,
         "frame": 2,
         "name": "アーバーバイティ",
-        "jockey": "嶋田",
+        "jockey": "嶋田純次",
         "past_runs": [
          {
           "date": "2026-11-15",
@@ -839,7 +1112,7 @@
         "num": 4,
         "frame": 2,
         "name": "ゴータマ",
-        "jockey": "菊沢",
+        "jockey": "菊沢一樹",
         "past_runs": [
          {
           "date": "2026-11-23",
@@ -874,7 +1147,7 @@
         "num": 5,
         "frame": 3,
         "name": "クロスペンダント",
-        "jockey": "横山典",
+        "jockey": "横山典弘",
         "past_runs": [
          {
           "date": "2026-11-07",
@@ -891,7 +1164,7 @@
         "num": 6,
         "frame": 3,
         "name": "エマーソンズ",
-        "jockey": "伊藤",
+        "jockey": "伊藤工真",
         "past_runs": [
          {
           "date": "2026-11-15",
@@ -908,7 +1181,7 @@
         "num": 7,
         "frame": 4,
         "name": "メテオテソーロ",
-        "jockey": "木幡巧",
+        "jockey": "木幡巧也",
         "past_runs": [
          {
           "date": "2026-11-07",
@@ -934,7 +1207,7 @@
         "num": 8,
         "frame": 4,
         "name": "ベアアミーチ",
-        "jockey": "大野",
+        "jockey": "大野拓弥",
         "past_runs": [
          {
           "date": "2026-11-08",
@@ -978,7 +1251,7 @@
         "num": 9,
         "frame": 5,
         "name": "サツキマンボ",
-        "jockey": "丸田",
+        "jockey": "丸田恭介",
         "past_runs": [
          {
           "date": "2026-11-22",
@@ -1004,7 +1277,7 @@
         "num": 10,
         "frame": 5,
         "name": "ギムナシオン",
-        "jockey": "横山武",
+        "jockey": "横山武史",
         "past_runs": [
          {
           "date": "2026-09-22",
@@ -1030,7 +1303,7 @@
         "num": 11,
         "frame": 6,
         "name": "ポッドエステラ",
-        "jockey": "佐々木",
+        "jockey": "佐々木大輔",
         "past_runs": [
          {
           "date": "2026-11-07",
@@ -1074,7 +1347,7 @@
         "num": 12,
         "frame": 6,
         "name": "ブルドッグドン",
-        "jockey": "武藤",
+        "jockey": "武藤雅",
         "past_runs": [
          {
           "date": "2026-10-18",
@@ -1100,7 +1373,7 @@
         "num": 13,
         "frame": 7,
         "name": "ルロックルノユメ",
-        "jockey": "木幡初",
+        "jockey": "木幡初也",
         "past_runs": [
          {
           "date": "2026-11-15",
@@ -1117,7 +1390,7 @@
         "num": 14,
         "frame": 7,
         "name": "キャンディメモリー",
-        "jockey": "遠藤",
+        "jockey": "▲遠藤汰月",
         "past_runs": [
          {
           "date": "2026-11-14",
@@ -1152,7 +1425,7 @@
         "num": 15,
         "frame": 8,
         "name": "パルセノスミハ",
-        "jockey": "丹内",
+        "jockey": "丹内祐次",
         "past_runs": [
          {
           "date": "2026-10-17",
@@ -1205,7 +1478,7 @@
         "num": 16,
         "frame": 8,
         "name": "モリノヤマセミ",
-        "jockey": "小林美",
+        "jockey": "◇小林美駒",
         "past_runs": [
          {
           "date": "2026-10-31",
@@ -57927,7 +58200,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-05T20:00:02+09:00"
+        "predicted_at": "2026-12-05T20:00:02+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "densen12_full": {
         "tier": "対象外",
@@ -58042,7 +58327,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-05T20:00:02+09:00"
+        "predicted_at": "2026-12-05T20:00:02+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "densen13_full": {
         "tier": "対象外",
@@ -58157,7 +58454,19 @@
           "part": "main"
          }
         ],
-        "predicted_at": "2026-12-05T20:00:02+09:00"
+        "predicted_at": "2026-12-05T20:00:02+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "densen15_full": {
         "tier": "対象外",
@@ -58235,7 +58544,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 9,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "buy",
@@ -58288,7 +58609,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 9,
+         "notes": ""
+        }
        },
        "m27_strong": {
         "status": "skip",
@@ -58531,7 +58864,19 @@
          }
         ],
         "bets_text": "10 単・複 各3,000円 / 10－1、8、9、11 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-05T20:00:02+09:00"
+        "predicted_at": "2026-12-05T20:00:02+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 0,
+         "net": -14000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 9,
+         "notes": ""
+        }
        },
        "densen14_full": {
         "tier": "対象外",
@@ -58559,12 +58904,214 @@
         "predicted_at": "2026-12-05T20:00:02+09:00"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 3,
+         "name": "バケットリズム",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 3
+        },
+        {
+         "num": 2,
+         "name": "ヒガンバナ",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 2
+        },
+        {
+         "num": 7,
+         "name": "マンノアルテミス",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 6
+        },
+        {
+         "num": 8,
+         "name": "アディエル",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 7
+        },
+        {
+         "num": 6,
+         "name": "エイントノーウェイ",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 6
+        },
+        {
+         "num": 9,
+         "name": "テムバンヴァン",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 7
+        },
+        {
+         "num": 1,
+         "name": "ジュエルシップ",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 1
+        },
+        {
+         "num": 4,
+         "name": "ウメヒナタ",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 4
+        },
+        {
+         "num": 10,
+         "name": "メイショウタマヨ",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 8
+        },
+        {
+         "num": 5,
+         "name": "コスモパリジェンヌ",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 5
+        },
+        {
+         "num": 11,
+         "name": "スノーグロウ",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 8
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 660,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 430,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 200,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 140,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "2-3",
+         "nums": [
+          2,
+          3
+         ],
+         "payout": 8570,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "3-2",
+         "nums": [
+          3,
+          2
+         ],
+         "payout": 11970,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-3",
+         "nums": [
+          2,
+          3
+         ],
+         "payout": 2080,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-7",
+         "nums": [
+          2,
+          7
+         ],
+         "payout": 1180,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-7",
+         "nums": [
+          3,
+          7
+         ],
+         "payout": 370,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-3-7",
+         "nums": [
+          2,
+          3,
+          7
+         ],
+         "payout": 7070,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "3-2-7",
+         "nums": [
+          3,
+          2,
+          7
+         ],
+         "payout": 64040,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
         "name": "ジュエルシップ",
-        "jockey": "国分恭",
+        "jockey": "国分恭介",
         "past_runs": [
          {
           "date": "2026-11-14",
@@ -58599,7 +59146,7 @@
         "num": 2,
         "frame": 2,
         "name": "ヒガンバナ",
-        "jockey": "城戸",
+        "jockey": "城戸義政",
         "past_runs": [
          {
           "date": "2026-11-22",
@@ -58625,7 +59172,7 @@
         "num": 3,
         "frame": 3,
         "name": "バケットリズム",
-        "jockey": "Ｍデム",
+        "jockey": "M.デムーロ",
         "past_runs": [
          {
           "date": "2026-11-14",
@@ -58642,7 +59189,7 @@
         "num": 4,
         "frame": 4,
         "name": "ウメヒナタ",
-        "jockey": "田口",
+        "jockey": "田口貫太",
         "past_runs": [
          {
           "date": "2026-11-21",
@@ -58695,7 +59242,7 @@
         "num": 5,
         "frame": 5,
         "name": "コスモパリジェンヌ",
-        "jockey": "松若",
+        "jockey": "松若風馬",
         "past_runs": [
          {
           "date": "2026-11-22",
@@ -58712,7 +59259,7 @@
         "num": 6,
         "frame": 6,
         "name": "エイントノーウェイ",
-        "jockey": "北村友",
+        "jockey": "北村友一",
         "past_runs": [
          {
           "date": "2026-11-22",
@@ -58738,7 +59285,7 @@
         "num": 7,
         "frame": 6,
         "name": "マンノアルテミス",
-        "jockey": "角田和",
+        "jockey": "角田大和",
         "past_runs": [
          {
           "date": "2026-11-14",
@@ -58755,7 +59302,7 @@
         "num": 8,
         "frame": 7,
         "name": "アディエル",
-        "jockey": "吉村",
+        "jockey": "吉村誠之助",
         "past_runs": [
          {
           "date": "2026-11-22",
@@ -58781,7 +59328,7 @@
         "num": 9,
         "frame": 7,
         "name": "テムバンヴァン",
-        "jockey": "国分優",
+        "jockey": "国分優作",
         "past_runs": [
          {
           "date": "2026-11-22",
@@ -58807,7 +59354,7 @@
         "num": 10,
         "frame": 8,
         "name": "メイショウタマヨ",
-        "jockey": "幸",
+        "jockey": "幸英明",
         "past_runs": [
          {
           "date": "2026-11-14",
@@ -58824,7 +59371,7 @@
         "num": 11,
         "frame": 8,
         "name": "スノーグロウ",
-        "jockey": "高杉",
+        "jockey": "高杉吏麒",
         "past_runs": [
          {
           "date": "2026-11-14",

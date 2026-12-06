@@ -1,7 +1,7 @@
 {
  "2026-11-29": {
   "date": "2026-11-29",
-  "generated_at": "2026-12-06 15:35:51 UTC+09:00",
+  "generated_at": "2026-12-06 16:35:38 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "jra": {
@@ -7897,7 +7897,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "buy",
@@ -7950,7 +7962,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "m27_strong": {
         "status": "skip",
@@ -8010,81 +8034,283 @@
         "comment": "条件に合う軸がいない。記録だけしておく。"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 9,
+         "name": "【オプレンシア】",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 7
+        },
+        {
+         "num": 4,
+         "name": "【ニシノサキガケ】",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 4
+        },
+        {
+         "num": 8,
+         "name": "【クラウドレススカイ】",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 7
+        },
+        {
+         "num": 3,
+         "name": "【バウンシースキップ】",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 3
+        },
+        {
+         "num": 10,
+         "name": "【ミスターケイ】",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 8
+        },
+        {
+         "num": 1,
+         "name": "【エフカイビーチ】",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 1
+        },
+        {
+         "num": 5,
+         "name": "【タイセイルーセント】",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 5
+        },
+        {
+         "num": 11,
+         "name": "【ジョンディミーレ】",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 8
+        },
+        {
+         "num": 6,
+         "name": "【ダーラヘスト】",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 6
+        },
+        {
+         "num": 7,
+         "name": "【ウィアレギア】",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 6
+        },
+        {
+         "num": 2,
+         "name": "【キタノヴォイス】",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 2
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 370,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 190,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 120,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 140,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "4-9",
+         "nums": [
+          4,
+          9
+         ],
+         "payout": 2230,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "9-4",
+         "nums": [
+          9,
+          4
+         ],
+         "payout": 3370,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-8",
+         "nums": [
+          4,
+          8
+         ],
+         "payout": 410,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-9",
+         "nums": [
+          4,
+          9
+         ],
+         "payout": 620,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-9",
+         "nums": [
+          8,
+          9
+         ],
+         "payout": 220,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "4-8-9",
+         "nums": [
+          4,
+          8,
+          9
+         ],
+         "payout": 1400,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "9-4-8",
+         "nums": [
+          9,
+          4,
+          8
+         ],
+         "payout": 10650,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
-        "name": "エフカイビーチ",
+        "name": "【エフカイビーチ】",
         "jockey": "岩田望",
         "past_runs": []
        },
        {
         "num": 2,
         "frame": 2,
-        "name": "キタノヴォイス",
+        "name": "【キタノヴォイス】",
         "jockey": "石田",
         "past_runs": []
        },
        {
         "num": 3,
         "frame": 3,
-        "name": "バウンシースキップ",
+        "name": "【バウンシースキップ】",
         "jockey": "プーシ",
         "past_runs": []
        },
        {
         "num": 4,
         "frame": 4,
-        "name": "ニシノサキガケ",
+        "name": "【ニシノサキガケ】",
         "jockey": "高杉",
         "past_runs": []
        },
        {
         "num": 5,
         "frame": 5,
-        "name": "タイセイルーセント",
+        "name": "【タイセイルーセント】",
         "jockey": "ムーア",
         "past_runs": []
        },
        {
         "num": 6,
         "frame": 6,
-        "name": "ダーラヘスト",
+        "name": "【ダーラヘスト】",
         "jockey": "菊沢",
         "past_runs": []
        },
        {
         "num": 7,
         "frame": 6,
-        "name": "ウィアレギア",
+        "name": "【ウィアレギア】",
         "jockey": "原",
         "past_runs": []
        },
        {
         "num": 8,
         "frame": 7,
-        "name": "クラウドレススカイ",
+        "name": "【クラウドレススカイ】",
         "jockey": "Ｃデム",
         "past_runs": []
        },
        {
         "num": 9,
         "frame": 7,
-        "name": "オプレンシア",
+        "name": "【オプレンシア】",
         "jockey": "マーカ",
         "past_runs": []
        },
        {
         "num": 10,
         "frame": 8,
-        "name": "ミスターケイ",
+        "name": "【ミスターケイ】",
         "jockey": "大野",
         "past_runs": []
        },
        {
         "num": 11,
         "frame": 8,
-        "name": "ジョンディミーレ",
+        "name": "【ジョンディミーレ】",
         "jockey": "荻野極",
         "past_runs": []
        }
@@ -8401,7 +8627,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 11,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "buy",
@@ -8454,7 +8692,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 11,
+         "notes": ""
+        }
        },
        "m27_strong": {
         "status": "buy",
@@ -8507,7 +8757,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 11,
+         "notes": ""
+        }
        },
        "hananoyama12": {
         "status": "no_axis",
@@ -8549,81 +8811,283 @@
         "comment": "条件に合う軸がいない。記録だけしておく。"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 3,
+         "name": "【レジューノワール】",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 3
+        },
+        {
+         "num": 6,
+         "name": "【マーズウェーブ】",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 6
+        },
+        {
+         "num": 5,
+         "name": "【リアライズプリマ】",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 5
+        },
+        {
+         "num": 4,
+         "name": "【ガガインフェルノ】",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 4
+        },
+        {
+         "num": 1,
+         "name": "【ローズエクエス】",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 1
+        },
+        {
+         "num": 9,
+         "name": "【ラスリーズプレミア】",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 7
+        },
+        {
+         "num": 7,
+         "name": "【ヴェントディーオ】",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 6
+        },
+        {
+         "num": 11,
+         "name": "【クドゥラカーミナ】",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 8
+        },
+        {
+         "num": 2,
+         "name": "【ノードラマラマ】",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 2
+        },
+        {
+         "num": 8,
+         "name": "【サーモダイナミクス】",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 7
+        },
+        {
+         "num": 10,
+         "name": "【ファインブレイヴ】",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 8
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 160,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "3",
+         "nums": [
+          3
+         ],
+         "payout": 110,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "5",
+         "nums": [
+          5
+         ],
+         "payout": 120,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "6",
+         "nums": [
+          6
+         ],
+         "payout": 110,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "3-6",
+         "nums": [
+          3,
+          6
+         ],
+         "payout": 290,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "3-6",
+         "nums": [
+          3,
+          6
+         ],
+         "payout": 460,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-5",
+         "nums": [
+          3,
+          5
+         ],
+         "payout": 170,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "3-6",
+         "nums": [
+          3,
+          6
+         ],
+         "payout": 150,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "5-6",
+         "nums": [
+          5,
+          6
+         ],
+         "payout": 210,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "3-5-6",
+         "nums": [
+          3,
+          5,
+          6
+         ],
+         "payout": 280,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "3-6-5",
+         "nums": [
+          3,
+          6,
+          5
+         ],
+         "payout": 1090,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
-        "name": "ローズエクエス",
+        "name": "【ローズエクエス】",
         "jockey": "岩田望",
         "past_runs": []
        },
        {
         "num": 2,
         "frame": 2,
-        "name": "ノードラマラマ",
+        "name": "【ノードラマラマ】",
         "jockey": "大野",
         "past_runs": []
        },
        {
         "num": 3,
         "frame": 3,
-        "name": "レジューノワール",
+        "name": "【レジューノワール】",
         "jockey": "ルメー",
         "past_runs": []
        },
        {
         "num": 4,
         "frame": 4,
-        "name": "ガガインフェルノ",
+        "name": "【ガガインフェルノ】",
         "jockey": "武豊",
         "past_runs": []
        },
        {
         "num": 5,
         "frame": 5,
-        "name": "リアライズプリマ",
+        "name": "【リアライズプリマ】",
         "jockey": "マーカ",
         "past_runs": []
        },
        {
         "num": 6,
         "frame": 6,
-        "name": "マーズウェーブ",
+        "name": "【マーズウェーブ】",
         "jockey": "プーシ",
         "past_runs": []
        },
        {
         "num": 7,
         "frame": 6,
-        "name": "ヴェントディーオ",
+        "name": "【ヴェントディーオ】",
         "jockey": "バルザ",
         "past_runs": []
        },
        {
         "num": 8,
         "frame": 7,
-        "name": "サーモダイナミクス",
+        "name": "【サーモダイナミクス】",
         "jockey": "丹内",
         "past_runs": []
        },
        {
         "num": 9,
         "frame": 7,
-        "name": "ラスリーズプレミア",
+        "name": "【ラスリーズプレミア】",
         "jockey": "原田和",
         "past_runs": []
        },
        {
         "num": 10,
         "frame": 8,
-        "name": "ファインブレイヴ",
+        "name": "【ファインブレイヴ】",
         "jockey": "嶋田",
         "past_runs": []
        },
        {
         "num": 11,
         "frame": 8,
-        "name": "クドゥラカーミナ",
+        "name": "【クドゥラカーミナ】",
         "jockey": "Ｍデム",
         "past_runs": []
        }
@@ -45844,7 +46308,37 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 4400,
+         "net": 3400,
+         "recovery_rate": 440.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "9",
+           "stake": 500,
+           "payout": 3350,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "9",
+           "stake": 500,
+           "payout": 1050,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "buy",
@@ -45897,7 +46391,37 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 4400,
+         "net": 3400,
+         "recovery_rate": 440.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "9",
+           "stake": 500,
+           "payout": 3350,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "9",
+           "stake": 500,
+           "payout": 1050,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "m27_strong": {
         "status": "buy",
@@ -45950,7 +46474,37 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 4400,
+         "net": 3400,
+         "recovery_rate": 440.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "9",
+           "stake": 500,
+           "payout": 3350,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "9",
+           "stake": 500,
+           "payout": 1050,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "hananoyama12": {
         "status": "no_axis",
@@ -45992,11 +46546,206 @@
         "comment": "条件に合う軸がいない。記録だけしておく。"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 9,
+         "name": "【ガランテリア】",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 8
+        },
+        {
+         "num": 8,
+         "name": "【アルフレッド】",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 7
+        },
+        {
+         "num": 4,
+         "name": "【エイシンジュゲム】",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 4
+        },
+        {
+         "num": 1,
+         "name": "【エスヴェドラ】",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 1
+        },
+        {
+         "num": 5,
+         "name": "【ナムラサフラン】",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 5
+        },
+        {
+         "num": 2,
+         "name": "【サウンドファイト】",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 2
+        },
+        {
+         "num": 3,
+         "name": "【マイフレダ】",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 3
+        },
+        {
+         "num": 10,
+         "name": "【オミゴト】",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 8
+        },
+        {
+         "num": 6,
+         "name": "【ケーリュケイオン】",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 6
+        },
+        {
+         "num": 7,
+         "name": "【アルファマロン】",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 7
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 670,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 110,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 420,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 210,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "8-9",
+         "nums": [
+          8,
+          9
+         ],
+         "payout": 7740,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "9-8",
+         "nums": [
+          9,
+          8
+         ],
+         "payout": 13400,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-8",
+         "nums": [
+          4,
+          8
+         ],
+         "payout": 670,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-9",
+         "nums": [
+          4,
+          9
+         ],
+         "payout": 300,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-9",
+         "nums": [
+          8,
+          9
+         ],
+         "payout": 1600,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "4-8-9",
+         "nums": [
+          4,
+          8,
+          9
+         ],
+         "payout": 4680,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "9-8-4",
+         "nums": [
+          9,
+          8,
+          4
+         ],
+         "payout": 54330,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
-        "name": "エスヴェドラ",
+        "name": "【エスヴェドラ】",
         "jockey": "田口",
         "past_runs": [
          {
@@ -46013,7 +46762,7 @@
        {
         "num": 2,
         "frame": 2,
-        "name": "サウンドファイト",
+        "name": "【サウンドファイト】",
         "jockey": "田山",
         "past_runs": [
          {
@@ -46048,7 +46797,7 @@
        {
         "num": 3,
         "frame": 3,
-        "name": "マイフレダ",
+        "name": "【マイフレダ】",
         "jockey": "秋山稔",
         "past_runs": [
          {
@@ -46083,7 +46832,7 @@
        {
         "num": 4,
         "frame": 4,
-        "name": "エイシンジュゲム",
+        "name": "【エイシンジュゲム】",
         "jockey": "北村友",
         "past_runs": [
          {
@@ -46100,7 +46849,7 @@
        {
         "num": 5,
         "frame": 5,
-        "name": "ナムラサフラン",
+        "name": "【ナムラサフラン】",
         "jockey": "幸",
         "past_runs": [
          {
@@ -46144,7 +46893,7 @@
        {
         "num": 6,
         "frame": 6,
-        "name": "ケーリュケイオン",
+        "name": "【ケーリュケイオン】",
         "jockey": "松山",
         "past_runs": [
          {
@@ -46170,7 +46919,7 @@
        {
         "num": 7,
         "frame": 7,
-        "name": "アルファマロン",
+        "name": "【アルファマロン】",
         "jockey": "河原田",
         "past_runs": [
          {
@@ -46196,7 +46945,7 @@
        {
         "num": 8,
         "frame": 7,
-        "name": "アルフレッド",
+        "name": "【アルフレッド】",
         "jockey": "松若",
         "past_runs": [
          {
@@ -46213,7 +46962,7 @@
        {
         "num": 9,
         "frame": 8,
-        "name": "ガランテリア",
+        "name": "【ガランテリア】",
         "jockey": "西村淳",
         "past_runs": [
          {
@@ -46230,7 +46979,7 @@
        {
         "num": 10,
         "frame": 8,
-        "name": "オミゴト",
+        "name": "【オミゴト】",
         "jockey": "池添",
         "past_runs": [
          {
@@ -46557,7 +47306,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "buy",
@@ -46610,7 +47371,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "m27_strong": {
         "status": "buy",
@@ -46663,7 +47436,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "hananoyama12": {
         "status": "no_axis",
@@ -46705,95 +47490,311 @@
         "comment": "条件に合う軸がいない。記録だけしておく。"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 10,
+         "name": "【オタヴァ】",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 7
+        },
+        {
+         "num": 6,
+         "name": "【イロアセヌ】",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 5
+        },
+        {
+         "num": 1,
+         "name": "【ヴィシュヌ】",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 1
+        },
+        {
+         "num": 3,
+         "name": "【メイショウカサミラ】",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 3
+        },
+        {
+         "num": 9,
+         "name": "【フルスタック】",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 6
+        },
+        {
+         "num": 2,
+         "name": "【ウインガウェイン】",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 2
+        },
+        {
+         "num": 12,
+         "name": "【アビシニアン】",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 8
+        },
+        {
+         "num": 5,
+         "name": "【クラナカン】",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 4
+        },
+        {
+         "num": 8,
+         "name": "【スーサンウィナー】",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 6
+        },
+        {
+         "num": 11,
+         "name": "【メイショウオニクス】",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 7
+        },
+        {
+         "num": 4,
+         "name": "【スチールラン】",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 4
+        },
+        {
+         "num": 7,
+         "name": "【ソヴァジーヌ】",
+         "finish": 12,
+         "finish_text": "12",
+         "frame": 5
+        },
+        {
+         "num": 13,
+         "name": "【ナムラルピナス】",
+         "finish": 13,
+         "finish_text": "13",
+         "frame": 8
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 180,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "1",
+         "nums": [
+          1
+         ],
+         "payout": 700,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 110,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "6",
+         "nums": [
+          6
+         ],
+         "payout": 150,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "6-10",
+         "nums": [
+          6,
+          10
+         ],
+         "payout": 490,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "10-6",
+         "nums": [
+          10,
+          6
+         ],
+         "payout": 680,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-10",
+         "nums": [
+          1,
+          10
+         ],
+         "payout": 1290,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-6",
+         "nums": [
+          1,
+          6
+         ],
+         "payout": 2860,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "6-10",
+         "nums": [
+          6,
+          10
+         ],
+         "payout": 250,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "1-6-10",
+         "nums": [
+          1,
+          6,
+          10
+         ],
+         "payout": 6140,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "10-6-1",
+         "nums": [
+          10,
+          6,
+          1
+         ],
+         "payout": 16010,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
-        "name": "ヴィシュヌ",
+        "name": "【ヴィシュヌ】",
         "jockey": "小崎",
         "past_runs": []
        },
        {
         "num": 2,
         "frame": 2,
-        "name": "ウインガウェイン",
+        "name": "【ウインガウェイン】",
         "jockey": "加藤",
         "past_runs": []
        },
        {
         "num": 3,
         "frame": 3,
-        "name": "メイショウカサミラ",
+        "name": "【メイショウカサミラ】",
         "jockey": "太宰",
         "past_runs": []
        },
        {
         "num": 4,
         "frame": 4,
-        "name": "スチールラン",
+        "name": "【スチールラン】",
         "jockey": "河原田",
         "past_runs": []
        },
        {
         "num": 5,
         "frame": 4,
-        "name": "クラナカン",
+        "name": "【クラナカン】",
         "jockey": "田山",
         "past_runs": []
        },
        {
         "num": 6,
         "frame": 5,
-        "name": "イロアセヌ",
+        "name": "【イロアセヌ】",
         "jockey": "幸",
         "past_runs": []
        },
        {
         "num": 7,
         "frame": 5,
-        "name": "ソヴァジーヌ",
+        "name": "【ソヴァジーヌ】",
         "jockey": "松山",
         "past_runs": []
        },
        {
         "num": 8,
         "frame": 6,
-        "name": "スーサンウィナー",
+        "name": "【スーサンウィナー】",
         "jockey": "森田",
         "past_runs": []
        },
        {
         "num": 9,
         "frame": 6,
-        "name": "フルスタック",
+        "name": "【フルスタック】",
         "jockey": "酒井",
         "past_runs": []
        },
        {
         "num": 10,
         "frame": 7,
-        "name": "オタヴァ",
+        "name": "【オタヴァ】",
         "jockey": "西村淳",
         "past_runs": []
        },
        {
         "num": 11,
         "frame": 7,
-        "name": "メイショウオニクス",
+        "name": "【メイショウオニクス】",
         "jockey": "小沢",
         "past_runs": []
        },
        {
         "num": 12,
         "frame": 8,
-        "name": "アビシニアン",
+        "name": "【アビシニアン】",
         "jockey": "和田陽",
         "past_runs": []
        },
        {
         "num": 13,
         "frame": 8,
-        "name": "ナムラルピナス",
+        "name": "【ナムラルピナス】",
         "jockey": "田口",
         "past_runs": []
        }
@@ -48727,11 +49728,199 @@
         "note": "障害戦"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 5,
+         "name": "【ヤコブセン】",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 5
+        },
+        {
+         "num": 4,
+         "name": "【アレナリア】",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 4
+        },
+        {
+         "num": 6,
+         "name": "【ノーブルスカイ】",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 6
+        },
+        {
+         "num": 2,
+         "name": "【サトノドルチェ】",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 2
+        },
+        {
+         "num": 7,
+         "name": "【マイネルニコラス】",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 7
+        },
+        {
+         "num": 3,
+         "name": "【コスモマルーン】",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 3
+        },
+        {
+         "num": 9,
+         "name": "【ダブルジャッジ】",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 8
+        },
+        {
+         "num": 8,
+         "name": "【ビップジーニー】",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 8
+        },
+        {
+         "num": 1,
+         "name": "【スノーリン】",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 1
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "5",
+         "nums": [
+          5
+         ],
+         "payout": 720,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 220,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "5",
+         "nums": [
+          5
+         ],
+         "payout": 170,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "6",
+         "nums": [
+          6
+         ],
+         "payout": 110,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "4-5",
+         "nums": [
+          4,
+          5
+         ],
+         "payout": 3190,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "5-4",
+         "nums": [
+          5,
+          4
+         ],
+         "payout": 7350,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-5",
+         "nums": [
+          4,
+          5
+         ],
+         "payout": 870,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-6",
+         "nums": [
+          4,
+          6
+         ],
+         "payout": 360,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "5-6",
+         "nums": [
+          5,
+          6
+         ],
+         "payout": 240,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "4-5-6",
+         "nums": [
+          4,
+          5,
+          6
+         ],
+         "payout": 1380,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "5-4-6",
+         "nums": [
+          5,
+          4,
+          6
+         ],
+         "payout": 16630,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
         "frame": 1,
-        "name": "スノーリン",
+        "name": "【スノーリン】",
         "jockey": "水沼",
         "past_runs": [
          {
@@ -48784,7 +49973,7 @@
        {
         "num": 2,
         "frame": 2,
-        "name": "サトノドルチェ",
+        "name": "【サトノドルチェ】",
         "jockey": "大江圭",
         "past_runs": [
          {
@@ -48837,7 +50026,7 @@
        {
         "num": 3,
         "frame": 3,
-        "name": "コスモマルーン",
+        "name": "【コスモマルーン】",
         "jockey": "坂口",
         "past_runs": [
          {
@@ -48890,7 +50079,7 @@
        {
         "num": 4,
         "frame": 4,
-        "name": "アレナリア",
+        "name": "【アレナリア】",
         "jockey": "小牧加",
         "past_runs": [
          {
@@ -48943,7 +50132,7 @@
        {
         "num": 5,
         "frame": 5,
-        "name": "ヤコブセン",
+        "name": "【ヤコブセン】",
         "jockey": "上野",
         "past_runs": [
          {
@@ -48996,7 +50185,7 @@
        {
         "num": 6,
         "frame": 6,
-        "name": "ノーブルスカイ",
+        "name": "【ノーブルスカイ】",
         "jockey": "小野寺",
         "past_runs": [
          {
@@ -49049,7 +50238,7 @@
        {
         "num": 7,
         "frame": 7,
-        "name": "マイネルニコラス",
+        "name": "【マイネルニコラス】",
         "jockey": "草野",
         "past_runs": [
          {
@@ -49102,7 +50291,7 @@
        {
         "num": 8,
         "frame": 8,
-        "name": "ビップジーニー",
+        "name": "【ビップジーニー】",
         "jockey": "中村",
         "past_runs": [
          {
@@ -49155,7 +50344,7 @@
        {
         "num": 9,
         "frame": 8,
-        "name": "ダブルジャッジ",
+        "name": "【ダブルジャッジ】",
         "jockey": "黒岩",
         "past_runs": [
          {

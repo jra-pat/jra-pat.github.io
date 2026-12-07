@@ -2,7 +2,7 @@
  "generated_at": "2026-12-04T10:10:17+09:00",
  "data_as_of": "2026-12-03",
  "data_latest_month": "2026-11",
- "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。stake は購入金額（円）、payout は払戻金額（円）で、中央・地方を合わせた合計の回収率は stake と payout の合算から計算できる。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。集大成予想1.0の2行は専用集計（shusei_bt_stats）から同じ方法で分類した値。",
+ "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。stake は購入金額（円）、payout は払戻金額（円）で、中央・地方を合わせた合計の回収率は stake と payout の合算から計算できる。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。集大成予想2.0の2行は専用集計（shusei2_bt_stats）から同じ方法で分類した値。",
  "roi_bands": [
   "100%以上",
   "85〜100%",
@@ -173,8 +173,8 @@
    "strategy_page": "https://jra-pat.github.io/strategy-m27.html"
   },
   {
-   "name": "集大成予想1.0（バックテスト）",
-   "display_name": "集大成予想1.0",
+   "name": "集大成予想2.0（バックテスト）",
+   "display_name": "集大成予想2.0",
    "slug": "shusei",
    "region": "central",
    "region_label": "中央",
@@ -182,20 +182,20 @@
    "family_id": "shusei",
    "family_name": "集大成予想",
    "display_family_name": "集大成予想",
-   "variant_label": "1.0（バックテスト）",
+   "variant_label": "2.0（バックテスト）",
    "form": "単複のみ",
-   "roi": 89.2,
-   "n": 795,
-   "stake": 12832800,
-   "payout": 11448120,
+   "roi": 101.0,
+   "n": 373,
+   "stake": 6920000,
+   "payout": 6989220,
    "class85": "C",
-   "tier": "本評価",
-   "label85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
    "ci95": [
-    69.4,
-    112.6
+    76.1,
+    129.5
    ],
-   "roi_band": "85〜100%",
+   "roi_band": "100%以上",
    "stage": 2,
    "strategy_page": "https://jra-pat.github.io/strategy-shusei.html"
   },
@@ -3488,8 +3488,8 @@
    "strategy_page": "https://jra-pat.github.io/strategy-m27-nar.html"
   },
   {
-   "name": "集大成予想1.0（バックテスト）・地方版",
-   "display_name": "集大成予想1.0",
+   "name": "集大成予想2.0（バックテスト）・地方版",
+   "display_name": "集大成予想2.0",
    "slug": "shusei",
    "region": "local",
    "region_label": "地方",
@@ -3497,7 +3497,7 @@
    "family_id": "shusei",
    "family_name": "集大成予想",
    "display_family_name": "集大成予想",
-   "variant_label": "1.0（バックテスト）",
+   "variant_label": "2.0（バックテスト）",
    "form": "単複のみ",
    "roi": 62.4,
    "n": 92,

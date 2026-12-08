@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 20:00:50 UTC+09:00",
+ "generated_at": "2026-12-09 08:00:02 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -76,11 +76,9 @@
  ],
  "window": {
   "from": "2026-11-26",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
- "future_dates_with_cards": [
-  "2026-12-09"
- ],
+ "future_dates_with_cards": [],
  "live_from": "2026-11-26",
  "hits": [
   {
@@ -335,6 +333,66 @@
    "venue": "船橋",
    "venue_code": "43",
    "region": "nar",
+   "race_no": 12,
+   "race_id": "202643120812",
+   "race_name": "好機到来特別(A2)",
+   "start_time": "20:50",
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 13,
+    "name": "モモンウールー",
+    "frame": 8,
+    "pop": null,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 32300,
+   "net": 18300,
+   "recovery_rate": 230.7,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "13",
+     "stake": 3000,
+     "payout": 15000
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "13",
+     "stake": 3000,
+     "payout": 5700
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "13-11",
+     "stake": 1000,
+     "payout": 7700
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "13-11",
+     "stake": 1000,
+     "payout": 3900
+    }
+   ],
+   "headline": "払戻32,300円！単勝・複勝・馬連・ワイド的中"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
    "race_no": 2,
    "race_id": "202643120802",
    "race_name": "2歳五",
@@ -375,6 +433,268 @@
     }
    ],
    "headline": "払戻30,400円！複勝・ワイド的中"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 9,
+   "race_id": "202643120809",
+   "race_name": "シャコバサボテンダッシュ(B2B3)",
+   "start_time": "18:50",
+   "strategy_key": "densen15_full",
+   "strategy_name": "電脳宙船1.5・地方版(フル)",
+   "form": "通常型",
+   "axis": {
+    "num": 8,
+    "name": "ベニシア",
+    "frame": 6,
+    "pop": 8,
+    "odds": 25.5,
+    "finish": 2
+   },
+   "stake": 12000,
+   "payout": 30300,
+   "net": 20300,
+   "recovery_rate": 283.0,
+   "highlight": 1,
+   "tags": [
+    "big_payout",
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 3000,
+     "payout": 11100
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "8-10",
+     "stake": 1000,
+     "payout": 12300
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "8-10",
+     "stake": 1000,
+     "payout": 4900
+    }
+   ],
+   "headline": "8番人気ベニシアが2着に好走、払戻30,300円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 9,
+   "race_id": "202643120809",
+   "race_name": "シャコバサボテンダッシュ(B2B3)",
+   "start_time": "18:50",
+   "strategy_key": "densen14",
+   "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
+   "form": "通常型",
+   "axis": {
+    "num": 8,
+    "name": "ベニシア",
+    "frame": 6,
+    "pop": 8,
+    "odds": 25.5,
+    "finish": 2
+   },
+   "stake": 12000,
+   "payout": 28300,
+   "net": 16300,
+   "recovery_rate": 235.8,
+   "highlight": 1,
+   "tags": [
+    "big_payout",
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 3000,
+     "payout": 11100
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "8-10",
+     "stake": 1000,
+     "payout": 12300
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "8-10",
+     "stake": 1000,
+     "payout": 4900
+    }
+   ],
+   "headline": "8番人気ベニシアが2着に好走、払戻28,300円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 9,
+   "race_id": "202643120809",
+   "race_name": "シャコバサボテンダッシュ(B2B3)",
+   "start_time": "18:50",
+   "strategy_key": "densen12_full",
+   "strategy_name": "電脳宙船1.2・地方版(フル)",
+   "form": "通常型",
+   "axis": {
+    "num": 8,
+    "name": "ベニシア",
+    "frame": 6,
+    "pop": 8,
+    "odds": 25.5,
+    "finish": 2
+   },
+   "stake": 12000,
+   "payout": 28300,
+   "net": 16300,
+   "recovery_rate": 235.8,
+   "highlight": 1,
+   "tags": [
+    "big_payout",
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 3000,
+     "payout": 11100
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "8-10",
+     "stake": 1000,
+     "payout": 12300
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "8-10",
+     "stake": 1000,
+     "payout": 4900
+    }
+   ],
+   "headline": "8番人気ベニシアが2着に好走、払戻28,300円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 10,
+   "race_id": "202643120810",
+   "race_name": "ディセンバー特別(B3)",
+   "start_time": "19:25",
+   "strategy_key": "densen13",
+   "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 14,
+    "name": "ジャスパージェット",
+    "frame": 8,
+    "pop": 6,
+    "odds": 33.6,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 21800,
+   "net": 20800,
+   "recovery_rate": 2180.0,
+   "highlight": 1,
+   "tags": [
+    "big_payout",
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "14",
+     "stake": 500,
+     "payout": 20500
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "14",
+     "stake": 500,
+     "payout": 1300
+    }
+   ],
+   "headline": "会心の印！6番人気ジャスパージェットが単勝33.6倍で勝利、払戻21,800円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 11,
+   "race_id": "202643120811",
+   "race_name": "チバテレ盃(ブルーバードカップ(2歳)",
+   "start_time": "20:05",
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 10,
+    "name": "ワッショイ",
+    "frame": 6,
+    "pop": null,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 13500,
+   "net": -500,
+   "recovery_rate": 96.4,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "10",
+     "stake": 3000,
+     "payout": 4800
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 3000,
+     "payout": 3300
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "10-9",
+     "stake": 1000,
+     "payout": 5400
+    }
+   ],
+   "headline": "払戻13,500円！単勝・複勝・ワイド的中"
   },
   {
    "date": "2026-12-08",
@@ -901,6 +1221,50 @@
    "venue": "船橋",
    "venue_code": "43",
    "region": "nar",
+   "race_no": 12,
+   "race_id": "202643120812",
+   "race_name": "好機到来特別(A2)",
+   "start_time": "20:50",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 13,
+    "name": "モモンウールー",
+    "frame": 8,
+    "pop": null,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 3450,
+   "net": 2450,
+   "recovery_rate": 345.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "13",
+     "stake": 500,
+     "payout": 2500
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "13",
+     "stake": 500,
+     "payout": 950
+    }
+   ],
+   "headline": "払戻3,450円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
    "race_no": 7,
    "race_id": "202643120807",
    "race_name": "C2二三四イ(C2三)",
@@ -989,6 +1353,206 @@
    "venue": "船橋",
    "venue_code": "43",
    "region": "nar",
+   "race_no": 8,
+   "race_id": "202643120808",
+   "race_name": "馬い!野菜山武たがやす倶楽部(C2三)",
+   "start_time": "18:15",
+   "strategy_key": "densen12",
+   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 1,
+    "name": "マチルダ",
+    "frame": 1,
+    "pop": 7,
+    "odds": 21.6,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 1850,
+   "net": 850,
+   "recovery_rate": 185.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "1",
+     "stake": 500,
+     "payout": 1850
+    }
+   ],
+   "headline": "7番人気マチルダが3着に好走、払戻1,850円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 8,
+   "race_id": "202643120808",
+   "race_name": "馬い!野菜山武たがやす倶楽部(C2三)",
+   "start_time": "18:15",
+   "strategy_key": "densen15",
+   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 1,
+    "name": "マチルダ",
+    "frame": 1,
+    "pop": 7,
+    "odds": 21.6,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 1850,
+   "net": 850,
+   "recovery_rate": 185.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "1",
+     "stake": 500,
+     "payout": 1850
+    }
+   ],
+   "headline": "7番人気マチルダが3着に好走、払戻1,850円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 9,
+   "race_id": "202643120809",
+   "race_name": "シャコバサボテンダッシュ(B2B3)",
+   "start_time": "18:50",
+   "strategy_key": "densen12",
+   "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "ベニシア",
+    "frame": 6,
+    "pop": 8,
+    "odds": 25.5,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1850,
+   "net": 850,
+   "recovery_rate": 185.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 1850
+    }
+   ],
+   "headline": "8番人気ベニシアが2着に好走、払戻1,850円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 9,
+   "race_id": "202643120809",
+   "race_name": "シャコバサボテンダッシュ(B2B3)",
+   "start_time": "18:50",
+   "strategy_key": "densen15",
+   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 8,
+    "name": "ベニシア",
+    "frame": 6,
+    "pop": 8,
+    "odds": 25.5,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1850,
+   "net": 850,
+   "recovery_rate": 185.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "8",
+     "stake": 500,
+     "payout": 1850
+    }
+   ],
+   "headline": "8番人気ベニシアが2着に好走、払戻1,850円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 11,
+   "race_id": "202643120811",
+   "race_name": "チバテレ盃(ブルーバードカップ(2歳)",
+   "start_time": "20:05",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 10,
+    "name": "ワッショイ",
+    "frame": 6,
+    "pop": null,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 1350,
+   "net": 350,
+   "recovery_rate": 135.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "10",
+     "stake": 500,
+     "payout": 800
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 500,
+     "payout": 550
+    }
+   ],
+   "headline": "払戻1,350円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
    "race_no": 7,
    "race_id": "202643120807",
    "race_name": "C2二三四イ(C2三)",
@@ -1022,6 +1586,45 @@
     }
    ],
    "headline": "5番人気セキテイジュウオーが2着に好走、払戻1,250円"
+  },
+  {
+   "date": "2026-12-08",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 11,
+   "race_id": "202643120811",
+   "race_name": "チバテレ盃(ブルーバードカップ(2歳)",
+   "start_time": "20:05",
+   "strategy_key": "densen15",
+   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 9,
+    "name": "ラモンパンサー",
+    "frame": 6,
+    "pop": 5,
+    "odds": 25.1,
+    "finish": 3
+   },
+   "stake": 1000,
+   "payout": 1100,
+   "net": 100,
+   "recovery_rate": 110.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "9",
+     "stake": 500,
+     "payout": 1100
+    }
+   ],
+   "headline": "5番人気ラモンパンサーが3着に好走、払戻1,100円"
   },
   {
    "date": "2026-12-08",
@@ -10500,6 +11103,59 @@
    "venue": "大井",
    "venue_code": "44",
    "region": "nar",
+   "race_no": 1,
+   "race_id": "202644120201",
+   "race_name": "2歳四五",
+   "start_time": null,
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 4,
+    "name": "ラグーンドリーム",
+    "frame": 4,
+    "pop": 3,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 29600,
+   "net": 17600,
+   "recovery_rate": 230.0,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "4",
+     "stake": 3000,
+     "payout": 18300
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "4",
+     "stake": 3000,
+     "payout": 3900
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "4-2",
+     "stake": 1000,
+     "payout": 5400
+    }
+   ],
+   "headline": "払戻29,600円！単勝・複勝・ワイド的中"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
    "race_no": 7,
    "race_id": "202644120207",
    "race_name": "B2三",
@@ -10749,6 +11405,50 @@
    "venue": "大井",
    "venue_code": "44",
    "region": "nar",
+   "race_no": 1,
+   "race_id": "202644120201",
+   "race_name": "2歳四五",
+   "start_time": null,
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 4,
+    "name": "ラグーンドリーム",
+    "frame": 4,
+    "pop": 3,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 3700,
+   "net": 2700,
+   "recovery_rate": 370.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "4",
+     "stake": 500,
+     "payout": 3050
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "4",
+     "stake": 500,
+     "payout": 650
+    }
+   ],
+   "headline": "払戻3,700円！単勝・複勝的中"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
    "race_no": 7,
    "race_id": "202644120207",
    "race_name": "B2三",
@@ -10904,6 +11604,45 @@
     }
    ],
    "headline": "9番人気スマイルケイが2着に好走、払戻1,750円"
+  },
+  {
+   "date": "2026-12-02",
+   "venue": "大井",
+   "venue_code": "44",
+   "region": "nar",
+   "race_no": 5,
+   "race_id": "202644120205",
+   "race_name": "C2九十",
+   "start_time": null,
+   "strategy_key": "densen15",
+   "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
+   "form": "基本形",
+   "axis": {
+    "num": 10,
+    "name": "ノーブルプライム",
+    "frame": 6,
+    "pop": 4,
+    "odds": 12.5,
+    "finish": 2
+   },
+   "stake": 1000,
+   "payout": 1200,
+   "net": 200,
+   "recovery_rate": 120.0,
+   "highlight": 0,
+   "tags": [
+    "kaishin"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "10",
+     "stake": 500,
+     "payout": 1200
+    }
+   ],
+   "headline": "4番人気ノーブルプライムが2着に好走、払戻1,200円"
   },
   {
    "date": "2026-12-02",
@@ -15455,14 +16194,24 @@
  ],
  "live_stats": [
   {
+   "strategy_key": "cmp-nar-a",
+   "region": "nar",
+   "strategy_name": "cmp-nar-a",
+   "races": 3,
+   "stake": 3000,
+   "payout": 0,
+   "hits": 0,
+   "recovery_rate": 0.0
+  },
+  {
    "strategy_key": "cmp-nar-b",
    "region": "nar",
    "strategy_name": "cmp-nar-b",
-   "races": 3,
-   "stake": 12000,
+   "races": 6,
+   "stake": 17000,
    "payout": 2800,
    "hits": 2,
-   "recovery_rate": 23.3
+   "recovery_rate": 16.5
   },
   {
    "strategy_key": "densen10",
@@ -15478,11 +16227,11 @@
    "strategy_key": "densen10",
    "region": "nar",
    "strategy_name": "電脳宙船1.0・地方版",
-   "races": 55,
-   "stake": 55000,
+   "races": 66,
+   "stake": 66000,
    "payout": 81350,
    "hits": 12,
-   "recovery_rate": 147.9
+   "recovery_rate": 123.3
   },
   {
    "strategy_key": "densen10_full",
@@ -15508,11 +16257,11 @@
    "strategy_key": "densen11",
    "region": "nar",
    "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
-   "races": 55,
-   "stake": 55000,
+   "races": 66,
+   "stake": 66000,
    "payout": 81350,
    "hits": 12,
-   "recovery_rate": 147.9
+   "recovery_rate": 123.3
   },
   {
    "strategy_key": "densen11_full",
@@ -15528,11 +16277,11 @@
    "strategy_key": "densen11_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.1・地方版(フル)",
-   "races": 29,
-   "stake": 407000,
+   "races": 31,
+   "stake": 438000,
    "payout": 339100,
    "hits": 5,
-   "recovery_rate": 83.3
+   "recovery_rate": 77.4
   },
   {
    "strategy_key": "densen12",
@@ -15548,11 +16297,11 @@
    "strategy_key": "densen12",
    "region": "nar",
    "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
-   "races": 69,
-   "stake": 69000,
-   "payout": 171050,
-   "hits": 16,
-   "recovery_rate": 247.9
+   "races": 81,
+   "stake": 81000,
+   "payout": 174750,
+   "hits": 18,
+   "recovery_rate": 215.7
   },
   {
    "strategy_key": "densen12_full",
@@ -15568,11 +16317,11 @@
    "strategy_key": "densen12_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.2・地方版(フル)",
-   "races": 31,
-   "stake": 481000,
-   "payout": 406670,
-   "hits": 6,
-   "recovery_rate": 84.5
+   "races": 33,
+   "stake": 520000,
+   "payout": 434970,
+   "hits": 7,
+   "recovery_rate": 83.6
   },
   {
    "strategy_key": "densen13",
@@ -15588,11 +16337,11 @@
    "strategy_key": "densen13",
    "region": "nar",
    "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
-   "races": 70,
-   "stake": 70000,
-   "payout": 174550,
-   "hits": 18,
-   "recovery_rate": 249.4
+   "races": 82,
+   "stake": 82000,
+   "payout": 197350,
+   "hits": 19,
+   "recovery_rate": 240.7
   },
   {
    "strategy_key": "densen13_full",
@@ -15608,11 +16357,11 @@
    "strategy_key": "densen13_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.3・地方版(フル)",
-   "races": 31,
-   "stake": 393800,
-   "payout": 464000,
+   "races": 33,
+   "stake": 417600,
+   "payout": 476000,
    "hits": 8,
-   "recovery_rate": 117.8
+   "recovery_rate": 114.0
   },
   {
    "strategy_key": "densen14",
@@ -15628,11 +16377,11 @@
    "strategy_key": "densen14",
    "region": "nar",
    "strategy_name": "電脳宙船1.4・地方版(単複のみ)",
-   "races": 31,
-   "stake": 423200,
-   "payout": 306610,
-   "hits": 8,
-   "recovery_rate": 72.5
+   "races": 33,
+   "stake": 447000,
+   "payout": 334910,
+   "hits": 9,
+   "recovery_rate": 74.9
   },
   {
    "strategy_key": "densen15",
@@ -15648,11 +16397,11 @@
    "strategy_key": "densen15",
    "region": "nar",
    "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
-   "races": 76,
-   "stake": 76000,
-   "payout": 55400,
-   "hits": 15,
-   "recovery_rate": 72.9
+   "races": 88,
+   "stake": 88000,
+   "payout": 61400,
+   "hits": 19,
+   "recovery_rate": 69.8
   },
   {
    "strategy_key": "densen15_full",
@@ -15668,11 +16417,11 @@
    "strategy_key": "densen15_full",
    "region": "nar",
    "strategy_name": "電脳宙船1.5・地方版(フル)",
-   "races": 31,
-   "stake": 423200,
-   "payout": 268310,
-   "hits": 7,
-   "recovery_rate": 63.4
+   "races": 33,
+   "stake": 447000,
+   "payout": 298610,
+   "hits": 8,
+   "recovery_rate": 66.8
   },
   {
    "strategy_key": "hananoyama12",
@@ -15728,11 +16477,11 @@
    "strategy_key": "m27",
    "region": "nar",
    "strategy_name": "m27",
-   "races": 69,
-   "stake": 69000,
-   "payout": 33550,
-   "hits": 22,
-   "recovery_rate": 48.6
+   "races": 81,
+   "stake": 81000,
+   "payout": 43050,
+   "hits": 25,
+   "recovery_rate": 53.1
   },
   {
    "strategy_key": "m27_gate",
@@ -15775,14 +16524,44 @@
    "recovery_rate": 0.0
   },
   {
+   "strategy_key": "nar-angle-c",
+   "region": "nar",
+   "strategy_name": "nar-angle-c",
+   "races": 1,
+   "stake": 1000,
+   "payout": 0,
+   "hits": 0,
+   "recovery_rate": 0.0
+  },
+  {
+   "strategy_key": "nar-angles",
+   "region": "nar",
+   "strategy_name": "nar-angles",
+   "races": 1,
+   "stake": 1000,
+   "payout": 0,
+   "hits": 0,
+   "recovery_rate": 0.0
+  },
+  {
    "strategy_key": "ninki-nar",
    "region": "nar",
    "strategy_name": "ninki-nar",
-   "races": 3,
-   "stake": 12000,
+   "races": 7,
+   "stake": 17000,
    "payout": 2800,
    "hits": 2,
-   "recovery_rate": 23.3
+   "recovery_rate": 16.5
+  },
+  {
+   "strategy_key": "rhythm-nar",
+   "region": "nar",
+   "strategy_name": "rhythm-nar",
+   "races": 1,
+   "stake": 1000,
+   "payout": 0,
+   "hits": 0,
+   "recovery_rate": 0.0
   },
   {
    "strategy_key": "shusei",
@@ -15798,11 +16577,21 @@
    "strategy_key": "shusei",
    "region": "nar",
    "strategy_name": "shusei",
-   "races": 49,
-   "stake": 754400,
-   "payout": 443800,
-   "hits": 19,
-   "recovery_rate": 58.8
+   "races": 61,
+   "stake": 922400,
+   "payout": 533200,
+   "hits": 22,
+   "recovery_rate": 57.8
+  },
+  {
+   "strategy_key": "tanki-nar",
+   "region": "nar",
+   "strategy_name": "tanki-nar",
+   "races": 4,
+   "stake": 5000,
+   "payout": 0,
+   "hits": 0,
+   "recovery_rate": 0.0
   }
  ],
  "ranking": {
@@ -15817,27 +16606,19 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 92,
-      "stake": 92000,
-      "payout": 195350,
-      "hits": 24,
-      "recovery_rate": 212.3
+      "races": 104,
+      "stake": 104000,
+      "payout": 218150,
+      "hits": 25,
+      "recovery_rate": 209.8
      },
      {
       "strategy_key": "densen12",
-      "races": 92,
-      "stake": 92000,
-      "payout": 180250,
-      "hits": 22,
-      "recovery_rate": 195.9
-     },
-     {
-      "strategy_key": "densen10",
-      "races": 80,
-      "stake": 80000,
-      "payout": 103300,
-      "hits": 21,
-      "recovery_rate": 129.1
+      "races": 104,
+      "stake": 104000,
+      "payout": 183950,
+      "hits": 24,
+      "recovery_rate": 176.9
      },
      {
       "strategy_key": "jinsei20",
@@ -15848,44 +16629,44 @@
       "recovery_rate": 126.7
      },
      {
+      "strategy_key": "densen10",
+      "races": 91,
+      "stake": 91000,
+      "payout": 103300,
+      "hits": 21,
+      "recovery_rate": 113.5
+     },
+     {
       "strategy_key": "densen11",
-      "races": 80,
-      "stake": 80000,
+      "races": 91,
+      "stake": 91000,
       "payout": 100950,
       "hits": 20,
-      "recovery_rate": 126.2
+      "recovery_rate": 110.9
      },
      {
       "strategy_key": "densen13_full",
-      "races": 44,
-      "stake": 611400,
-      "payout": 521700,
+      "races": 46,
+      "stake": 635200,
+      "payout": 533700,
       "hits": 11,
-      "recovery_rate": 85.3
+      "recovery_rate": 84.0
      },
      {
       "strategy_key": "densen14",
-      "races": 43,
-      "stake": 616400,
-      "payout": 462050,
-      "hits": 14,
-      "recovery_rate": 75.0
+      "races": 45,
+      "stake": 640200,
+      "payout": 490350,
+      "hits": 15,
+      "recovery_rate": 76.6
      },
      {
       "strategy_key": "densen15",
-      "races": 100,
-      "stake": 100000,
-      "payout": 74400,
-      "hits": 30,
-      "recovery_rate": 74.4
-     },
-     {
-      "strategy_key": "densen11_full",
-      "races": 41,
-      "stake": 584800,
-      "payout": 412600,
-      "hits": 10,
-      "recovery_rate": 70.6
+      "races": 112,
+      "stake": 112000,
+      "payout": 80400,
+      "hits": 34,
+      "recovery_rate": 71.8
      },
      {
       "strategy_key": "m27_strong",
@@ -15896,12 +16677,20 @@
       "recovery_rate": 68.6
      },
      {
-      "strategy_key": "densen15_full",
+      "strategy_key": "densen11_full",
       "races": 43,
-      "stake": 616400,
-      "payout": 388750,
-      "hits": 13,
-      "recovery_rate": 63.1
+      "stake": 615800,
+      "payout": 412600,
+      "hits": 10,
+      "recovery_rate": 67.0
+     },
+     {
+      "strategy_key": "densen15_full",
+      "races": 45,
+      "stake": 640200,
+      "payout": 419050,
+      "hits": 14,
+      "recovery_rate": 65.5
      },
      {
       "strategy_key": "densen10_full",
@@ -15912,6 +16701,14 @@
       "recovery_rate": 58.1
      },
      {
+      "strategy_key": "m27",
+      "races": 132,
+      "stake": 132000,
+      "payout": 70400,
+      "hits": 36,
+      "recovery_rate": 53.3
+     },
+     {
       "strategy_key": "m27_gate",
       "races": 52,
       "stake": 52000,
@@ -15920,49 +16717,81 @@
       "recovery_rate": 51.8
      },
      {
-      "strategy_key": "m27",
-      "races": 120,
-      "stake": 120000,
-      "payout": 60900,
-      "hits": 33,
-      "recovery_rate": 50.7
-     },
-     {
       "strategy_key": "densen12_full",
-      "races": 44,
-      "stake": 686800,
-      "payout": 343370,
-      "hits": 8,
-      "recovery_rate": 50.0
+      "races": 46,
+      "stake": 725800,
+      "payout": 371670,
+      "hits": 9,
+      "recovery_rate": 51.2
      },
      {
       "strategy_key": "shusei",
-      "races": 119,
-      "stake": 1757200,
-      "payout": 731700,
-      "hits": 32,
-      "recovery_rate": 41.6
-     },
-     {
-      "strategy_key": "cmp-nar-b",
-      "races": 3,
-      "stake": 12000,
-      "payout": 2800,
-      "hits": 2,
-      "recovery_rate": 23.3
+      "races": 131,
+      "stake": 1925200,
+      "payout": 821100,
+      "hits": 35,
+      "recovery_rate": 42.7
      },
      {
       "strategy_key": "ninki-nar",
-      "races": 3,
-      "stake": 12000,
+      "races": 7,
+      "stake": 17000,
       "payout": 2800,
       "hits": 2,
-      "recovery_rate": 23.3
+      "recovery_rate": 16.5
+     },
+     {
+      "strategy_key": "cmp-nar-b",
+      "races": 6,
+      "stake": 17000,
+      "payout": 2800,
+      "hits": 2,
+      "recovery_rate": 16.5
      },
      {
       "strategy_key": "hananoyama12",
       "races": 8,
       "stake": 8000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "tanki-nar",
+      "races": 4,
+      "stake": 5000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "cmp-nar-a",
+      "races": 3,
+      "stake": 3000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "nar-angle-c",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "nar-angles",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "rhythm-nar",
+      "races": 1,
+      "stake": 1000,
       "payout": 0,
       "hits": 0,
       "recovery_rate": 0.0
@@ -15974,19 +16803,19 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 164,
-      "stake": 164000,
-      "payout": 241750,
-      "hits": 32,
-      "recovery_rate": 147.4
+      "races": 176,
+      "stake": 176000,
+      "payout": 264550,
+      "hits": 33,
+      "recovery_rate": 150.3
      },
      {
       "strategy_key": "densen12",
-      "races": 163,
-      "stake": 163000,
-      "payout": 225350,
-      "hits": 32,
-      "recovery_rate": 138.3
+      "races": 175,
+      "stake": 175000,
+      "payout": 229050,
+      "hits": 34,
+      "recovery_rate": 130.9
      },
      {
       "strategy_key": "jinsei20",
@@ -15998,19 +16827,19 @@
      },
      {
       "strategy_key": "densen10",
-      "races": 140,
-      "stake": 140000,
+      "races": 151,
+      "stake": 151000,
       "payout": 139700,
       "hits": 29,
-      "recovery_rate": 99.8
+      "recovery_rate": 92.5
      },
      {
       "strategy_key": "densen11",
-      "races": 140,
-      "stake": 140000,
+      "races": 151,
+      "stake": 151000,
       "payout": 137350,
       "hits": 28,
-      "recovery_rate": 98.1
+      "recovery_rate": 91.0
      },
      {
       "strategy_key": "m27_strong",
@@ -16022,35 +16851,43 @@
      },
      {
       "strategy_key": "densen13_full",
-      "races": 76,
-      "stake": 1135200,
-      "payout": 721300,
+      "races": 78,
+      "stake": 1159000,
+      "payout": 733300,
       "hits": 15,
-      "recovery_rate": 63.5
+      "recovery_rate": 63.3
      },
      {
       "strategy_key": "densen15",
-      "races": 178,
-      "stake": 178000,
-      "payout": 106900,
-      "hits": 41,
-      "recovery_rate": 60.1
+      "races": 190,
+      "stake": 190000,
+      "payout": 112900,
+      "hits": 45,
+      "recovery_rate": 59.4
      },
      {
       "strategy_key": "densen14",
-      "races": 75,
-      "stake": 1131000,
-      "payout": 630440,
-      "hits": 19,
-      "recovery_rate": 55.7
+      "races": 77,
+      "stake": 1154800,
+      "payout": 658740,
+      "hits": 20,
+      "recovery_rate": 57.0
      },
      {
       "strategy_key": "m27",
-      "races": 196,
-      "stake": 196000,
-      "payout": 100000,
-      "hits": 52,
-      "recovery_rate": 51.0
+      "races": 208,
+      "stake": 208000,
+      "payout": 109500,
+      "hits": 55,
+      "recovery_rate": 52.6
+     },
+     {
+      "strategy_key": "densen15_full",
+      "races": 77,
+      "stake": 1154800,
+      "payout": 584140,
+      "hits": 19,
+      "recovery_rate": 50.6
      },
      {
       "strategy_key": "m27_gate",
@@ -16061,36 +16898,28 @@
       "recovery_rate": 50.2
      },
      {
-      "strategy_key": "densen15_full",
-      "races": 75,
-      "stake": 1131000,
-      "payout": 553840,
-      "hits": 18,
-      "recovery_rate": 49.0
-     },
-     {
       "strategy_key": "densen11_full",
-      "races": 72,
-      "stake": 1061600,
+      "races": 74,
+      "stake": 1092600,
       "payout": 507500,
       "hits": 12,
-      "recovery_rate": 47.8
+      "recovery_rate": 46.4
      },
      {
       "strategy_key": "densen12_full",
-      "races": 76,
-      "stake": 1261600,
-      "payout": 558870,
-      "hits": 13,
-      "recovery_rate": 44.3
+      "races": 78,
+      "stake": 1300600,
+      "payout": 587170,
+      "hits": 14,
+      "recovery_rate": 45.1
      },
      {
       "strategy_key": "shusei",
-      "races": 119,
-      "stake": 1757200,
-      "payout": 731700,
-      "hits": 32,
-      "recovery_rate": 41.6
+      "races": 131,
+      "stake": 1925200,
+      "payout": 821100,
+      "hits": 35,
+      "recovery_rate": 42.7
      },
      {
       "strategy_key": "hananoyama12",
@@ -16109,20 +16938,60 @@
       "recovery_rate": 30.7
      },
      {
-      "strategy_key": "cmp-nar-b",
-      "races": 3,
-      "stake": 12000,
+      "strategy_key": "ninki-nar",
+      "races": 7,
+      "stake": 17000,
       "payout": 2800,
       "hits": 2,
-      "recovery_rate": 23.3
+      "recovery_rate": 16.5
      },
      {
-      "strategy_key": "ninki-nar",
-      "races": 3,
-      "stake": 12000,
+      "strategy_key": "cmp-nar-b",
+      "races": 6,
+      "stake": 17000,
       "payout": 2800,
       "hits": 2,
-      "recovery_rate": 23.3
+      "recovery_rate": 16.5
+     },
+     {
+      "strategy_key": "tanki-nar",
+      "races": 4,
+      "stake": 5000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "cmp-nar-a",
+      "races": 3,
+      "stake": 3000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "nar-angle-c",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "nar-angles",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "rhythm-nar",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
      }
     ]
    },
@@ -16130,19 +16999,19 @@
     "stats": [
      {
       "strategy_key": "densen13",
-      "races": 164,
-      "stake": 164000,
-      "payout": 241750,
-      "hits": 32,
-      "recovery_rate": 147.4
+      "races": 176,
+      "stake": 176000,
+      "payout": 264550,
+      "hits": 33,
+      "recovery_rate": 150.3
      },
      {
       "strategy_key": "densen12",
-      "races": 163,
-      "stake": 163000,
-      "payout": 225350,
-      "hits": 32,
-      "recovery_rate": 138.3
+      "races": 175,
+      "stake": 175000,
+      "payout": 229050,
+      "hits": 34,
+      "recovery_rate": 130.9
      },
      {
       "strategy_key": "jinsei20",
@@ -16154,19 +17023,19 @@
      },
      {
       "strategy_key": "densen10",
-      "races": 140,
-      "stake": 140000,
+      "races": 151,
+      "stake": 151000,
       "payout": 139700,
       "hits": 29,
-      "recovery_rate": 99.8
+      "recovery_rate": 92.5
      },
      {
       "strategy_key": "densen11",
-      "races": 140,
-      "stake": 140000,
+      "races": 151,
+      "stake": 151000,
       "payout": 137350,
       "hits": 28,
-      "recovery_rate": 98.1
+      "recovery_rate": 91.0
      },
      {
       "strategy_key": "m27_strong",
@@ -16178,35 +17047,43 @@
      },
      {
       "strategy_key": "densen13_full",
-      "races": 76,
-      "stake": 1135200,
-      "payout": 721300,
+      "races": 78,
+      "stake": 1159000,
+      "payout": 733300,
       "hits": 15,
-      "recovery_rate": 63.5
+      "recovery_rate": 63.3
      },
      {
       "strategy_key": "densen15",
-      "races": 178,
-      "stake": 178000,
-      "payout": 106900,
-      "hits": 41,
-      "recovery_rate": 60.1
+      "races": 190,
+      "stake": 190000,
+      "payout": 112900,
+      "hits": 45,
+      "recovery_rate": 59.4
      },
      {
       "strategy_key": "densen14",
-      "races": 75,
-      "stake": 1131000,
-      "payout": 630440,
-      "hits": 19,
-      "recovery_rate": 55.7
+      "races": 77,
+      "stake": 1154800,
+      "payout": 658740,
+      "hits": 20,
+      "recovery_rate": 57.0
      },
      {
       "strategy_key": "m27",
-      "races": 196,
-      "stake": 196000,
-      "payout": 100000,
-      "hits": 52,
-      "recovery_rate": 51.0
+      "races": 208,
+      "stake": 208000,
+      "payout": 109500,
+      "hits": 55,
+      "recovery_rate": 52.6
+     },
+     {
+      "strategy_key": "densen15_full",
+      "races": 77,
+      "stake": 1154800,
+      "payout": 584140,
+      "hits": 19,
+      "recovery_rate": 50.6
      },
      {
       "strategy_key": "m27_gate",
@@ -16217,36 +17094,28 @@
       "recovery_rate": 50.2
      },
      {
-      "strategy_key": "densen15_full",
-      "races": 75,
-      "stake": 1131000,
-      "payout": 553840,
-      "hits": 18,
-      "recovery_rate": 49.0
-     },
-     {
       "strategy_key": "densen11_full",
-      "races": 72,
-      "stake": 1061600,
+      "races": 74,
+      "stake": 1092600,
       "payout": 507500,
       "hits": 12,
-      "recovery_rate": 47.8
+      "recovery_rate": 46.4
      },
      {
       "strategy_key": "densen12_full",
-      "races": 76,
-      "stake": 1261600,
-      "payout": 558870,
-      "hits": 13,
-      "recovery_rate": 44.3
+      "races": 78,
+      "stake": 1300600,
+      "payout": 587170,
+      "hits": 14,
+      "recovery_rate": 45.1
      },
      {
       "strategy_key": "shusei",
-      "races": 119,
-      "stake": 1757200,
-      "payout": 731700,
-      "hits": 32,
-      "recovery_rate": 41.6
+      "races": 131,
+      "stake": 1925200,
+      "payout": 821100,
+      "hits": 35,
+      "recovery_rate": 42.7
      },
      {
       "strategy_key": "hananoyama12",
@@ -16265,20 +17134,60 @@
       "recovery_rate": 30.7
      },
      {
-      "strategy_key": "cmp-nar-b",
-      "races": 3,
-      "stake": 12000,
+      "strategy_key": "ninki-nar",
+      "races": 7,
+      "stake": 17000,
       "payout": 2800,
       "hits": 2,
-      "recovery_rate": 23.3
+      "recovery_rate": 16.5
      },
      {
-      "strategy_key": "ninki-nar",
-      "races": 3,
-      "stake": 12000,
+      "strategy_key": "cmp-nar-b",
+      "races": 6,
+      "stake": 17000,
       "payout": 2800,
       "hits": 2,
-      "recovery_rate": 23.3
+      "recovery_rate": 16.5
+     },
+     {
+      "strategy_key": "tanki-nar",
+      "races": 4,
+      "stake": 5000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "cmp-nar-a",
+      "races": 3,
+      "stake": 3000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "nar-angle-c",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "nar-angles",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "rhythm-nar",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
      }
     ]
    }
@@ -19435,7 +20344,7 @@
     "no_axis": 0,
     "out_of_scope": 0,
     "unavailable": 0,
-    "with_result": 3,
+    "with_result": 10,
     "settled": 3
    },
    "venues": [
@@ -19468,7 +20377,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 2,
@@ -19494,7 +20404,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 3,
@@ -19520,7 +20431,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 4,
@@ -19546,7 +20458,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 5,
@@ -19572,7 +20485,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 6,
@@ -19652,7 +20566,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 9,
@@ -19678,7 +20593,8 @@
         "jinsei20": "no_axis",
         "shusei": "buy",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 10,
@@ -22916,8 +23832,8 @@
     "no_axis": 0,
     "out_of_scope": 0,
     "unavailable": 0,
-    "with_result": 7,
-    "settled": 4
+    "with_result": 12,
+    "settled": 6
    },
    "venues": [
     {
@@ -23338,7 +24254,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 9,
@@ -23389,7 +24306,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "buy"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 10,
@@ -23440,7 +24358,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 11,
@@ -23491,7 +24410,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 12,
@@ -23542,7 +24462,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "buy"
-       }
+       },
+       "result": true
       }
      ]
     }
@@ -23555,11 +24476,11 @@
     "races": 12,
     "generated": 12,
     "not_generated": 0,
-    "buy": 1,
-    "skip": 0,
+    "buy": 3,
+    "skip": 8,
     "no_axis": 1,
     "out_of_scope": 0,
-    "unavailable": 10,
+    "unavailable": 0,
     "with_result": 0,
     "settled": 0
    },
@@ -23573,19 +24494,19 @@
        "race_no": 1,
        "race_id": "202643120901",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "buy",
         "m27_strong": "skip",
@@ -23618,7 +24539,7 @@
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
-        "densen14_full": "unavailable"
+        "densen14_full": "skip"
        }
       },
       {
@@ -23677,19 +24598,19 @@
        "race_no": 3,
        "race_id": "202643120903",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -23722,26 +24643,26 @@
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
-        "densen14_full": "unavailable"
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 4,
        "race_id": "202643120904",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -23774,7 +24695,7 @@
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
-        "densen14_full": "unavailable"
+        "densen14_full": "skip"
        }
       },
       {
@@ -23833,19 +24754,19 @@
        "race_no": 6,
        "race_id": "202643120906",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "no_axis",
+        "densen11": "no_axis",
+        "densen11_full": "no_axis",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -23878,26 +24799,26 @@
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
-        "densen14_full": "unavailable"
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 7,
        "race_id": "202643120907",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -23930,26 +24851,26 @@
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
-        "densen14_full": "unavailable"
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 8,
        "race_id": "202643120908",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -23982,26 +24903,26 @@
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
-        "densen14_full": "unavailable"
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 9,
        "race_id": "202643120909",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "skip",
+        "densen12": "buy",
+        "densen12_full": "skip",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "skip",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -24009,51 +24930,51 @@
         "hananoyama12": "no_axis",
         "jinsei20": "no_axis",
         "shusei": "buy",
-        "ninki-nar": "unavailable",
-        "cmp-nar-a": "unavailable",
-        "cmp-nar-b": "unavailable",
-        "wasure-nar": "unavailable",
-        "wasure2nar": "unavailable",
-        "wasure3nar": "unavailable",
-        "wasurewidenar": "unavailable",
-        "anauma-nar": "unavailable",
-        "rhythm-nar": "unavailable",
+        "ninki-nar": "buy",
+        "cmp-nar-a": "buy",
+        "cmp-nar-b": "skip",
+        "wasure-nar": "out_of_scope",
+        "wasure2nar": "out_of_scope",
+        "wasure3nar": "out_of_scope",
+        "wasurewidenar": "out_of_scope",
+        "anauma-nar": "out_of_scope",
+        "rhythm-nar": "skip",
         "nar-angle-a": "unavailable",
-        "nar-angle-b": "unavailable",
-        "nar-angle-c": "unavailable",
-        "nar-angle-d": "unavailable",
-        "nar-angle-e": "unavailable",
-        "nar-angles": "unavailable",
+        "nar-angle-b": "skip",
+        "nar-angle-c": "buy",
+        "nar-angle-d": "skip",
+        "nar-angle-e": "skip",
+        "nar-angles": "buy",
         "nar-angle-fukugo": "unavailable",
         "nige-nar": "unavailable",
         "tenkai-nar": "unavailable",
         "kachigata-nar": "unavailable",
-        "tanki-nar": "unavailable",
+        "tanki-nar": "skip",
         "hyoka-nar": "unavailable",
         "tataki2-nar": "out_of_scope",
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
-        "mmogura7-nar": "unavailable",
-        "densen14_full": "unavailable"
+        "mmogura7-nar": "skip",
+        "densen14_full": "skip"
        }
       },
       {
        "race_no": 10,
        "race_id": "202643120910",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -24061,51 +24982,51 @@
         "hananoyama12": "skip",
         "jinsei20": "no_axis",
         "shusei": "buy",
-        "ninki-nar": "unavailable",
-        "cmp-nar-a": "unavailable",
-        "cmp-nar-b": "unavailable",
-        "wasure-nar": "unavailable",
-        "wasure2nar": "unavailable",
-        "wasure3nar": "unavailable",
-        "wasurewidenar": "unavailable",
-        "anauma-nar": "unavailable",
-        "rhythm-nar": "unavailable",
+        "ninki-nar": "buy",
+        "cmp-nar-a": "buy",
+        "cmp-nar-b": "skip",
+        "wasure-nar": "out_of_scope",
+        "wasure2nar": "out_of_scope",
+        "wasure3nar": "out_of_scope",
+        "wasurewidenar": "out_of_scope",
+        "anauma-nar": "out_of_scope",
+        "rhythm-nar": "buy",
         "nar-angle-a": "unavailable",
-        "nar-angle-b": "unavailable",
-        "nar-angle-c": "unavailable",
-        "nar-angle-d": "unavailable",
-        "nar-angle-e": "unavailable",
+        "nar-angle-b": "skip",
+        "nar-angle-c": "skip",
+        "nar-angle-d": "skip",
+        "nar-angle-e": "skip",
         "nar-angles": "unavailable",
-        "nar-angle-fukugo": "unavailable",
+        "nar-angle-fukugo": "skip",
         "nige-nar": "unavailable",
         "tenkai-nar": "unavailable",
         "kachigata-nar": "unavailable",
-        "tanki-nar": "unavailable",
+        "tanki-nar": "skip",
         "hyoka-nar": "unavailable",
         "tataki2-nar": "out_of_scope",
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
-        "mmogura7-nar": "unavailable",
-        "densen14_full": "unavailable"
+        "mmogura7-nar": "skip",
+        "densen14_full": "buy"
        }
       },
       {
        "race_no": 11,
        "race_id": "202643120911",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "buy",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "buy",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -24113,51 +25034,51 @@
         "hananoyama12": "no_axis",
         "jinsei20": "no_axis",
         "shusei": "buy",
-        "ninki-nar": "unavailable",
-        "cmp-nar-a": "unavailable",
-        "cmp-nar-b": "unavailable",
+        "ninki-nar": "buy",
+        "cmp-nar-a": "buy",
+        "cmp-nar-b": "skip",
         "wasure-nar": "unavailable",
         "wasure2nar": "unavailable",
         "wasure3nar": "unavailable",
         "wasurewidenar": "unavailable",
         "anauma-nar": "unavailable",
-        "rhythm-nar": "unavailable",
+        "rhythm-nar": "skip",
         "nar-angle-a": "unavailable",
-        "nar-angle-b": "unavailable",
-        "nar-angle-c": "unavailable",
-        "nar-angle-d": "unavailable",
-        "nar-angle-e": "unavailable",
+        "nar-angle-b": "skip",
+        "nar-angle-c": "skip",
+        "nar-angle-d": "skip",
+        "nar-angle-e": "skip",
         "nar-angles": "unavailable",
-        "nar-angle-fukugo": "unavailable",
+        "nar-angle-fukugo": "skip",
         "nige-nar": "unavailable",
         "tenkai-nar": "unavailable",
         "kachigata-nar": "unavailable",
-        "tanki-nar": "unavailable",
+        "tanki-nar": "skip",
         "hyoka-nar": "unavailable",
         "tataki2-nar": "out_of_scope",
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
-        "mmogura7-nar": "unavailable",
-        "densen14_full": "unavailable"
+        "mmogura7-nar": "skip",
+        "densen14_full": "buy"
        }
       },
       {
        "race_no": 12,
        "race_id": "202643120912",
        "strategies": {
-        "densen14": "unavailable",
-        "densen14_big": "unavailable",
-        "densen10": "unavailable",
-        "densen11": "unavailable",
-        "densen11_full": "unavailable",
-        "densen12": "unavailable",
-        "densen12_full": "unavailable",
-        "densen12_big": "unavailable",
-        "densen13": "unavailable",
-        "densen13_full": "unavailable",
-        "densen13_big": "unavailable",
-        "densen15": "unavailable",
-        "densen15_full": "unavailable",
+        "densen14": "skip",
+        "densen14_big": "skip",
+        "densen10": "buy",
+        "densen11": "buy",
+        "densen11_full": "buy",
+        "densen12": "buy",
+        "densen12_full": "buy",
+        "densen12_big": "skip",
+        "densen13": "buy",
+        "densen13_full": "buy",
+        "densen13_big": "skip",
+        "densen15": "buy",
+        "densen15_full": "skip",
         "m27": "buy",
         "m27_gate": "skip",
         "m27_strong": "skip",
@@ -24165,32 +25086,32 @@
         "hananoyama12": "skip",
         "jinsei20": "no_axis",
         "shusei": "buy",
-        "ninki-nar": "unavailable",
-        "cmp-nar-a": "unavailable",
-        "cmp-nar-b": "unavailable",
-        "wasure-nar": "unavailable",
-        "wasure2nar": "unavailable",
-        "wasure3nar": "unavailable",
-        "wasurewidenar": "unavailable",
-        "anauma-nar": "unavailable",
-        "rhythm-nar": "unavailable",
+        "ninki-nar": "buy",
+        "cmp-nar-a": "buy",
+        "cmp-nar-b": "skip",
+        "wasure-nar": "out_of_scope",
+        "wasure2nar": "out_of_scope",
+        "wasure3nar": "out_of_scope",
+        "wasurewidenar": "out_of_scope",
+        "anauma-nar": "out_of_scope",
+        "rhythm-nar": "skip",
         "nar-angle-a": "unavailable",
-        "nar-angle-b": "unavailable",
-        "nar-angle-c": "unavailable",
-        "nar-angle-d": "unavailable",
-        "nar-angle-e": "unavailable",
+        "nar-angle-b": "skip",
+        "nar-angle-c": "skip",
+        "nar-angle-d": "skip",
+        "nar-angle-e": "skip",
         "nar-angles": "unavailable",
-        "nar-angle-fukugo": "unavailable",
+        "nar-angle-fukugo": "skip",
         "nige-nar": "unavailable",
         "tenkai-nar": "unavailable",
         "kachigata-nar": "unavailable",
-        "tanki-nar": "unavailable",
+        "tanki-nar": "buy",
         "hyoka-nar": "unavailable",
         "tataki2-nar": "out_of_scope",
         "honmei-nar": "unavailable",
         "timerank": "out_of_scope",
-        "mmogura7-nar": "unavailable",
-        "densen14_full": "unavailable"
+        "mmogura7-nar": "skip",
+        "densen14_full": "skip"
        }
       }
      ]

@@ -2,13 +2,13 @@
  "generated_at": "2026-12-04T10:10:17+09:00",
  "data_as_of": "2026-12-03",
  "data_latest_month": "2026-11",
- "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。stake は購入金額（円）、payout は払戻金額（円）で、中央・地方を合わせた合計の回収率は stake と payout の合算から計算できる。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。集大成予想2.0の2行は専用集計（shusei2_bt_stats）から同じ方法で分類した値。花の山・忘却深化型の行は、凍結明細から導出した月次CSV（1999-01〜2026-05）の集計から同じ方法で分類した値。",
+ "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。stake は購入金額（円）、payout は払戻金額（円）で、中央・地方を合わせた合計の回収率は stake と payout の合算から計算できる。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。集大成予想2.0の2行は専用集計（shusei2_bt_stats）から同じ方法で分類した値。花の山・忘却深化型の行は、凍結明細から導出した月次CSV（1999-01〜2026-05）の集計から同じ方法で分類した値。花の山・忘却2着型の行は、月次CSV simulation_hananoyama_boukyaku2_jra の集計（551件・回収率159.0%）。",
  "roi_bands": [
   "100%以上",
   "85〜100%",
   "85%未満"
  ],
- "row_count": 131,
+ "row_count": 132,
  "strategies": [
   {
    "name": "E：昇級惨敗の次走",
@@ -171,6 +171,33 @@
    "roi_band": "100%以上",
    "stage": 2,
    "strategy_page": "https://jra-pat.github.io/strategy-hananoyama-boukyaku.html"
+  },
+  {
+   "name": "花の山・忘却2着型",
+   "display_name": "花の山・忘却2着型",
+   "slug": "hananoyama-boukyaku2",
+   "region": "central",
+   "region_label": "中央",
+   "group": "花の山系",
+   "family_id": "hananoyama",
+   "family_name": "花の山",
+   "display_family_name": "花の山",
+   "variant_label": "忘却2着型",
+   "form": "単複のみ",
+   "roi": 159.0,
+   "n": 551,
+   "stake": 551000,
+   "payout": 875850,
+   "class85": "A",
+   "tier": "本評価",
+   "label85": "A",
+   "ci95": [
+    120.2,
+    207.6
+   ],
+   "roi_band": "100%以上",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama-boukyaku2.html"
   },
   {
    "name": "Mの法則27版1.0（強判定のみ）",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:05:42 UTC+09:00",
+ "generated_at": "2026-12-11 18:05:41 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -82,6 +82,101 @@
  "future_dates_with_cards": [],
  "live_from": "2026-11-26",
  "hits": [
+  {
+   "date": "2026-12-11",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 2,
+   "race_id": "202643121102",
+   "race_name": "カトレアデビュー",
+   "start_time": "15:15",
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 2,
+    "name": "ダブルオーロラ",
+    "frame": 2,
+    "pop": 1,
+    "odds": 3.7,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 8100,
+   "net": -5900,
+   "recovery_rate": 57.9,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "2",
+     "stake": 3000,
+     "payout": 3300
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "2",
+     "stake": 3000,
+     "payout": 3000
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "2-6",
+     "stake": 1000,
+     "payout": 1800
+    }
+   ],
+   "headline": "払戻8,100円！単勝・複勝・ワイド的中"
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "船橋",
+   "venue_code": "43",
+   "region": "nar",
+   "race_no": 2,
+   "race_id": "202643121102",
+   "race_name": "カトレアデビュー",
+   "start_time": "15:15",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 2,
+    "name": "ダブルオーロラ",
+    "frame": 2,
+    "pop": 1,
+    "odds": 3.7,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 1050,
+   "net": 50,
+   "recovery_rate": 105.0,
+   "highlight": 0,
+   "tags": [],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "2",
+     "stake": 500,
+     "payout": 550
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "2",
+     "stake": 500,
+     "payout": 500
+    }
+   ],
+   "headline": "払戻1,050円！単勝・複勝的中"
+  },
   {
    "date": "2026-12-10",
    "venue": "船橋",
@@ -20102,10 +20197,10 @@
    "strategy_key": "m27",
    "region": "nar",
    "strategy_name": "m27",
-   "races": 112,
-   "stake": 112000,
-   "payout": 57100,
-   "hits": 34,
+   "races": 114,
+   "stake": 114000,
+   "payout": 58150,
+   "hits": 35,
    "recovery_rate": 51.0
   },
   {
@@ -20212,11 +20307,11 @@
    "strategy_key": "shusei",
    "region": "nar",
    "strategy_name": "shusei",
-   "races": 90,
-   "stake": 1374000,
-   "payout": 720060,
-   "hits": 31,
-   "recovery_rate": 52.4
+   "races": 92,
+   "stake": 1402000,
+   "payout": 728160,
+   "hits": 32,
+   "recovery_rate": 51.9
   },
   {
    "strategy_key": "tanki-nar",
@@ -20237,19 +20332,19 @@
     "stats": [
      {
       "strategy_key": "m27",
-      "races": 1,
-      "stake": 1000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
+      "races": 3,
+      "stake": 3000,
+      "payout": 1050,
+      "hits": 1,
+      "recovery_rate": 35.0
      },
      {
       "strategy_key": "shusei",
-      "races": 1,
-      "stake": 14000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
+      "races": 3,
+      "stake": 42000,
+      "payout": 8100,
+      "hits": 1,
+      "recovery_rate": 19.3
      }
     ]
    },
@@ -20378,10 +20473,10 @@
      },
      {
       "strategy_key": "m27",
-      "races": 163,
-      "stake": 163000,
-      "payout": 84450,
-      "hits": 45,
+      "races": 165,
+      "stake": 165000,
+      "payout": 85500,
+      "hits": 46,
       "recovery_rate": 51.8
      },
      {
@@ -20410,11 +20505,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 160,
-      "stake": 2376800,
-      "payout": 1007960,
-      "hits": 44,
-      "recovery_rate": 42.4
+      "races": 162,
+      "stake": 2404800,
+      "payout": 1016060,
+      "hits": 45,
+      "recovery_rate": 42.3
      },
      {
       "strategy_key": "cmp-nar-a",
@@ -20551,10 +20646,10 @@
      },
      {
       "strategy_key": "m27",
-      "races": 239,
-      "stake": 239000,
-      "payout": 123550,
-      "hits": 64,
+      "races": 241,
+      "stake": 241000,
+      "payout": 124600,
+      "hits": 65,
       "recovery_rate": 51.7
      },
      {
@@ -20607,11 +20702,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 160,
-      "stake": 2376800,
-      "payout": 1007960,
-      "hits": 44,
-      "recovery_rate": 42.4
+      "races": 162,
+      "stake": 2404800,
+      "payout": 1016060,
+      "hits": 45,
+      "recovery_rate": 42.3
      },
      {
       "strategy_key": "hananoyama12",
@@ -20755,10 +20850,10 @@
      },
      {
       "strategy_key": "m27",
-      "races": 239,
-      "stake": 239000,
-      "payout": 123550,
-      "hits": 64,
+      "races": 241,
+      "stake": 241000,
+      "payout": 124600,
+      "hits": 65,
       "recovery_rate": 51.7
      },
      {
@@ -20811,11 +20906,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 160,
-      "stake": 2376800,
-      "payout": 1007960,
-      "hits": 44,
-      "recovery_rate": 42.4
+      "races": 162,
+      "stake": 2404800,
+      "payout": 1016060,
+      "hits": 45,
+      "recovery_rate": 42.3
      },
      {
       "strategy_key": "hananoyama12",
@@ -29485,7 +29580,7 @@
     "no_axis": 4,
     "out_of_scope": 0,
     "unavailable": 0,
-    "with_result": 1,
+    "with_result": 3,
     "settled": 0
    },
    "venues": [
@@ -29599,7 +29694,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "no_axis"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 3,
@@ -29652,7 +29748,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "no_axis"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 4,

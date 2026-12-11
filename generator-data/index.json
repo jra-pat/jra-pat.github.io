@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 08:00:06 UTC+09:00",
+ "generated_at": "2026-12-11 16:05:42 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -20102,11 +20102,11 @@
    "strategy_key": "m27",
    "region": "nar",
    "strategy_name": "m27",
-   "races": 111,
-   "stake": 111000,
+   "races": 112,
+   "stake": 112000,
    "payout": 57100,
    "hits": 34,
-   "recovery_rate": 51.4
+   "recovery_rate": 51.0
   },
   {
    "strategy_key": "m27_gate",
@@ -20212,11 +20212,11 @@
    "strategy_key": "shusei",
    "region": "nar",
    "strategy_name": "shusei",
-   "races": 89,
-   "stake": 1360000,
+   "races": 90,
+   "stake": 1374000,
    "payout": 720060,
    "hits": 31,
-   "recovery_rate": 52.9
+   "recovery_rate": 52.4
   },
   {
    "strategy_key": "tanki-nar",
@@ -20234,7 +20234,24 @@
   "periods": {
    "today": {
     "date": "2026-12-11",
-    "stats": []
+    "stats": [
+     {
+      "strategy_key": "m27",
+      "races": 1,
+      "stake": 1000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "shusei",
+      "races": 1,
+      "stake": 14000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     }
+    ]
    },
    "month": {
     "month": "2026-12",
@@ -20361,11 +20378,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 162,
-      "stake": 162000,
+      "races": 163,
+      "stake": 163000,
       "payout": 84450,
       "hits": 45,
-      "recovery_rate": 52.1
+      "recovery_rate": 51.8
      },
      {
       "strategy_key": "ninki-nar",
@@ -20393,11 +20410,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 159,
-      "stake": 2362800,
+      "races": 160,
+      "stake": 2376800,
       "payout": 1007960,
       "hits": 44,
-      "recovery_rate": 42.7
+      "recovery_rate": 42.4
      },
      {
       "strategy_key": "cmp-nar-a",
@@ -20534,11 +20551,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 238,
-      "stake": 238000,
+      "races": 239,
+      "stake": 239000,
       "payout": 123550,
       "hits": 64,
-      "recovery_rate": 51.9
+      "recovery_rate": 51.7
      },
      {
       "strategy_key": "ninki-nar",
@@ -20590,11 +20607,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 159,
-      "stake": 2362800,
+      "races": 160,
+      "stake": 2376800,
       "payout": 1007960,
       "hits": 44,
-      "recovery_rate": 42.7
+      "recovery_rate": 42.4
      },
      {
       "strategy_key": "hananoyama12",
@@ -20738,11 +20755,11 @@
      },
      {
       "strategy_key": "m27",
-      "races": 238,
-      "stake": 238000,
+      "races": 239,
+      "stake": 239000,
       "payout": 123550,
       "hits": 64,
-      "recovery_rate": 51.9
+      "recovery_rate": 51.7
      },
      {
       "strategy_key": "ninki-nar",
@@ -20794,11 +20811,11 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 159,
-      "stake": 2362800,
+      "races": 160,
+      "stake": 2376800,
       "payout": 1007960,
       "hits": 44,
-      "recovery_rate": 42.7
+      "recovery_rate": 42.4
      },
      {
       "strategy_key": "hananoyama12",
@@ -29468,7 +29485,7 @@
     "no_axis": 4,
     "out_of_scope": 0,
     "unavailable": 0,
-    "with_result": 0,
+    "with_result": 1,
     "settled": 0
    },
    "venues": [
@@ -29528,7 +29545,8 @@
         "timerank": "out_of_scope",
         "mmogura7-nar": "skip",
         "densen14_full": "no_axis"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 2,

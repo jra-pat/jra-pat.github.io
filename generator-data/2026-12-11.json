@@ -1,7 +1,7 @@
 {
  "2026-12-11": {
   "date": "2026-12-11",
-  "generated_at": "2026-12-10 20:06:10 UTC+09:00",
+  "generated_at": "2026-12-11 16:05:42 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -331,7 +331,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "skip",
@@ -576,7 +588,19 @@
          }
         ],
         "bets_text": "5 単・複 各3,000円 / 5－3、9、10、11 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-10T20:05:10+09:00"
+        "predicted_at": "2026-12-10T20:05:10+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 0,
+         "net": -14000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "ninki-nar": {
         "status": "skip",
@@ -787,6 +811,208 @@
         "predicted_at": "2026-12-10T20:05:10+09:00"
        }
       },
+      "result": {
+       "finish": [
+        {
+         "num": 9,
+         "name": "トクシーキャスバル",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 7
+        },
+        {
+         "num": 10,
+         "name": "フローズンシュガー",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 8
+        },
+        {
+         "num": 2,
+         "name": "ウイニングロード",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 2
+        },
+        {
+         "num": 5,
+         "name": "アプラオス",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 5
+        },
+        {
+         "num": 4,
+         "name": "デルマアカギ",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 4
+        },
+        {
+         "num": 6,
+         "name": "シガレットクッキー",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 6
+        },
+        {
+         "num": 3,
+         "name": "シュヴァルムーン",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 3
+        },
+        {
+         "num": 7,
+         "name": "ヴィヴィッドマン",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 6
+        },
+        {
+         "num": 8,
+         "name": "ノビノビノビー",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 7
+        },
+        {
+         "num": 1,
+         "name": "スクーデリア",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 1
+        },
+        {
+         "num": 11,
+         "name": "サンマルフランク",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 8
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 160,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 190,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "2",
+         "nums": [
+          2
+         ],
+         "payout": 200,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "9",
+         "nums": [
+          9
+         ],
+         "payout": 140,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "9-10",
+         "nums": [
+          9,
+          10
+         ],
+         "payout": 610,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "9-10",
+         "nums": [
+          9,
+          10
+         ],
+         "payout": 690,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-10",
+         "nums": [
+          2,
+          10
+         ],
+         "payout": 1020,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "2-9",
+         "nums": [
+          2,
+          9
+         ],
+         "payout": 420,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "9-10",
+         "nums": [
+          9,
+          10
+         ],
+         "payout": 290,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "2-9-10",
+         "nums": [
+          2,
+          9,
+          10
+         ],
+         "payout": 1830,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "9-10-2",
+         "nums": [
+          9,
+          10,
+          2
+         ],
+         "payout": 5130,
+         "popularity": null
+        }
+       ]
+      },
       "entries": [
        {
         "num": 1,
@@ -827,7 +1053,7 @@
         "num": 2,
         "frame": 2,
         "name": "ウイニングロード",
-        "jockey": "所蛍",
+        "jockey": "所 蛍",
         "past_runs": [
          {
           "date": "2026-11-06",

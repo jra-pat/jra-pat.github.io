@@ -1,7 +1,7 @@
 {
  "2026-12-14": {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 18:05:39 UTC+09:00",
+  "generated_at": "2026-12-14 20:01:01 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -6959,94 +6959,621 @@
       "field_size": 12,
       "strategies": {
        "densen14": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 5,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 9,
+         "name": "マイアイガー",
+         "pop": 4,
+         "odds": 19.3,
+         "frame": 7
+        },
+        "reason": "候補5頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-12）から32日。前走2着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（岡村裕）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 5,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 9,
+         "name": "マイアイガー",
+         "pop": 4,
+         "odds": 19.3,
+         "frame": 7
+        },
+        "reason": "候補5頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-12）から32日。前走2着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（岡村裕）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen10": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、直近好走（2026-11-12）から32日で最上位。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝21.5倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1200,
+         "net": 200,
+         "recovery_rate": 120.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "1",
+           "stake": 500,
+           "payout": 1200,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
        },
        "densen11": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、1.1タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（櫻井光）が今回も騎乗。。6番人気・単勝21.5倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1200,
+         "net": 200,
+         "recovery_rate": 120.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "1",
+           "stake": 500,
+           "payout": 1200,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
        },
        "densen11_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、1.1タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（櫻井光）が今回も騎乗。。6番人気・単勝21.5倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝21.5倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1200,
+         "net": 200,
+         "recovery_rate": 120.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "1",
+           "stake": 500,
+           "payout": 1200,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
        },
        "densen12_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝21.5倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝21.5倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、1.3タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝21.5倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1200,
+         "net": 200,
+         "recovery_rate": 120.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "1",
+           "stake": 500,
+           "payout": 1200,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
        },
        "densen13_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、1.3タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝21.5倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "pop": 6,
+         "odds": 21.5,
+         "frame": 1
+        },
+        "reason": "候補3頭中、1.3タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝21.5倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen15": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 5,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 9,
+         "name": "マイアイガー",
+         "pop": 4,
+         "odds": 19.3,
+         "frame": 7
+        },
+        "reason": "候補5頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-12）から32日。前走2着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（岡村裕）が今回も騎乗。",
+        "comment": "軸は前走2着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "9番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 10,
+         "notes": ""
+        }
        },
        "densen15_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 5,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 9,
+         "name": "マイアイガー",
+         "pop": 4,
+         "odds": 19.3,
+         "frame": 7
+        },
+        "reason": "候補5頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-12）から32日。前走2着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（岡村裕）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "m27": {
@@ -7100,7 +7627,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 10,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "skip",
@@ -7357,7 +7896,19 @@
          }
         ],
         "bets_text": "9 単・複 各3,000円 / 9－6、8、11、12 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 0,
+         "net": -14000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 10,
+         "notes": ""
+        }
        },
        "ninki-nar": {
         "status": "unavailable",
@@ -7537,12 +8088,239 @@
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 5,
+        "fav": {
+         "num": 4,
+         "odds": 1.8,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 9,
+         "name": "マイアイガー",
+         "pop": 4,
+         "odds": 19.3,
+         "frame": 7
+        },
+        "reason": "候補5頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-12）から32日。前走2着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（岡村裕）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 4,
+         "name": "コーリングヘニー",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 4
+        },
+        {
+         "num": 1,
+         "name": "ミカエンブレイス",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 1
+        },
+        {
+         "num": 11,
+         "name": "マイプレスティ",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 8
+        },
+        {
+         "num": 3,
+         "name": "アンジェラカフェ",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 3
+        },
+        {
+         "num": 7,
+         "name": "オーロファルコン",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 6
+        },
+        {
+         "num": 12,
+         "name": "ギンレイ",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 8
+        },
+        {
+         "num": 2,
+         "name": "アンリ",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 2
+        },
+        {
+         "num": 10,
+         "name": "ヒナボンボン",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 7
+        },
+        {
+         "num": 8,
+         "name": "ディバインウィル",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 6
+        },
+        {
+         "num": 9,
+         "name": "マイアイガー",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 7
+        },
+        {
+         "num": 5,
+         "name": "イマキュレイト",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 5
+        },
+        {
+         "num": 6,
+         "name": "オヨメサンバ",
+         "finish": 12,
+         "finish_text": "12",
+         "frame": 6
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 180,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "1",
+         "nums": [
+          1
+         ],
+         "payout": 240,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "11",
+         "nums": [
+          11
+         ],
+         "payout": 120,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 110,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "1-4",
+         "nums": [
+          1,
+          4
+         ],
+         "payout": 1290,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "4-1",
+         "nums": [
+          4,
+          1
+         ],
+         "payout": 1720,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-11",
+         "nums": [
+          1,
+          11
+         ],
+         "payout": 430,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "1-4",
+         "nums": [
+          1,
+          4
+         ],
+         "payout": 330,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-11",
+         "nums": [
+          4,
+          11
+         ],
+         "payout": 140,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "1-4-11",
+         "nums": [
+          1,
+          4,
+          11
+         ],
+         "payout": 990,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "4-1-11",
+         "nums": [
+          4,
+          1,
+          11
+         ],
+         "payout": 5660,
+         "popularity": null
+        }
+       ]
       },
       "entries": [
        {
@@ -8193,94 +8971,591 @@
       "field_size": 12,
       "strategies": {
        "densen14": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（本田紀）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（本田紀）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen10": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補3頭中、直近好走（2026-11-10）から34日で最上位。前走3着（5着以内）、過去5走の好走2回（同条件2回）、7番人気・単勝47.2倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "2番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "densen11": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補3頭中、1.1タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（本田紀）が今回も騎乗。。7番人気・単勝47.2倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "2番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "densen11_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補3頭中、1.1タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（本田紀）が今回も騎乗。。7番人気・単勝47.2倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補3頭中、タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）、過去5走の好走2回（同条件2回）、7番人気・単勝47.2倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "2番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "densen12_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補3頭中、タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）、過去5走の好走2回（同条件2回）、7番人気・単勝47.2倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補3頭中、タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）、過去5走の好走2回（同条件2回）、7番人気・単勝47.2倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 8,
+         "name": "フロレシミエント",
+         "pop": 9,
+         "odds": 67.1,
+         "frame": 6
+        },
+        "reason": "候補3頭中、レンズ格上げ（推しリスト対象）で選定。タイブレーク順位は3位。直近好走（2026-09-08）から97日。前走4着（5着以内）、過去5走の好走2回（同条件2回）、9番人気・単勝67.1倍",
+        "comment": "軸は前走4着（5着以内）。人気の外側にいる分を取る。鞍上か血統に、今の推しの後押しがある。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "8番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "8",
+          "nums": [
+           8
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 2500,
+         "net": 1500,
+         "recovery_rate": 250.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "8",
+           "stake": 500,
+           "payout": 2500,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 2,
+         "notes": ""
+        }
        },
        "densen13_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 8,
+         "name": "フロレシミエント",
+         "pop": 9,
+         "odds": 67.1,
+         "frame": 6
+        },
+        "reason": "候補3頭中、レンズ格上げ（推しリスト対象）で選定。タイブレーク順位は3位。直近好走（2026-09-08）から97日。前走4着（5着以内）、過去5走の好走2回（同条件2回）、9番人気・単勝67.1倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 8,
+         "name": "フロレシミエント",
+         "pop": 9,
+         "odds": 67.1,
+         "frame": 6
+        },
+        "reason": "候補3頭中、レンズ格上げ（推しリスト対象）で選定。タイブレーク順位は3位。直近好走（2026-09-08）から97日。前走4着（5着以内）、過去5走の好走2回（同条件2回）、9番人気・単勝67.1倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen15": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 4,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（本田紀）が今回も騎乗。",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "2番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 8,
+         "notes": ""
+        }
        },
        "densen15_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（本田紀）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "m27": {
@@ -8334,7 +9609,19 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": null,
+         "notes": "購入成立・損失（中止）"
+        }
        },
        "m27_gate": {
         "status": "skip",
@@ -8591,7 +9878,19 @@
          }
         ],
         "bets_text": "11 単・複 各3,000円 / 11－3、4、5、12 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 0,
+         "net": -14000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": null,
+         "notes": ""
+        }
        },
        "ninki-nar": {
         "status": "unavailable",
@@ -8771,12 +10070,239 @@
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 10,
+         "odds": 1.7,
+         "frame": 7
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 2,
+         "name": "カナサンドー",
+         "pop": 7,
+         "odds": 47.2,
+         "frame": 2
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。直近好走（2026-11-10）から34日。前走3着（5着以内）。過去5走の好走2回（同条件2回）。好走時の騎手（本田紀）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 12,
+         "name": "ササキンポピー",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 8
+        },
+        {
+         "num": 8,
+         "name": "フロレシミエント",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 6
+        },
+        {
+         "num": 6,
+         "name": "タノシサ",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 5
+        },
+        {
+         "num": 10,
+         "name": "スプリット",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 7
+        },
+        {
+         "num": 1,
+         "name": "ダイナマイトブル",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 1
+        },
+        {
+         "num": 4,
+         "name": "ロワン",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 4
+        },
+        {
+         "num": 3,
+         "name": "オンネア",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 3
+        },
+        {
+         "num": 2,
+         "name": "カナサンドー",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 2
+        },
+        {
+         "num": 7,
+         "name": "プレミアリッチ",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 6
+        },
+        {
+         "num": 5,
+         "name": "シュヴァルツボーイ",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 5
+        },
+        {
+         "num": 9,
+         "name": "リバーフロント",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 7
+        },
+        {
+         "num": 11,
+         "name": "クリナデシコ",
+         "finish": null,
+         "finish_text": "中止",
+         "frame": 8
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "12",
+         "nums": [
+          12
+         ],
+         "payout": 440,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "12",
+         "nums": [
+          12
+         ],
+         "payout": 180,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "6",
+         "nums": [
+          6
+         ],
+         "payout": 190,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 500,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "8-12",
+         "nums": [
+          8,
+          12
+         ],
+         "payout": 7140,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "12-8",
+         "nums": [
+          12,
+          8
+         ],
+         "payout": 14570,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "6-12",
+         "nums": [
+          6,
+          12
+         ],
+         "payout": 410,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "6-8",
+         "nums": [
+          6,
+          8
+         ],
+         "payout": 2000,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-12",
+         "nums": [
+          8,
+          12
+         ],
+         "payout": 1440,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "6-8-12",
+         "nums": [
+          6,
+          8,
+          12
+         ],
+         "payout": 7630,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "12-8-6",
+         "nums": [
+          12,
+          8,
+          6
+         ],
+         "payout": 68620,
+         "popularity": null
+        }
+       ]
       },
       "entries": [
        {
@@ -9418,94 +10944,581 @@
       "field_size": 12,
       "strategies": {
        "densen14": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（町田直）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（町田直）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen10": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、直近好走（2026-11-12）から32日で最上位。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝12.6倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "11番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "densen11": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、1.1タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（町田直）が今回も騎乗。。6番人気・単勝12.6倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "11番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "densen11_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、1.1タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（町田直）が今回も騎乗。。6番人気・単勝12.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝12.6倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "11番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "densen12_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝12.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝12.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、レンズ格上げ（推しリスト対象）で選定。タイブレーク順位は1位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝12.6倍",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。鞍上か血統に、今の推しの後押しがある。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "11番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "densen13_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、レンズ格上げ（推しリスト対象）で選定。タイブレーク順位は1位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝12.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補1頭中、レンズ格上げ（推しリスト対象）で選定。タイブレーク順位は1位。直近好走（2026-11-12）から32日。前走3着（5着以内）、過去5走の好走1回（同条件1回）、6番人気・単勝12.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen15": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（町田直）が今回も騎乗。",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。好走したときの鞍上が今回も乗る。最後は騎手で決めた。",
+        "bets_text": "11番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 4,
+         "notes": ""
+        }
        },
        "densen15_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（町田直）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "m27": {
@@ -9559,7 +11572,37 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 3050,
+         "net": 2050,
+         "recovery_rate": 305.0,
+         "hits": [
+          "単勝",
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "10",
+           "stake": 500,
+           "payout": 2050,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "10",
+           "stake": 500,
+           "payout": 1000,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "skip",
@@ -9816,7 +11859,45 @@
          }
         ],
         "bets_text": "10 単・複 各3,000円 / 10－6、8、11、12 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 23400,
+         "net": 9400,
+         "recovery_rate": 167.1,
+         "hits": [
+          "単勝",
+          "複勝",
+          "ワイド"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "単勝",
+           "combination": "10",
+           "stake": 3000,
+           "payout": 12300,
+           "part": "main"
+          },
+          {
+           "bet_type": "複勝",
+           "combination": "10",
+           "stake": 3000,
+           "payout": 6000,
+           "part": "main"
+          },
+          {
+           "bet_type": "ワイド",
+           "combination": "10-8",
+           "stake": 1000,
+           "payout": 5100,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 1,
+         "notes": ""
+        }
        },
        "ninki-nar": {
         "status": "unavailable",
@@ -9996,12 +12077,239 @@
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 3,
+        "fav": {
+         "num": 4,
+         "odds": 2.1,
+         "frame": 4
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "pop": 6,
+         "odds": 12.6,
+         "frame": 8
+        },
+        "reason": "候補3頭中、1.4タイブレーク最上位。直近好走（2026-11-12）から32日。前走3着（5着以内）。過去5走の好走1回（同条件1回）。好走時の騎手（町田直）が今回も騎乗。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 10,
+         "name": "マダムウィンディ",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 7
+        },
+        {
+         "num": 4,
+         "name": "クラオウリュウ",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 4
+        },
+        {
+         "num": 8,
+         "name": "キチョウ",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 6
+        },
+        {
+         "num": 11,
+         "name": "イエスユードライブ",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 8
+        },
+        {
+         "num": 7,
+         "name": "ダッシングマン",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 6
+        },
+        {
+         "num": 6,
+         "name": "シゴデキ",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 5
+        },
+        {
+         "num": 2,
+         "name": "コトノサンショ",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 2
+        },
+        {
+         "num": 5,
+         "name": "アルパインハット",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 5
+        },
+        {
+         "num": 1,
+         "name": "マッドルビー",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 1
+        },
+        {
+         "num": 3,
+         "name": "ミリオンダラベイブ",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 3
+        },
+        {
+         "num": 9,
+         "name": "ミツカネメルクリオ",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 7
+        },
+        {
+         "num": 12,
+         "name": "サノノラブミー",
+         "finish": 12,
+         "finish_text": "12",
+         "frame": 8
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 410,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 200,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "4",
+         "nums": [
+          4
+         ],
+         "payout": 110,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 170,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "4-10",
+         "nums": [
+          4,
+          10
+         ],
+         "payout": 480,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "10-4",
+         "nums": [
+          10,
+          4
+         ],
+         "payout": 1040,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-10",
+         "nums": [
+          4,
+          10
+         ],
+         "payout": 280,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "4-8",
+         "nums": [
+          4,
+          8
+         ],
+         "payout": 270,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-10",
+         "nums": [
+          8,
+          10
+         ],
+         "payout": 510,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "4-8-10",
+         "nums": [
+          4,
+          8,
+          10
+         ],
+         "payout": 990,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "10-4-8",
+         "nums": [
+          10,
+          4,
+          8
+         ],
+         "payout": 3960,
+         "popularity": null
+        }
+       ]
       },
       "entries": [
        {
@@ -10652,94 +12960,591 @@
       "field_size": 11,
       "strategies": {
        "densen14": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 10,
+         "name": "ロコモーション",
+         "pop": 5,
+         "odds": 11.7,
+         "frame": 8
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-09）から35日。前走3着（5着以内）。過去5走の好走3回（同条件3回）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 10,
+         "name": "ロコモーション",
+         "pop": 5,
+         "odds": 11.7,
+         "frame": 8
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-09）から35日。前走3着（5着以内）。過去5走の好走3回（同条件3回）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen10": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 1,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補1頭中、直近好走（2026-07-06）から161日で最上位。前走2着（5着以内）、過去5走の好走4回（同条件4回）、6番人気・単勝13.6倍",
+        "comment": "軸は前走2着（5着以内）。人気の外側にいる分を取る。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 7,
+         "notes": ""
+        }
        },
        "densen11": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 1,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補1頭中、1.1タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）。過去5走の好走4回（同条件4回）。休養区分1（56日以上）。。6番人気・単勝13.6倍",
+        "comment": "軸は前走2着（5着以内）。人気の外側にいる分を取る。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 7,
+         "notes": ""
+        }
        },
        "densen11_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 1,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補1頭中、1.1タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）。過去5走の好走4回（同条件4回）。休養区分1（56日以上）。。6番人気・単勝13.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 2,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補2頭中、タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）、過去5走の好走4回（同条件4回）、6番人気・単勝13.6倍",
+        "comment": "軸は前走2着（5着以内）。人気の外側にいる分を取る。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 7,
+         "notes": ""
+        }
        },
        "densen12_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 2,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補2頭中、タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）、過去5走の好走4回（同条件4回）、6番人気・単勝13.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen12_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 2,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補2頭中、タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）、過去5走の好走4回（同条件4回）、6番人気・単勝13.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 2,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補2頭中、1.3タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）、過去5走の好走4回（同条件4回）、6番人気・単勝13.6倍",
+        "comment": "軸は前走2着（5着以内）。人気の外側にいる分を取る。",
+        "bets_text": "1番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 0,
+         "net": -1000,
+         "recovery_rate": 0.0,
+         "hits": [],
+         "hit_bets": [],
+         "axis_finish": 7,
+         "notes": ""
+        }
        },
        "densen13_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 2,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補2頭中、1.3タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）、過去5走の好走4回（同条件4回）、6番人気・単勝13.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen13_big": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 2,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "大勝負型",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "axis": {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "pop": 6,
+         "odds": 13.6,
+         "frame": 1
+        },
+        "reason": "候補2頭中、1.3タイブレーク最上位。直近好走（2026-07-06）から161日。前走2着（5着以内）、過去5走の好走4回（同条件4回）、6番人気・単勝13.6倍",
+        "status": "skip",
+        "verdict": "見送り",
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen15": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "candidates": 4,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "form": "基本形",
+        "partners": [],
+        "axis2": null,
+        "honsen": null,
+        "status": "buy",
+        "verdict": "買う",
+        "axis": {
+         "num": 10,
+         "name": "ロコモーション",
+         "pop": 5,
+         "odds": 11.7,
+         "frame": 8
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-09）から35日。前走3着（5着以内）。過去5走の好走3回（同条件3回）。",
+        "comment": "軸は前走3着（5着以内）。人気の外側にいる分を取る。",
+        "bets_text": "10番 単勝500円・複勝500円",
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "10",
+          "nums": [
+           10
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "10",
+          "nums": [
+           10
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1050,
+         "net": 50,
+         "recovery_rate": 105.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "10",
+           "stake": 500,
+           "payout": 1050,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 3,
+         "notes": ""
+        }
        },
        "densen15_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録のため判定できず",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 10,
+         "name": "ロコモーション",
+         "pop": 5,
+         "odds": 11.7,
+         "frame": 8
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-09）から35日。前走3着（5着以内）。過去5走の好走3回（同条件3回）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "m27": {
@@ -10793,7 +13598,29 @@
           "stake": 500,
           "part": "main"
          }
-        ]
+        ],
+        "settlement": {
+         "form": "基本形",
+         "stake": 1000,
+         "refund": 0,
+         "payout": 1050,
+         "net": 50,
+         "recovery_rate": 105.0,
+         "hits": [
+          "複勝"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "10",
+           "stake": 500,
+           "payout": 1050,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 3,
+         "notes": ""
+        }
        },
        "m27_gate": {
         "status": "skip",
@@ -11050,7 +13877,37 @@
          }
         ],
         "bets_text": "10 単・複 各3,000円 / 10－6、7、9、11 馬連・ワイド 各1,000円",
-        "predicted_at": "2026-12-13T20:00:04+09:00"
+        "predicted_at": "2026-12-13T20:00:04+09:00",
+        "settlement": {
+         "form": "通常型",
+         "stake": 14000,
+         "refund": 0,
+         "payout": 10000,
+         "net": -4000,
+         "recovery_rate": 71.4,
+         "hits": [
+          "複勝",
+          "ワイド"
+         ],
+         "hit_bets": [
+          {
+           "bet_type": "複勝",
+           "combination": "10",
+           "stake": 3000,
+           "payout": 6300,
+           "part": "main"
+          },
+          {
+           "bet_type": "ワイド",
+           "combination": "10-7",
+           "stake": 1000,
+           "payout": 3700,
+           "part": "main"
+          }
+         ],
+         "axis_finish": 3,
+         "notes": ""
+        }
        },
        "ninki-nar": {
         "status": "unavailable",
@@ -11230,12 +14087,232 @@
         "predicted_at": "2026-12-13T20:00:04+09:00"
        },
        "densen14_full": {
-        "status": "unavailable",
-        "verdict": "判定不能",
-        "note": "DB未収録（no_pop）",
-        "axis": null,
+        "tier": "対象外",
+        "candidates": 4,
+        "fav": {
+         "num": 7,
+         "odds": 2.4,
+         "frame": 6
+        },
+        "konsen": {
+         "target": false
+        },
+        "axis": {
+         "num": 10,
+         "name": "ロコモーション",
+         "pop": 5,
+         "odds": 11.7,
+         "frame": 8
+        },
+        "reason": "候補4頭中、1.4タイブレーク最上位。拡張の一般化（案9）で候補入り。直近好走（2026-11-09）から35日。前走3着（5着以内）。過去5走の好走3回（同条件3回）。",
+        "status": "skip",
+        "verdict": "見送り",
+        "skipped13": false,
+        "comment": "軸候補はいた。ただ買いどころじゃない。見送る。",
         "predicted_at": "2026-12-13T20:00:04+09:00"
        }
+      },
+      "result": {
+       "finish": [
+        {
+         "num": 7,
+         "name": "トウカイジーク",
+         "finish": 1,
+         "finish_text": "1",
+         "frame": 6
+        },
+        {
+         "num": 8,
+         "name": "サンクリュウ",
+         "finish": 2,
+         "finish_text": "2",
+         "frame": 7
+        },
+        {
+         "num": 10,
+         "name": "ロコモーション",
+         "finish": 3,
+         "finish_text": "3",
+         "frame": 8
+        },
+        {
+         "num": 5,
+         "name": "ヴェロス",
+         "finish": 4,
+         "finish_text": "4",
+         "frame": 5
+        },
+        {
+         "num": 9,
+         "name": "シエルライズ",
+         "finish": 5,
+         "finish_text": "5",
+         "frame": 7
+        },
+        {
+         "num": 6,
+         "name": "ビップルーク",
+         "finish": 6,
+         "finish_text": "6",
+         "frame": 6
+        },
+        {
+         "num": 1,
+         "name": "ワイルドスマッシュ",
+         "finish": 7,
+         "finish_text": "7",
+         "frame": 1
+        },
+        {
+         "num": 2,
+         "name": "ルミナヴィクター",
+         "finish": 8,
+         "finish_text": "8",
+         "frame": 2
+        },
+        {
+         "num": 11,
+         "name": "キイチマイルス",
+         "finish": 9,
+         "finish_text": "9",
+         "frame": 8
+        },
+        {
+         "num": 3,
+         "name": "ダンシングティアラ",
+         "finish": 10,
+         "finish_text": "10",
+         "frame": 3
+        },
+        {
+         "num": 4,
+         "name": "ニシノヒミチュ",
+         "finish": 11,
+         "finish_text": "11",
+         "frame": 4
+        }
+       ],
+       "payouts": [
+        {
+         "bet_type": "tansho",
+         "label": "単勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 240,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "10",
+         "nums": [
+          10
+         ],
+         "payout": 210,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "7",
+         "nums": [
+          7
+         ],
+         "payout": 120,
+         "popularity": null
+        },
+        {
+         "bet_type": "fukusho",
+         "label": "複勝",
+         "combination": "8",
+         "nums": [
+          8
+         ],
+         "payout": 150,
+         "popularity": null
+        },
+        {
+         "bet_type": "umaren",
+         "label": "馬連",
+         "combination": "7-8",
+         "nums": [
+          7,
+          8
+         ],
+         "payout": 590,
+         "popularity": null
+        },
+        {
+         "bet_type": "umatan",
+         "label": "馬単",
+         "combination": "7-8",
+         "nums": [
+          7,
+          8
+         ],
+         "payout": 950,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-10",
+         "nums": [
+          7,
+          10
+         ],
+         "payout": 370,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "7-8",
+         "nums": [
+          7,
+          8
+         ],
+         "payout": 330,
+         "popularity": null
+        },
+        {
+         "bet_type": "wide",
+         "label": "ワイド",
+         "combination": "8-10",
+         "nums": [
+          8,
+          10
+         ],
+         "payout": 600,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrenpuku",
+         "label": "三連複",
+         "combination": "7-8-10",
+         "nums": [
+          7,
+          8,
+          10
+         ],
+         "payout": 1460,
+         "popularity": null
+        },
+        {
+         "bet_type": "sanrentan",
+         "label": "三連単",
+         "combination": "7-8-10",
+         "nums": [
+          7,
+          8,
+          10
+         ],
+         "payout": 3930,
+         "popularity": null
+        }
+       ]
       },
       "entries": [
        {

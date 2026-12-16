@@ -2,13 +2,13 @@
  "generated_at": "2026-12-04T10:10:17+09:00",
  "data_as_of": "2026-12-03",
  "data_latest_month": "2026-11",
- "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。stake は購入金額（円）、payout は払戻金額（円）で、中央・地方を合わせた合計の回収率は stake と payout の合算から計算できる。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。集大成予想2.0の2行は専用集計（shusei2_bt_stats）から同じ方法で分類した値。花の山・忘却深化型の行は、凍結明細から導出した月次CSV（1999-01〜2026-05）の集計から同じ方法で分類した値。花の山・忘却2着型の行は、月次CSV simulation_hananoyama_boukyaku2_jra の集計（551件・回収率159.0%）。人生苦楽・多頭数外番型／番手芝型／中距離3勝クラス型の行は、各月次CSVの集計（中央 多頭数外番型256件・回収率186.8%／番手芝型376件・180.4%／中距離3勝クラス型350件・183.8%、地方版は多頭数外番型のみ1件）。",
+ "note": "数値はバックテスト月次CSVのみの集計（フォワード分は含まない）。roi は回収率（%・小数1桁）、n は選定（購入）件数。stake は購入金額（円）、payout は払戻金額（円）で、中央・地方を合わせた合計の回収率は stake と payout の合算から計算できる。class85 は85%基準レビューの信頼区間による分類（A/B/C）、tier は件数による段階（本評価/暫定/参考）。85%レビュー対象外の行は roi 等が null。集大成予想2.0の2行は専用集計（shusei2_bt_stats）から同じ方法で分類した値。花の山・忘却深化型の行は、凍結明細から導出した月次CSV（1999-01〜2026-05）の集計から同じ方法で分類した値。花の山・忘却2着型の行は、月次CSV simulation_hananoyama_boukyaku2_jra の集計（551件・回収率159.0%）。人生苦楽・多頭数外番型／番手芝型／中距離3勝クラス型の行は、各月次CSVの集計（中央 多頭数外番型256件・回収率186.8%／番手芝型376件・180.4%／中距離3勝クラス型350件・183.8%、地方版は多頭数外番型のみ1件）。 人生苦楽・多頭数前走大敗型（jinsei-tatousu-taihai）は2026-12-16正式化の中央のみの派生型で、独立再選定（2017年1月〜2026年5月・273件・回収率103.0%）の数字。",
  "roi_bands": [
   "100%以上",
   "85〜100%",
   "85%未満"
  ],
- "row_count": 136,
+ "row_count": 138,
  "strategies": [
   {
    "name": "E：昇級惨敗の次走",
@@ -198,6 +198,29 @@
    "roi_band": "100%以上",
    "stage": 2,
    "strategy_page": "https://jra-pat.github.io/strategy-jinsei-chukyori-sankatsu.html"
+  },
+  {
+   "slug": "jinsei-tatousu-taihai",
+   "region": "central",
+   "region_label": "中央",
+   "group": "人生苦楽系",
+   "family_id": "jinsei",
+   "variant_label": "多頭数前走大敗型",
+   "form": "単複のみ",
+   "roi": 103.0,
+   "n": 273,
+   "stake": 273000,
+   "payout": 281150,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    68.8,
+    146.9
+   ],
+   "roi_band": "100%以上",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-jinsei-tatousu-taihai.html"
   },
   {
    "name": "花の山1.2",
@@ -2773,17 +2796,74 @@
    "display_family_name": "人生苦楽",
    "variant_label": "多頭数外番型",
    "form": "単複のみ",
-   "roi": 315.0,
-   "n": 1,
-   "stake": 1000,
+   "roi": 63.0,
+   "n": 5,
+   "stake": 5000,
    "payout": 3150,
    "class85": "C",
    "tier": "参考",
    "label85": "参考",
-   "ci95": null,
-   "roi_band": "100%以上",
+   "ci95": [
+    0.0,
+    189.0
+   ],
+   "roi_band": "85%未満",
    "stage": 2,
    "strategy_page": "https://jra-pat.github.io/strategy-jinsei-gaiban-nar.html"
+  },
+  {
+   "name": "花の山・忘却深化型・地方版",
+   "display_name": "花の山・忘却深化型・地方版",
+   "slug": "hananoyama-boukyaku-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "花の山系",
+   "family_id": "hananoyama",
+   "family_name": "花の山",
+   "display_family_name": "花の山",
+   "variant_label": "忘却深化型",
+   "form": "単複のみ",
+   "roi": 94.7,
+   "n": 166,
+   "stake": 166000,
+   "payout": 157250,
+   "class85": "C",
+   "tier": "暫定",
+   "label85": "暫定C",
+   "ci95": [
+    46.4,
+    157.6
+   ],
+   "roi_band": "85〜100%",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama-boukyaku-nar.html"
+  },
+  {
+   "name": "花の山・忘却2着型・地方版",
+   "display_name": "花の山・忘却2着型・地方版",
+   "slug": "hananoyama-boukyaku2-nar",
+   "region": "local",
+   "region_label": "地方",
+   "group": "花の山系",
+   "family_id": "hananoyama",
+   "family_name": "花の山",
+   "display_family_name": "花の山",
+   "variant_label": "忘却2着型",
+   "form": "単複のみ",
+   "roi": 100.3,
+   "n": 48,
+   "stake": 48000,
+   "payout": 48150,
+   "class85": "C",
+   "tier": "参考",
+   "label85": "参考",
+   "ci95": [
+    37.2,
+    186.2
+   ],
+   "roi_band": "100%以上",
+   "stage": 2,
+   "strategy_page": "https://jra-pat.github.io/strategy-hananoyama-boukyaku2-nar.html"
   },
   {
    "name": "Muse式・展開の空白・地方版",

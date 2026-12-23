@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 16:05:42 UTC+09:00",
+ "generated_at": "2026-12-23 18:05:44 UTC+09:00",
  "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
  "strategy_keys": [
   "densen10",
@@ -96,6 +96,112 @@
  "future_dates_with_cards": [],
  "live_from": "2026-11-26",
  "hits": [
+  {
+   "date": "2026-12-23",
+   "venue": "浦和",
+   "venue_code": "42",
+   "region": "nar",
+   "race_no": 4,
+   "race_id": "202642122304",
+   "race_name": "Ｃ２七八",
+   "start_time": "13:50",
+   "strategy_key": "shusei",
+   "strategy_name": "shusei",
+   "form": "通常型",
+   "axis": {
+    "num": 12,
+    "name": "マジカルレインボー",
+    "frame": 8,
+    "pop": null,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 14000,
+   "payout": 224600,
+   "net": 210600,
+   "recovery_rate": 1604.3,
+   "highlight": 2,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "12",
+     "stake": 3000,
+     "payout": 56400
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 3000,
+     "payout": 14700
+    },
+    {
+     "bet_type": "馬連",
+     "label": "馬連",
+     "combination": "12-5",
+     "stake": 1000,
+     "payout": 114100
+    },
+    {
+     "bet_type": "ワイド",
+     "label": "ワイド",
+     "combination": "12-5",
+     "stake": 1000,
+     "payout": 39400
+    }
+   ],
+   "headline": "大当たり！払戻224,600円（単勝・複勝・馬連・ワイド）"
+  },
+  {
+   "date": "2026-12-23",
+   "venue": "浦和",
+   "venue_code": "42",
+   "region": "nar",
+   "race_no": 4,
+   "race_id": "202642122304",
+   "race_name": "Ｃ２七八",
+   "start_time": "13:50",
+   "strategy_key": "m27",
+   "strategy_name": "m27",
+   "form": "基本形",
+   "axis": {
+    "num": 12,
+    "name": "マジカルレインボー",
+    "frame": 8,
+    "pop": null,
+    "odds": null,
+    "finish": 1
+   },
+   "stake": 1000,
+   "payout": 11850,
+   "net": 10850,
+   "recovery_rate": 1185.0,
+   "highlight": 1,
+   "tags": [
+    "big_payout"
+   ],
+   "hit_bets": [
+    {
+     "bet_type": "単勝",
+     "label": "単勝",
+     "combination": "12",
+     "stake": 500,
+     "payout": 9400
+    },
+    {
+     "bet_type": "複勝",
+     "label": "複勝",
+     "combination": "12",
+     "stake": 500,
+     "payout": 2450
+    }
+   ],
+   "headline": "払戻11,850円！単勝・複勝的中"
+  },
   {
    "date": "2026-12-22",
    "venue": "浦和",
@@ -36770,11 +36876,11 @@
    "strategy_key": "densen10",
    "region": "nar",
    "strategy_name": "電脳宙船1.0・地方版",
-   "races": 141,
-   "stake": 141000,
+   "races": 142,
+   "stake": 142000,
    "payout": 110250,
    "hits": 24,
-   "recovery_rate": 78.2
+   "recovery_rate": 77.6
   },
   {
    "strategy_key": "densen10_full",
@@ -36800,11 +36906,11 @@
    "strategy_key": "densen11",
    "region": "nar",
    "strategy_name": "電脳宙船1.1・地方版(単複のみ)",
-   "races": 141,
-   "stake": 141000,
+   "races": 142,
+   "stake": 142000,
    "payout": 112500,
    "hits": 26,
-   "recovery_rate": 79.8
+   "recovery_rate": 79.2
   },
   {
    "strategy_key": "densen11_full",
@@ -36840,11 +36946,11 @@
    "strategy_key": "densen12",
    "region": "nar",
    "strategy_name": "電脳宙船1.2・地方版(単複のみ)",
-   "races": 165,
-   "stake": 165000,
+   "races": 167,
+   "stake": 167000,
    "payout": 236300,
    "hits": 35,
-   "recovery_rate": 143.2
+   "recovery_rate": 141.5
   },
   {
    "strategy_key": "densen12_full",
@@ -36880,11 +36986,11 @@
    "strategy_key": "densen13",
    "region": "nar",
    "strategy_name": "電脳宙船1.3・地方版(単複のみ)",
-   "races": 167,
-   "stake": 167000,
+   "races": 169,
+   "stake": 169000,
    "payout": 290750,
    "hits": 36,
-   "recovery_rate": 174.1
+   "recovery_rate": 172.0
   },
   {
    "strategy_key": "densen13_full",
@@ -36940,11 +37046,11 @@
    "strategy_key": "densen15",
    "region": "nar",
    "strategy_name": "電脳宙船1.5・地方版(単複のみ)",
-   "races": 185,
-   "stake": 185000,
+   "races": 187,
+   "stake": 187000,
    "payout": 119600,
    "hits": 43,
-   "recovery_rate": 64.6
+   "recovery_rate": 64.0
   },
   {
    "strategy_key": "densen15_full",
@@ -37030,11 +37136,11 @@
    "strategy_key": "m27",
    "region": "nar",
    "strategy_name": "m27",
-   "races": 191,
-   "stake": 191000,
-   "payout": 116050,
-   "hits": 56,
-   "recovery_rate": 60.8
+   "races": 193,
+   "stake": 193000,
+   "payout": 127900,
+   "hits": 57,
+   "recovery_rate": 66.3
   },
   {
    "strategy_key": "m27_gate",
@@ -37140,11 +37246,11 @@
    "strategy_key": "shusei",
    "region": "nar",
    "strategy_name": "shusei",
-   "races": 169,
-   "stake": 2502800,
-   "payout": 1395360,
-   "hits": 53,
-   "recovery_rate": 55.8
+   "races": 171,
+   "stake": 2530800,
+   "payout": 1619960,
+   "hits": 54,
+   "recovery_rate": 64.0
   },
   {
    "strategy_key": "tanki-nar",
@@ -37165,56 +37271,56 @@
     "stats": [
      {
       "strategy_key": "shusei",
-      "races": 3,
-      "stake": 42000,
-      "payout": 2000,
-      "hits": 0,
-      "recovery_rate": 4.8
+      "races": 5,
+      "stake": 70000,
+      "payout": 226600,
+      "hits": 1,
+      "recovery_rate": 323.7
      },
      {
-      "strategy_key": "densen10",
-      "races": 3,
-      "stake": 3000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
-     },
-     {
-      "strategy_key": "densen11",
-      "races": 3,
-      "stake": 3000,
-      "payout": 0,
-      "hits": 0,
-      "recovery_rate": 0.0
+      "strategy_key": "m27",
+      "races": 5,
+      "stake": 5000,
+      "payout": 11850,
+      "hits": 1,
+      "recovery_rate": 237.0
      },
      {
       "strategy_key": "densen12",
-      "races": 3,
-      "stake": 3000,
+      "races": 5,
+      "stake": 5000,
       "payout": 0,
       "hits": 0,
       "recovery_rate": 0.0
      },
      {
       "strategy_key": "densen13",
-      "races": 3,
-      "stake": 3000,
+      "races": 5,
+      "stake": 5000,
       "payout": 0,
       "hits": 0,
       "recovery_rate": 0.0
      },
      {
       "strategy_key": "densen15",
-      "races": 3,
-      "stake": 3000,
+      "races": 5,
+      "stake": 5000,
       "payout": 0,
       "hits": 0,
       "recovery_rate": 0.0
      },
      {
-      "strategy_key": "m27",
-      "races": 3,
-      "stake": 3000,
+      "strategy_key": "densen10",
+      "races": 4,
+      "stake": 4000,
+      "payout": 0,
+      "hits": 0,
+      "recovery_rate": 0.0
+     },
+     {
+      "strategy_key": "densen11",
+      "races": 4,
+      "stake": 4000,
       "payout": 0,
       "hits": 0,
       "recovery_rate": 0.0
@@ -37298,27 +37404,27 @@
      },
      {
       "strategy_key": "densen13",
-      "races": 272,
-      "stake": 272000,
+      "races": 274,
+      "stake": 274000,
       "payout": 350200,
       "hits": 60,
-      "recovery_rate": 128.8
+      "recovery_rate": 127.8
      },
      {
       "strategy_key": "densen12",
-      "races": 271,
-      "stake": 271000,
+      "races": 273,
+      "stake": 273000,
       "payout": 306500,
       "hits": 62,
-      "recovery_rate": 113.1
+      "recovery_rate": 112.3
      },
      {
       "strategy_key": "m27",
-      "races": 356,
-      "stake": 356000,
-      "payout": 386600,
-      "hits": 89,
-      "recovery_rate": 108.6
+      "races": 358,
+      "stake": 358000,
+      "payout": 398450,
+      "hits": 90,
+      "recovery_rate": 111.3
      },
      {
       "strategy_key": "hananoyama12",
@@ -37337,36 +37443,36 @@
       "recovery_rate": 78.7
      },
      {
+      "strategy_key": "shusei",
+      "races": 338,
+      "stake": 4889600,
+      "payout": 3667960,
+      "hits": 87,
+      "recovery_rate": 75.0
+     },
+     {
       "strategy_key": "densen10",
-      "races": 243,
-      "stake": 243000,
+      "races": 244,
+      "stake": 244000,
       "payout": 175200,
       "hits": 51,
-      "recovery_rate": 72.1
+      "recovery_rate": 71.8
      },
      {
       "strategy_key": "densen11",
-      "races": 243,
-      "stake": 243000,
+      "races": 244,
+      "stake": 244000,
       "payout": 173800,
       "hits": 51,
-      "recovery_rate": 71.5
-     },
-     {
-      "strategy_key": "shusei",
-      "races": 336,
-      "stake": 4861600,
-      "payout": 3443360,
-      "hits": 86,
-      "recovery_rate": 70.8
+      "recovery_rate": 71.2
      },
      {
       "strategy_key": "densen15",
-      "races": 298,
-      "stake": 298000,
+      "races": 300,
+      "stake": 300000,
       "payout": 193300,
       "hits": 81,
-      "recovery_rate": 64.9
+      "recovery_rate": 64.4
      },
      {
       "strategy_key": "mmogura7-nar",
@@ -37511,27 +37617,27 @@
      },
      {
       "strategy_key": "densen13",
-      "races": 344,
-      "stake": 344000,
+      "races": 346,
+      "stake": 346000,
       "payout": 396600,
       "hits": 68,
-      "recovery_rate": 115.3
+      "recovery_rate": 114.6
      },
      {
       "strategy_key": "densen12",
-      "races": 342,
-      "stake": 342000,
+      "races": 344,
+      "stake": 344000,
       "payout": 351600,
       "hits": 72,
-      "recovery_rate": 102.8
+      "recovery_rate": 102.2
      },
      {
       "strategy_key": "m27",
-      "races": 432,
-      "stake": 432000,
-      "payout": 425700,
-      "hits": 108,
-      "recovery_rate": 98.5
+      "races": 434,
+      "stake": 434000,
+      "payout": 437550,
+      "hits": 109,
+      "recovery_rate": 100.8
      },
      {
       "strategy_key": "hananoyama12",
@@ -37543,19 +37649,19 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 336,
-      "stake": 4861600,
-      "payout": 3443360,
-      "hits": 86,
-      "recovery_rate": 70.8
+      "races": 338,
+      "stake": 4889600,
+      "payout": 3667960,
+      "hits": 87,
+      "recovery_rate": 75.0
      },
      {
       "strategy_key": "densen10",
-      "races": 303,
-      "stake": 303000,
+      "races": 304,
+      "stake": 304000,
       "payout": 211600,
       "hits": 59,
-      "recovery_rate": 69.8
+      "recovery_rate": 69.6
      },
      {
       "strategy_key": "jinsei20",
@@ -37566,20 +37672,20 @@
       "recovery_rate": 69.5
      },
      {
-      "strategy_key": "densen11",
-      "races": 303,
-      "stake": 303000,
-      "payout": 210200,
-      "hits": 59,
-      "recovery_rate": 69.4
-     },
-     {
       "strategy_key": "densen13_full",
       "races": 155,
       "stake": 2266200,
       "payout": 1571100,
       "hits": 35,
       "recovery_rate": 69.3
+     },
+     {
+      "strategy_key": "densen11",
+      "races": 304,
+      "stake": 304000,
+      "payout": 210200,
+      "hits": 59,
+      "recovery_rate": 69.1
      },
      {
       "strategy_key": "mmogura7-nar",
@@ -37591,11 +37697,11 @@
      },
      {
       "strategy_key": "densen15",
-      "races": 376,
-      "stake": 376000,
+      "races": 378,
+      "stake": 378000,
       "payout": 225800,
       "hits": 92,
-      "recovery_rate": 60.1
+      "recovery_rate": 59.7
      },
      {
       "strategy_key": "densen15_full",
@@ -37723,27 +37829,27 @@
      },
      {
       "strategy_key": "densen13",
-      "races": 344,
-      "stake": 344000,
+      "races": 346,
+      "stake": 346000,
       "payout": 396600,
       "hits": 68,
-      "recovery_rate": 115.3
+      "recovery_rate": 114.6
      },
      {
       "strategy_key": "densen12",
-      "races": 342,
-      "stake": 342000,
+      "races": 344,
+      "stake": 344000,
       "payout": 351600,
       "hits": 72,
-      "recovery_rate": 102.8
+      "recovery_rate": 102.2
      },
      {
       "strategy_key": "m27",
-      "races": 432,
-      "stake": 432000,
-      "payout": 425700,
-      "hits": 108,
-      "recovery_rate": 98.5
+      "races": 434,
+      "stake": 434000,
+      "payout": 437550,
+      "hits": 109,
+      "recovery_rate": 100.8
      },
      {
       "strategy_key": "hananoyama12",
@@ -37755,19 +37861,19 @@
      },
      {
       "strategy_key": "shusei",
-      "races": 336,
-      "stake": 4861600,
-      "payout": 3443360,
-      "hits": 86,
-      "recovery_rate": 70.8
+      "races": 338,
+      "stake": 4889600,
+      "payout": 3667960,
+      "hits": 87,
+      "recovery_rate": 75.0
      },
      {
       "strategy_key": "densen10",
-      "races": 303,
-      "stake": 303000,
+      "races": 304,
+      "stake": 304000,
       "payout": 211600,
       "hits": 59,
-      "recovery_rate": 69.8
+      "recovery_rate": 69.6
      },
      {
       "strategy_key": "jinsei20",
@@ -37778,20 +37884,20 @@
       "recovery_rate": 69.5
      },
      {
-      "strategy_key": "densen11",
-      "races": 303,
-      "stake": 303000,
-      "payout": 210200,
-      "hits": 59,
-      "recovery_rate": 69.4
-     },
-     {
       "strategy_key": "densen13_full",
       "races": 155,
       "stake": 2266200,
       "payout": 1571100,
       "hits": 35,
       "recovery_rate": 69.3
+     },
+     {
+      "strategy_key": "densen11",
+      "races": 304,
+      "stake": 304000,
+      "payout": 210200,
+      "hits": 59,
+      "recovery_rate": 69.1
      },
      {
       "strategy_key": "mmogura7-nar",
@@ -37803,11 +37909,11 @@
      },
      {
       "strategy_key": "densen15",
-      "races": 376,
-      "stake": 376000,
+      "races": 378,
+      "stake": 378000,
       "payout": 225800,
       "hits": 92,
-      "recovery_rate": 60.1
+      "recovery_rate": 59.7
      },
      {
       "strategy_key": "densen15_full",
@@ -60975,7 +61081,7 @@
     "no_axis": 0,
     "out_of_scope": 0,
     "unavailable": 0,
-    "with_result": 3,
+    "with_result": 5,
     "settled": 1
    },
    "venues": [
@@ -61241,7 +61347,8 @@
         "mmogura7-nar": "unavailable",
         "saiketsu-higai-nar": "unavailable",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 5,
@@ -61305,7 +61412,8 @@
         "mmogura7-nar": "unavailable",
         "saiketsu-higai-nar": "unavailable",
         "densen14_full": "skip"
-       }
+       },
+       "result": true
       },
       {
        "race_no": 6,

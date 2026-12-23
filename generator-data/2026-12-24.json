@@ -1,7 +1,7 @@
 {
  "2026-12-24": {
   "date": "2026-12-24",
-  "generated_at": "2026-12-23 20:05:38 UTC+09:00",
+  "generated_at": "2026-12-24 08:00:15 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -13436,7 +13436,7 @@
      {
       "race_id": "202642122409",
       "race_no": 9,
-      "race_name": "ばんえい十勝 ｉｎ ＵＲＡＷＡ賞特別Ｂ３五Ｃ１一",
+      "race_name": "ばんえい十勝 in URAWA賞特別(B3C1)",
       "start_time": "16:25",
       "surface": "ダ",
       "distance": 1400,
@@ -14714,25 +14714,58 @@
         "reason": "スコア首位はアイスキング（スコア31.18）。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
-       "hananoyama12": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
-        "predicted_at": "2026-12-23T20:00:21+09:00"
-       },
        "hananoyama-boukyaku": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "クインズステラ",
+         "pop": 7,
+         "odds": 13.0,
+         "frame": 2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却深化型でも対象にしない。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "hananoyama-boukyaku2": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "クインズステラ",
+         "pop": 7,
+         "odds": 13.0,
+         "frame": 2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却2着型でも対象にしない。",
+        "predicted_at": "2026-12-23T20:00:21+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "クインズステラ",
+         "pop": 7,
+         "odds": 13.0,
+         "frame": 2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "jinsei20": {
@@ -15455,8 +15488,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 7,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-08-28",
@@ -15464,8 +15497,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
-          "jockey": "山本大"
+          "popularity": 5,
+          "jockey": "山本大翔"
          },
          {
           "date": "2026-08-03",
@@ -15473,8 +15506,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
-          "jockey": "山本大"
+          "popularity": 2,
+          "jockey": "山本大翔"
          },
          {
           "date": "2026-07-03",
@@ -15482,8 +15515,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 4,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 5,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-06-01",
@@ -15491,8 +15524,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 9,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 6,
+          "jockey": "仲野光馬"
          }
         ]
        },
@@ -15508,8 +15541,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 7,
-          "popularity": null,
-          "jockey": "保園翔"
+          "popularity": 5,
+          "jockey": "保園翔也"
          },
          {
           "date": "2026-08-12",
@@ -15517,8 +15550,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 8,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 5,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-07-16",
@@ -15526,8 +15559,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 2,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-06-26",
@@ -15535,8 +15568,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 3,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 1,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-05-25",
@@ -15544,8 +15577,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 6,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 2,
+          "jockey": "中山遥人"
          }
         ]
        },
@@ -15561,8 +15594,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 9,
-          "popularity": null,
-          "jockey": "笠野雄"
+          "popularity": 8,
+          "jockey": "笠野雄大"
          },
          {
           "date": "2026-11-06",
@@ -15570,8 +15603,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
-          "jockey": "笠野雄"
+          "popularity": 6,
+          "jockey": "笠野雄大"
          },
          {
           "date": "2026-10-22",
@@ -15579,8 +15612,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
-          "jockey": "笠野雄"
+          "popularity": 6,
+          "jockey": "笠野雄大"
          },
          {
           "date": "2026-09-30",
@@ -15588,8 +15621,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
-          "jockey": "本橋孝"
+          "popularity": 4,
+          "jockey": "本橋孝太"
          },
          {
           "date": "2026-08-26",
@@ -15597,8 +15630,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 4,
-          "popularity": null,
-          "jockey": "笠野雄"
+          "popularity": 7,
+          "jockey": "笠野雄大"
          }
         ]
        },
@@ -15614,8 +15647,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 3,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 6,
+          "jockey": "室陽一朗"
          },
          {
           "date": "2026-11-25",
@@ -15623,8 +15656,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 4,
+          "jockey": "室陽一朗"
          },
          {
           "date": "2026-11-06",
@@ -15632,8 +15665,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 4,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 12,
+          "jockey": "室陽一朗"
          },
          {
           "date": "2026-10-21",
@@ -15641,8 +15674,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 7,
+          "jockey": "室陽一朗"
          },
          {
           "date": "2026-09-09",
@@ -15651,7 +15684,7 @@
           "distance": 1500,
           "finish": null,
           "popularity": null,
-          "jockey": null
+          "jockey": "室陽一朗"
          }
         ]
        },
@@ -15667,44 +15700,44 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 6,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 4,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-10-12",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 1300,
           "finish": 16,
-          "popularity": null,
-          "jockey": "嶋田純"
+          "popularity": 12,
+          "jockey": "嶋田純次"
          },
          {
           "date": "2026-08-30",
-          "venue": "Ｊ新潟",
+          "venue": "新潟",
           "surface": "ダ",
           "distance": 1200,
           "finish": 12,
-          "popularity": null,
-          "jockey": "嶋田純"
+          "popularity": 8,
+          "jockey": "嶋田純次"
          },
          {
           "date": "2026-06-13",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "芝",
           "distance": 1400,
           "finish": 17,
-          "popularity": null,
-          "jockey": "嶋田純"
+          "popularity": 11,
+          "jockey": "嶋田純次"
          },
          {
           "date": "2026-04-11",
-          "venue": "Ｊ中山",
+          "venue": "中山",
           "surface": "ダ",
           "distance": 1200,
           "finish": 14,
-          "popularity": null,
-          "jockey": "佐々大"
+          "popularity": 6,
+          "jockey": "佐々木大"
          }
         ]
        },
@@ -15720,8 +15753,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 9,
-          "popularity": null,
-          "jockey": "西村栄"
+          "popularity": 12,
+          "jockey": "西村栄喜"
          },
          {
           "date": "2026-11-02",
@@ -15729,7 +15762,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "沖響主"
          },
          {
@@ -15738,7 +15771,7 @@
           "surface": "ダ",
           "distance": 900,
           "finish": 12,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "沖響主"
          },
          {
@@ -15747,7 +15780,7 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 4,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "沖響主"
          },
          {
@@ -15756,8 +15789,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 7,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 5,
+          "jockey": "岡村健司"
          }
         ]
        },
@@ -15773,8 +15806,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 7,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 6,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-11-05",
@@ -15782,8 +15815,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 2,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 5,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-10-20",
@@ -15791,8 +15824,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 7,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 6,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-07-16",
@@ -15800,8 +15833,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 5,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 7,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-07-02",
@@ -15809,8 +15842,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 2,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 1,
+          "jockey": "山中悠希"
          }
         ]
        },
@@ -15818,7 +15851,7 @@
         "num": 8,
         "frame": 6,
         "name": "カムバック",
-        "jockey": "本田重",
+        "jockey": "本田正",
         "past_runs": [
          {
           "date": "2026-12-07",
@@ -15826,8 +15859,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
-          "jockey": "臼井健"
+          "popularity": 9,
+          "jockey": "臼井健太"
          },
          {
           "date": "2026-11-24",
@@ -15835,8 +15868,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 7,
-          "popularity": null,
-          "jockey": "臼井健"
+          "popularity": 8,
+          "jockey": "臼井健太"
          },
          {
           "date": "2026-11-02",
@@ -15844,8 +15877,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 10,
-          "popularity": null,
-          "jockey": "臼井健"
+          "popularity": 9,
+          "jockey": "臼井健太"
          },
          {
           "date": "2026-10-21",
@@ -15853,8 +15886,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 5,
-          "popularity": null,
-          "jockey": "臼井健"
+          "popularity": 10,
+          "jockey": "臼井健太"
          },
          {
           "date": "2026-09-28",
@@ -15862,8 +15895,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 9,
-          "popularity": null,
-          "jockey": "臼井健"
+          "popularity": 7,
+          "jockey": "臼井健太"
          }
         ]
        },
@@ -15879,8 +15912,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 12,
-          "popularity": null,
-          "jockey": "ゴンサ"
+          "popularity": 3,
+          "jockey": "Ｆ．ゴン"
          },
          {
           "date": "2026-10-02",
@@ -15888,8 +15921,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 5,
-          "popularity": null,
-          "jockey": "ゴンサ"
+          "popularity": 5,
+          "jockey": "Ｆ．ゴン"
          },
          {
           "date": "2026-07-03",
@@ -15897,8 +15930,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 3,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 2,
+          "jockey": "御神本訓"
          },
          {
           "date": "2026-06-01",
@@ -15906,8 +15939,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 2,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-05-04",
@@ -15915,8 +15948,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 3,
+          "jockey": "御神本訓"
          }
         ]
        },
@@ -15932,8 +15965,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 5,
-          "popularity": null,
-          "jockey": "神尾香"
+          "popularity": 5,
+          "jockey": "神尾香澄"
          },
          {
           "date": "2026-11-13",
@@ -15941,8 +15974,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 2,
-          "popularity": null,
-          "jockey": "神尾香"
+          "popularity": 7,
+          "jockey": "神尾香澄"
          },
          {
           "date": "2026-10-23",
@@ -15950,8 +15983,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 1,
-          "popularity": null,
-          "jockey": "神尾香"
+          "popularity": 3,
+          "jockey": "神尾香澄"
          },
          {
           "date": "2026-10-12",
@@ -15959,8 +15992,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 4,
-          "popularity": null,
-          "jockey": "神尾香"
+          "popularity": 8,
+          "jockey": "神尾香澄"
          },
          {
           "date": "2026-09-23",
@@ -15968,8 +16001,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
-          "jockey": "神尾香"
+          "popularity": 8,
+          "jockey": "神尾香澄"
          }
         ]
        },
@@ -15985,7 +16018,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "篠谷葵"
          },
          {
@@ -15994,7 +16027,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "篠谷葵"
          },
          {
@@ -16003,7 +16036,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "篠谷葵"
          },
          {
@@ -16012,7 +16045,7 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 5,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "篠谷葵"
          },
          {
@@ -16021,7 +16054,7 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 4,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "篠谷葵"
          }
         ]
@@ -16038,8 +16071,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 11,
-          "popularity": null,
-          "jockey": null
+          "popularity": 9,
+          "jockey": "所蛍"
          },
          {
           "date": "2026-08-28",
@@ -16047,8 +16080,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 9,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 6,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-08-05",
@@ -16056,8 +16089,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 5,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 5,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-07-17",
@@ -16065,8 +16098,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 1,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 4,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-07-02",
@@ -16074,8 +16107,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 6,
+          "jockey": "仲野光馬"
          }
         ]
        },
@@ -16091,8 +16124,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 11,
-          "popularity": null,
-          "jockey": "佐野遥"
+          "popularity": 3,
+          "jockey": "佐野遥久"
          },
          {
           "date": "2026-08-12",
@@ -16100,8 +16133,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 7,
-          "popularity": null,
-          "jockey": "保園翔"
+          "popularity": 6,
+          "jockey": "保園翔也"
          },
          {
           "date": "2026-05-27",
@@ -16109,25 +16142,25 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 11,
-          "popularity": null,
-          "jockey": "落合玄"
+          "popularity": 2,
+          "jockey": "落合玄太"
          },
          {
           "date": "2026-04-12",
-          "venue": "Ｊ中山",
+          "venue": "中山",
           "surface": "ダ",
           "distance": 1200,
           "finish": 13,
-          "popularity": null,
-          "jockey": "横山琉"
+          "popularity": 9,
+          "jockey": "横山琉人"
          },
          {
           "date": "2026-02-07",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 1600,
           "finish": 12,
-          "popularity": null,
+          "popularity": 11,
           "jockey": "武藤雅"
          }
         ]
@@ -16137,7 +16170,7 @@
      {
       "race_id": "202642122410",
       "race_no": 10,
-      "race_name": "ジングルベル特別Ｂ２Ｂ３ア選抜馬",
+      "race_name": "ジングルベル特別(B2B3)",
       "start_time": "17:00",
       "surface": "ダ",
       "distance": 800,
@@ -16750,25 +16783,58 @@
         "reason": "スコア首位はオルタスグロウ（スコア28.65）。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
-       "hananoyama12": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
-        "predicted_at": "2026-12-23T20:00:21+09:00"
-       },
        "hananoyama-boukyaku": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ノースディーバ",
+         "pop": 6,
+         "odds": 18.6,
+         "frame": 2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却深化型でも対象にしない。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "hananoyama-boukyaku2": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ノースディーバ",
+         "pop": 6,
+         "odds": 18.6,
+         "frame": 2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却2着型でも対象にしない。",
+        "predicted_at": "2026-12-23T20:00:21+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 2,
+         "name": "ノースディーバ",
+         "pop": 6,
+         "odds": 18.6,
+         "frame": 2
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "jinsei20": {
@@ -17359,8 +17425,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 9,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 9,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-11-03",
@@ -17368,8 +17434,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 10,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 10,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-10-21",
@@ -17377,8 +17443,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 5,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 10,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-09-29",
@@ -17386,8 +17452,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 6,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 7,
+          "jockey": "仲野光馬"
          },
          {
           "date": "2026-08-28",
@@ -17395,8 +17461,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 10,
-          "popularity": null,
-          "jockey": "仲野光"
+          "popularity": 10,
+          "jockey": "仲野光馬"
          }
         ]
        },
@@ -17412,8 +17478,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
-          "jockey": "山本大"
+          "popularity": 5,
+          "jockey": "山本大翔"
          },
          {
           "date": "2026-06-03",
@@ -17421,7 +17487,7 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 10,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "野畑凌"
          },
          {
@@ -17430,8 +17496,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 3,
-          "popularity": null,
-          "jockey": "吉原寛"
+          "popularity": 2,
+          "jockey": "吉原寛人"
          },
          {
           "date": "2025-06-04",
@@ -17439,17 +17505,17 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 1,
-          "popularity": null,
-          "jockey": "クアト"
+          "popularity": 3,
+          "jockey": "Ｒ．クア"
          },
          {
           "date": "2025-02-01",
-          "venue": "Ｊ小倉",
+          "venue": "小倉",
           "surface": "芝",
           "distance": 1200,
           "finish": 15,
-          "popularity": null,
-          "jockey": "齋藤新"
+          "popularity": 8,
+          "jockey": "斎藤新"
          }
         ]
        },
@@ -17465,8 +17531,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 12,
-          "popularity": null,
-          "jockey": "秋元耕"
+          "popularity": 11,
+          "jockey": "秋元耕成"
          },
          {
           "date": "2026-11-03",
@@ -17474,7 +17540,7 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 4,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "張田昂"
          },
          {
@@ -17483,7 +17549,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 9,
-          "popularity": null,
+          "popularity": 7,
           "jockey": "張田昂"
          },
          {
@@ -17492,7 +17558,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 12,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "張田昂"
          },
          {
@@ -17501,7 +17567,7 @@
           "surface": "ダ",
           "distance": 900,
           "finish": 5,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "張田昂"
          }
         ]
@@ -17518,7 +17584,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 1,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "福原杏"
          },
          {
@@ -17527,7 +17593,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 1,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "福原杏"
          },
          {
@@ -17536,7 +17602,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "福原杏"
          },
          {
@@ -17545,7 +17611,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "福原杏"
          },
          {
@@ -17554,7 +17620,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 1,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "福原杏"
          }
         ]
@@ -17571,8 +17637,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 8,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 4,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-11-04",
@@ -17580,8 +17646,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 4,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 2,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-08-28",
@@ -17589,8 +17655,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 1,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 3,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-08-02",
@@ -17598,8 +17664,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 2,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 2,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-07-02",
@@ -17607,8 +17673,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 7,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 4,
+          "jockey": "岡村健司"
          }
         ]
        },
@@ -17616,7 +17682,7 @@
         "num": 6,
         "frame": 6,
         "name": "セイウンハルカニ",
-        "jockey": "國分祐",
+        "jockey": "国分祐",
         "past_runs": [
          {
           "date": "2026-11-24",
@@ -17624,8 +17690,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 12,
-          "popularity": null,
-          "jockey": "國分祐"
+          "popularity": 12,
+          "jockey": "国分祐仁"
          },
          {
           "date": "2026-10-21",
@@ -17633,8 +17699,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 12,
-          "popularity": null,
-          "jockey": "國分祐"
+          "popularity": 12,
+          "jockey": "国分祐仁"
          },
          {
           "date": "2026-09-23",
@@ -17642,8 +17708,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 8,
-          "popularity": null,
-          "jockey": "國分祐"
+          "popularity": 12,
+          "jockey": "国分祐仁"
          },
          {
           "date": "2026-08-10",
@@ -17651,8 +17717,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 9,
-          "popularity": null,
-          "jockey": "國分祐"
+          "popularity": 12,
+          "jockey": "国分祐仁"
          },
          {
           "date": "2026-07-16",
@@ -17660,8 +17726,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 11,
-          "popularity": null,
-          "jockey": "國分祐"
+          "popularity": 11,
+          "jockey": "国分祐仁"
          }
         ]
        },
@@ -17677,7 +17743,7 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 3,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "小杉亮"
          },
          {
@@ -17686,8 +17752,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 6,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 9,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-09-28",
@@ -17695,8 +17761,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 8,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-08-25",
@@ -17704,8 +17770,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 8,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 8,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2025-08-29",
@@ -17713,8 +17779,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 3,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 3,
+          "jockey": "木間塚龍"
          }
         ]
        },
@@ -17730,8 +17796,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 5,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 7,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-10-21",
@@ -17739,8 +17805,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 8,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 4,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-09-23",
@@ -17748,8 +17814,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 11,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 2,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-04-24",
@@ -17757,8 +17823,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 1,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 1,
+          "jockey": "山中悠希"
          },
          {
           "date": "2026-03-31",
@@ -17766,8 +17832,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 11,
-          "popularity": null,
-          "jockey": "山中悠"
+          "popularity": 3,
+          "jockey": "山中悠希"
          }
         ]
        },
@@ -17783,8 +17849,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 13,
-          "popularity": null,
-          "jockey": "小野楓"
+          "popularity": 6,
+          "jockey": "小野楓馬"
          },
          {
           "date": "2026-11-24",
@@ -17792,7 +17858,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 8,
-          "popularity": null,
+          "popularity": 11,
           "jockey": "藤江渉"
          },
          {
@@ -17801,7 +17867,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": null,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "野畑凌"
          },
          {
@@ -17811,7 +17877,7 @@
           "distance": 800,
           "finish": null,
           "popularity": null,
-          "jockey": null
+          "jockey": "野畑凌"
          },
          {
           "date": "2026-05-25",
@@ -17819,7 +17885,7 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 1,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "野畑凌"
          }
         ]
@@ -17836,8 +17902,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 4,
-          "popularity": null,
-          "jockey": "望月洵"
+          "popularity": 5,
+          "jockey": "望月洵輝"
          },
          {
           "date": "2026-11-24",
@@ -17845,8 +17911,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 3,
-          "popularity": null,
-          "jockey": "櫻井光"
+          "popularity": 10,
+          "jockey": "櫻井光輔"
          },
          {
           "date": "2026-10-21",
@@ -17854,8 +17920,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 6,
-          "popularity": null,
-          "jockey": "櫻井光"
+          "popularity": 6,
+          "jockey": "櫻井光輔"
          },
          {
           "date": "2026-09-02",
@@ -17863,8 +17929,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
-          "jockey": "佐野遥"
+          "popularity": 9,
+          "jockey": "佐野遥久"
          },
          {
           "date": "2026-08-10",
@@ -17872,8 +17938,8 @@
           "surface": "ダ",
           "distance": 800,
           "finish": 7,
-          "popularity": null,
-          "jockey": "佐野遥"
+          "popularity": 4,
+          "jockey": "佐野遥久"
          }
         ]
        }
@@ -17882,7 +17948,7 @@
      {
       "race_id": "202642122411",
       "race_no": 11,
-      "race_name": "クリスマスイヴ特別Ａ２下",
+      "race_name": "クリスマスイヴ特別(A2)",
       "start_time": "17:35",
       "surface": "ダ",
       "distance": 1400,
@@ -19187,25 +19253,58 @@
         "reason": "スコア首位はサトノリリウム（スコア32.06）。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
-       "hananoyama12": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
-        "predicted_at": "2026-12-23T20:00:21+09:00"
-       },
        "hananoyama-boukyaku": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 3,
+         "name": "ヒューゴ",
+         "pop": 11,
+         "odds": 118.7,
+         "frame": 3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却深化型でも対象にしない。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "hananoyama-boukyaku2": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 3,
+         "name": "ヒューゴ",
+         "pop": 11,
+         "odds": 118.7,
+         "frame": 3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却2着型でも対象にしない。",
+        "predicted_at": "2026-12-23T20:00:21+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 3,
+         "name": "ヒューゴ",
+         "pop": 11,
+         "odds": 118.7,
+         "frame": 3
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "jinsei20": {
@@ -19705,10 +19804,15 @@
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "saiketsu-higai-nar": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "前走被害馬・地方版の判定情報（前走の特定）が不足しているため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "前走被害馬・地方版の条件に該当する馬がいないため見送り。",
+        "reason": "判定した馬の中に前走被害馬・地方版の条件に該当する馬はいなかった。",
         "predicted_at": "2026-12-23T20:00:54+09:00"
        },
        "densen14_full": {
@@ -19877,7 +19981,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "笹川翼"
          },
          {
@@ -19886,7 +19990,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 4,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "笹川翼"
          },
          {
@@ -19895,7 +19999,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "笹川翼"
          },
          {
@@ -19904,7 +20008,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "笹川翼"
          },
          {
@@ -19913,7 +20017,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "笹川翼"
          }
         ]
@@ -19930,8 +20034,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 2,
-          "popularity": null,
-          "jockey": "古岡勇"
+          "popularity": 10,
+          "jockey": "古岡勇樹"
          },
          {
           "date": "2026-10-12",
@@ -19939,8 +20043,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 4,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 7,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-09-24",
@@ -19948,8 +20052,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 8,
-          "popularity": null,
-          "jockey": "佐野遥"
+          "popularity": 9,
+          "jockey": "佐野遥久"
          },
          {
           "date": "2026-09-08",
@@ -19957,7 +20061,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": null,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "笹川翼"
          },
          {
@@ -19966,8 +20070,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 12,
-          "popularity": null,
-          "jockey": "古岡勇"
+          "popularity": 7,
+          "jockey": "古岡勇樹"
          }
         ]
        },
@@ -19975,7 +20079,7 @@
         "num": 3,
         "frame": 3,
         "name": "ヒューゴ",
-        "jockey": "木間龍",
+        "jockey": "木間塚",
         "past_runs": [
          {
           "date": "2026-12-08",
@@ -19983,7 +20087,7 @@
           "surface": "ダ",
           "distance": 1700,
           "finish": 11,
-          "popularity": null,
+          "popularity": 10,
           "jockey": "張田昂"
          },
          {
@@ -19992,8 +20096,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 9,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 9,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-10-02",
@@ -20001,8 +20105,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 9,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 8,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-07-20",
@@ -20019,7 +20123,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 2,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "村上忍"
          }
         ]
@@ -20036,8 +20140,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 10,
-          "popularity": null,
-          "jockey": "澤田龍"
+          "popularity": 9,
+          "jockey": "澤田龍哉"
          },
          {
           "date": "2026-11-05",
@@ -20045,8 +20149,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 6,
-          "popularity": null,
-          "jockey": "澤田龍"
+          "popularity": 11,
+          "jockey": "澤田龍哉"
          },
          {
           "date": "2026-05-07",
@@ -20054,8 +20158,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 9,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 2,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-03-20",
@@ -20063,8 +20167,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 6,
-          "popularity": null,
-          "jockey": "保園翔"
+          "popularity": 5,
+          "jockey": "保園翔也"
          },
          {
           "date": "2026-02-12",
@@ -20072,8 +20176,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 13,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 6,
+          "jockey": "本田正重"
          }
         ]
        },
@@ -20089,8 +20193,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 9,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 11,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-11-03",
@@ -20098,8 +20202,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 10,
-          "popularity": null,
-          "jockey": "川島正"
+          "popularity": 10,
+          "jockey": "川島正太"
          },
          {
           "date": "2026-09-09",
@@ -20107,8 +20211,8 @@
           "surface": "ダ",
           "distance": 2100,
           "finish": 6,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 13,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-07-28",
@@ -20116,8 +20220,8 @@
           "surface": "芝",
           "distance": 1700,
           "finish": 3,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 3,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-06-30",
@@ -20125,7 +20229,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
+          "popularity": 14,
           "jockey": "野畑凌"
          }
         ]
@@ -20142,8 +20246,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 1,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-06-12",
@@ -20151,8 +20255,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 1,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-05-14",
@@ -20160,8 +20264,8 @@
           "surface": "ダ",
           "distance": 900,
           "finish": 2,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 1,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-04-15",
@@ -20169,8 +20273,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 1,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-01-27",
@@ -20178,8 +20282,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 2,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 4,
+          "jockey": "和田譲治"
          }
         ]
        },
@@ -20195,8 +20299,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 1,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 3,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-11-18",
@@ -20204,8 +20308,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 1,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 2,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-10-08",
@@ -20213,8 +20317,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 2,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 1,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-09-17",
@@ -20222,8 +20326,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 1,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 1,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-09-02",
@@ -20231,8 +20335,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 1,
+          "jockey": "矢野貴之"
          }
         ]
        },
@@ -20248,8 +20352,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 2,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 4,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-10-02",
@@ -20257,8 +20361,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 3,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 3,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-08-06",
@@ -20266,8 +20370,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 3,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 1,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-07-04",
@@ -20275,8 +20379,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 3,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 1,
+          "jockey": "本田正重"
          },
          {
           "date": "2025-12-12",
@@ -20284,8 +20388,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 3,
+          "jockey": "本田正重"
          }
         ]
        },
@@ -20301,8 +20405,8 @@
           "surface": "ダ",
           "distance": 1700,
           "finish": 14,
-          "popularity": null,
-          "jockey": "庄司大"
+          "popularity": 13,
+          "jockey": "庄司大輔"
          },
          {
           "date": "2026-11-06",
@@ -20310,8 +20414,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 14,
-          "popularity": null,
-          "jockey": "庄司大"
+          "popularity": 13,
+          "jockey": "庄司大輔"
          },
          {
           "date": "2026-09-24",
@@ -20319,8 +20423,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 12,
-          "popularity": null,
-          "jockey": "秋元耕"
+          "popularity": 12,
+          "jockey": "秋元耕成"
          },
          {
           "date": "2026-09-08",
@@ -20328,8 +20432,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 9,
-          "popularity": null,
-          "jockey": "秋元耕"
+          "popularity": 10,
+          "jockey": "秋元耕成"
          },
          {
           "date": "2026-07-20",
@@ -20337,8 +20441,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 5,
-          "popularity": null,
-          "jockey": "吉田晃"
+          "popularity": 8,
+          "jockey": "吉田晃浩"
          }
         ]
        },
@@ -20354,7 +20458,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "篠谷葵"
          },
          {
@@ -20363,8 +20467,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 2,
-          "popularity": null,
-          "jockey": "ゴンサ"
+          "popularity": 3,
+          "jockey": "Ｆ．ゴン"
          },
          {
           "date": "2026-09-03",
@@ -20372,8 +20476,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 4,
-          "popularity": null,
-          "jockey": "ゴンサ"
+          "popularity": 5,
+          "jockey": "Ｆ．ゴン"
          },
          {
           "date": "2026-07-04",
@@ -20381,8 +20485,8 @@
           "surface": "ダ",
           "distance": 1150,
           "finish": 10,
-          "popularity": null,
-          "jockey": "木幡巧"
+          "popularity": 9,
+          "jockey": "木幡巧也"
          },
          {
           "date": "2026-04-25",
@@ -20390,8 +20494,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 14,
-          "popularity": null,
-          "jockey": "木幡巧"
+          "popularity": 11,
+          "jockey": "木幡巧也"
          }
         ]
        },
@@ -20407,7 +20511,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "張田昂"
          },
          {
@@ -20416,7 +20520,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "張田昂"
          },
          {
@@ -20425,7 +20529,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 8,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "張田昂"
          },
          {
@@ -20434,8 +20538,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 6,
-          "popularity": null,
-          "jockey": "臼井健"
+          "popularity": 9,
+          "jockey": "臼井健太"
          },
          {
           "date": "2026-05-08",
@@ -20443,7 +20547,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 9,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "篠谷葵"
          }
         ]
@@ -20452,7 +20556,7 @@
         "num": 12,
         "frame": 8,
         "name": "リヴィフェイス",
-        "jockey": "本田重",
+        "jockey": "本田正",
         "past_runs": [
          {
           "date": "2026-10-22",
@@ -20460,8 +20564,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 2,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 4,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-05-26",
@@ -20469,8 +20573,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 2,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 1,
+          "jockey": "御神本訓"
          },
          {
           "date": "2026-04-24",
@@ -20478,8 +20582,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 1,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 1,
+          "jockey": "御神本訓"
          },
          {
           "date": "2026-03-20",
@@ -20487,8 +20591,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 3,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 2,
+          "jockey": "本田正重"
          },
          {
           "date": "2024-05-09",
@@ -20496,8 +20600,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 1,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 2,
+          "jockey": "御神本訓"
          }
         ]
        },
@@ -20513,7 +20617,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 1,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "野畑凌"
          },
          {
@@ -20522,7 +20626,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 1,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "野畑凌"
          },
          {
@@ -20531,7 +20635,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 3,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "笹川翼"
          },
          {
@@ -20540,7 +20644,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 2,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "野畑凌"
          },
          {
@@ -20549,7 +20653,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 1,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "野畑凌"
          }
         ]
@@ -20559,7 +20663,7 @@
      {
       "race_id": "202642122412",
       "race_no": 12,
-      "race_name": "聖夜（せいや）特別Ｃ２選抜馬ア",
+      "race_name": "聖夜特別(C2)",
       "start_time": "18:10",
       "surface": "ダ",
       "distance": 2000,
@@ -26217,25 +26321,58 @@
         "reason": "スコア首位はスタークイック（スコア45）。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
-       "hananoyama12": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
-        "predicted_at": "2026-12-23T20:00:21+09:00"
-       },
        "hananoyama-boukyaku": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 10,
+         "name": "ゴールドキッド",
+         "pop": 10,
+         "odds": 41.2,
+         "frame": 7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却深化型でも対象にしない。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "hananoyama-boukyaku2": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 10,
+         "name": "ゴールドキッド",
+         "pop": 10,
+         "odds": 41.2,
+         "frame": 7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却2着型でも対象にしない。",
+        "predicted_at": "2026-12-23T20:00:21+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 10,
+         "name": "ゴールドキッド",
+         "pop": 10,
+         "odds": 41.2,
+         "frame": 7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "jinsei20": {
@@ -27945,8 +28082,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 4,
-          "popularity": null,
-          "jockey": "秋元耕"
+          "popularity": 6,
+          "jockey": "秋元耕成"
          },
          {
           "date": "2026-10-22",
@@ -27954,8 +28091,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 5,
-          "popularity": null,
-          "jockey": "半澤慶"
+          "popularity": 5,
+          "jockey": "半澤慶実"
          },
          {
           "date": "2026-09-24",
@@ -27963,8 +28100,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 8,
-          "popularity": null,
-          "jockey": "秋元耕"
+          "popularity": 8,
+          "jockey": "秋元耕成"
          },
          {
           "date": "2026-08-11",
@@ -27972,8 +28109,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 9,
-          "popularity": null,
-          "jockey": "秋元耕"
+          "popularity": 3,
+          "jockey": "秋元耕成"
          },
          {
           "date": "2026-07-15",
@@ -27981,8 +28118,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 1,
-          "popularity": null,
-          "jockey": "半澤慶"
+          "popularity": 9,
+          "jockey": "半澤慶実"
          }
         ]
        },
@@ -27998,7 +28135,7 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 4,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "沖響主"
          },
          {
@@ -28007,7 +28144,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 1,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "福原杏"
          },
          {
@@ -28016,7 +28153,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 2,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "福原杏"
          },
          {
@@ -28025,8 +28162,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 4,
-          "popularity": null,
-          "jockey": "見越彬"
+          "popularity": 1,
+          "jockey": "見越彬央"
          },
          {
           "date": "2026-06-26",
@@ -28034,8 +28171,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 1,
-          "popularity": null,
-          "jockey": "見越彬"
+          "popularity": 1,
+          "jockey": "見越彬央"
          }
         ]
        },
@@ -28043,7 +28180,7 @@
         "num": 3,
         "frame": 3,
         "name": "グレゴリオ",
-        "jockey": "本田重",
+        "jockey": "本田正",
         "past_runs": [
          {
           "date": "2026-12-07",
@@ -28051,44 +28188,44 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 11,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 3,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-10-17",
-          "venue": "Ｊ新潟",
+          "venue": "新潟",
           "surface": "芝",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
-          "jockey": "丸山元"
+          "popularity": 6,
+          "jockey": "丸山元気"
          },
          {
           "date": "2026-08-16",
-          "venue": "Ｊ中京",
+          "venue": "中京",
           "surface": "芝",
           "distance": 1400,
           "finish": 13,
-          "popularity": null,
-          "jockey": "石川裕"
+          "popularity": 13,
+          "jockey": "石川裕紀"
          },
          {
           "date": "2026-08-01",
-          "venue": "Ｊ中京",
+          "venue": "中京",
           "surface": "芝",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
-          "jockey": "コレッ"
+          "popularity": 8,
+          "jockey": "コレット"
          },
          {
           "date": "2026-05-10",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "芝",
           "distance": 1400,
           "finish": 7,
-          "popularity": null,
-          "jockey": "北村宏"
+          "popularity": 5,
+          "jockey": "北村宏司"
          }
         ]
        },
@@ -28104,8 +28241,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
-          "jockey": "七夕裕"
+          "popularity": 7,
+          "jockey": "七夕裕次"
          },
          {
           "date": "2026-11-27",
@@ -28113,8 +28250,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 5,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 5,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-11-04",
@@ -28122,8 +28259,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 5,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 6,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-10-19",
@@ -28131,8 +28268,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 9,
-          "popularity": null,
-          "jockey": "七夕裕"
+          "popularity": 9,
+          "jockey": "七夕裕次"
          },
          {
           "date": "2026-10-12",
@@ -28140,8 +28277,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 8,
-          "popularity": null,
-          "jockey": "七夕裕"
+          "popularity": 8,
+          "jockey": "七夕裕次"
          }
         ]
        },
@@ -28149,7 +28286,7 @@
         "num": 5,
         "frame": 5,
         "name": "スタークイック",
-        "jockey": "木間龍",
+        "jockey": "木間塚",
         "past_runs": [
          {
           "date": "2026-11-27",
@@ -28157,8 +28294,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 9,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 11,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-11-10",
@@ -28166,8 +28303,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 8,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 12,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-10-19",
@@ -28175,8 +28312,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 7,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 10,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-09-22",
@@ -28184,8 +28321,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 10,
-          "popularity": null,
-          "jockey": "保園翔"
+          "popularity": 12,
+          "jockey": "保園翔也"
          },
          {
           "date": "2026-09-07",
@@ -28193,8 +28330,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 11,
-          "popularity": null,
-          "jockey": "保園翔"
+          "popularity": 12,
+          "jockey": "保園翔也"
          }
         ]
        },
@@ -28210,8 +28347,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 4,
-          "popularity": null,
-          "jockey": "木間龍"
+          "popularity": 11,
+          "jockey": "木間塚龍"
          },
          {
           "date": "2026-11-10",
@@ -28219,8 +28356,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 9,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 11,
+          "jockey": "室陽一朗"
          },
          {
           "date": "2026-10-19",
@@ -28228,8 +28365,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 2,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 3,
+          "jockey": "室陽一朗"
          },
          {
           "date": "2026-09-24",
@@ -28237,8 +28374,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 7,
+          "jockey": "室陽一朗"
          },
          {
           "date": "2026-08-12",
@@ -28246,8 +28383,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 5,
-          "popularity": null,
-          "jockey": "室陽一"
+          "popularity": 3,
+          "jockey": "室陽一朗"
          }
         ]
        },
@@ -28255,7 +28392,7 @@
         "num": 7,
         "frame": 6,
         "name": "サマーストーリー",
-        "jockey": "國分祐",
+        "jockey": "国分祐",
         "past_runs": [
          {
           "date": "2026-12-07",
@@ -28263,8 +28400,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 12,
-          "popularity": null,
-          "jockey": "國分祐"
+          "popularity": 11,
+          "jockey": "国分祐仁"
          },
          {
           "date": "2026-11-24",
@@ -28272,7 +28409,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 11,
-          "popularity": null,
+          "popularity": 12,
           "jockey": "及川烈"
          },
          {
@@ -28281,8 +28418,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 10,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 9,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-09-25",
@@ -28290,7 +28427,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 11,
-          "popularity": null,
+          "popularity": 12,
           "jockey": "及川烈"
          },
          {
@@ -28299,7 +28436,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 10,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "及川烈"
          }
         ]
@@ -28316,44 +28453,44 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 5,
-          "popularity": null,
-          "jockey": "藤本現"
+          "popularity": 4,
+          "jockey": "藤本現暉"
          },
          {
           "date": "2026-07-18",
-          "venue": "Ｊ福島",
+          "venue": "福島",
           "surface": "芝",
           "distance": 2000,
           "finish": 9,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "原優介"
          },
          {
           "date": "2026-06-06",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 1600,
           "finish": 6,
-          "popularity": null,
-          "jockey": "ルメー"
+          "popularity": 2,
+          "jockey": "ルメール"
          },
          {
           "date": "2026-03-22",
-          "venue": "Ｊ中山",
+          "venue": "中山",
           "surface": "ダ",
           "distance": 1800,
           "finish": 4,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "荻野極"
          },
          {
           "date": "2026-03-08",
-          "venue": "Ｊ中山",
+          "venue": "中山",
           "surface": "ダ",
           "distance": 1800,
           "finish": 4,
-          "popularity": null,
-          "jockey": "横山武"
+          "popularity": 3,
+          "jockey": "横山武史"
          }
         ]
        },
@@ -28369,44 +28506,44 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 6,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "福原杏"
          },
          {
           "date": "2026-08-22",
-          "venue": "Ｊ札幌",
+          "venue": "札幌",
           "surface": "ダ",
           "distance": 1700,
           "finish": 9,
-          "popularity": null,
-          "jockey": "小林美"
+          "popularity": 4,
+          "jockey": "小林美駒"
          },
          {
           "date": "2026-08-01",
-          "venue": "Ｊ札幌",
+          "venue": "札幌",
           "surface": "ダ",
           "distance": 1700,
           "finish": 6,
-          "popularity": null,
-          "jockey": "横山武"
+          "popularity": 2,
+          "jockey": "横山武史"
          },
          {
           "date": "2026-07-12",
-          "venue": "Ｊ函館",
+          "venue": "函館",
           "surface": "ダ",
           "distance": 1700,
           "finish": 2,
-          "popularity": null,
-          "jockey": "横山武"
+          "popularity": 4,
+          "jockey": "横山武史"
          },
          {
           "date": "2026-06-14",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 2100,
           "finish": 4,
-          "popularity": null,
-          "jockey": "大野拓"
+          "popularity": 7,
+          "jockey": "大野拓弥"
          }
         ]
        },
@@ -28422,8 +28559,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 8,
-          "popularity": null,
-          "jockey": "古岡勇"
+          "popularity": 3,
+          "jockey": "古岡勇樹"
          },
          {
           "date": "2026-10-23",
@@ -28431,8 +28568,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 9,
-          "popularity": null,
-          "jockey": "古岡勇"
+          "popularity": 6,
+          "jockey": "古岡勇樹"
          },
          {
           "date": "2026-10-13",
@@ -28440,8 +28577,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 6,
-          "popularity": null,
-          "jockey": "古岡勇"
+          "popularity": 4,
+          "jockey": "古岡勇樹"
          },
          {
           "date": "2026-09-24",
@@ -28449,8 +28586,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 3,
-          "popularity": null,
-          "jockey": "古岡勇"
+          "popularity": 2,
+          "jockey": "古岡勇樹"
          },
          {
           "date": "2026-08-11",
@@ -28458,8 +28595,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 2,
-          "popularity": null,
-          "jockey": "古岡勇"
+          "popularity": 4,
+          "jockey": "古岡勇樹"
          }
         ]
        },
@@ -28475,8 +28612,8 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 5,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 6,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-10-20",
@@ -28484,8 +28621,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 8,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 5,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-10-13",
@@ -28493,8 +28630,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 7,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 7,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-09-22",
@@ -28502,8 +28639,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 7,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-08-26",
@@ -28511,8 +28648,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 12,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 13,
+          "jockey": "和田譲治"
          }
         ]
        },
@@ -28528,7 +28665,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 2,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "篠谷葵"
          },
          {
@@ -28537,7 +28674,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 4,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "篠谷葵"
          },
          {
@@ -28546,7 +28683,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 2,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "篠谷葵"
          },
          {
@@ -28555,7 +28692,7 @@
           "surface": "ダ",
           "distance": 1500,
           "finish": 8,
-          "popularity": null,
+          "popularity": 7,
           "jockey": "篠谷葵"
          },
          {
@@ -28564,8 +28701,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 5,
-          "popularity": null,
-          "jockey": "保園翔"
+          "popularity": 2,
+          "jockey": "保園翔也"
          }
         ]
        }
@@ -39534,7 +39671,7 @@
      {
       "race_id": "202644122409",
       "race_no": 9,
-      "race_name": "浜川橋賞Ｃ２十六 十七 十八",
+      "race_name": "浜川橋賞(C217)",
       "start_time": "19:35",
       "surface": "ダ",
       "distance": 1200,
@@ -40147,25 +40284,58 @@
         "reason": "スコア首位はベストチング（スコア36.18）。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
-       "hananoyama12": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
-        "predicted_at": "2026-12-23T20:00:21+09:00"
-       },
        "hananoyama-boukyaku": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "ナツリュウオー",
+         "pop": 3,
+         "odds": 22.0,
+         "frame": 4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却深化型でも対象にしない。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "hananoyama-boukyaku2": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "ナツリュウオー",
+         "pop": 3,
+         "odds": 22.0,
+         "frame": 4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却2着型でも対象にしない。",
+        "predicted_at": "2026-12-23T20:00:21+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "ナツリュウオー",
+         "pop": 3,
+         "odds": 22.0,
+         "frame": 4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "jinsei20": {
@@ -40756,8 +40926,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 4,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 10,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-11-16",
@@ -40765,8 +40935,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
-          "jockey": "東原悠"
+          "popularity": 11,
+          "jockey": "東原悠善"
          },
          {
           "date": "2026-10-26",
@@ -40774,8 +40944,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 13,
-          "popularity": null,
-          "jockey": "岡村健"
+          "popularity": 10,
+          "jockey": "岡村健司"
          },
          {
           "date": "2026-10-04",
@@ -40783,17 +40953,17 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 3,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "笹川翼"
          },
          {
           "date": "2026-08-22",
-          "venue": "Ｊ札幌",
+          "venue": "札幌",
           "surface": "ダ",
           "distance": 1700,
           "finish": 8,
-          "popularity": null,
-          "jockey": "丹内祐"
+          "popularity": 8,
+          "jockey": "丹内祐次"
          }
         ]
        },
@@ -40809,8 +40979,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 14,
-          "popularity": null,
-          "jockey": "杉山海"
+          "popularity": 13,
+          "jockey": "杉山海波"
          },
          {
           "date": "2026-11-16",
@@ -40818,8 +40988,8 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 12,
-          "popularity": null,
-          "jockey": "杉山海"
+          "popularity": 13,
+          "jockey": "杉山海波"
          },
          {
           "date": "2026-10-26",
@@ -40827,8 +40997,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 14,
-          "popularity": null,
-          "jockey": "杉山海"
+          "popularity": 12,
+          "jockey": "杉山海波"
          },
          {
           "date": "2026-10-05",
@@ -40836,8 +41006,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
-          "jockey": "杉山海"
+          "popularity": 11,
+          "jockey": "杉山海波"
          },
          {
           "date": "2026-09-15",
@@ -40845,8 +41015,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 5,
-          "popularity": null,
-          "jockey": "杉山海"
+          "popularity": 11,
+          "jockey": "杉山海波"
          }
         ]
        },
@@ -40862,8 +41032,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 11,
-          "popularity": null,
-          "jockey": "藤本現"
+          "popularity": 7,
+          "jockey": "藤本現暉"
          },
          {
           "date": "2026-11-16",
@@ -40871,8 +41041,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 11,
-          "popularity": null,
-          "jockey": "藤本現"
+          "popularity": 6,
+          "jockey": "藤本現暉"
          },
          {
           "date": "2026-10-26",
@@ -40880,8 +41050,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
-          "jockey": "藤本現"
+          "popularity": 5,
+          "jockey": "藤本現暉"
          },
          {
           "date": "2026-03-26",
@@ -40889,7 +41059,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 13,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "吉井章"
          },
          {
@@ -40898,7 +41068,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 2,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "笹川翼"
          }
         ]
@@ -40915,8 +41085,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 8,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 4,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-11-16",
@@ -40924,8 +41094,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 7,
-          "popularity": null,
-          "jockey": "江里裕"
+          "popularity": 4,
+          "jockey": "江里口裕"
          },
          {
           "date": "2026-10-30",
@@ -40933,8 +41103,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 2,
-          "popularity": null,
-          "jockey": "江里裕"
+          "popularity": 3,
+          "jockey": "江里口裕"
          },
          {
           "date": "2026-05-19",
@@ -40942,8 +41112,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 4,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-04-28",
@@ -40951,7 +41121,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
+          "popularity": 11,
           "jockey": "鷹見陸"
          }
         ]
@@ -40968,7 +41138,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 12,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "高橋優"
          },
          {
@@ -40977,7 +41147,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "高橋優"
          },
          {
@@ -40986,8 +41156,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 8,
-          "popularity": null,
-          "jockey": "佐野遥"
+          "popularity": 11,
+          "jockey": "佐野遥久"
          },
          {
           "date": "2026-10-06",
@@ -40995,8 +41165,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 14,
-          "popularity": null,
-          "jockey": "杉山海"
+          "popularity": 13,
+          "jockey": "杉山海波"
          },
          {
           "date": "2026-09-14",
@@ -41004,7 +41174,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 9,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "野畑凌"
          }
         ]
@@ -41021,8 +41191,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 12,
-          "popularity": null,
-          "jockey": "高橋昭"
+          "popularity": 11,
+          "jockey": "高橋昭平"
          },
          {
           "date": "2026-11-16",
@@ -41030,8 +41200,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 14,
-          "popularity": null,
-          "jockey": "高橋昭"
+          "popularity": 12,
+          "jockey": "高橋昭平"
          },
          {
           "date": "2026-10-27",
@@ -41039,8 +41209,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 14,
-          "popularity": null,
-          "jockey": "渡邊準"
+          "popularity": 14,
+          "jockey": "渡辺準己"
          },
          {
           "date": "2026-10-09",
@@ -41048,7 +41218,7 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 6,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "張田昂"
          },
          {
@@ -41057,8 +41227,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 8,
-          "popularity": null,
-          "jockey": "谷内貫"
+          "popularity": 4,
+          "jockey": "谷内貫太"
          }
         ]
        },
@@ -41074,8 +41244,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 11,
-          "popularity": null,
-          "jockey": "東原悠"
+          "popularity": 12,
+          "jockey": "東原悠善"
          },
          {
           "date": "2026-11-16",
@@ -41083,8 +41253,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 12,
-          "popularity": null,
-          "jockey": "東原悠"
+          "popularity": 13,
+          "jockey": "東原悠善"
          },
          {
           "date": "2026-10-26",
@@ -41092,8 +41262,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 12,
-          "popularity": null,
-          "jockey": "松崎正"
+          "popularity": 11,
+          "jockey": "松崎正泰"
          },
          {
           "date": "2026-10-04",
@@ -41101,7 +41271,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 9,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "西優哉"
          },
          {
@@ -41110,7 +41280,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "西優哉"
          }
         ]
@@ -41127,8 +41297,8 @@
           "surface": "ダ",
           "distance": 1700,
           "finish": 12,
-          "popularity": null,
-          "jockey": "桑村真"
+          "popularity": 10,
+          "jockey": "桑村真明"
          },
          {
           "date": "2026-09-17",
@@ -41136,7 +41306,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 8,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "阿部龍"
          },
          {
@@ -41145,7 +41315,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
+          "popularity": 7,
           "jockey": "阿部龍"
          },
          {
@@ -41154,7 +41324,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "阿部龍"
          },
          {
@@ -41163,7 +41333,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 8,
-          "popularity": null,
+          "popularity": 7,
           "jockey": "阿部龍"
          }
         ]
@@ -41180,7 +41350,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 13,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "笹川翼"
          },
          {
@@ -41189,8 +41359,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
-          "jockey": "達城龍"
+          "popularity": 5,
+          "jockey": "達城龍次"
          },
          {
           "date": "2026-10-27",
@@ -41198,8 +41368,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
-          "jockey": "達城龍"
+          "popularity": 4,
+          "jockey": "達城龍次"
          },
          {
           "date": "2026-02-19",
@@ -41207,8 +41377,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
-          "jockey": "東原悠"
+          "popularity": 8,
+          "jockey": "東原悠善"
          },
          {
           "date": "2026-01-13",
@@ -41216,8 +41386,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 9,
-          "popularity": null,
-          "jockey": "東原悠"
+          "popularity": 9,
+          "jockey": "東原悠善"
          }
         ]
        },
@@ -41233,44 +41403,44 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 2,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "阿部龍"
          },
          {
           "date": "2026-08-02",
-          "venue": "Ｊ中京",
+          "venue": "中京",
           "surface": "ダ",
           "distance": 1200,
           "finish": 7,
-          "popularity": null,
-          "jockey": "松若風"
+          "popularity": 10,
+          "jockey": "松若風馬"
          },
          {
           "date": "2026-06-06",
-          "venue": "Ｊ阪神",
+          "venue": "阪神",
           "surface": "ダ",
           "distance": 1200,
           "finish": 6,
-          "popularity": null,
-          "jockey": "鮫島駿"
+          "popularity": 8,
+          "jockey": "鮫島克駿"
          },
          {
           "date": "2026-05-09",
-          "venue": "Ｊ新潟",
+          "venue": "新潟",
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
-          "jockey": "齋藤新"
+          "popularity": 4,
+          "jockey": "斎藤新"
          },
          {
           "date": "2026-04-26",
-          "venue": "Ｊ京都",
+          "venue": "京都",
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
-          "jockey": "鮫島駿"
+          "popularity": 9,
+          "jockey": "鮫島克駿"
          }
         ]
        },
@@ -41286,8 +41456,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 7,
-          "popularity": null,
-          "jockey": "石川駿"
+          "popularity": 8,
+          "jockey": "石川駿介"
          },
          {
           "date": "2026-11-16",
@@ -41295,8 +41465,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 9,
-          "popularity": null,
-          "jockey": "石川駿"
+          "popularity": 8,
+          "jockey": "石川駿介"
          },
          {
           "date": "2026-08-31",
@@ -41304,8 +41474,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
-          "jockey": "石川駿"
+          "popularity": 13,
+          "jockey": "石川駿介"
          },
          {
           "date": "2026-08-13",
@@ -41313,8 +41483,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
-          "jockey": "石川駿"
+          "popularity": 10,
+          "jockey": "石川駿介"
          },
          {
           "date": "2026-07-20",
@@ -41322,8 +41492,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
-          "jockey": "菅原涼"
+          "popularity": 14,
+          "jockey": "菅原涼太"
          }
         ]
        },
@@ -41339,8 +41509,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 1,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2025-09-15",
@@ -41348,8 +41518,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 1,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 1,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2025-08-11",
@@ -41357,8 +41527,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 3,
-          "popularity": null,
-          "jockey": "安藤洋"
+          "popularity": 1,
+          "jockey": "安藤洋一"
          }
         ]
        }
@@ -41367,7 +41537,7 @@
      {
       "race_id": "202644122410",
       "race_no": 10,
-      "race_name": "金盃トライアル３上オープン特別",
+      "race_name": "金盃トライアル競走(3上) OP",
       "start_time": "20:10",
       "surface": "ダ",
       "distance": 2600,
@@ -42580,52 +42750,52 @@
         "num": 1,
         "frame": 1,
         "name": "サラトガチップス",
-        "jockey": "御神訓",
+        "jockey": "御神本",
         "past_runs": [
          {
           "date": "2026-08-16",
-          "venue": "Ｊ札幌",
+          "venue": "札幌",
           "surface": "芝",
           "distance": 2600,
           "finish": 6,
-          "popularity": null,
-          "jockey": "西村淳"
+          "popularity": 3,
+          "jockey": "西村淳也"
          },
          {
           "date": "2026-06-28",
-          "venue": "Ｊ小倉",
+          "venue": "小倉",
           "surface": "芝",
           "distance": 2600,
           "finish": 2,
-          "popularity": null,
-          "jockey": "田山旺"
+          "popularity": 2,
+          "jockey": "田山旺佑"
          },
          {
           "date": "2026-03-07",
-          "venue": "Ｊ中山",
+          "venue": "中山",
           "surface": "芝",
           "distance": 2500,
           "finish": 2,
-          "popularity": null,
-          "jockey": "岩田望"
+          "popularity": 4,
+          "jockey": "岩田望来"
          },
          {
           "date": "2026-01-24",
-          "venue": "Ｊ小倉",
+          "venue": "小倉",
           "surface": "芝",
           "distance": 2600,
           "finish": 6,
-          "popularity": null,
-          "jockey": "鮫島駿"
+          "popularity": 3,
+          "jockey": "鮫島克駿"
          },
          {
           "date": "2025-07-06",
-          "venue": "Ｊ小倉",
+          "venue": "小倉",
           "surface": "芝",
           "distance": 2600,
           "finish": 2,
-          "popularity": null,
-          "jockey": "坂井瑠"
+          "popularity": 3,
+          "jockey": "坂井瑠星"
          }
         ]
        },
@@ -42641,8 +42811,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 2,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 1,
+          "jockey": "御神本訓"
          },
          {
           "date": "2026-03-11",
@@ -42650,8 +42820,8 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 8,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 5,
+          "jockey": "御神本訓"
          },
          {
           "date": "2026-01-22",
@@ -42659,8 +42829,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 1,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 1,
+          "jockey": "御神本訓"
          },
          {
           "date": "2025-11-20",
@@ -42668,8 +42838,8 @@
           "surface": "ダ",
           "distance": 2100,
           "finish": 1,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 1,
+          "jockey": "御神本訓"
          },
          {
           "date": "2025-09-17",
@@ -42677,8 +42847,8 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 2,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 1,
+          "jockey": "御神本訓"
          }
         ]
        },
@@ -42694,8 +42864,8 @@
           "surface": "ダ",
           "distance": 2600,
           "finish": 2,
-          "popularity": null,
-          "jockey": "吉原寛"
+          "popularity": 1,
+          "jockey": "吉原寛人"
          },
          {
           "date": "2026-09-16",
@@ -42703,8 +42873,8 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 4,
-          "popularity": null,
-          "jockey": "松崎正"
+          "popularity": 5,
+          "jockey": "松崎正泰"
          },
          {
           "date": "2026-07-01",
@@ -42712,8 +42882,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 12,
-          "popularity": null,
-          "jockey": "松崎正"
+          "popularity": 13,
+          "jockey": "松崎正泰"
          },
          {
           "date": "2026-05-20",
@@ -42721,8 +42891,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 10,
-          "popularity": null,
-          "jockey": "松崎正"
+          "popularity": 6,
+          "jockey": "松崎正泰"
          },
          {
           "date": "2025-11-26",
@@ -42730,8 +42900,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 10,
-          "popularity": null,
-          "jockey": "松崎正"
+          "popularity": 5,
+          "jockey": "松崎正泰"
          }
         ]
        },
@@ -42747,44 +42917,44 @@
           "surface": "ダ",
           "distance": 1700,
           "finish": 9,
-          "popularity": null,
-          "jockey": "御神訓"
+          "popularity": 3,
+          "jockey": "御神本訓"
          },
          {
           "date": "2026-10-17",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 2100,
           "finish": 12,
-          "popularity": null,
-          "jockey": "岩田康"
+          "popularity": 12,
+          "jockey": "岩田康誠"
          },
          {
           "date": "2026-05-02",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 2100,
           "finish": 9,
-          "popularity": null,
-          "jockey": "岩田康"
+          "popularity": 7,
+          "jockey": "岩田康誠"
          },
          {
           "date": "2026-02-21",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 2100,
           "finish": 4,
-          "popularity": null,
-          "jockey": "岩田康"
+          "popularity": 4,
+          "jockey": "岩田康誠"
          },
          {
           "date": "2025-11-24",
-          "venue": "Ｊ東京",
+          "venue": "東京",
           "surface": "ダ",
           "distance": 2100,
           "finish": 3,
-          "popularity": null,
-          "jockey": "岩田康"
+          "popularity": 8,
+          "jockey": "岩田康誠"
          }
         ]
        },
@@ -42800,7 +42970,7 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 8,
-          "popularity": null,
+          "popularity": 11,
           "jockey": "吉井章"
          },
          {
@@ -42809,7 +42979,7 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 5,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "笹川翼"
          },
          {
@@ -42818,8 +42988,8 @@
           "surface": "ダ",
           "distance": 2600,
           "finish": 9,
-          "popularity": null,
-          "jockey": "桑村真"
+          "popularity": 7,
+          "jockey": "桑村真明"
          },
          {
           "date": "2025-12-25",
@@ -42827,8 +42997,8 @@
           "surface": "ダ",
           "distance": 2600,
           "finish": 11,
-          "popularity": null,
-          "jockey": "桑村真"
+          "popularity": 7,
+          "jockey": "桑村真明"
          },
          {
           "date": "2025-06-19",
@@ -42836,8 +43006,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 7,
-          "popularity": null,
-          "jockey": "クアト"
+          "popularity": 7,
+          "jockey": "Ｒ．クア"
          }
         ]
        },
@@ -42853,7 +43023,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "高橋優"
          },
          {
@@ -42862,8 +43032,8 @@
           "surface": "ダ",
           "distance": 2100,
           "finish": 11,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 9,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-06-18",
@@ -42871,8 +43041,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 6,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 8,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-04-23",
@@ -42880,8 +43050,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 7,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 8,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-02-17",
@@ -42889,8 +43059,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 5,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 9,
+          "jockey": "和田譲治"
          }
         ]
        },
@@ -42906,8 +43076,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 2,
-          "popularity": null,
-          "jockey": "ゴンサ"
+          "popularity": 9,
+          "jockey": "Ｆ．ゴン"
          },
          {
           "date": "2026-08-28",
@@ -42915,8 +43085,8 @@
           "surface": "ダ",
           "distance": 2200,
           "finish": 8,
-          "popularity": null,
-          "jockey": "ゴンサ"
+          "popularity": 6,
+          "jockey": "Ｆ．ゴン"
          },
          {
           "date": "2026-08-04",
@@ -42924,8 +43094,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 6,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-04-02",
@@ -42933,8 +43103,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 9,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 6,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-03-10",
@@ -42942,8 +43112,8 @@
           "surface": "ダ",
           "distance": 1700,
           "finish": 5,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 3,
+          "jockey": "本田正重"
          }
         ]
        },
@@ -42959,8 +43129,8 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 7,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 2,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-08-14",
@@ -42968,8 +43138,8 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 1,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 1,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-06-18",
@@ -42977,8 +43147,8 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 2,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 2,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-04-08",
@@ -42986,7 +43156,7 @@
           "surface": "ダ",
           "distance": 2100,
           "finish": 8,
-          "popularity": null,
+          "popularity": 10,
           "jockey": "笹川翼"
          },
          {
@@ -42995,8 +43165,8 @@
           "surface": "ダ",
           "distance": 2600,
           "finish": 1,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 1,
+          "jockey": "矢野貴之"
          }
         ]
        },
@@ -43012,7 +43182,7 @@
           "surface": "ダ",
           "distance": 2100,
           "finish": 7,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "笹川翼"
          },
          {
@@ -43021,7 +43191,7 @@
           "surface": "ダ",
           "distance": 2000,
           "finish": 1,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "笹川翼"
          },
          {
@@ -43030,7 +43200,7 @@
           "surface": "ダ",
           "distance": 2200,
           "finish": 3,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "笹川翼"
          },
          {
@@ -43039,8 +43209,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 16,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 10,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-02-17",
@@ -43048,8 +43218,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 3,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 3,
+          "jockey": "矢野貴之"
          }
         ]
        }
@@ -43058,7 +43228,7 @@
      {
       "race_id": "202644122411",
       "race_no": 11,
-      "race_name": "ノエル特別Ｃ１二Ｃ２一選抜",
+      "race_name": "ノエル特別競走(C1C2)",
       "start_time": "20:50",
       "surface": "ダ",
       "distance": 1650,
@@ -49595,25 +49765,58 @@
         "reason": "スコア首位はゴーゴーイーグルス（スコア39.38）。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
-       "hananoyama12": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
-        "predicted_at": "2026-12-23T20:00:21+09:00"
-       },
        "hananoyama-boukyaku": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ダイヤノエース",
+         "pop": 3,
+         "odds": 4.7,
+         "frame": 6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却深化型でも対象にしない。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "hananoyama-boukyaku2": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "対象レースのクラスが判定できないため、表示できません。",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ダイヤノエース",
+         "pop": 3,
+         "odds": 4.7,
+         "frame": 6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "花の山1.2の選定に合わないため見送り。",
+        "reason": "母集団（花の山1.2）が選定しなかった馬は、忘却2着型でも対象にしない。",
+        "predicted_at": "2026-12-23T20:00:21+09:00"
+       },
+       "hananoyama12": {
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
+        "axis": {
+         "num": 9,
+         "name": "ダイヤノエース",
+         "pop": 3,
+         "odds": 4.7,
+         "frame": 6
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "候補はいるが、1.2の成立条件（タグ）に合わないため見送り。",
+        "reason": "花の山1.1の勝者はいるが、1.2の追加条件に合わなかった。",
         "predicted_at": "2026-12-23T20:00:21+09:00"
        },
        "jinsei20": {
@@ -51365,8 +51568,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 13,
-          "popularity": null,
-          "jockey": "達城龍"
+          "popularity": 9,
+          "jockey": "達城龍次"
          },
          {
           "date": "2026-10-27",
@@ -51374,8 +51577,8 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 13,
-          "popularity": null,
-          "jockey": "渡邊準"
+          "popularity": 8,
+          "jockey": "渡辺準己"
          },
          {
           "date": "2026-08-15",
@@ -51383,8 +51586,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 11,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 10,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-04-30",
@@ -51392,8 +51595,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 1,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 10,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-04-15",
@@ -51401,7 +51604,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 9,
-          "popularity": null,
+          "popularity": 7,
           "jockey": "藤田凌"
          }
         ]
@@ -51418,8 +51621,8 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 3,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 3,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-10-08",
@@ -51427,8 +51630,8 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 3,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 4,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-09-03",
@@ -51436,8 +51639,8 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 7,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 1,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-08-16",
@@ -51445,8 +51648,8 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 1,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 3,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-07-23",
@@ -51454,8 +51657,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 7,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 5,
+          "jockey": "本田正重"
          }
         ]
        },
@@ -51471,7 +51674,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "野畑凌"
          },
          {
@@ -51480,7 +51683,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
+          "popularity": 13,
           "jockey": "野畑凌"
          },
          {
@@ -51489,8 +51692,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
-          "jockey": "望月洵"
+          "popularity": 8,
+          "jockey": "望月洵輝"
          },
          {
           "date": "2026-09-16",
@@ -51498,7 +51701,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 8,
-          "popularity": null,
+          "popularity": 10,
           "jockey": "千田洋"
          },
          {
@@ -51507,7 +51710,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
+          "popularity": 13,
           "jockey": "千田洋"
          }
         ]
@@ -51524,8 +51727,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 16,
-          "popularity": null,
-          "jockey": "本田重"
+          "popularity": 9,
+          "jockey": "本田正重"
          },
          {
           "date": "2026-11-20",
@@ -51533,8 +51736,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 3,
-          "popularity": null,
-          "jockey": "達城龍"
+          "popularity": 8,
+          "jockey": "達城龍次"
          },
          {
           "date": "2026-10-29",
@@ -51542,8 +51745,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 6,
-          "popularity": null,
-          "jockey": "和田譲"
+          "popularity": 8,
+          "jockey": "和田譲治"
          },
          {
           "date": "2026-10-07",
@@ -51551,8 +51754,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
-          "jockey": "達城龍"
+          "popularity": 8,
+          "jockey": "達城龍次"
          },
          {
           "date": "2026-09-17",
@@ -51560,8 +51763,8 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 3,
-          "popularity": null,
-          "jockey": "達城龍"
+          "popularity": 6,
+          "jockey": "達城龍次"
          }
         ]
        },
@@ -51577,7 +51780,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "西優哉"
          },
          {
@@ -51586,7 +51789,7 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 6,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "西優哉"
          },
          {
@@ -51595,7 +51798,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "西優哉"
          },
          {
@@ -51604,7 +51807,7 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 4,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "木澤奨"
          },
          {
@@ -51613,7 +51816,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 6,
-          "popularity": null,
+          "popularity": 9,
           "jockey": "千田洋"
          }
         ]
@@ -51630,7 +51833,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 13,
-          "popularity": null,
+          "popularity": 8,
           "jockey": "藤田凌"
          },
          {
@@ -51639,7 +51842,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 9,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "藤田凌"
          },
          {
@@ -51648,7 +51851,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 2,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "藤田凌"
          },
          {
@@ -51657,7 +51860,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 2,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "藤田凌"
          },
          {
@@ -51666,7 +51869,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 5,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "藤田凌"
          }
         ]
@@ -51683,7 +51886,7 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 4,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "鷹見陸"
          },
          {
@@ -51692,7 +51895,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 1,
-          "popularity": null,
+          "popularity": 6,
           "jockey": "鷹見陸"
          },
          {
@@ -51701,7 +51904,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 10,
-          "popularity": null,
+          "popularity": 5,
           "jockey": "鷹見陸"
          },
          {
@@ -51710,7 +51913,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 4,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "笹川翼"
          },
          {
@@ -51719,7 +51922,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 11,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "笹川翼"
          }
         ]
@@ -51736,7 +51939,7 @@
           "surface": "ダ",
           "distance": 2400,
           "finish": 2,
-          "popularity": null,
+          "popularity": 10,
           "jockey": "吉井章"
          },
          {
@@ -51745,7 +51948,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 2,
-          "popularity": null,
+          "popularity": 12,
           "jockey": "吉井章"
          },
          {
@@ -51754,7 +51957,7 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 10,
-          "popularity": null,
+          "popularity": 11,
           "jockey": "藤田凌"
          },
          {
@@ -51763,6 +51966,15 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 12,
+          "popularity": 5,
+          "jockey": "藤田凌"
+         },
+         {
+          "date": "2026-07-24",
+          "venue": "大井",
+          "surface": "ダ",
+          "distance": 1400,
+          "finish": null,
           "popularity": null,
           "jockey": "藤田凌"
          }
@@ -51780,7 +51992,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "笹川翼"
          },
          {
@@ -51789,7 +52001,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "西啓太"
          },
          {
@@ -51798,7 +52010,7 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 8,
-          "popularity": null,
+          "popularity": 2,
           "jockey": "西啓太"
          },
          {
@@ -51807,7 +52019,7 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 1,
-          "popularity": null,
+          "popularity": 1,
           "jockey": "西啓太"
          },
          {
@@ -51816,7 +52028,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 1,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "石川倭"
          }
         ]
@@ -51833,8 +52045,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 3,
-          "popularity": null,
-          "jockey": "達城龍"
+          "popularity": 4,
+          "jockey": "達城龍次"
          },
          {
           "date": "2026-12-04",
@@ -51842,8 +52054,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 4,
-          "popularity": null,
-          "jockey": "田中洸"
+          "popularity": 8,
+          "jockey": "田中洸多"
          },
          {
           "date": "2026-11-19",
@@ -51851,8 +52063,8 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 5,
-          "popularity": null,
-          "jockey": "田中洸"
+          "popularity": 9,
+          "jockey": "田中洸多"
          },
          {
           "date": "2026-10-30",
@@ -51860,8 +52072,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 9,
-          "popularity": null,
-          "jockey": "江里裕"
+          "popularity": 12,
+          "jockey": "江里口裕"
          },
          {
           "date": "2026-10-08",
@@ -51869,8 +52081,8 @@
           "surface": "ダ",
           "distance": 1650,
           "finish": 9,
-          "popularity": null,
-          "jockey": "田中洸"
+          "popularity": 6,
+          "jockey": "田中洸多"
          }
         ]
        },
@@ -51886,8 +52098,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 2,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 3,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-05-21",
@@ -51895,8 +52107,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 3,
-          "popularity": null,
-          "jockey": "矢野貴"
+          "popularity": 6,
+          "jockey": "矢野貴之"
          },
          {
           "date": "2026-04-30",
@@ -51904,8 +52116,8 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 5,
-          "popularity": null,
-          "jockey": "吉原寛"
+          "popularity": 5,
+          "jockey": "吉原寛人"
          },
          {
           "date": "2026-03-27",
@@ -51913,7 +52125,7 @@
           "surface": "ダ",
           "distance": 1600,
           "finish": 7,
-          "popularity": null,
+          "popularity": 3,
           "jockey": "藤田凌"
          },
          {
@@ -51922,7 +52134,7 @@
           "surface": "ダ",
           "distance": 1800,
           "finish": 3,
-          "popularity": null,
+          "popularity": 4,
           "jockey": "藤田凌"
          }
         ]
@@ -51939,8 +52151,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 12,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 11,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-11-20",
@@ -51948,8 +52160,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 8,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 10,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-10-30",
@@ -51957,8 +52169,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 5,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 13,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-10-09",
@@ -51966,8 +52178,8 @@
           "surface": "ダ",
           "distance": 1400,
           "finish": 6,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 8,
+          "jockey": "中山遥人"
          },
          {
           "date": "2026-09-18",
@@ -51975,8 +52187,8 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 7,
-          "popularity": null,
-          "jockey": "中山遥"
+          "popularity": 11,
+          "jockey": "中山遥人"
          }
         ]
        },
@@ -51992,7 +52204,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 12,
-          "popularity": null,
+          "popularity": 10,
           "jockey": "千田洋"
          },
          {
@@ -52001,7 +52213,7 @@
           "surface": "ダ",
           "distance": 1200,
           "finish": 12,
-          "popularity": null,
+          "popularity": 12,
           "jockey": "千田洋"
          },
          {
@@ -52010,26 +52222,26 @@
           "surface": "ダ",
           "distance": 1000,
           "finish": 9,
-          "popularity": null,
-          "jockey": "黒澤愛"
+          "popularity": 2,
+          "jockey": "黒澤愛斗"
          },
          {
           "date": "2026-08-01",
-          "venue": "Ｊ札幌",
+          "venue": "札幌",
           "surface": "芝",
           "distance": 1800,
           "finish": 8,
-          "popularity": null,
-          "jockey": "古川奈"
+          "popularity": 9,
+          "jockey": "古川奈穂"
          },
          {
           "date": "2026-07-25",
-          "venue": "Ｊ札幌",
+          "venue": "札幌",
           "surface": "芝",
           "distance": 1800,
           "finish": 7,
-          "popularity": null,
-          "jockey": "小林美"
+          "popularity": 7,
+          "jockey": "小林美駒"
          }
         ]
        }

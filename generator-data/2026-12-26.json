@@ -1,7 +1,7 @@
 {
  "2026-12-26": {
   "date": "2026-12-26",
-  "generated_at": "2026-12-25 20:05:44 UTC+09:00",
+  "generated_at": "2026-12-26 08:01:12 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "jra": {
@@ -775,10 +775,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 5,
+         "name": "クアヒネ",
+         "pop": null,
+         "odds": null,
+         "frame": 3
+        },
+        "partners": [
+         {
+          "num": 1,
+          "name": "プリンセスロッティ",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 4,
+          "name": "キタノメアリー",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 9,
+          "name": "アブリコース",
+          "pop": null,
+          "odds": null,
+          "frame": 5
+         },
+         {
+          "num": 13,
+          "name": "ノーブルエース",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 5,
+          "name": "クアヒネ",
+          "mark": "◎",
+          "pop": null,
+          "score": 20.0,
+          "comment": "母父のタイプ適性がそろって効き、独自スコア20.00でこのレースの先頭に立ちました。父のタイプは推測で置いているので、その分は割り引いて読みます。そのうえで、軸はこの馬でいきます。父ゴールドドリーム、母父キングカメハメハという配合で臨みますね。○4 キタノメアリー　遠藤　スコア18.82▲9 アブリコース　原　スコア18.82△13 ノーブルエース　佐々木　スコア17.35△1 プリンセスロッティ　岩田望　スコア17.06【馬券の組み立て】５　単・複　各3,000円５－１、４、９、１３　馬連・ワイド　各1,000円合計14,000円1Rの全頭診断は、こちらのページにまとめています。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-1r-xndyhs0i.html"
+         },
+         {
+          "num": 4,
+          "name": "キタノメアリー",
+          "mark": "○",
+          "pop": null,
+          "score": 18.82
+         },
+         {
+          "num": 9,
+          "name": "アブリコース",
+          "mark": "▲",
+          "pop": null,
+          "score": 18.82
+         },
+         {
+          "num": 13,
+          "name": "ノーブルエース",
+          "mark": "△",
+          "pop": null,
+          "score": 17.35
+         },
+         {
+          "num": 1,
+          "name": "プリンセスロッティ",
+          "mark": "△",
+          "pop": null,
+          "score": 17.06
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア20.0でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-1",
+          "nums": [
+           5,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-1",
+          "nums": [
+           5,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-4",
+          "nums": [
+           5,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-4",
+          "nums": [
+           5,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-9",
+          "nums": [
+           5,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-9",
+          "nums": [
+           5,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-13",
+          "nums": [
+           5,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-13",
+          "nums": [
+           5,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "5 単・複 各3,000円 / 5－1、4、9、13 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -2155,10 +2354,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 4,
+         "name": "インペリアルトレド",
+         "pop": null,
+         "odds": null,
+         "frame": 2
+        },
+        "partners": [
+         {
+          "num": 3,
+          "name": "リオフラウス",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 6,
+          "name": "フェスティヴスノー",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 7,
+          "name": "ノーブルターゲット",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 16,
+          "name": "シティーテラス",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 4,
+          "name": "インペリアルトレド",
+          "mark": "◎",
+          "pop": null,
+          "score": 45.83,
+          "comment": "中心は父のタイプ適性と母父のタイプ適性で、独自スコアは45.83と、この組ではいちばん高く出ています。充足率は1.00と、材料はほどほどにそろっています。組み立ての中心は、この馬でいきますね。配合は父モーリス、母父ルーラーシップです。○6 フェスティヴスノー　吉田豊　スコア33.44▲16 シティーテラス　長浜　スコア32.03△3 リオフラウス　原　スコア31.56△7 ノーブルターゲット　武藤　スコア31.25【馬券の組み立て】４　単・複　各3,000円４－３、６、７、１６　馬連・ワイド　各1,000円合計14,000円出走馬全頭の診断結果は、このリンク先でご覧いただけます。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-2r-1xeufm5l.html"
+         },
+         {
+          "num": 6,
+          "name": "フェスティヴスノー",
+          "mark": "○",
+          "pop": null,
+          "score": 33.44
+         },
+         {
+          "num": 16,
+          "name": "シティーテラス",
+          "mark": "▲",
+          "pop": null,
+          "score": 32.03
+         },
+         {
+          "num": 3,
+          "name": "リオフラウス",
+          "mark": "△",
+          "pop": null,
+          "score": 31.56
+         },
+         {
+          "num": 7,
+          "name": "ノーブルターゲット",
+          "mark": "△",
+          "pop": null,
+          "score": 31.25
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア45.83でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-3",
+          "nums": [
+           4,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-3",
+          "nums": [
+           4,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-6",
+          "nums": [
+           4,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-6",
+          "nums": [
+           4,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-7",
+          "nums": [
+           4,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-7",
+          "nums": [
+           4,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-16",
+          "nums": [
+           4,
+           16
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-16",
+          "nums": [
+           4,
+           16
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "4 単・複 各3,000円 / 4－3、6、7、16 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -3293,10 +3691,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 4,
+         "name": "キタノヴォイス",
+         "pop": null,
+         "odds": null,
+         "frame": 2
+        },
+        "partners": [
+         {
+          "num": 1,
+          "name": "トルタネーラ",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 3,
+          "name": "キャラメルハート",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 13,
+          "name": "ベールダウン",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         },
+         {
+          "num": 14,
+          "name": "ハイトラクション",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 4,
+          "name": "キタノヴォイス",
+          "mark": "◎",
+          "pop": null,
+          "score": 30.88,
+          "comment": "父のタイプ適性と父のオプションの合致の重なりが数字を作り、独自スコア30.88、このレースの最高です。弱いところではダッシュの素質が下がっていて、万全の数字ではありません。軸に据えるのは、この馬です。父にイスラボニータ、母父にステイゴールドを持つ配合です。○1 トルタネーラ　木幡育　スコア29.41▲3 キャラメルハート　江田照　スコア20.00△13 ベールダウン　小林美　スコア19.56△14 ハイトラクション　佐々木　スコア19.12【馬券の組み立て】４　単・複　各3,000円４－１、３、１３、１４　馬連・ワイド　各1,000円合計14,000円各馬のスコアの内訳は、診断ページに載せています。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-3r-8834rzb6.html"
+         },
+         {
+          "num": 1,
+          "name": "トルタネーラ",
+          "mark": "○",
+          "pop": null,
+          "score": 29.41
+         },
+         {
+          "num": 3,
+          "name": "キャラメルハート",
+          "mark": "▲",
+          "pop": null,
+          "score": 20.0
+         },
+         {
+          "num": 13,
+          "name": "ベールダウン",
+          "mark": "△",
+          "pop": null,
+          "score": 19.56
+         },
+         {
+          "num": 14,
+          "name": "ハイトラクション",
+          "mark": "△",
+          "pop": null,
+          "score": 19.12
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア30.88でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-1",
+          "nums": [
+           4,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-1",
+          "nums": [
+           4,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-3",
+          "nums": [
+           4,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-3",
+          "nums": [
+           4,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-13",
+          "nums": [
+           4,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-13",
+          "nums": [
+           4,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-14",
+          "nums": [
+           4,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-14",
+          "nums": [
+           4,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "4 単・複 各3,000円 / 4－1、3、13、14 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -4666,10 +5263,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 17,
+         "name": "パルパデオ",
+         "pop": null,
+         "odds": null,
+         "frame": 8
+        },
+        "partners": [
+         {
+          "num": 1,
+          "name": "コスモグリュー",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 2,
+          "name": "アオイゲート",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 4,
+          "name": "ラニアケア",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 18,
+          "name": "カンキチ",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 17,
+          "name": "パルパデオ",
+          "mark": "◎",
+          "pop": null,
+          "score": 49.38,
+          "comment": "独自スコアは49.38ですね。ダッシュの素質と父のタイプ適性が効いて、この組の先頭評価になりました。推測で置いた母父のタイプの分は、割り引いて読む形になります。中心の評価は変わらず、軸に置きました。血統は父キタサンブラック、母父Not A Single Doubtの組み合わせです。○4 ラニアケア　ルメール　スコア45.94▲2 アオイゲート　丹内　スコア37.50△18 カンキチ　菊沢　スコア37.50△1 コスモグリュー　戸崎圭　スコア30.63【馬券の組み立て】１７　単・複　各3,000円１７－１、２、４、１８　馬連・ワイド　各1,000円合計14,000円全頭分の判定をまとめたページを用意しました。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-4r-hno2xy5o.html"
+         },
+         {
+          "num": 4,
+          "name": "ラニアケア",
+          "mark": "○",
+          "pop": null,
+          "score": 45.94
+         },
+         {
+          "num": 2,
+          "name": "アオイゲート",
+          "mark": "▲",
+          "pop": null,
+          "score": 37.5
+         },
+         {
+          "num": 18,
+          "name": "カンキチ",
+          "mark": "△",
+          "pop": null,
+          "score": 37.5
+         },
+         {
+          "num": 1,
+          "name": "コスモグリュー",
+          "mark": "△",
+          "pop": null,
+          "score": 30.63
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア49.38でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "17",
+          "nums": [
+           17
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "17",
+          "nums": [
+           17
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "17-1",
+          "nums": [
+           17,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "17-1",
+          "nums": [
+           17,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "17-2",
+          "nums": [
+           17,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "17-2",
+          "nums": [
+           17,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "17-4",
+          "nums": [
+           17,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "17-4",
+          "nums": [
+           17,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "17-18",
+          "nums": [
+           17,
+           18
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "17-18",
+          "nums": [
+           17,
+           18
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "17 単・複 各3,000円 / 17－1、2、4、18 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -5862,10 +6658,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 7,
+         "name": "タンタンタヌキ",
+         "pop": null,
+         "odds": null,
+         "frame": 4
+        },
+        "partners": [
+         {
+          "num": 4,
+          "name": "リフレクション",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 5,
+          "name": "カナベル",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 8,
+          "name": "レイカーネ",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 15,
+          "name": "ウインカーミル",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 7,
+          "name": "タンタンタヌキ",
+          "mark": "◎",
+          "pop": null,
+          "score": 64.06,
+          "comment": "父のタイプ適性と父のオプションの合致が噛み合って、独自スコア64.06まで伸びています。そろった材料は0.94ぶんで、厚みは中ほどの組です。ここは、この馬を軸に組み立てます。父デクラレーションオブウォーと母父ケイムホームの配合で出てきます。○8 レイカーネ　デムーロ　スコア57.81▲4 リフレクション　戸崎圭　スコア56.51△5 カナベル　大野　スコア51.56△15 ウインカーミル　松岡　スコア51.56【馬券の組み立て】７　単・複　各3,000円７－４、５、８、１５　馬連・ワイド　各1,000円合計14,000円診断ページでは、出走馬全頭のスコアを確認できます。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-5r-itmwzjj8.html"
+         },
+         {
+          "num": 8,
+          "name": "レイカーネ",
+          "mark": "○",
+          "pop": null,
+          "score": 57.81
+         },
+         {
+          "num": 4,
+          "name": "リフレクション",
+          "mark": "▲",
+          "pop": null,
+          "score": 56.51
+         },
+         {
+          "num": 5,
+          "name": "カナベル",
+          "mark": "△",
+          "pop": null,
+          "score": 51.56
+         },
+         {
+          "num": 15,
+          "name": "ウインカーミル",
+          "mark": "△",
+          "pop": null,
+          "score": 51.56
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア64.06でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "7",
+          "nums": [
+           7
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "7-4",
+          "nums": [
+           7,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "7-4",
+          "nums": [
+           7,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "7-5",
+          "nums": [
+           7,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "7-5",
+          "nums": [
+           7,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "7-8",
+          "nums": [
+           7,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "7-8",
+          "nums": [
+           7,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "7-15",
+          "nums": [
+           7,
+           15
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "7-15",
+          "nums": [
+           7,
+           15
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "7 単・複 各3,000円 / 7－4、5、8、15 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -6723,10 +7718,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 15,
+         "name": "ワンモアナイト",
+         "pop": null,
+         "odds": null,
+         "frame": 8
+        },
+        "partners": [
+         {
+          "num": 1,
+          "name": "ユーガッタチャンス",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 7,
+          "name": "コキーユ",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 9,
+          "name": "マルターズアルコン",
+          "pop": null,
+          "odds": null,
+          "frame": 5
+         },
+         {
+          "num": 13,
+          "name": "ミソパン",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 15,
+          "name": "ワンモアナイト",
+          "mark": "◎",
+          "pop": null,
+          "score": 47.55,
+          "comment": "この組で独自スコア47.55と先頭に立ったのは、ダッシュの素質と父のオプションの合致が重なったためでした。材料の厚みは充足率0.94ぶんと、平均的なところにあります。先頭評価のまま、軸に据えます。配合面は父カリフォルニアクローム、母父プリサイスエンドという形です。○13 ミソパン　小林美　スコア45.59▲1 ユーガッタチャンス　長浜　スコア22.94△7 コキーユ　丹内　スコア22.94△9 マルターズアルコン　大野　スコア21.76【馬券の組み立て】１５　単・複　各3,000円１５－１、７、９、１３　馬連・ワイド　各1,000円合計14,000円こちらのページに、全頭の診断結果を掲載しています。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-6r-ygpdif7e.html"
+         },
+         {
+          "num": 13,
+          "name": "ミソパン",
+          "mark": "○",
+          "pop": null,
+          "score": 45.59
+         },
+         {
+          "num": 1,
+          "name": "ユーガッタチャンス",
+          "mark": "▲",
+          "pop": null,
+          "score": 22.94
+         },
+         {
+          "num": 7,
+          "name": "コキーユ",
+          "mark": "△",
+          "pop": null,
+          "score": 22.94
+         },
+         {
+          "num": 9,
+          "name": "マルターズアルコン",
+          "mark": "△",
+          "pop": null,
+          "score": 21.76
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア47.55でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "15",
+          "nums": [
+           15
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "15",
+          "nums": [
+           15
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "15-1",
+          "nums": [
+           15,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "15-1",
+          "nums": [
+           15,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "15-7",
+          "nums": [
+           15,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "15-7",
+          "nums": [
+           15,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "15-9",
+          "nums": [
+           15,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "15-9",
+          "nums": [
+           15,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "15-13",
+          "nums": [
+           15,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "15-13",
+          "nums": [
+           15,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "15 単・複 各3,000円 / 15－1、7、9、13 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -7851,10 +9045,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 16,
+         "name": "ジワタネホ",
+         "pop": null,
+         "odds": null,
+         "frame": 8
+        },
+        "partners": [
+         {
+          "num": 1,
+          "name": "オリオアルセーリオ",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 5,
+          "name": "マジックファイヤー",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 13,
+          "name": "グランアルト",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         },
+         {
+          "num": 14,
+          "name": "タイキアロハ",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 16,
+          "name": "ジワタネホ",
+          "mark": "◎",
+          "pop": null,
+          "score": 49.06,
+          "comment": "父のタイプ適性と母父のタイプ適性の後押しがあり、独自スコアは49.06と高く出ました。その数字を素直に受け止めて、先頭の評価にしています。数字の陰ではラップ面の評価が低く、その分は差し引いてあります。この組の軸は、この馬に決めました。父はサートゥルナーリア、母父はディープインパクトという配合です。○13 グランアルト　横山琉　スコア35.78▲5 マジックファイヤー　武豊　スコア28.12△14 タイキアロハ　菊沢　スコア27.19△1 オリオアルセーリオ　杉原　スコア26.04【馬券の組み立て】１６　単・複　各3,000円１６－１、５、１３、１４　馬連・ワイド　各1,000円合計14,000円7Rの診断ページへのリンクを、ここに置いておきます。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-7r-o0m9gbpr.html"
+         },
+         {
+          "num": 13,
+          "name": "グランアルト",
+          "mark": "○",
+          "pop": null,
+          "score": 35.78
+         },
+         {
+          "num": 5,
+          "name": "マジックファイヤー",
+          "mark": "▲",
+          "pop": null,
+          "score": 28.12
+         },
+         {
+          "num": 14,
+          "name": "タイキアロハ",
+          "mark": "△",
+          "pop": null,
+          "score": 27.19
+         },
+         {
+          "num": 1,
+          "name": "オリオアルセーリオ",
+          "mark": "△",
+          "pop": null,
+          "score": 26.04
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア49.06でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-1",
+          "nums": [
+           16,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-1",
+          "nums": [
+           16,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-5",
+          "nums": [
+           16,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-5",
+          "nums": [
+           16,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-13",
+          "nums": [
+           16,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-13",
+          "nums": [
+           16,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-14",
+          "nums": [
+           16,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-14",
+          "nums": [
+           16,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "16 単・複 各3,000円 / 16－1、5、13、14 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -11325,10 +12718,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 13,
+         "name": "ベルバロン",
+         "pop": null,
+         "odds": null,
+         "frame": 7
+        },
+        "partners": [
+         {
+          "num": 1,
+          "name": "ヤヌステソーロ",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 5,
+          "name": "タマモトリノ",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 6,
+          "name": "アルティテュード",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 14,
+          "name": "シンギュラリティ",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 13,
+          "name": "ベルバロン",
+          "mark": "◎",
+          "pop": null,
+          "score": 40.31,
+          "comment": "独自スコア40.31で先頭です。効いたのはダッシュの素質と父のオプションの合致のほうでした。材料は1.00までそろい、裏付けはほどほどの厚さです。評価の中心として、軸に置く形です。この馬は父シニスターミニスター、母父キンシャサノキセキの配合で臨む一頭ですね。○1 ヤヌステソーロ　木幡巧　スコア35.94▲6 アルティテュード　ルメール　スコア33.91△14 シンギュラリティ　丹内　スコア31.56△5 タマモトリノ　大野　スコア29.06【馬券の組み立て】１３　単・複　各3,000円１３－１、５、６、１４　馬連・ワイド　各1,000円合計14,000円全頭のスコアと内訳は、リンク先のページにあります。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-8r-rf9r3qdy.html"
+         },
+         {
+          "num": 1,
+          "name": "ヤヌステソーロ",
+          "mark": "○",
+          "pop": null,
+          "score": 35.94
+         },
+         {
+          "num": 6,
+          "name": "アルティテュード",
+          "mark": "▲",
+          "pop": null,
+          "score": 33.91
+         },
+         {
+          "num": 14,
+          "name": "シンギュラリティ",
+          "mark": "△",
+          "pop": null,
+          "score": 31.56
+         },
+         {
+          "num": 5,
+          "name": "タマモトリノ",
+          "mark": "△",
+          "pop": null,
+          "score": 29.06
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア40.31でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-1",
+          "nums": [
+           13,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-1",
+          "nums": [
+           13,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-5",
+          "nums": [
+           13,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-5",
+          "nums": [
+           13,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-6",
+          "nums": [
+           13,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-6",
+          "nums": [
+           13,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-14",
+          "nums": [
+           13,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-14",
+          "nums": [
+           13,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "13 単・複 各3,000円 / 13－1、5、6、14 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -14880,10 +16472,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 13,
+         "name": "ヴェナートル",
+         "pop": null,
+         "odds": null,
+         "frame": 7
+        },
+        "partners": [
+         {
+          "num": 2,
+          "name": "フェルミアーク",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 10,
+          "name": "サクセスカラー",
+          "pop": null,
+          "odds": null,
+          "frame": 5
+         },
+         {
+          "num": 12,
+          "name": "アイルドリアン",
+          "pop": null,
+          "odds": null,
+          "frame": 6
+         },
+         {
+          "num": 14,
+          "name": "ゴールドスター",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 13,
+          "name": "ヴェナートル",
+          "mark": "◎",
+          "pop": null,
+          "score": 57.94,
+          "comment": "独自スコアは57.94に届いています。中心にあるのはダッシュの素質と父のタイプ適性で、その重なりが評価を作りました。充足率1.00ぶんの材料で、偏りの少ない組でした。軸はこの馬で、組み立てに入ります。父アルアイン、母父ロードカナロアという血統の組み合わせです。○10 サクセスカラー　大野　スコア15.59▲2 フェルミアーク　ルメール　スコア49.71△14 ゴールドスター　丸田　スコア49.71△12 アイルドリアン　西村淳　スコア44.71【馬券の組み立て】１３　単・複　各3,000円１３－２、１０、１２、１４　馬連・ワイド　各1,000円合計14,000円出走馬の診断は、こちらのページで全頭分を見られます。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-9r-3vrqc8ya.html"
+         },
+         {
+          "num": 10,
+          "name": "サクセスカラー",
+          "mark": "○",
+          "pop": null,
+          "score": 15.59
+         },
+         {
+          "num": 2,
+          "name": "フェルミアーク",
+          "mark": "▲",
+          "pop": null,
+          "score": 49.71
+         },
+         {
+          "num": 14,
+          "name": "ゴールドスター",
+          "mark": "△",
+          "pop": null,
+          "score": 49.71
+         },
+         {
+          "num": 12,
+          "name": "アイルドリアン",
+          "mark": "△",
+          "pop": null,
+          "score": 44.71
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア57.94でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "13",
+          "nums": [
+           13
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-2",
+          "nums": [
+           13,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-2",
+          "nums": [
+           13,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-10",
+          "nums": [
+           13,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-10",
+          "nums": [
+           13,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-12",
+          "nums": [
+           13,
+           12
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-12",
+          "nums": [
+           13,
+           12
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "13-14",
+          "nums": [
+           13,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "13-14",
+          "nums": [
+           13,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "13 単・複 各3,000円 / 13－2、10、12、14 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -22353,10 +24144,81 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 6,
+         "name": "サトノセブンス",
+         "pop": null,
+         "odds": null,
+         "frame": 3
+        },
+        "partners": [
+         {
+          "num": 16,
+          "name": "アラータス",
+          "pop": null,
+          "frame": 8
+         },
+         {
+          "num": 2,
+          "name": "オンユアマークス",
+          "pop": null,
+          "frame": 1
+         },
+         {
+          "num": 15,
+          "name": "ソブリオ",
+          "pop": null,
+          "frame": 8
+         },
+         {
+          "num": 10,
+          "name": "キャピタルストーン",
+          "pop": null,
+          "frame": 5
+         }
+        ],
+        "marks": [
+         {
+          "num": 6,
+          "name": "サトノセブンス",
+          "mark": "◎",
+          "pop": null,
+          "score": 48.44,
+          "comment": "ダッシュの素質と父のタイプ適性が効いた組で、独自スコア48.44と評価はいちばん上でした。その重なりを素直に受け止めて、先頭に置いています。材料の充足率は1.00と、裏付けは標準の厚さになります。この馬を中心に、馬券を組み立てますね。父にキタサンブラックを、母父にオルフェーヴルを置く配合で臨みます。○16 アラータス　丸田　スコア48.44▲2 オンユアマークス　武豊　スコア45.31△15 ソブリオ　デムーロ　スコア45.31△10 キャピタルストーン　大野　スコア42.19【馬券の組み立て】購入は見送ります。ホープフルＳ(G1)は、絞り込みの検証で不利と出た条件に当たるため、購入は見送ります。全頭診断のページは、こちらのリンクから開けます。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-11r-si2ihdxp.html"
+         },
+         {
+          "num": 16,
+          "name": "アラータス",
+          "mark": "○",
+          "pop": null,
+          "score": 48.44
+         },
+         {
+          "num": 2,
+          "name": "オンユアマークス",
+          "mark": "▲",
+          "pop": null,
+          "score": 45.31
+         },
+         {
+          "num": 15,
+          "name": "ソブリオ",
+          "mark": "△",
+          "pop": null,
+          "score": 45.31
+         },
+         {
+          "num": 10,
+          "name": "キャピタルストーン",
+          "mark": "△",
+          "pop": null,
+          "score": 42.19
+         }
+        ],
+        "form": null,
+        "reason": "軸は独自スコア48.44でレース内1位。",
+        "status": "skip",
+        "verdict": "見送り",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -25721,10 +27583,81 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 2,
+         "name": "エコロレイズ",
+         "pop": null,
+         "odds": null,
+         "frame": 1
+        },
+        "partners": [
+         {
+          "num": 12,
+          "name": "サトノパトリオット",
+          "pop": null,
+          "frame": 6
+         },
+         {
+          "num": 1,
+          "name": "チャリングクロス",
+          "pop": null,
+          "frame": 1
+         },
+         {
+          "num": 15,
+          "name": "ノラリクラリ",
+          "pop": null,
+          "frame": 8
+         },
+         {
+          "num": 11,
+          "name": "ラージアンサンブル",
+          "pop": null,
+          "frame": 6
+         }
+        ],
+        "marks": [
+         {
+          "num": 2,
+          "name": "エコロレイズ",
+          "mark": "◎",
+          "pop": null,
+          "score": 37.5,
+          "comment": "独自スコアは37.50と、この組では抜けて高いほうです。ダッシュの素質がそろい、条件との合致が数字に出ています。充足率1.00で、材料面は過不足のないところです。先頭の評価を信じて、軸に据える形です。血統面は父アメリカンペイトリオット、母父ディープインパクトという配合ですね。○12 サトノパトリオット　ルメール　スコア2.34▲1 チャリングクロス　石川　スコア32.34△15 ノラリクラリ　佐々木　スコア23.44△11 ラージアンサンブル　岩田望　スコア20.31【馬券の組み立て】購入は見送ります。グレイトフルＳ(3勝クラス)は、重なった視点だけを買い、沈む層は買わないという決め方で、検証で沈みやすいと出た層に重なるためです。全頭の診断ページはこちらです。https://jra-pat.github.io/m27-races/2026-12-26-nakayama-12r-jtkbbely.html中山の全レースの組み立てはここまでです。結果は明日の考察記事で振り返ります。"
+         },
+         {
+          "num": 12,
+          "name": "サトノパトリオット",
+          "mark": "○",
+          "pop": null,
+          "score": 2.34
+         },
+         {
+          "num": 1,
+          "name": "チャリングクロス",
+          "mark": "▲",
+          "pop": null,
+          "score": 32.34
+         },
+         {
+          "num": 15,
+          "name": "ノラリクラリ",
+          "mark": "△",
+          "pop": null,
+          "score": 23.44
+         },
+         {
+          "num": 11,
+          "name": "ラージアンサンブル",
+          "mark": "△",
+          "pop": null,
+          "score": 20.31
+         }
+        ],
+        "form": null,
+        "reason": "軸は独自スコア37.5でレース内1位。",
+        "status": "skip",
+        "verdict": "見送り",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -27685,10 +29618,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 2,
+         "name": "ジューンエアロ",
+         "pop": null,
+         "odds": null,
+         "frame": 1
+        },
+        "partners": [
+         {
+          "num": 6,
+          "name": "キーチラティーニ",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 8,
+          "name": "ジョーシュタルク",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 10,
+          "name": "ジョリープリュム",
+          "pop": null,
+          "odds": null,
+          "frame": 5
+         },
+         {
+          "num": 16,
+          "name": "ラガーレッドムーン",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 2,
+          "name": "ジューンエアロ",
+          "mark": "◎",
+          "pop": null,
+          "score": 25.0,
+          "comment": "先頭の独自スコア25.00は、父のオプションの合致と母父のタイプ適性がそろった結果です。ダッシュの素質が引くところはありますが、先頭評価は変わりません。いちばんの評価のまま、中心に置きました。配合は、父がホッコータルマエで母父がアドマイヤムーンです。○10 ジョリープリュム　川田　スコア25.00▲6 キーチラティーニ　国分恭　スコア22.94△16 ラガーレッドムーン　和田陽　スコア20.59△8 ジョーシュタルク　吉村　スコア20.29【馬券の組み立て】２　単・複　各3,000円２－６、８、１０、１６　馬連・ワイド　各1,000円合計14,000円1Rの全頭診断は、こちらのページにまとめています。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-1r-r5qapr3o.html"
+         },
+         {
+          "num": 10,
+          "name": "ジョリープリュム",
+          "mark": "○",
+          "pop": null,
+          "score": 25.0
+         },
+         {
+          "num": 6,
+          "name": "キーチラティーニ",
+          "mark": "▲",
+          "pop": null,
+          "score": 22.94
+         },
+         {
+          "num": 16,
+          "name": "ラガーレッドムーン",
+          "mark": "△",
+          "pop": null,
+          "score": 20.59
+         },
+         {
+          "num": 8,
+          "name": "ジョーシュタルク",
+          "mark": "△",
+          "pop": null,
+          "score": 20.29
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア25.0でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "2",
+          "nums": [
+           2
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-6",
+          "nums": [
+           2,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-6",
+          "nums": [
+           2,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-8",
+          "nums": [
+           2,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-8",
+          "nums": [
+           2,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-10",
+          "nums": [
+           2,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-10",
+          "nums": [
+           2,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "2-16",
+          "nums": [
+           2,
+           16
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "2-16",
+          "nums": [
+           2,
+           16
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "2 単・複 各3,000円 / 2－6、8、10、16 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -30819,10 +32951,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 5,
+         "name": "メイショウカサミラ",
+         "pop": null,
+         "odds": null,
+         "frame": 3
+        },
+        "partners": [
+         {
+          "num": 2,
+          "name": "サイモンジェセル",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 4,
+          "name": "ワイドジーガー",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 11,
+          "name": "ルージュラボルタ",
+          "pop": null,
+          "odds": null,
+          "frame": 6
+         },
+         {
+          "num": 13,
+          "name": "ボウアンドアロー",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 5,
+          "name": "メイショウカサミラ",
+          "mark": "◎",
+          "pop": null,
+          "score": 62.19,
+          "comment": "父のタイプ適性とダッシュの素質が効いた組で、独自スコア62.19と評価はいちばん上でした。その重なりを素直に受け止めて、先頭に置いています。低く出た鮮度の分は、割り引いて読んでいます。この馬を中心に、馬券を組み立てますね。父にグレーターロンドンを、母父にノヴェリストを置く配合で臨みます。○2 サイモンジェセル　松若　スコア60.94▲11 ルージュラボルタ　斎藤　スコア56.25△4 ワイドジーガー　川田　スコア53.12△13 ボウアンドアロー　デムーロ　スコア48.44【馬券の組み立て】５　単・複　各3,000円５－２、４、１１、１３　馬連・ワイド　各1,000円合計14,000円出走馬全頭の診断結果は、このリンク先でご覧いただけます。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-2r-bux6cpqj.html"
+         },
+         {
+          "num": 2,
+          "name": "サイモンジェセル",
+          "mark": "○",
+          "pop": null,
+          "score": 60.94
+         },
+         {
+          "num": 11,
+          "name": "ルージュラボルタ",
+          "mark": "▲",
+          "pop": null,
+          "score": 56.25
+         },
+         {
+          "num": 4,
+          "name": "ワイドジーガー",
+          "mark": "△",
+          "pop": null,
+          "score": 53.12
+         },
+         {
+          "num": 13,
+          "name": "ボウアンドアロー",
+          "mark": "△",
+          "pop": null,
+          "score": 48.44
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア62.19でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-2",
+          "nums": [
+           5,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-2",
+          "nums": [
+           5,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-4",
+          "nums": [
+           5,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-4",
+          "nums": [
+           5,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-11",
+          "nums": [
+           5,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-11",
+          "nums": [
+           5,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-13",
+          "nums": [
+           5,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-13",
+          "nums": [
+           5,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "5 単・複 各3,000円 / 5－2、4、11、13 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -32200,10 +34531,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 12,
+         "name": "クルクルミラクル",
+         "pop": null,
+         "odds": null,
+         "frame": 7
+        },
+        "partners": [
+         {
+          "num": 4,
+          "name": "ファイアエッジ",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 6,
+          "name": "トリオノチカラ",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 10,
+          "name": "モンサンブラヴール",
+          "pop": null,
+          "odds": null,
+          "frame": 6
+         },
+         {
+          "num": 13,
+          "name": "シャーマット",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 12,
+          "name": "クルクルミラクル",
+          "mark": "◎",
+          "pop": null,
+          "score": 29.06,
+          "comment": "独自スコアは29.06と、この組では抜けて高いほうです。父のタイプ適性と母父のタイプ適性がそろい、条件との合致が数字に出ています。父のタイプは推測のため、その分を割り引いての数字でした。先頭の評価を信じて、軸に据える形です。血統面は父ミスチヴィアスアレックス、母父アイルハヴアナザーという配合です。○4 ファイアエッジ　マーカンド　スコア23.28▲6 トリオノチカラ　亀田　スコア23.12△10 モンサンブラヴール　柴田裕　スコア23.12△13 シャーマット　国分優　スコア22.19【馬券の組み立て】１２　単・複　各3,000円１２－４、６、１０、１３　馬連・ワイド　各1,000円合計14,000円各馬のスコアの内訳は、診断ページに載せています。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-3r-0ellra5a.html"
+         },
+         {
+          "num": 4,
+          "name": "ファイアエッジ",
+          "mark": "○",
+          "pop": null,
+          "score": 23.28
+         },
+         {
+          "num": 6,
+          "name": "トリオノチカラ",
+          "mark": "▲",
+          "pop": null,
+          "score": 23.12
+         },
+         {
+          "num": 10,
+          "name": "モンサンブラヴール",
+          "mark": "△",
+          "pop": null,
+          "score": 23.12
+         },
+         {
+          "num": 13,
+          "name": "シャーマット",
+          "mark": "△",
+          "pop": null,
+          "score": 22.19
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア29.06でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "12",
+          "nums": [
+           12
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "12",
+          "nums": [
+           12
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "12-4",
+          "nums": [
+           12,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "12-4",
+          "nums": [
+           12,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "12-6",
+          "nums": [
+           12,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "12-6",
+          "nums": [
+           12,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "12-10",
+          "nums": [
+           12,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "12-10",
+          "nums": [
+           12,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "12-13",
+          "nums": [
+           12,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "12-13",
+          "nums": [
+           12,
+           13
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "12 単・複 各3,000円 / 12－4、6、10、13 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -33331,10 +35861,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 18,
+         "name": "レイルジェット",
+         "pop": null,
+         "odds": null,
+         "frame": 8
+        },
+        "partners": [
+         {
+          "num": 2,
+          "name": "ハイグッドカンフー",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 6,
+          "name": "エンルートフライト",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 7,
+          "name": "ハクアイソー",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 16,
+          "name": "プランシングホース",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 18,
+          "name": "レイルジェット",
+          "mark": "◎",
+          "pop": null,
+          "score": 53.12,
+          "comment": "父のタイプ適性と父のオプションの合致がそろって効き、独自スコア53.12でこのレースの先頭に立ちました。材料の充足率は1.00で、裏付けは平均的な厚さです。そのうえで、軸はこの馬でいきます。父キズナ、母父ブライアンズタイムという配合で臨みます。○7 ハクアイソー　荻野極　スコア51.56▲16 プランシングホース　富田　スコア50.94△6 エンルートフライト　マーカンド　スコア50.52△2 ハイグッドカンフー　森田　スコア48.28【馬券の組み立て】１８　単・複　各3,000円１８－２、６、７、１６　馬連・ワイド　各1,000円合計14,000円全頭分の判定をまとめたページを用意しました。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-4r-f2aj74lb.html"
+         },
+         {
+          "num": 7,
+          "name": "ハクアイソー",
+          "mark": "○",
+          "pop": null,
+          "score": 51.56
+         },
+         {
+          "num": 16,
+          "name": "プランシングホース",
+          "mark": "▲",
+          "pop": null,
+          "score": 50.94
+         },
+         {
+          "num": 6,
+          "name": "エンルートフライト",
+          "mark": "△",
+          "pop": null,
+          "score": 50.52
+         },
+         {
+          "num": 2,
+          "name": "ハイグッドカンフー",
+          "mark": "△",
+          "pop": null,
+          "score": 48.28
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア53.12でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "18",
+          "nums": [
+           18
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "18",
+          "nums": [
+           18
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "18-2",
+          "nums": [
+           18,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "18-2",
+          "nums": [
+           18,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "18-6",
+          "nums": [
+           18,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "18-6",
+          "nums": [
+           18,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "18-7",
+          "nums": [
+           18,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "18-7",
+          "nums": [
+           18,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "18-16",
+          "nums": [
+           18,
+           16
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "18-16",
+          "nums": [
+           18,
+           16
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "18 単・複 各3,000円 / 18－2、6、7、16 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -34573,10 +37302,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 3,
+         "name": "ジューングッデイ",
+         "pop": null,
+         "odds": null,
+         "frame": 3
+        },
+        "partners": [
+         {
+          "num": 2,
+          "name": "ロールベーアバオム",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 6,
+          "name": "シャムロックテイル",
+          "pop": null,
+          "odds": null,
+          "frame": 6
+         },
+         {
+          "num": 8,
+          "name": "モエウハネヌイ",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         },
+         {
+          "num": 11,
+          "name": "グランドメゾン",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 3,
+          "name": "ジューングッデイ",
+          "mark": "◎",
+          "pop": null,
+          "score": 52.5,
+          "comment": "中心は父のオプションの合致と父のタイプ適性で、独自スコアは52.50と、この組ではいちばん高く出ていますね。母父は推測のタイプのため、その分は割り引きで見ます。組み立ての中心は、この馬でいきます。配合は父キズナ、母父Pivotalです。○6 シャムロックテイル　松若　スコア52.50▲8 モエウハネヌイ　田山　スコア43.12△11 グランドメゾン　荻野極　スコア38.44△2 ロールベーアバオム　幸　スコア36.25【馬券の組み立て】３　単・複　各3,000円３－２、６、８、１１　馬連・ワイド　各1,000円合計14,000円診断ページでは、出走馬全頭のスコアを確認できます。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-5r-hd64zg3l.html"
+         },
+         {
+          "num": 6,
+          "name": "シャムロックテイル",
+          "mark": "○",
+          "pop": null,
+          "score": 52.5
+         },
+         {
+          "num": 8,
+          "name": "モエウハネヌイ",
+          "mark": "▲",
+          "pop": null,
+          "score": 43.12
+         },
+         {
+          "num": 11,
+          "name": "グランドメゾン",
+          "mark": "△",
+          "pop": null,
+          "score": 38.44
+         },
+         {
+          "num": 2,
+          "name": "ロールベーアバオム",
+          "mark": "△",
+          "pop": null,
+          "score": 36.25
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア52.5でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "3",
+          "nums": [
+           3
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "3-2",
+          "nums": [
+           3,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "3-2",
+          "nums": [
+           3,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "3-6",
+          "nums": [
+           3,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "3-6",
+          "nums": [
+           3,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "3-8",
+          "nums": [
+           3,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "3-8",
+          "nums": [
+           3,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "3-11",
+          "nums": [
+           3,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "3-11",
+          "nums": [
+           3,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "3 単・複 各3,000円 / 3－2、6、8、11 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -35389,10 +38317,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 1,
+         "name": "イノセントマインド",
+         "pop": null,
+         "odds": null,
+         "frame": 1
+        },
+        "partners": [
+         {
+          "num": 5,
+          "name": "マサハヤダカラ",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 6,
+          "name": "キャサリンバローズ",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 8,
+          "name": "メイショウレセディ",
+          "pop": null,
+          "odds": null,
+          "frame": 5
+         },
+         {
+          "num": 9,
+          "name": "パンジャスター",
+          "pop": null,
+          "odds": null,
+          "frame": 5
+         }
+        ],
+        "marks": [
+         {
+          "num": 1,
+          "name": "イノセントマインド",
+          "mark": "◎",
+          "pop": null,
+          "score": 40.2,
+          "comment": "ダッシュの素質と父のオプションの合致の重なりが数字を作り、独自スコア40.20、このレースの最高です。材料は0.94ぶんそろい、極端な偏りはない組ですね。軸に据えるのは、この馬です。父にカリフォルニアクローム、母父にディープブリランテを持つ配合です。○9 パンジャスター　デムーロ　スコア38.24▲8 メイショウレセディ　吉田隼　スコア23.53△5 マサハヤダカラ　田山　スコア22.94△6 キャサリンバローズ　吉村　スコア22.94【馬券の組み立て】１　単・複　各3,000円１－５、６、８、９　馬連・ワイド　各1,000円合計14,000円こちらのページに、全頭の診断結果を掲載しています。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-6r-qrazp3ke.html"
+         },
+         {
+          "num": 9,
+          "name": "パンジャスター",
+          "mark": "○",
+          "pop": null,
+          "score": 38.24
+         },
+         {
+          "num": 8,
+          "name": "メイショウレセディ",
+          "mark": "▲",
+          "pop": null,
+          "score": 23.53
+         },
+         {
+          "num": 5,
+          "name": "マサハヤダカラ",
+          "mark": "△",
+          "pop": null,
+          "score": 22.94
+         },
+         {
+          "num": 6,
+          "name": "キャサリンバローズ",
+          "mark": "△",
+          "pop": null,
+          "score": 22.94
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア40.2でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "1",
+          "nums": [
+           1
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-5",
+          "nums": [
+           1,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-5",
+          "nums": [
+           1,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-6",
+          "nums": [
+           1,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-6",
+          "nums": [
+           1,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-8",
+          "nums": [
+           1,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-8",
+          "nums": [
+           1,
+           8
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "1-9",
+          "nums": [
+           1,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "1-9",
+          "nums": [
+           1,
+           9
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "1 単・複 各3,000円 / 1－5、6、8、9 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -37968,10 +41095,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 9,
+         "name": "サンライズシュガー",
+         "pop": null,
+         "odds": null,
+         "frame": 6
+        },
+        "partners": [
+         {
+          "num": 6,
+          "name": "ファーマドール",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 10,
+          "name": "フランキーバローズ",
+          "pop": null,
+          "odds": null,
+          "frame": 6
+         },
+         {
+          "num": 11,
+          "name": "ゼンエスポワール",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         },
+         {
+          "num": 14,
+          "name": "サパテアール",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 9,
+          "name": "サンライズシュガー",
+          "mark": "◎",
+          "pop": null,
+          "score": 34.38,
+          "comment": "独自スコアは34.38ですね。父のタイプ適性と母父のタイプ適性が効いて、この組の先頭評価になりました。鮮度が足を引く形で、数字には陰りもあります。中心の評価は変わらず、軸に置きました。血統は父キタサンブラック、母父ロージズインメイの組み合わせです。○11 ゼンエスポワール　横山典　スコア22.03▲10 フランキーバローズ　小沢　スコア32.66△6 ファーマドール　和田陽　スコア29.69△14 サパテアール　斎藤　スコア29.69【馬券の組み立て】９　単・複　各3,000円９－６、１０、１１、１４　馬連・ワイド　各1,000円合計14,000円7Rの診断ページへのリンクを、ここに置いておきます。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-7r-485xr932.html"
+         },
+         {
+          "num": 11,
+          "name": "ゼンエスポワール",
+          "mark": "○",
+          "pop": null,
+          "score": 22.03
+         },
+         {
+          "num": 10,
+          "name": "フランキーバローズ",
+          "mark": "▲",
+          "pop": null,
+          "score": 32.66
+         },
+         {
+          "num": 6,
+          "name": "ファーマドール",
+          "mark": "△",
+          "pop": null,
+          "score": 29.69
+         },
+         {
+          "num": 14,
+          "name": "サパテアール",
+          "mark": "△",
+          "pop": null,
+          "score": 29.69
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア34.38でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "9",
+          "nums": [
+           9
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "9-6",
+          "nums": [
+           9,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "9-6",
+          "nums": [
+           9,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "9-10",
+          "nums": [
+           9,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "9-10",
+          "nums": [
+           9,
+           10
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "9-11",
+          "nums": [
+           9,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "9-11",
+          "nums": [
+           9,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "9-14",
+          "nums": [
+           9,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "9-14",
+          "nums": [
+           9,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "9 単・複 各3,000円 / 9－6、10、11、14 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -41298,10 +44624,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 4,
+         "name": "メイショウセイクウ",
+         "pop": null,
+         "odds": null,
+         "frame": 4
+        },
+        "partners": [
+         {
+          "num": 2,
+          "name": "ニドヅケキンシ",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 3,
+          "name": "サンタンジェロ",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 6,
+          "name": "マーゴットプレ",
+          "pop": null,
+          "odds": null,
+          "frame": 6
+         },
+         {
+          "num": 7,
+          "name": "ドミナートル",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 4,
+          "name": "メイショウセイクウ",
+          "mark": "◎",
+          "pop": null,
+          "score": 66.67,
+          "comment": "父のタイプ適性と母父のタイプ適性が噛み合って、独自スコア66.67まで伸びています。そろった材料は1.00ぶんで、厚みは中ほどの組です。ここは、この馬を軸に組み立てます。父デクラレーションオブウォーと母父ブラックタイドの配合で出てきます。○7 ドミナートル　荻野極　スコア66.18▲6 マーゴットプレ　菱田　スコア56.86△3 サンタンジェロ　三浦　スコア47.06△2 ニドヅケキンシ　城戸　スコア44.92【馬券の組み立て】４　単・複　各3,000円４－２、３、６、７　馬連・ワイド　各1,000円合計14,000円全頭のスコアと内訳は、リンク先のページにあります。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-8r-7lzrmk57.html"
+         },
+         {
+          "num": 7,
+          "name": "ドミナートル",
+          "mark": "○",
+          "pop": null,
+          "score": 66.18
+         },
+         {
+          "num": 6,
+          "name": "マーゴットプレ",
+          "mark": "▲",
+          "pop": null,
+          "score": 56.86
+         },
+         {
+          "num": 3,
+          "name": "サンタンジェロ",
+          "mark": "△",
+          "pop": null,
+          "score": 47.06
+         },
+         {
+          "num": 2,
+          "name": "ニドヅケキンシ",
+          "mark": "△",
+          "pop": null,
+          "score": 44.92
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア66.67でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-2",
+          "nums": [
+           4,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-2",
+          "nums": [
+           4,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-3",
+          "nums": [
+           4,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-3",
+          "nums": [
+           4,
+           3
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-6",
+          "nums": [
+           4,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-6",
+          "nums": [
+           4,
+           6
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "4-7",
+          "nums": [
+           4,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "4-7",
+          "nums": [
+           4,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "4 単・複 各3,000円 / 4－2、3、6、7 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -44259,10 +47784,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 16,
+         "name": "ヴォルスター",
+         "pop": null,
+         "odds": null,
+         "frame": 8
+        },
+        "partners": [
+         {
+          "num": 2,
+          "name": "ラヴオントップ",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 5,
+          "name": "セルジュバローズ",
+          "pop": null,
+          "odds": null,
+          "frame": 3
+         },
+         {
+          "num": 7,
+          "name": "ダノンモンテローザ",
+          "pop": null,
+          "odds": null,
+          "frame": 4
+         },
+         {
+          "num": 14,
+          "name": "パンサーズ",
+          "pop": null,
+          "odds": null,
+          "frame": 7
+         }
+        ],
+        "marks": [
+         {
+          "num": 16,
+          "name": "ヴォルスター",
+          "mark": "◎",
+          "pop": null,
+          "score": 44.12,
+          "comment": "この組で独自スコア44.12と先頭に立ったのは、ダッシュの素質と父のオプションの合致が重なったためでした。材料の厚みは充足率1.00ぶんと、平均的なところにあります。先頭評価のまま、軸に据えます。配合面は父シニスターミニスター、母父ロードカナロアという形です。○2 ラヴオントップ　田口　スコア10.29▲5 セルジュバローズ　小沢　スコア36.47△14 パンサーズ　松若　スコア26.47△7 ダノンモンテローザ　マーカンド　スコア24.71【馬券の組み立て】１６　単・複　各3,000円１６－２、５、７、１４　馬連・ワイド　各1,000円合計14,000円出走馬の診断は、こちらのページで全頭分を見られます。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-9r-7egjpnah.html"
+         },
+         {
+          "num": 2,
+          "name": "ラヴオントップ",
+          "mark": "○",
+          "pop": null,
+          "score": 10.29
+         },
+         {
+          "num": 5,
+          "name": "セルジュバローズ",
+          "mark": "▲",
+          "pop": null,
+          "score": 36.47
+         },
+         {
+          "num": 14,
+          "name": "パンサーズ",
+          "mark": "△",
+          "pop": null,
+          "score": 26.47
+         },
+         {
+          "num": 7,
+          "name": "ダノンモンテローザ",
+          "mark": "△",
+          "pop": null,
+          "score": 24.71
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア44.12でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "16",
+          "nums": [
+           16
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-2",
+          "nums": [
+           16,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-2",
+          "nums": [
+           16,
+           2
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-5",
+          "nums": [
+           16,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-5",
+          "nums": [
+           16,
+           5
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-7",
+          "nums": [
+           16,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-7",
+          "nums": [
+           16,
+           7
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "16-14",
+          "nums": [
+           16,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "16-14",
+          "nums": [
+           16,
+           14
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "16 単・複 各3,000円 / 16－2、5、7、14 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -47706,10 +51430,81 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 5,
+         "name": "ルクスフレンジー",
+         "pop": null,
+         "odds": null,
+         "frame": 5
+        },
+        "partners": [
+         {
+          "num": 12,
+          "name": "メイショウシナノ",
+          "pop": null,
+          "frame": 8
+         },
+         {
+          "num": 8,
+          "name": "サンライズケヴィン",
+          "pop": null,
+          "frame": 6
+         },
+         {
+          "num": 1,
+          "name": "マーシヴィガラス",
+          "pop": null,
+          "frame": 1
+         },
+         {
+          "num": 2,
+          "name": "インザモーメント",
+          "pop": null,
+          "frame": 2
+         }
+        ],
+        "marks": [
+         {
+          "num": 5,
+          "name": "ルクスフレンジー",
+          "mark": "◎",
+          "pop": null,
+          "score": 46.88,
+          "comment": "父のタイプ適性と母父のタイプ適性の後押しがあり、独自スコアは46.88と高く出ました。その数字を素直に受け止めて、先頭の評価にしています。充足率は1.00と、材料のそろい方は標準的でした。この組の軸は、この馬に決めました。父はモーリス、母父はステイゴールドという配合です。○12 メイショウシナノ　田口　スコア-4.69▲8 サンライズケヴィン　松若　スコア42.19△1 マーシヴィガラス　古川吉　スコア38.91△2 インザモーメント　田山　スコア25.36【馬券の組み立て】購入は見送ります。摩耶Ｓ(3勝クラス)は、検証で回収が伸びなかった層と重なるので、ここは組み立てから外しました。各馬の判定の詳細は、診断ページの方にまとめました。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-10r-7yjppcux.html"
+         },
+         {
+          "num": 12,
+          "name": "メイショウシナノ",
+          "mark": "○",
+          "pop": null,
+          "score": -4.69
+         },
+         {
+          "num": 8,
+          "name": "サンライズケヴィン",
+          "mark": "▲",
+          "pop": null,
+          "score": 42.19
+         },
+         {
+          "num": 1,
+          "name": "マーシヴィガラス",
+          "mark": "△",
+          "pop": null,
+          "score": 38.91
+         },
+         {
+          "num": 2,
+          "name": "インザモーメント",
+          "mark": "△",
+          "pop": null,
+          "score": 25.36
+         }
+        ],
+        "form": null,
+        "reason": "軸は独自スコア46.88でレース内1位。",
+        "status": "skip",
+        "verdict": "見送り",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -53454,10 +57249,81 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 5,
+         "name": "ダイヤモンドノット",
+         "pop": null,
+         "odds": null,
+         "frame": 4
+        },
+        "partners": [
+         {
+          "num": 9,
+          "name": "マイネルチケット",
+          "pop": null,
+          "frame": 6
+         },
+         {
+          "num": 1,
+          "name": "カヴァレリッツォ",
+          "pop": null,
+          "frame": 1
+         },
+         {
+          "num": 3,
+          "name": "ヤマニンアルリフラ",
+          "pop": null,
+          "frame": 3
+         },
+         {
+          "num": 8,
+          "name": "シックスペンス",
+          "pop": null,
+          "frame": 5
+         }
+        ],
+        "marks": [
+         {
+          "num": 5,
+          "name": "ダイヤモンドノット",
+          "mark": "◎",
+          "pop": null,
+          "score": 54.41,
+          "comment": "独自スコア54.41で先頭です。効いたのは父のタイプ適性と距離・馬場・コースへの適性のほうでした。材料は1.00までそろい、裏付けはほどほどの厚さです。評価の中心として、軸に置く形です。この馬は父ブリックスアンドモルタル、母父ディープインパクトの配合で臨む一頭ですね。○9 マイネルチケット　デムーロ　スコア31.18▲1 カヴァレリッツォ　マーカンド　スコア52.94△3 ヤマニンアルリフラ　幸　スコア47.06△8 シックスペンス　吉村　スコア41.76【馬券の組み立て】購入は見送ります。阪神Ｃ(G2)は、絞り込みの検証で不利と出た条件に当たるため、購入は見送ります。全頭診断のページは、こちらのリンクから開けます。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-11r-ly79d7w0.html"
+         },
+         {
+          "num": 9,
+          "name": "マイネルチケット",
+          "mark": "○",
+          "pop": null,
+          "score": 31.18
+         },
+         {
+          "num": 1,
+          "name": "カヴァレリッツォ",
+          "mark": "▲",
+          "pop": null,
+          "score": 52.94
+         },
+         {
+          "num": 3,
+          "name": "ヤマニンアルリフラ",
+          "mark": "△",
+          "pop": null,
+          "score": 47.06
+         },
+         {
+          "num": 8,
+          "name": "シックスペンス",
+          "mark": "△",
+          "pop": null,
+          "score": 41.76
+         }
+        ],
+        "form": null,
+        "reason": "軸は独自スコア54.41でレース内1位。",
+        "status": "skip",
+        "verdict": "見送り",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {
@@ -55262,10 +59128,209 @@
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "shusei": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis": {
+         "num": 5,
+         "name": "グランドオーパス",
+         "pop": null,
+         "odds": null,
+         "frame": 3
+        },
+        "partners": [
+         {
+          "num": 1,
+          "name": "メイショウタクボク",
+          "pop": null,
+          "odds": null,
+          "frame": 1
+         },
+         {
+          "num": 4,
+          "name": "リガーレ",
+          "pop": null,
+          "odds": null,
+          "frame": 2
+         },
+         {
+          "num": 11,
+          "name": "マイリトルヒーロー",
+          "pop": null,
+          "odds": null,
+          "frame": 6
+         },
+         {
+          "num": 15,
+          "name": "オーバースタンド",
+          "pop": null,
+          "odds": null,
+          "frame": 8
+         }
+        ],
+        "marks": [
+         {
+          "num": 5,
+          "name": "グランドオーパス",
+          "mark": "◎",
+          "pop": null,
+          "score": 60.42,
+          "comment": "独自スコアは60.42に届いています。中心にあるのは父のタイプ適性と母父のタイプ適性で、その重なりが評価を作りました。充足率1.00ぶんの材料で、偏りの少ない組でした。軸はこの馬で、組み立てに入ります。父キズナ、母父ノヴェリストという血統の組み合わせです。○15 オーバースタンド　小崎　スコア30.94▲4 リガーレ　小沢　スコア50.78△1 メイショウタクボク　長岡　スコア48.91△11 マイリトルヒーロー　幸　スコア47.66【馬券の組み立て】５　単・複　各3,000円５－１、４、１１、１５　馬連・ワイド　各1,000円合計14,000円全頭の診断ページはこちらです。https://jra-pat.github.io/m27-races/2026-12-26-hanshin-12r-4qqc9lva.html阪神の全レースの組み立てはここまでです。結果は明日の考察記事で振り返ります。"
+         },
+         {
+          "num": 15,
+          "name": "オーバースタンド",
+          "mark": "○",
+          "pop": null,
+          "score": 30.94
+         },
+         {
+          "num": 4,
+          "name": "リガーレ",
+          "mark": "▲",
+          "pop": null,
+          "score": 50.78
+         },
+         {
+          "num": 1,
+          "name": "メイショウタクボク",
+          "mark": "△",
+          "pop": null,
+          "score": 48.91
+         },
+         {
+          "num": 11,
+          "name": "マイリトルヒーロー",
+          "mark": "△",
+          "pop": null,
+          "score": 47.66
+         }
+        ],
+        "form": "通常形",
+        "shobu": 2,
+        "reason": "軸は独自スコア60.42でレース内1位。",
+        "status": "buy",
+        "verdict": "買う",
+        "amounts": {
+         "tan": 3000,
+         "fuku": 3000,
+         "umaren": 4000,
+         "umatan": 0,
+         "wide": 4000,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 14000
+        },
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "5",
+          "nums": [
+           5
+          ],
+          "stake": 3000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-1",
+          "nums": [
+           5,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-1",
+          "nums": [
+           5,
+           1
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-4",
+          "nums": [
+           5,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-4",
+          "nums": [
+           5,
+           4
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-11",
+          "nums": [
+           5,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-11",
+          "nums": [
+           5,
+           11
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "umaren",
+          "label": "馬連",
+          "combination": "5-15",
+          "nums": [
+           5,
+           15
+          ],
+          "stake": 1000,
+          "part": "main"
+         },
+         {
+          "bet_type": "wide",
+          "label": "ワイド",
+          "combination": "5-15",
+          "nums": [
+           5,
+           15
+          ],
+          "stake": 1000,
+          "part": "main"
+         }
+        ],
+        "bets_text": "5 単・複 各3,000円 / 5－1、4、11、15 馬連・ワイド 各1,000円",
         "predicted_at": "2026-12-25T20:00:48+09:00"
        },
        "ninki1": {

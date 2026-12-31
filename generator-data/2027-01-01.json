@@ -1,7 +1,7 @@
 {
  "2027-01-01": {
   "date": "2027-01-01",
-  "generated_at": "2026-12-31 20:17:35 UTC+09:00",
+  "generated_at": "2027-01-01 08:02:18 UTC+09:00",
   "engine": "電脳宙船1.0〜1.5（DB専用モード: race_store/race.db）",
   "lens": {
    "nar": {
@@ -15084,38 +15084,145 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-b": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "B：昇級圧勝馬・地方版の条件に合う馬がいないため見送り。",
+        "reason": "B：昇級圧勝馬・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-c": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "クリスタライズ",
+         "pop": 3,
+         "odds": 8.1,
+         "frame": 4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "4番 単勝500円・複勝500円",
+        "reason": "角度Cに該当する馬が1頭（4番）いる。",
+        "comment": "C：鞍上強化・地方版の条件に合う馬を推す。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-d": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "D：単独逃げ・地方版の条件に合う馬がいないため見送り。",
+        "reason": "D：単独逃げ・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-e": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "E：昇級惨敗の次走・地方版の条件に合う馬がいないため見送り。",
+        "reason": "E：昇級惨敗の次走・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angles": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 4,
+         "name": "クリスタライズ",
+         "pop": 3,
+         "odds": 8.1,
+         "frame": 4
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "4番 単勝500円・複勝500円",
+        "reason": "角度A〜Eのいずれかに該当する馬が1頭（4番）いる。",
+        "comment": "作戦A-E合算（地方）の条件に合う馬を推す。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "4",
+          "nums": [
+           4
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-fukugo": {
@@ -15184,10 +15291,15 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "mmogura7-nar": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "判定不能の馬がいるため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "復刻電脳Mモグラ7.0の条件に合う馬がいないため見送り。",
+        "reason": "該当馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "saiketsu-higai-nar": {
@@ -17465,38 +17577,145 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-b": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "B：昇級圧勝馬・地方版の条件に合う馬がいないため見送り。",
+        "reason": "B：昇級圧勝馬・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-c": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 10,
+         "name": "オーケーエンジェル",
+         "pop": 5,
+         "odds": 7.0,
+         "frame": 7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "10番 単勝500円・複勝500円",
+        "reason": "角度Cに該当する馬が1頭（10番）いる。",
+        "comment": "C：鞍上強化・地方版の条件に合う馬を推す。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "10",
+          "nums": [
+           10
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "10",
+          "nums": [
+           10
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-d": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "D：単独逃げ・地方版の条件に合う馬がいないため見送り。",
+        "reason": "D：単独逃げ・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-e": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "E：昇級惨敗の次走・地方版の条件に合う馬がいないため見送り。",
+        "reason": "E：昇級惨敗の次走・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angles": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 10,
+         "name": "オーケーエンジェル",
+         "pop": 5,
+         "odds": 7.0,
+         "frame": 7
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "10番 単勝500円・複勝500円",
+        "reason": "角度A〜Eのいずれかに該当する馬が1頭（10番）いる。",
+        "comment": "作戦A-E合算（地方）の条件に合う馬を推す。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "10",
+          "nums": [
+           10
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "10",
+          "nums": [
+           10
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-fukugo": {
@@ -17565,10 +17784,15 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "mmogura7-nar": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "判定不能の馬がいるため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "復刻電脳Mモグラ7.0の条件に合う馬がいないため見送り。",
+        "reason": "該当馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "saiketsu-higai-nar": {
@@ -19385,38 +19609,145 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-b": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "B：昇級圧勝馬・地方版の条件に合う馬がいないため見送り。",
+        "reason": "B：昇級圧勝馬・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-c": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "クレバーパイン",
+         "pop": 4,
+         "odds": 8.6,
+         "frame": 8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "角度Cに該当する馬が1頭（11番）いる。",
+        "comment": "C：鞍上強化・地方版の条件に合う馬を推す。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-d": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "D：単独逃げ・地方版の条件に合う馬がいないため見送り。",
+        "reason": "D：単独逃げ・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-e": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "E：昇級惨敗の次走・地方版の条件に合う馬がいないため見送り。",
+        "reason": "E：昇級惨敗の次走・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angles": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
-        "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "status": "buy",
+        "verdict": "買う",
+        "form": "基本形",
+        "axis": {
+         "num": 11,
+         "name": "クレバーパイン",
+         "pop": 4,
+         "odds": 8.6,
+         "frame": 8
+        },
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "amounts": {
+         "tan": 500,
+         "fuku": 500,
+         "umaren": 0,
+         "umatan": 0,
+         "wide": 0,
+         "sanrentan": 0,
+         "honsen_umaren": 0,
+         "honsen_wide": 0,
+         "honsen_sanrentan": 0,
+         "total": 1000
+        },
+        "bets_text": "11番 単勝500円・複勝500円",
+        "reason": "角度A〜Eのいずれかに該当する馬が1頭（11番）いる。",
+        "comment": "作戦A-E合算（地方）の条件に合う馬を推す。",
+        "bets": [
+         {
+          "bet_type": "tansho",
+          "label": "単勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         },
+         {
+          "bet_type": "fukusho",
+          "label": "複勝",
+          "combination": "11",
+          "nums": [
+           11
+          ],
+          "stake": 500,
+          "part": "main"
+         }
+        ],
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-fukugo": {
@@ -19485,10 +19816,15 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "mmogura7-nar": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "判定不能の馬がいるため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "復刻電脳Mモグラ7.0の条件に合う馬がいないため見送り。",
+        "reason": "該当馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "saiketsu-higai-nar": {
@@ -22408,31 +22744,51 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-b": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "B：昇級圧勝馬・地方版の条件に合う馬がいないため見送り。",
+        "reason": "B：昇級圧勝馬・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-c": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "C：鞍上強化・地方版の条件に合う馬がいないため見送り。",
+        "reason": "C：鞍上強化・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-d": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "D：単独逃げ・地方版の条件に合う馬がいないため見送り。",
+        "reason": "D：単独逃げ・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-e": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "E：昇級惨敗の次走・地方版の条件に合う馬がいないため見送り。",
+        "reason": "E：昇級惨敗の次走・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angles": {
@@ -22443,10 +22799,15 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nar-angle-fukugo": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "日常判定の出力にこのレースの判定が無いため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "AE混合・地方版の条件に合う馬がいないため見送り。",
+        "reason": "AE混合・地方版に該当する馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "nige-nar": {
@@ -22508,10 +22869,15 @@
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "mmogura7-nar": {
-        "status": "unavailable",
-        "verdict": "判定情報不足",
+        "status": "skip",
+        "verdict": "見送り",
+        "form": "基本形",
         "axis": null,
-        "comment": "判定不能の馬がいるため、表示できません。",
+        "axis2": null,
+        "partners": [],
+        "honsen": null,
+        "comment": "復刻電脳Mモグラ7.0の条件に合う馬がいないため見送り。",
+        "reason": "該当馬はいなかった。",
         "predicted_at": "2026-12-31T20:14:50+09:00"
        },
        "saiketsu-higai-nar": {
